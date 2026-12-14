@@ -6,7 +6,7 @@ description: 关于音形意统一记忆法（IPSM Approach）——方法、覆
 
 ## 关于音形意统一记忆法
 
-音形意统一记忆法（IPSM Approach）是一套开放的、以方法为核心的英语单词学习体系，以 10 种语言在 [lingose.com](https://lingose.com) 公开发布，采用 MIT 许可。
+音形意统一记忆法（IPSM Approach）是一套开放的、以方法为核心的英语单词学习体系，以 10 种语言在 [lingose.com](https://lingose.com) 公开发布，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可。
 
 该方法建立在一个认识之上：记忆一个英语单词，本质上是把发音、拼写、词意这三者联系起来的过程。IPSM 把这种联系明确化：
 
@@ -20,4 +20,4 @@ description: 关于音形意统一记忆法（IPSM Approach）——方法、覆
 
 ### 来源与许可
 
-本站与方法均为开放维护，源数据与代码以 MIT 许可发布。欢迎通过 GitHub Issues 反馈。
+本站与方法均为开放维护。原创内容、源数据与第一方代码（包括 Lingose 各语言包与 CLI）以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（知识共享署名 4.0 国际许可协议）发布；第三方作品与依赖保留各自原有许可。欢迎通过 GitHub Issues 反馈。

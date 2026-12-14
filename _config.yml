@@ -262,5 +262,6 @@ exclude:
   - vendor/ruby/
   - LICENSE.md
   - LICENSE
+  - LICENSE-jekyll-serif-theme.txt
   - README.md
   - scripts

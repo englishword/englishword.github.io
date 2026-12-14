@@ -6,7 +6,7 @@ description: "О методе IPSM Approach — методике словаря,
 
 ## О методе IPSM Approach
 
-IPSM Approach (Integrated Pronunciation, Spelling and Meaning) — открытый, методологический подход к изучению английской лексики. Он опубликован в открытом доступе на [lingose.com](https://lingose.com) на 10 языках и распространяется по лицензии MIT.
+IPSM Approach (Integrated Pronunciation, Spelling and Meaning) — открытый, методологический подход к изучению английской лексики. Он опубликован в открытом доступе на [lingose.com](https://lingose.com) на 10 языках и распространяется по лицензии [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Метод основан на наблюдении, что запоминание английского слова по сути представляет собой процесс связывания трёх атрибутов — произношения, написания и значения. IPSM делает эту связь явной посредством:
 
@@ -20,4 +20,4 @@ IPSM Approach (Integrated Pronunciation, Spelling and Meaning) — открыт�
 
 ### Источник и лицензия
 
-Сайт и метод поддерживаются открыто. Исходные данные и код публикуются под лицензией MIT. Отзывы можно оставить через GitHub Issues.
+Сайт и метод поддерживаются открыто. Оригинальный контент, исходные данные и собственный код проекта (включая пакеты и CLI Lingose) публикуются под лицензией [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (Creative Commons Attribution 4.0 International); сторонние материалы и зависимости сохраняют собственные лицензии. Отзывы можно оставить через GitHub Issues.

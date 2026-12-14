@@ -6,7 +6,7 @@ description: "Acerca del IPSM Approach — un método de vocabulario, su alcance
 
 ## Acerca del IPSM Approach
 
-El IPSM Approach (Integrated Pronunciation, Spelling and Meaning) es un enfoque abierto y basado en un método para el aprendizaje del vocabulario inglés. Se publica de forma abierta en [lingose.com](https://lingose.com) en 10 idiomas y se distribuye bajo licencia MIT.
+El IPSM Approach (Integrated Pronunciation, Spelling and Meaning) es un enfoque abierto y basado en un método para el aprendizaje del vocabulario inglés. Se publica de forma abierta en [lingose.com](https://lingose.com) en 10 idiomas y se distribuye bajo la licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 El método se basa en la observación de que memorizar una palabra en inglés es, en esencia, el proceso de vincular tres atributos — pronunciación, ortografía y significado. IPSM hace explícito ese vínculo al:
 
@@ -20,4 +20,4 @@ El léxico abarca 6,099 palabras en inglés agrupadas en 2,806 familias de lemas
 
 ### Fuente y licencia
 
-El sitio y el método se mantienen de forma abierta. Los datos de origen y el código se publican bajo licencia MIT. Los comentarios son bienvenidos a través de GitHub Issues.
+El sitio y el método se mantienen de forma abierta. El contenido original, los datos de origen y el código propio (incluidos los paquetes y la CLI de Lingose) se publican bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (Creative Commons Atribución 4.0 Internacional); las obras y dependencias de terceros conservan sus propias licencias. Los comentarios son bienvenidos a través de GitHub Issues.

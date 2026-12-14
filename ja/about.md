@@ -6,7 +6,7 @@ description: "IPSM Approach について — 単語学習メソッド、その�
 
 ## IPSM Approach について
 
-IPSM Approach（Integrated Pronunciation, Spelling and Meaning）は、英語の語彙学習に向けた、開かれたメソッドベースのアプローチです。[lingose.com](https://lingose.com) で 10 言語に公開され、MIT ライセンスで提供されています。
+IPSM Approach（Integrated Pronunciation, Spelling and Meaning）は、英語の語彙学習に向けた、開かれたメソッドベースのアプローチです。[lingose.com](https://lingose.com) で 10 言語に公開され、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ライセンスで提供されています。
 
 このメソッドは、英語の単語を暗記することは本質的に「発音・つづり・意味」という 3 つの属性を結びつける過程であるという観察に基づいています。IPSM はその結びつきを明示的にします：
 
@@ -20,4 +20,4 @@ IPSM Approach（Integrated Pronunciation, Spelling and Meaning）は、英語の
 
 ### 出典とライセンス
 
-サイトとメソッドはオープンに維持されています。ソースデータとコードは MIT ライセンスで公開されています。ご意見は GitHub Issues からお寄せください。
+サイトとメソッドはオープンに維持されています。オリジナルのコンテンツ、ソースデータ、および当プロジェクトのコード（Lingose の各パッケージおよび CLI を含む）は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（クリエイティブ・コモンズ 表示 4.0 国際）で公開されています。サードパーティの著作物および依存関係には、それぞれの元のライセンスが適用されます。ご意見は GitHub Issues からお寄せください。

@@ -6,7 +6,7 @@ description: "IPSM Approach 소개 — 어휘 학습 방법, 그 범위와 기�
 
 ## IPSM Approach 소개
 
-IPSM Approach(Integrated Pronunciation, Spelling and Meaning)는 영어 어휘 학습을 위한 개방적이고 방법 중심의 접근입니다. [lingose.com](https://lingose.com)에서 10개 언어로 공개되며 MIT 라이선스로 배포됩니다.
+IPSM Approach(Integrated Pronunciation, Spelling and Meaning)는 영어 어휘 학습을 위한 개방적이고 방법 중심의 접근입니다. [lingose.com](https://lingose.com)에서 10개 언어로 공개되며 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 라이선스로 배포됩니다.
 
 이 방법은 영어 단어를 암기하는 것은 본질적으로 발음·철자·뜻이라는 세 가지 속성을 연결하는 과정이라는 관찰에 기반합니다. IPSM은 그 연결을 명시적으로 만듭니다:
 
@@ -20,4 +20,4 @@ IPSM Approach(Integrated Pronunciation, Spelling and Meaning)는 영어 어휘 �
 
 ### 출처 및 라이선스
 
-사이트와 방법은 공개적으로 유지됩니다. 소스 데이터와 코드는 MIT 라이선스로 공개됩니다. 피드백은 GitHub Issues로 보내주세요.
+사이트와 방법은 공개적으로 유지됩니다. 원본 콘텐츠, 소스 데이터 및 프로젝트의 자체 코드(Lingose 패키지 및 CLI 포함)는 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)(크리에이티브 커먼즈 저작자표시 4.0 국제) 라이선스로 공개되며, 제3자 저작물 및 종속성에는 각자의 기존 라이선스가 유지됩니다. 피드백은 GitHub Issues로 보내주세요.

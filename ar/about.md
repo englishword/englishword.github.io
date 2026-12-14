@@ -6,7 +6,7 @@ description: "حول IPSM Approach — طريقة للمفردات ومداها 
 
 ## حول IPSM Approach
 
-IPSM Approach (Integrated Pronunciation, Spelling and Meaning) هو نهج مفتوح قائم على منهجية لتعلّم المفردات الإنجليزية. يُنشر بشكل مفتوح على [lingose.com](https://lingose.com) بعشر لغات ويُصدر بموجب ترخيص MIT.
+IPSM Approach (Integrated Pronunciation, Spelling and Meaning) هو نهج مفتوح قائم على منهجية لتعلّم المفردات الإنجليزية. يُنشر بشكل مفتوح على [lingose.com](https://lingose.com) بعشر لغات ويُصدر بموجب ترخيص [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 تقوم الطريقة على ملاحظة أن حفظ كلمة إنجليزية هو في جوهره عملية ربط ثلاث سمات — النطق والإملاء والمعنى. يجعل IPSM هذا الربط صريحًا عبر:
 
@@ -20,4 +20,4 @@ IPSM Approach (Integrated Pronunciation, Spelling and Meaning) هو نهج مف�
 
 ### المصدر والترخيص
 
-يُصان الموقع والطريقة بشكل مفتوح. تُنشر البيانات المصدرية والكود بموجب ترخيص MIT. نُرحّب بالملاحظات عبر GitHub Issues.
+يُصان الموقع والطريقة بشكل مفتوح. يُنشر المحتوى الأصلي والبيانات المصدرية والكود الخاص بالمشروع (بما في ذلك حزم Lingose وأداة سطر الأوامر CLI) بموجب ترخيص [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (المشاع الإبداعي نَسب المُصنَّف 4.0 دولي)، بينما تحتفظ الأعمال والتبعيات التابعة لجهات خارجية بتراخيصها الخاصة. نُرحّب بالملاحظات عبر GitHub Issues.

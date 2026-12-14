@@ -25,6 +25,12 @@ The method is presented across **9 bilingual chapters** (English / 简体中文)
 - 🔎 **Client-side word search** — 50,335 entries, substring filter on the word, paginated 200/page, showing IPS / IPSM notation and meaning. Chinese uses `words_zh.json`; all other languages use English meanings in `words.json`.
 - 🌍 **Language switcher** — English / 简体中文 dropdown in the top-right.
 
+## License & Credits
+
+- **License**: Original content, source data, and first-party code (including Lingose packages and CLI) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see [`LICENSE`](LICENSE). Third-party works and dependencies retain their own licenses.
+- **Theme**: Based on [Jekyll Serif](https://github.com/zerostaticthemes/jekyll-serif-theme) by [Zerostatic Themes](https://www.zerostatic.io) / Robert Austin (MIT license — see [`LICENSE-jekyll-serif-theme.txt`](LICENSE-jekyll-serif-theme.txt)).
+- **Browser logos**: See [`images/tools/SOURCES.txt`](images/tools/SOURCES.txt) and [`images/tools/browser-logos-LICENSE.txt`](images/tools/browser-logos-LICENSE.txt).
+
 ---
 
 <a id="zh"></a>
@@ -77,5 +83,6 @@ Search 的数据和脚本 URL 附带词库版本号，防止更新后复用旧�
 
 ## 许可与致谢
 
-- **许可**：MIT——见 [`LICENSE`](LICENSE)。
-- **主题**：基于 [Jekyll Serif](https://github.com/zerostaticthemes/jekyll-serif-theme)（作者 [Zerostatic Themes](https://www.zerostatic.io) / Robert Austin）。
+- **许可**：原创内容、源数据与第一方代码（包括 Lingose 各语言包与 CLI）采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可——见 [`LICENSE`](LICENSE)；第三方作品与依赖保留各自原有许可。
+- **主题**：基于 [Jekyll Serif](https://github.com/zerostaticthemes/jekyll-serif-theme)（作者 [Zerostatic Themes](https://www.zerostatic.io) / Robert Austin，MIT 许可——见 [`LICENSE-jekyll-serif-theme.txt`](LICENSE-jekyll-serif-theme.txt)）。
+- **浏览器图标**：来源与许可见 [`images/tools/SOURCES.txt`](images/tools/SOURCES.txt) 与 [`images/tools/browser-logos-LICENSE.txt`](images/tools/browser-logos-LICENSE.txt)。

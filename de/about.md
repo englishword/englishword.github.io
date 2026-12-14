@@ -6,7 +6,7 @@ description: "Über den IPSM Approach — eine Wortschatz-Methode, ihr Umfang un
 
 ## Über den IPSM Approach
 
-Der IPSM Approach (Integrated Pronunciation, Spelling and Meaning) ist ein offener, methodenbasierter Ansatz zum Erlernen des englischen Wortschatzes. Er wird offen auf [lingose.com](https://lingose.com) in 10 Sprachen veröffentlicht und unter der MIT-Lizenz bereitgestellt.
+Der IPSM Approach (Integrated Pronunciation, Spelling and Meaning) ist ein offener, methodenbasierter Ansatz zum Erlernen des englischen Wortschatzes. Er wird offen auf [lingose.com](https://lingose.com) in 10 Sprachen veröffentlicht und unter der Lizenz [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) bereitgestellt.
 
 Die Methode beruht auf der Beobachtung, dass das Auswendiglernen eines englischen Wortes im Kern der Prozess der Verknüpfung von drei Attributen ist — Aussprache, Schreibweise und Bedeutung. IPSM macht diese Verknüpfung explizit, indem es:
 
@@ -20,4 +20,4 @@ Das Lexikon umfasst 6.099 englische Wörter, die in 2.806 Stamm-Lemma-Familien g
 
 ### Quelle und Lizenz
 
-Website und Methode werden offen gepflegt. Quelldaten und Code werden unter der MIT-Lizenz veröffentlicht. Feedback ist willkommen über GitHub Issues.
+Website und Methode werden offen gepflegt. Eigene Inhalte, Quelldaten und eigener Projektcode (einschließlich der Lingose-Pakete und der CLI) werden unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (Creative Commons Namensnennung 4.0 International) veröffentlicht; Werke und Abhängigkeiten Dritter behalten ihre jeweiligen Lizenzen. Feedback ist willkommen über GitHub Issues.

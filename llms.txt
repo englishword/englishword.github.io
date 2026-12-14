@@ -33,4 +33,4 @@ IPSM unifies three perspectives that are usually taught separately:
 - Words and Search cover 50,335 English entries from Lingose 1.0.0, ordered by root lemma and then source rank.
 
 ## License
-- License: MIT
+- License: CC BY 4.0 (Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/) — original content, source data, and first-party code (including Lingose packages and CLI); third-party works and dependencies retain their own licenses.
