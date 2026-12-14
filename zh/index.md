@@ -5,7 +5,6 @@ description: 音形意统一记忆法(IPSM Approach)——通过音、形、意�
 intro_image: "images/illustrations/pointing.svg"
 intro_image_absolute: true
 intro_image_hide_on_mobile: true
-show_call_box: true
 ---
 
 # 音形意

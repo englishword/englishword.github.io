@@ -11,9 +11,6 @@ main:
   - name: "Поиск"
     url: "/search/"
     weight: 5
-  - name: "Контакты"
-    url: "/contact/"
-    weight: 6
   - name: "О сайте"
     url: "/about/"
     weight: 7
@@ -22,6 +19,3 @@ footer:
   - name: "Главная"
     url: "/"
     weight: 1
-  - name: "Контакты"
-    url: "/contact/"
-    weight: 2

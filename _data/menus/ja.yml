@@ -11,9 +11,6 @@ main:
   - name: "検索"
     url: "/search/"
     weight: 5
-  - name: "お問い合わせ"
-    url: "/contact/"
-    weight: 6
   - name: "について"
     url: "/about/"
     weight: 7
@@ -22,6 +19,3 @@ footer:
   - name: "ホーム"
     url: "/"
     weight: 1
-  - name: "お問い合わせ"
-    url: "/contact/"
-    weight: 2

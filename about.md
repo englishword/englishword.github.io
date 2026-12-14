@@ -20,4 +20,4 @@ The lexicon covers 6,099 English words grouped into 2,806 root-lemma families. T
 
 ### Source and license
 
-The site and method are maintained openly. Source data and code are released under the MIT license. Feedback is welcome via the [contact page](/contact/) or GitHub Issues.
+The site and method are maintained openly. Source data and code are released under the MIT license. Feedback is welcome via GitHub Issues.

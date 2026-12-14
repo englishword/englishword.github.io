@@ -11,9 +11,6 @@ main:
   - name: "Buscar"
     url: "/search/"
     weight: 5
-  - name: "Contacto"
-    url: "/contact/"
-    weight: 6
   - name: "Acerca de"
     url: "/about/"
     weight: 7
@@ -22,6 +19,3 @@ footer:
   - name: "Inicio"
     url: "/"
     weight: 1
-  - name: "Contacto"
-    url: "/contact/"
-    weight: 2

@@ -5,7 +5,6 @@ description: Phương pháp IPSM — thống nhất Âm-Hình-Ý. Một phương
 intro_image: "images/illustrations/pointing.svg"
 intro_image_absolute: true
 intro_image_hide_on_mobile: true
-show_call_box: true
 ---
 
 # IPSM

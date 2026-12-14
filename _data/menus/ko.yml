@@ -11,9 +11,6 @@ main:
   - name: "검색"
     url: "/search/"
     weight: 5
-  - name: "문의하기"
-    url: "/contact/"
-    weight: 6
   - name: "소개"
     url: "/about/"
     weight: 7
@@ -22,6 +19,3 @@ footer:
   - name: "홈"
     url: "/"
     weight: 1
-  - name: "문의하기"
-    url: "/contact/"
-    weight: 2

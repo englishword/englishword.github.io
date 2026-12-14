@@ -20,4 +20,4 @@ Le lexique couvre 6 099 mots anglais regroupés en 2 806 familles de lemmes raci
 
 ### Source et licence
 
-Le site et la méthode sont maintenus ouvertement. Les données source et le code sont publiés sous licence MIT. Vos commentaires sont les bienvenus via la [page de contact](/fr/contact/) ou GitHub Issues.
+Le site et la méthode sont maintenus ouvertement. Les données source et le code sont publiés sous licence MIT. Vos commentaires sont les bienvenus via GitHub Issues.

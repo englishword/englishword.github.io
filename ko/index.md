@@ -5,7 +5,6 @@ description: IPSM 방법 — 통합적 발음·철자·의미. 영어 어휘를 
 intro_image: "images/illustrations/pointing.svg"
 intro_image_absolute: true
 intro_image_hide_on_mobile: true
-show_call_box: true
 ---
 
 # IPSM

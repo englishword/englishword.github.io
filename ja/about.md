@@ -20,4 +20,4 @@ IPSM Approach（Integrated Pronunciation, Spelling and Meaning）は、英語の
 
 ### 出典とライセンス
 
-サイトとメソッドはオープンに維持されています。ソースデータとコードは MIT ライセンスで公開されています。ご意見は[お問い合わせページ](/ja/contact/)または GitHub Issues からお寄せください。
+サイトとメソッドはオープンに維持されています。ソースデータとコードは MIT ライセンスで公開されています。ご意見は GitHub Issues からお寄せください。

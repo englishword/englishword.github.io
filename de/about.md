@@ -20,4 +20,4 @@ Das Lexikon umfasst 6.099 englische Wörter, die in 2.806 Stamm-Lemma-Familien g
 
 ### Quelle und Lizenz
 
-Website und Methode werden offen gepflegt. Quelldaten und Code werden unter der MIT-Lizenz veröffentlicht. Feedback ist willkommen über die [Kontaktseite](/de/contact/) oder GitHub Issues.
+Website und Methode werden offen gepflegt. Quelldaten und Code werden unter der MIT-Lizenz veröffentlicht. Feedback ist willkommen über GitHub Issues.

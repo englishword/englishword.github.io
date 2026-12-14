@@ -20,4 +20,4 @@ Từ vựng bao gồm 6.099 từ tiếng Anh, được nhóm thành 2.806 họ g
 
 ### Nguồn và giấy phép
 
-Trang web và phương pháp được duy trì công khai. Dữ liệu nguồn và mã nguồn được phát hành theo giấy phép MIT. Mọi góp ý xin gửi qua [trang liên hệ](/vi/contact/) hoặc GitHub Issues.
+Trang web và phương pháp được duy trì công khai. Dữ liệu nguồn và mã nguồn được phát hành theo giấy phép MIT. Mọi góp ý xin gửi qua GitHub Issues.

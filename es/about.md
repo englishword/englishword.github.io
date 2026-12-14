@@ -20,4 +20,4 @@ El léxico abarca 6,099 palabras en inglés agrupadas en 2,806 familias de lemas
 
 ### Fuente y licencia
 
-El sitio y el método se mantienen de forma abierta. Los datos de origen y el código se publican bajo licencia MIT. Los comentarios son bienvenidos a través de la [página de contacto](/es/contact/) o de GitHub Issues.
+El sitio y el método se mantienen de forma abierta. Los datos de origen y el código se publican bajo licencia MIT. Los comentarios son bienvenidos a través de GitHub Issues.

@@ -20,4 +20,4 @@ description: 关于音形意统一记忆法（IPSM Approach）——方法、覆
 
 ### 来源与许可
 
-本站与方法均为开放维护，源数据与代码以 MIT 许可发布。欢迎通过[联系页](/zh/contact/)或 GitHub Issues 反馈。
+本站与方法均为开放维护，源数据与代码以 MIT 许可发布。欢迎通过 GitHub Issues 反馈。

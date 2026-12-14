@@ -20,4 +20,4 @@ IPSM Approach(Integrated Pronunciation, Spelling and Meaning)는 영어 어휘 �
 
 ### 출처 및 라이선스
 
-사이트와 방법은 공개적으로 유지됩니다. 소스 데이터와 코드는 MIT 라이선스로 공개됩니다. 피드백은 [연락처 페이지](/ko/contact/) 또는 GitHub Issues로 보내주세요.
+사이트와 방법은 공개적으로 유지됩니다. 소스 데이터와 코드는 MIT 라이선스로 공개됩니다. 피드백은 GitHub Issues로 보내주세요.

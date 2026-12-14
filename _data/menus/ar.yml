@@ -11,9 +11,6 @@ main:
   - name: "بحث"
     url: "/search/"
     weight: 5
-  - name: "تواصل معنا"
-    url: "/contact/"
-    weight: 6
   - name: "حول"
     url: "/about/"
     weight: 7
@@ -22,6 +19,3 @@ footer:
   - name: "الرئيسية"
     url: "/"
     weight: 1
-  - name: "تواصل معنا"
-    url: "/contact/"
-    weight: 2

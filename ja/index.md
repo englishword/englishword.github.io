@@ -5,7 +5,6 @@ description: IPSMメソッド — 統合的発音・綴り・意味。英語の�
 intro_image: "images/illustrations/pointing.svg"
 intro_image_absolute: true
 intro_image_hide_on_mobile: true
-show_call_box: true
 ---
 
 # IPSM

@@ -11,9 +11,6 @@ main:
   - name: "Tìm kiếm"
     url: "/search/"
     weight: 5
-  - name: "Liên hệ"
-    url: "/contact/"
-    weight: 6
   - name: "Giới thiệu"
     url: "/about/"
     weight: 7
@@ -22,6 +19,3 @@ footer:
   - name: "Trang chủ"
     url: "/"
     weight: 1
-  - name: "Liên hệ"
-    url: "/contact/"
-    weight: 2

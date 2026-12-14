@@ -11,9 +11,6 @@ main:
   - name: "Search"
     url: "/search/"
     weight: 5
-  - name: "Contact"
-    url: "/contact/"
-    weight: 6
   - name: "About"
     url: "/about/"
     weight: 7
@@ -22,9 +19,6 @@ footer:
   - name: "Home"
     url: "/"
     weight: 1
-  - name: "Contact"
-    url: "/contact/"
-    weight: 2
   - name: "Extension Privacy Policy"
     url: "/chrome-extension-doc/"
     weight: 3
