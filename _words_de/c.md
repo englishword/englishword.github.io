@@ -2,8 +2,8 @@
 title: "Wörter mit C"
 letter: c
 lang: de
-count: 5251
-description: "5251 englische Wörter mit Anfangsbuchstabe C, mit IPS-Aussprache, ISM-Morphemaufschlüsselung und IPSM-Notation."
+count: 5158
+description: "5158 englische Wörter mit Anfangsbuchstabe C, mit IPS-Aussprache, ISM-Morphemaufschlüsselung und IPSM-Notation."
 back_label: "← Zurück zum Wortindex"
 hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 ---
@@ -11,7 +11,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <nav class="az-nav" aria-label="A-Z">
 <a href="/de/words/a/">A</a> <a href="/de/words/b/">B</a> <strong>C</strong> <a href="/de/words/d/">D</a> <a href="/de/words/e/">E</a> <a href="/de/words/f/">F</a> <a href="/de/words/g/">G</a> <a href="/de/words/h/">H</a> <a href="/de/words/i/">I</a> <a href="/de/words/j/">J</a> <a href="/de/words/k/">K</a> <a href="/de/words/l/">L</a> <a href="/de/words/m/">M</a> <a href="/de/words/n/">N</a> <a href="/de/words/o/">O</a> <a href="/de/words/p/">P</a> <a href="/de/words/q/">Q</a> <a href="/de/words/r/">R</a> <a href="/de/words/s/">S</a> <a href="/de/words/t/">T</a> <a href="/de/words/u/">U</a> <a href="/de/words/v/">V</a> <a href="/de/words/w/">W</a> <a href="/de/words/x/">X</a> <a href="/de/words/y/">Y</a> <a href="/de/words/z/">Z</a>
 </nav>
-<p>5251 Wörter</p>
+<p>5158 Wörter</p>
 
 <div class="word-table-scroll" tabindex="0" role="region" aria-label="Wörter mit C">
 <table>
@@ -20,69 +20,71 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 </thead>
 <tbody>
 <tr><td>cab</td><td>cab</td><td>cab</td><td>cab</td><td>n. a taxi</td></tr>
+<tr><td>cabal</td><td>cåbal</td><td>cab-al</td><td>cåb-al</td><td>n. a clique (often secret) that seeks power through intrigue</td></tr>
+<tr><td>caber</td><td>cābe̊r</td><td>cab-er</td><td>cāb-e̊r</td><td>n. a heavy wooden pole tossed as a test of strength in the Scottish Highlands</td></tr>
 <tr><td>cabbie</td><td>cabbie</td><td>cabb-ie</td><td>cabb-ie</td><td>n. someone who drives a taxi for a living</td></tr>
 <tr><td>cabin</td><td>cabin</td><td>cab-in</td><td>cab-in</td><td>n. small room on a ship or boat where people sleep<br>n. a small house built of wood; usually in a wooded area<br>v. confine to a small space, such as a cabin</td></tr>
 <tr><td>cabs</td><td>cabṡ</td><td>cab-s</td><td>cab-ṡ</td><td></td></tr>
 <tr><td>cabby</td><td>cabbẏ</td><td>cabb-y</td><td>cabb-ẏ</td><td>n. someone who drives a taxi for a living</td></tr>
+<tr><td>cabana</td><td>cabànå</td><td>cab-an-a</td><td>cab-àn-å</td><td>n. a small tent used as a dressing room beside the sea or a swimming pool</td></tr>
 <tr><td>cabinet</td><td>cabinėt</td><td>cab-in-et</td><td>cab-in-ėt</td><td>n. a piece of furniture resembling a cupboard with doors and shelves and drawers<br>n. persons appointed by a head of state to head executive departments of government</td></tr>
 <tr><td>cabins</td><td>cabinṡ</td><td>cab-in-s</td><td>cab-in-ṡ</td><td></td></tr>
+<tr><td>cabalistic</td><td>cabålistic</td><td>cab-al-ist-ic</td><td>cab-ål-ist-ic</td><td>a. having a secret or hidden meaning</td></tr>
 <tr><td>cabinetry</td><td>cabine̊trẏ</td><td>cab-in-et-ry</td><td>cab-in-e̊t-rẏ</td><td>n. the craft of making fine woodwork</td></tr>
 <tr><td>cabinets</td><td>cabinėts</td><td>cab-in-et-s</td><td>cab-in-ėt-s</td><td></td></tr>
 <tr><td>cabinetmaker</td><td>cabinėtmāke̊r</td><td>cab-in-et-mak-er</td><td>cab-in-ėt-māk-e̊r</td><td>n. a woodworker who specializes in making furniture</td></tr>
 <tr><td>pedicab</td><td>pedicab</td><td>ped-i-cab</td><td>ped-i-cab</td><td>n. a tricycle used for transporting passengers for hire, especially in the Orient</td></tr>
-<tr><td>cabal</td><td>cåbal</td><td>cabal</td><td>cåbal</td><td>n. a clique (often secret) that seeks power through intrigue</td></tr>
-<tr><td>cabalistic</td><td>cabålistic</td><td>cabal-ist-ic</td><td>cabål-ist-ic</td><td>a. having a secret or hidden meaning</td></tr>
-<tr><td>caballero</td><td>cabållerō</td><td>caballero</td><td>cabållerō</td><td>n. a Spanish gentleman or knight</td></tr>
-<tr><td>cabana</td><td>cabànå</td><td>cabana</td><td>cabànå</td><td>n. a small tent used as a dressing room beside the sea or a swimming pool</td></tr>
-<tr><td>cabaret</td><td>cabårè𝕥</td><td>cabaret</td><td>cabårè𝕥</td><td>n. a late-night spot providing entertainment, dancing, food, and drink<br>n. a series of acts at a night club</td></tr>
+<tr><td>caballero</td><td>cabållerō</td><td>caball-er-o</td><td>cabåll-er-ō</td><td>n. a Spanish gentleman or knight</td></tr>
+<tr><td>cabaret</td><td>cabårè𝕥</td><td>cabar-et</td><td>cabår-è𝕥</td><td>n. a late-night spot providing entertainment, dancing, food, and drink<br>n. a series of acts at a night club</td></tr>
 <tr><td>cabbage</td><td>cabbȧge</td><td>cabb-age</td><td>cabb-ȧge</td><td>n. a vegetable with large green or purple leaves</td></tr>
 <tr><td>cabbages</td><td>cabbȧgėṡ</td><td>cabb-age-s</td><td>cabb-ȧgė-ṡ</td><td></td></tr>
-<tr><td>caber</td><td>cābe̊r</td><td>caber</td><td>cābe̊r</td><td>n. a heavy wooden pole tossed as a test of strength in the Scottish Highlands</td></tr>
-<tr><td>cablegram</td><td>cābl𝕖gram</td><td>cable-gram</td><td>cābl𝕖-gram</td><td>n. a telegram sent abroad</td></tr>
 <tr><td>cable</td><td>cāble</td><td>cab-le</td><td>cāb-le</td><td>n. a thick rope of wire or hemp<br>n. a set of wires carrying electric current<br>v. send a message by telegraph</td></tr>
-<tr><td>cabling</td><td>cābling</td><td>cab-ling</td><td>cāb-ling</td><td>v. send cables or telegrams<br>v. fasten with a cable</td></tr>
+<tr><td>cablegram</td><td>cābl𝕖gram</td><td>cab-le-gram</td><td>cāb-l𝕖-gram</td><td>n. a telegram sent abroad</td></tr>
+<tr><td>cabling</td><td>cābling</td><td>cab-l-ing</td><td>cāb-l-ing</td><td>v. send cables or telegrams<br>v. fasten with a cable</td></tr>
 <tr><td>cables</td><td>cābl𝕖ṡ</td><td>cab-le-s</td><td>cāb-l𝕖-ṡ</td><td></td></tr>
-<tr><td>cabochon</td><td>cabo̊ċhon</td><td>cabochon</td><td>cabo̊ċhon</td><td>n. a highly polished gem that is cut convexly but without facets</td></tr>
-<tr><td>caboodle</td><td>caboodle</td><td>caboodle</td><td>caboodle</td><td>n. any collection in its entirety</td></tr>
+<tr><td>cabochon</td><td>cabo̊ċhon</td><td>caboch-on</td><td>cabo̊ċh-on</td><td>n. a highly polished gem that is cut convexly but without facets</td></tr>
 <tr><td>caboose</td><td>caboose</td><td>caboose</td><td>caboose</td><td>n. a car on a freight train for use of the train crew<br>n. the area for food preparation on a ship</td></tr>
-<tr><td>cabriolet</td><td>cabrĩo̊lè𝕥</td><td>cabriolet</td><td>cabrĩo̊lè𝕥</td><td>n small two-wheeled horse-drawn carriage; with two seats and a folding hood</td></tr>
+<tr><td>cabriolet</td><td>cabrĩo̊lè𝕥</td><td>cabriol-et</td><td>cabrĩo̊l-è𝕥</td><td>n small two-wheeled horse-drawn carriage; with two seats and a folding hood</td></tr>
+<tr><td>cacique</td><td>cacĩque</td><td>cac-ique</td><td>cac-ĩque</td><td>n. a native chief or leader in areas of Spanish America</td></tr>
 <tr><td>cacao</td><td>cåcao</td><td>cacao</td><td>cåcao</td><td>n. a tropical American tree that produces cacao beans</td></tr>
+<tr><td>cachet</td><td>caċhè𝕥</td><td>cach-et</td><td>caċh-è𝕥</td><td>n. an indication of approved or superior status<br>n. a seal on a letter</td></tr>
 <tr><td>cache</td><td>caċhe</td><td>cache</td><td>caċhe</td><td>n. a hidden store of things; a memory cache in computing<br>vt. to store in a hidden place</td></tr>
-<tr><td>cachet</td><td>caċhè𝕥</td><td>cachet</td><td>caċhè𝕥</td><td>n. an indication of approved or superior status<br>n. a seal on a letter</td></tr>
-<tr><td>cachexia</td><td>cåc𝕙exiå</td><td>cachexia</td><td>cåc𝕙exiå</td><td>n. a state of severe malnutrition and wasting</td></tr>
-<tr><td>cacique</td><td>cacĩque</td><td>cacique</td><td>cacĩque</td><td>n. a native chief or leader in areas of Spanish America</td></tr>
+<tr><td>cachexia</td><td>cåc𝕙exiå</td><td>cachex-ia</td><td>cåc𝕙ex-iå</td><td>n. a state of severe malnutrition and wasting</td></tr>
 <tr><td>cackle</td><td>cackle</td><td>cack-le</td><td>cack-le</td><td>n. the sound made by a hen<br>v. to talk or utter in a cackling manner</td></tr>
-<tr><td>cackling</td><td>cackling</td><td>cack-ling</td><td>cack-ling</td><td>v. squawk shrilly and loudly, characteristic of hens<br>v. emit a loud, unpleasant kind of laughing</td></tr>
-<tr><td>cactus</td><td>cactůs</td><td>cactus</td><td>cactůs</td><td>n. a plant with thick stems and spines, native to dry regions</td></tr>
+<tr><td>cackling</td><td>cackling</td><td>cack-l-ing</td><td>cack-l-ing</td><td>v. squawk shrilly and loudly, characteristic of hens<br>v. emit a loud, unpleasant kind of laughing</td></tr>
+<tr><td>cactus</td><td>cactůs</td><td>cact-us</td><td>cact-ůs</td><td>n. a plant with thick stems and spines, native to dry regions</td></tr>
 <tr><td>cad</td><td>cad</td><td>cad</td><td>cad</td><td>n. someone who is morally reprehensible</td></tr>
 <tr><td>cadence</td><td>cāde̊nce</td><td>cad-ence</td><td>cād-e̊nce</td><td>n. a recurrent rhythmical series; the close of a musical section</td></tr>
 <tr><td>cadent</td><td>cāde̊nt</td><td>cad-ent</td><td>cād-e̊nt</td><td>a. having rhythm; falling</td></tr>
+<tr><td>cadet</td><td>cådet</td><td>cad-et</td><td>cåd-et</td><td>n. a military trainee (as at a military academy)</td></tr>
+<tr><td>caddie</td><td>caddie</td><td>cadd-ie</td><td>cadd-ie</td><td>n. an attendant who carries the golf clubs for a player<br>v. act as a caddie and carry clubs for a player</td></tr>
+<tr><td>caddy</td><td>caddẏ</td><td>cadd-y</td><td>cadd-ẏ</td><td>n. a can for storing tea</td></tr>
+<tr><td>cadenza</td><td>cadenzå</td><td>cad-enz-a</td><td>cad-enz-å</td><td>n. a brilliant solo passage occurring near the end of a piece of music</td></tr>
 <tr><td>cadenced</td><td>cāde̊nc𝕖ḋ</td><td>cad-enc-ed</td><td>cād-e̊nc-𝕖ḋ</td><td>a. marked by a rhythmical cadence</td></tr>
-<tr><td>cadaver</td><td>cådave̊r</td><td>cadaver</td><td>cådave̊r</td><td>n. the dead body of a human being</td></tr>
-<tr><td>cadaveric</td><td>cådave̊ric</td><td>cadaver-ic</td><td>cådave̊r-ic</td><td>a. of or relating to a corpse</td></tr>
-<tr><td>cadaverous</td><td>cådave̊ro̊us</td><td>cadaver-ous</td><td>cådave̊r-o̊us</td><td>a. of or relating to a cadaver or corpse</td></tr>
-<tr><td>caddie</td><td>caddie</td><td>caddie</td><td>caddie</td><td>n. an attendant who carries the golf clubs for a player<br>v. act as a caddie and carry clubs for a player</td></tr>
+<tr><td>decadence</td><td>decåde̊nce</td><td>de-cad-ence</td><td>de-cåd-e̊nce</td><td>n. moral or cultural decline</td></tr>
+<tr><td>decadent</td><td>decåde̊nt</td><td>de-cad-ent</td><td>de-cåd-e̊nt</td><td>n. a person who has fallen into a decadent state<br>a. marked by excessive self-indulgence and moral decay</td></tr>
+<tr><td>decadently</td><td>decåde̊ntlẏ</td><td>de-cad-ent-ly</td><td>de-cåd-e̊nt-lẏ</td><td>adv. in a decadent manner</td></tr>
+<tr><td>cadaver</td><td>cådave̊r</td><td>cadav-er</td><td>cådav-e̊r</td><td>n. the dead body of a human being</td></tr>
+<tr><td>cadaveric</td><td>cådave̊ric</td><td>cadav-er-ic</td><td>cådav-e̊r-ic</td><td>a. of or relating to a corpse</td></tr>
+<tr><td>cadaverous</td><td>cådave̊ro̊us</td><td>cadav-er-ous</td><td>cådav-e̊r-o̊us</td><td>a. of or relating to a cadaver or corpse</td></tr>
 <tr><td>caddis</td><td>caddiṡ</td><td>caddis</td><td>caddiṡ</td><td>n. the larva of a caddis fly, used as fishing bait</td></tr>
-<tr><td>caddy</td><td>caddẏ</td><td>caddy</td><td>caddẏ</td><td>n. a can for storing tea</td></tr>
-<tr><td>cadenza</td><td>cadenzå</td><td>cadenza</td><td>cadenzå</td><td>n. a brilliant solo passage occurring near the end of a piece of music</td></tr>
-<tr><td>cadet</td><td>cådet</td><td>cadet</td><td>cådet</td><td>n. a military trainee (as at a military academy)</td></tr>
 <tr><td>cadge</td><td>cadge</td><td>cadge</td><td>cadge</td><td>v. ask for and get free; be a parasite</td></tr>
-<tr><td>cadmium</td><td>cadmiům</td><td>cadmium</td><td>cadmiům</td><td>n. a soft bluish-white metallic element</td></tr>
+<tr><td>cadmium</td><td>cadmiům</td><td>cadm-ium</td><td>cadm-iům</td><td>n. a soft bluish-white metallic element</td></tr>
 <tr><td>cadre</td><td>càdre̊</td><td>cadre</td><td>càdre̊</td><td>n. a small group of trained people who can lead or organize others</td></tr>
-<tr><td>caesarean</td><td>caēṡārėån</td><td>caesarean</td><td>caēṡārėån</td><td>n. the delivery of a baby by surgical incision through the abdominal wall and uterus</td></tr>
-<tr><td>caesura</td><td>caēṡūrå</td><td>caesura</td><td>caēṡūrå</td><td>n. a pause or interruption (as in a conversation)<br>n. a break or pause (usually for sense) in the middle of a verse line</td></tr>
+<tr><td>caesura</td><td>caēṡūrå</td><td>caes-ur-a</td><td>caēṡ-ūr-å</td><td>n. a pause or interruption (as in a conversation)<br>n. a break or pause (usually for sense) in the middle of a verse line</td></tr>
+<tr><td>caesarean</td><td>caēṡārėån</td><td>caesar-ean</td><td>caēṡār-ėån</td><td>n. the delivery of a baby by surgical incision through the abdominal wall and uterus</td></tr>
 <tr><td>cafe</td><td>cafe</td><td>cafe</td><td>cafe</td><td>n. a small restaurant where drinks and light meals are served</td></tr>
 <tr><td>café</td><td>café</td><td>café</td><td>café</td><td>n. a small restaurant serving coffee and light meals</td></tr>
+<tr><td>caffeine</td><td>caffēine</td><td>caffe-ine</td><td>caffē-ine</td><td>n. a stimulant found in coffee and tea</td></tr>
 <tr><td>cafes</td><td>cafeṡ</td><td>cafe-s</td><td>cafe-ṡ</td><td></td></tr>
 <tr><td>cafeteria</td><td>cafėtēriå</td><td>cafet-er-ia</td><td>cafėt-ēr-iå</td><td>n. a restaurant where you serve yourself and pay a cashier</td></tr>
+<tr><td>caffeinated</td><td>caffėinātėd</td><td>caffe-in-at-ed</td><td>caffė-in-āt-ėd</td><td>a. containing caffeine</td></tr>
 <tr><td>cafeterias</td><td>cafėtēriåṡ</td><td>cafet-er-ia-s</td><td>cafėt-ēr-iå-ṡ</td><td></td></tr>
 <tr><td>decaf</td><td>dēcaf</td><td>de-caf</td><td>dē-caf</td><td>n. coffee with the caffeine removed</td></tr>
 <tr><td>decaff</td><td>dēcaff</td><td>de-caff</td><td>dē-caff</td><td></td></tr>
 <tr><td>decaffs</td><td>dēcaffs</td><td>de-caff-s</td><td>dē-caff-s</td><td></td></tr>
 <tr><td>decafs</td><td>dēcafs</td><td>de-caf-s</td><td>dē-caf-s</td><td></td></tr>
-<tr><td>caffeine</td><td>caffēine</td><td>caffeine</td><td>caffēine</td><td>n. a stimulant found in coffee and tea</td></tr>
-<tr><td>caffeinated</td><td>caffėinātėd</td><td>caffein-at-ed</td><td>caffėin-āt-ėd</td><td>a. containing caffeine</td></tr>
-<tr><td>decaffeinated</td><td>dēcaffėinātėd</td><td>de-caffein-at-ed</td><td>dē-caffėin-āt-ėd</td><td>v remove caffeine from (coffee)</td></tr>
+<tr><td>decaffeinated</td><td>dēcaffėinātėd</td><td>de-caffe-in-at-ed</td><td>dē-caffė-in-āt-ėd</td><td>v remove caffeine from (coffee)</td></tr>
 <tr><td>caftan</td><td>caftån</td><td>caftan</td><td>caftån</td><td>n. a (cotton or silk) cloak with full sleeves reaching down to the ankles</td></tr>
 <tr><td>cage</td><td>cāge</td><td>cage</td><td>cāge</td><td>n. an enclosure of bars for holding animals<br>vt. put in a cage</td></tr>
 <tr><td>caged</td><td>cāg𝕖d</td><td>cag-ed</td><td>cāg-𝕖d</td><td>a. confined in a cage</td></tr>
@@ -90,81 +92,88 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cagey</td><td>cāgėy</td><td>cage-y</td><td>cāgė-y</td><td>a. showing self-interest and shrewdness in dealing with others</td></tr>
 <tr><td>cagily</td><td>cāgilẏ</td><td>cag-i-ly</td><td>cāg-i-lẏ</td><td>adv. in a cagey manner</td></tr>
 <tr><td>cahier</td><td>cà𝕙ièr</td><td>cahier</td><td>cà𝕙ièr</td><td>n. a notebook or report</td></tr>
+<tr><td>Caius</td><td></td><td>Cai-us</td><td></td><td>n. a male given name</td></tr>
 <tr><td>caiman</td><td>cāimån</td><td>caiman</td><td>cāimån</td><td>n. a semiaquatic reptile of Central and South America resembling an alligator</td></tr>
-<tr><td>novocaine</td><td>novo̊cāine</td><td>novo-caine</td><td>novo̊-cāine</td><td>n. a local anesthetic</td></tr>
+<tr><td>lidocaine</td><td>lido̊cāine</td><td>lido-caine</td><td>lido̊-cāine</td><td>n. a local anesthetic used topically on the skin and mucous membranes</td></tr>
+<tr><td>novocaine</td><td>novo̊cāine</td><td>nov-o-caine</td><td>nov-o̊-cāine</td><td>n. a local anesthetic</td></tr>
 <tr><td>cairn</td><td>cāirn</td><td>cairn</td><td>cāirn</td><td>n. a mound of stones piled up as a memorial or to mark a boundary or path</td></tr>
-<tr><td>caisson</td><td>cāisso̊n</td><td>caisson</td><td>cāisso̊n</td><td>n. a large watertight chamber used for construction under water<br>n. a chest to hold ammunition</td></tr>
-<tr><td>caitiff</td><td>cāitiff</td><td>caitiff</td><td>cāitiff</td><td>a. mean and cowardly; despicable</td></tr>
-<tr><td>Caius</td><td></td><td>Caius</td><td></td><td>n. a male given name</td></tr>
+<tr><td>caisson</td><td>cāisso̊n</td><td>caiss-on</td><td>cāiss-o̊n</td><td>n. a large watertight chamber used for construction under water<br>n. a chest to hold ammunition</td></tr>
+<tr><td>caitiff</td><td>cāitiff</td><td>cait-iff</td><td>cāit-iff</td><td>a. mean and cowardly; despicable</td></tr>
 <tr><td>cajole</td><td>cåjōle</td><td>cajo-le</td><td>cåjō-le</td><td>v. to influence by gentle urging or flattering</td></tr>
-<tr><td>cajolery</td><td>cåjōle̊rẏ</td><td>cajol-ery</td><td>cåjōl-e̊rẏ</td><td>n. flattery intended to persuade</td></tr>
-<tr><td>cajoling</td><td>cåjōling</td><td>cajo-ling</td><td>cåjō-ling</td><td>v. influence or urge by gentle urging, caressing, or flattering</td></tr>
+<tr><td>cajolery</td><td>cåjōle̊rẏ</td><td>cajo-l-ery</td><td>cåjō-l-e̊rẏ</td><td>n. flattery intended to persuade</td></tr>
+<tr><td>cajoling</td><td>cåjōling</td><td>cajo-l-ing</td><td>cåjō-l-ing</td><td>v. influence or urge by gentle urging, caressing, or flattering</td></tr>
 <tr><td>cajun</td><td>cājůn</td><td>cajun</td><td>cājůn</td><td>n. a person of French descent in Louisiana</td></tr>
 <tr><td>cake</td><td>cāke</td><td>cake</td><td>cāke</td><td>n. baked goods made from or based on a mixture of flour, sugar, eggs, and fat<br>n. a block of solid substance (such as soap or wax)</td></tr>
 <tr><td>cakelike</td><td>cāk𝕖līke</td><td>cake-like</td><td>cāk𝕖-līke</td><td>a. resembling a cake in texture or appearance</td></tr>
 <tr><td>cakes</td><td>cāk𝕖s</td><td>cake-s</td><td>cāk𝕖-s</td><td></td></tr>
 <tr><td>cakewalk</td><td>cāk𝕖wãlk</td><td>cake-walk</td><td>cāk𝕖-wãlk</td><td>n. a strutting dance based on a march; was performed in minstrel shows<br>n. an easy accomplishment<br>v. perform the cakewalk dance</td></tr>
 <tr><td>cupcake</td><td>cûpcāke</td><td>cup-cake</td><td>cûp-cāke</td><td>n. small cake baked in a muffin tin</td></tr>
-<tr><td>cupcakes</td><td>cûpcāk𝕖s</td><td>cup-cake-s</td><td>cûp-cāk𝕖-s</td><td></td></tr>
 <tr><td>coffeecake</td><td>coffēecāke</td><td>coff-ee-cake</td><td>coff-ēe-cāke</td><td>n. a cake or sweet bread usually served with coffee</td></tr>
+<tr><td>caliche</td><td>cålĩchė</td><td>cal-iche</td><td>cål-ĩchė</td><td>n. a crust of calcium carbonate occurring in arid or semiarid regions</td></tr>
+<tr><td>calotte</td><td>calotte</td><td>cal-otte</td><td>cal-otte</td><td>n. a small close-fitting cap</td></tr>
 <tr><td>calendar</td><td>calėndår</td><td>cal-end-ar</td><td>cal-ėnd-år</td><td>n. a system of timekeeping that defines the beginning and length of the year<br>n. a chart showing the days of each month<br>vt. to enter in a calendar</td></tr>
+<tr><td>calendula</td><td>calendūlå</td><td>cal-end-ul-a</td><td>cal-end-ūl-å</td><td>n. an annual herb of the genus Calendula widely cultivated for yellow or orange flowers</td></tr>
 <tr><td>calendars</td><td>cale̊ndårṡ</td><td>cal-end-ar-s</td><td>cal-e̊nd-år-ṡ</td><td></td></tr>
+<tr><td>calendrical</td><td>calendricål</td><td>cal-end-r-ic-al</td><td>cal-end-r-ic-ål</td><td>a. relating to or characteristic of or used in a calendar or time measurement</td></tr>
+<tr><td>decal</td><td>dėcal</td><td>de-cal</td><td>dė-cal</td><td>n. a design fixed to a surface; a paper bearing a design to be transferred</td></tr>
 <tr><td>calabash</td><td>calåbash</td><td>calabash</td><td>calåbash</td><td>n. the large hard-rinded fruit of the calabash tree<br>n. a smoking pipe made from a gourd</td></tr>
-<tr><td>calabrian</td><td>calabriån</td><td>calabrian</td><td>calabriån</td><td>a. of or relating to Calabria or its people</td></tr>
-<tr><td>caladium</td><td>calādiům</td><td>caladium</td><td>calādiům</td><td>n. any plant of the genus Caladium cultivated for their ornamental foliage</td></tr>
+<tr><td>calabrian</td><td>calabriån</td><td>calabr-ian</td><td>calabr-iån</td><td>a. of or relating to Calabria or its people</td></tr>
+<tr><td>caladium</td><td>calādiům</td><td>calad-ium</td><td>calād-iům</td><td>n. any plant of the genus Caladium cultivated for their ornamental foliage</td></tr>
+<tr><td>calamine</td><td>calåmĩne</td><td>calam-ine</td><td>calåm-ĩne</td><td>n. a white mineral; a common ore of zinc</td></tr>
 <tr><td>calamity</td><td>cålamitẏ</td><td>calam-ity</td><td>cålam-itẏ</td><td>n. an event resulting in great loss and misfortune</td></tr>
-<tr><td>calamitous</td><td>cålamito̊us</td><td>calamit-ous</td><td>cålamit-o̊us</td><td>a. having extremely unfortunate or dire consequences; bringing ruin</td></tr>
-<tr><td>calamari</td><td>calåmàri</td><td>calamari</td><td>calåmàri</td><td>n. squid prepared as food</td></tr>
-<tr><td>calamine</td><td>calåmĩne</td><td>calamine</td><td>calåmĩne</td><td>n. a white mineral; a common ore of zinc</td></tr>
+<tr><td>calamitous</td><td>cålamito̊us</td><td>calam-it-ous</td><td>cålam-it-o̊us</td><td>a. having extremely unfortunate or dire consequences; bringing ruin</td></tr>
+<tr><td>calamari</td><td>calåmàri</td><td>calamar-i</td><td>calåmàr-i</td><td>n. squid prepared as food</td></tr>
 <tr><td>calcify</td><td>calcifȳ</td><td>calc-ify</td><td>calc-ifȳ</td><td>v. become impregnated with calcium salts<br>v. become inflexible and unchanging<br>v. turn into lime; become calcified</td></tr>
+<tr><td>calcite</td><td>calcīte</td><td>calc-ite</td><td>calc-īte</td><td>n. a common mineral of crystallized calcium carbonate; a major constituent of limestone</td></tr>
 <tr><td>calcium</td><td>calciům</td><td>calc-ium</td><td>calc-iům</td><td>n. a white metallic element that is an essential part of bones and teeth</td></tr>
-<tr><td>calcite</td><td>calcīte</td><td>calci-te</td><td>calcī-te</td><td>n. a common mineral of crystallized calcium carbonate; a major constituent of limestone</td></tr>
 <tr><td>calculable</td><td>calcūlåble</td><td>calc-ul-able</td><td>calc-ūl-åble</td><td>a. capable of being calculated or estimated</td></tr>
 <tr><td>calculate</td><td>calcūlāte</td><td>calc-ul-ate</td><td>calc-ūl-āte</td><td>v. make a mathematical calculation or computation<br>v. judge to be probable</td></tr>
 <tr><td>calcareous</td><td>calcārėo̊us</td><td>calc-ar-eous</td><td>calc-ār-ėo̊us</td><td>a. composed of or containing or resembling calcium carbonate or calcite or chalk</td></tr>
 <tr><td>calculus</td><td>calcūlůs</td><td>calc-ul-us</td><td>calc-ūl-ůs</td><td>n. the branch of mathematics concerned with limits, differentiation, and integration<br>n. a hard lump produced by concretion of mineral salts</td></tr>
 <tr><td>calculated</td><td>calcūlātėd</td><td>calc-ul-at-ed</td><td>calc-ūl-āt-ėd</td><td>a. carefully thought out in advance</td></tr>
-<tr><td>calcified</td><td>calcifī𝕖d</td><td>calc-i-fi-ed</td><td>calc-i-fī-𝕖d</td><td>a. become impregnated with calcium salts<br>a. become inflexible and unchanging</td></tr>
+<tr><td>calcified</td><td>calcifī𝕖d</td><td>calc-if-i-ed</td><td>calc-if-ī-𝕖d</td><td>a. become impregnated with calcium salts<br>a. become inflexible and unchanging</td></tr>
 <tr><td>calculating</td><td>calcūlāting</td><td>calc-ul-at-ing</td><td>calc-ūl-āt-ing</td><td>a. used of persons</td></tr>
 <tr><td>calculation</td><td>calcūlātio̊n</td><td>calc-ul-at-ion</td><td>calc-ūl-āt-io̊n</td><td>n. the act or process of calculating<br>n. careful planning</td></tr>
+<tr><td>calcitonin</td><td>calcitonin</td><td>calc-i-ton-in</td><td>calc-i-ton-in</td><td>n. thyroid hormone that tends to lower the level of calcium in the blood plasma</td></tr>
 <tr><td>calculator</td><td>calcūlāto̊r</td><td>calc-ul-at-or</td><td>calc-ūl-āt-o̊r</td><td>n. a small machine used for mathematical calculations</td></tr>
-<tr><td>calcification</td><td>calcificātio̊n</td><td>calc-i-fic-at-ion</td><td>calc-i-fic-āt-io̊n</td><td>n. a process that impregnates something with calcium (or calcium salts)<br>n. tissue hardened by deposition of lime salts<br>n. an inflexible and unchanging state</td></tr>
+<tr><td>calcification</td><td>calcificātio̊n</td><td>calc-if-ic-at-ion</td><td>calc-if-ic-āt-io̊n</td><td>n. a process that impregnates something with calcium (or calcium salts)<br>n. tissue hardened by deposition of lime salts<br>n. an inflexible and unchanging state</td></tr>
 <tr><td>calculatedly</td><td>calcūlātėdlẏ</td><td>calc-ul-at-ed-ly</td><td>calc-ūl-āt-ėd-lẏ</td><td>adv. in a deliberate manner</td></tr>
 <tr><td>calculatingly</td><td>calcūlātinglẏ</td><td>calc-ul-at-ing-ly</td><td>calc-ūl-āt-ing-lẏ</td><td>adv. in a calculating manner</td></tr>
 <tr><td>discalced</td><td>discalc𝕖ḋ</td><td>dis-calc-ed</td><td>dis-calc-𝕖ḋ</td><td>a. barefooted</td></tr>
-<tr><td>hypercalcemia</td><td>hȳpe̊rcalcēmiå</td><td>hyper-calc-emia</td><td>hȳpe̊r-calc-ēmiå</td><td>n. abnormally high levels of calcium in the blood</td></tr>
-<tr><td>hypocalcemia</td><td>hȳpōcalcēmiå</td><td>hypo-calc-emia</td><td>hȳpō-calc-ēmiå</td><td>n. abnormally low blood calcium; linked to hypoparathyroidism or vitamin D deficiency</td></tr>
-<tr><td>incalculable</td><td>incalcūlåble</td><td>in-calcul-able</td><td>in-calcūl-åble</td><td>a. not capable of being computed or enumerated</td></tr>
-<tr><td>incalculably</td><td>incalcūlåblẏ</td><td>in-calcul-ab-ly</td><td>in-calcūl-åb-lẏ</td><td>adv. to an immeasurable degree; beyond calculation</td></tr>
-<tr><td>miscalculate</td><td>miscalcūlāte</td><td>mis-calcul-ate</td><td>mis-calcūl-āte</td><td>v. calculate incorrectly</td></tr>
-<tr><td>miscalculation</td><td>miscalcūlātio̊n</td><td>mis-calcul-at-ion</td><td>mis-calcūl-āt-io̊n</td><td>n. a mistake in calculating</td></tr>
+<tr><td>hypercalcemia</td><td>hȳpe̊rcalcēmiå</td><td>hyper-calc-em-ia</td><td>hȳpe̊r-calc-ēm-iå</td><td>n. abnormally high levels of calcium in the blood</td></tr>
+<tr><td>hypocalcemia</td><td>hȳpōcalcēmiå</td><td>hypo-calc-em-ia</td><td>hȳpō-calc-ēm-iå</td><td>n. abnormally low blood calcium; linked to hypoparathyroidism or vitamin D deficiency</td></tr>
+<tr><td>hypercalciuria</td><td>hȳpe̊rcalciūriå</td><td>hyper-calc-i-ur-ia</td><td>hȳpe̊r-calc-i-ūr-iå</td><td>n. abnormally high urinary calcium; usually from bone resorption in hyperparathyroidism</td></tr>
+<tr><td>incalculable</td><td>incalcūlåble</td><td>in-calc-ul-able</td><td>in-calc-ūl-åble</td><td>a. not capable of being computed or enumerated</td></tr>
+<tr><td>incalculably</td><td>incalcūlåblẏ</td><td>in-calc-ul-ab-ly</td><td>in-calc-ūl-åb-lẏ</td><td>adv. to an immeasurable degree; beyond calculation</td></tr>
+<tr><td>miscalculate</td><td>miscalcūlāte</td><td>mis-calc-ul-ate</td><td>mis-calc-ūl-āte</td><td>v. calculate incorrectly</td></tr>
+<tr><td>miscalculation</td><td>miscalcūlātio̊n</td><td>mis-calc-ul-at-ion</td><td>mis-calc-ūl-āt-io̊n</td><td>n. a mistake in calculating</td></tr>
 <tr><td>recalcitrance</td><td>rėcalcitrånce</td><td>re-calcitr-ance</td><td>rė-calcitr-ånce</td><td>n the trait of being unmanageable</td></tr>
 <tr><td>recalcitrant</td><td>rėcalcitrånt</td><td>re-calcitr-ant</td><td>rė-calcitr-ånt</td><td>a. having an obstinately uncooperative attitude</td></tr>
 <tr><td>recalculate</td><td>rėcalcūlāte</td><td>re-calc-ul-ate</td><td>rė-calc-ūl-āte</td><td>v. calculate anew</td></tr>
 <tr><td>recalculation</td><td>rėcalcūlātio̊n</td><td>re-calc-ul-at-ion</td><td>rė-calc-ūl-āt-io̊n</td><td>n. the act of calculating again</td></tr>
-<tr><td>uncalculated</td><td>ûncalcūlātėd</td><td>un-calculat-ed</td><td>ûn-calcūlāt-ėd</td><td>a. not calculated or planned in advance</td></tr>
-<tr><td>calcitonin</td><td>calcitonin</td><td>calci-tonin</td><td>calci-tonin</td><td>n. thyroid hormone that tends to lower the level of calcium in the blood plasma</td></tr>
-<tr><td>hypercalciuria</td><td>hȳpe̊rcalciūriå</td><td>hyper-calci-ur-ia</td><td>hȳpe̊r-calci-ūr-iå</td><td>n. abnormally high urinary calcium; usually from bone resorption in hyperparathyroidism</td></tr>
-<tr><td>caldera</td><td>calderå</td><td>caldera</td><td>calderå</td><td>n. a large crater formed by volcanic explosion and collapse</td></tr>
-<tr><td>caldron</td><td>cãldro̊n</td><td>caldron</td><td>cãldro̊n</td><td>n. a very large pot that is used for boiling</td></tr>
+<tr><td>uncalculated</td><td>ûncalcūlātėd</td><td>un-calc-ul-at-ed</td><td>ûn-calc-ūl-āt-ėd</td><td>a. not calculated or planned in advance</td></tr>
+<tr><td>caldera</td><td>calderå</td><td>cald-er-a</td><td>cald-er-å</td><td>n. a large crater formed by volcanic explosion and collapse</td></tr>
+<tr><td>alcalde</td><td>alcalde̊</td><td>al-calde</td><td>al-calde̊</td><td>n. a mayor or chief magistrate of a Spanish town</td></tr>
+<tr><td>caldron</td><td>cãldro̊n</td><td>caldr-on</td><td>cãldr-o̊n</td><td>n. a very large pot that is used for boiling</td></tr>
+<tr><td>cauldron</td><td>cãuldro̊n</td><td>cauldr-on</td><td>cãuldr-o̊n</td><td>n. a large pot for boiling</td></tr>
 <tr><td>calefy</td><td>calėfȳ</td><td>cale-fy</td><td>calė-fȳ</td><td>v. to make or become warm</td></tr>
+<tr><td>calefaction</td><td>calėfactio̊n</td><td>cale-fact-ion</td><td>calė-fact-io̊n</td><td>n. the process of heating; the state of being warm</td></tr>
 <tr><td>caledonian</td><td>calėdōniån</td><td>caledon-ian</td><td>calėdōn-iån</td><td>a. of or relating to Scotland or its people</td></tr>
 <tr><td>calender</td><td>cale̊nde̊r</td><td>calend-er</td><td>cale̊nd-e̊r</td><td>n. a machine that smooths paper or cloth by pressing it between plates or rollers</td></tr>
-<tr><td>calendrical</td><td>calendricål</td><td>calendr-ic-al</td><td>calendr-ic-ål</td><td>a. relating to or characteristic of or used in a calendar or time measurement</td></tr>
-<tr><td>calendula</td><td>calendūlå</td><td>calend-ul-a</td><td>calend-ūl-å</td><td>n. an annual herb of the genus Calendula widely cultivated for yellow or orange flowers</td></tr>
 <tr><td>calf</td><td>cà𝕝f</td><td>calf</td><td>cà𝕝f</td><td>n. a young cow or bull<br>n. the back part of the leg between the knee and ankle</td></tr>
+<tr><td>calve</td><td>cà𝕝ve</td><td>calve</td><td>cà𝕝ve</td><td>v. release ice<br>v. birth</td></tr>
 <tr><td>calves</td><td>càlv𝕖ṡ</td><td>calv-es</td><td>càlv-𝕖ṡ</td><td></td></tr>
+<tr><td>calving</td><td>cà𝕝ving</td><td>calv-ing</td><td>cà𝕝v-ing</td><td>n. giving birth to a calf<br>n. the breaking away of a mass of ice from a glacier or iceberg</td></tr>
 <tr><td>calfskin</td><td>cà𝕝fskin</td><td>calf-skin</td><td>cà𝕝f-skin</td><td>n. fine leather from the skin of a calf</td></tr>
 <tr><td>Calgary</td><td>Calgårẏ</td><td>Calg-ary</td><td>Calg-årẏ</td><td>n. a city in Alberta, Canada</td></tr>
 <tr><td>Cali</td><td>Càli</td><td>Cali</td><td>Càli</td><td>n. a city in Colombia</td></tr>
-<tr><td>calibre</td><td>calibre̊</td><td>calibre</td><td>calibre̊</td><td>n a degree or grade of excellence or worth<br>n diameter of a tube or gun barrel</td></tr>
+<tr><td>calibre</td><td>calibre̊</td><td>cali-bre</td><td>cali-bre̊</td><td>n a degree or grade of excellence or worth<br>n diameter of a tube or gun barrel</td></tr>
 <tr><td>caliber</td><td>calibe̊r</td><td>calib-er</td><td>calib-e̊r</td><td>n. the quality of someone&#x27;s ability or character<br>n. the diameter of a gun barrel or tube</td></tr>
 <tr><td>calibrate</td><td>calibrāte</td><td>cali-br-ate</td><td>cali-br-āte</td><td>vt. to mark the scale of a measuring instrument<br>vt. to adjust precisely</td></tr>
 <tr><td>calibrated</td><td>calibrātėd</td><td>cali-br-at-ed</td><td>cali-br-āt-ėd</td><td>a. marked with or divided into degrees</td></tr>
 <tr><td>calibration</td><td>calibrātio̊n</td><td>cali-br-at-ion</td><td>cali-br-āt-io̊n</td><td>n. the act of checking or adjusting the accuracy of a measuring instrument</td></tr>
 <tr><td>calibrator</td><td>calibrāto̊r</td><td>cali-br-at-or</td><td>cali-br-āt-o̊r</td><td>n. a device used for calibrating instruments</td></tr>
 <tr><td>recalibration</td><td>rėcalibrātio̊n</td><td>re-cali-br-at-ion</td><td>rė-cali-br-āt-io̊n</td><td>n. the act of calibrating again</td></tr>
-<tr><td>caliche</td><td>cålĩchė</td><td>caliche</td><td>cålĩchė</td><td>n. a crust of calcium carbonate occurring in arid or semiarid regions</td></tr>
 <tr><td>calico</td><td>calicō</td><td>calico</td><td>calicō</td><td>n. coarse cloth with a bright print</td></tr>
 <tr><td>California</td><td>Californiå</td><td>Californ-ia</td><td>Californ-iå</td><td>n. a state on the west coast of the United States</td></tr>
 <tr><td>californian</td><td>californiån</td><td>californ-ian</td><td>californ-iån</td><td>a. of or relating to California or its inhabitants<br>n. a native or inhabitant of California</td></tr>
@@ -172,16 +181,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>calipers</td><td>calipe̊rṡ</td><td>calip-er-s</td><td>calip-e̊r-ṡ</td><td>n. an instrument for measuring dimensions</td></tr>
 <tr><td>caliph</td><td>cāliph</td><td>caliph</td><td>cāliph</td><td>n. the civil and religious leader of a Muslim state</td></tr>
 <tr><td>caliphate</td><td>caliphāte</td><td>caliph-ate</td><td>caliph-āte</td><td>n. the territorial jurisdiction of a caliph<br>n. the office of a caliph</td></tr>
-<tr><td>calisthenics</td><td>calisthenics</td><td>calisth-en-ic-s</td><td>calisth-en-ic-s</td><td>n. light exercises designed to promote general fitness</td></tr>
 <tr><td>call</td><td>cãll</td><td>call</td><td>cãll</td><td>v. to cry out; to telephone; to name; to summon<br>n. a cry; a telephone conversation; a visit</td></tr>
+<tr><td>calla</td><td>callå</td><td>call-a</td><td>call-å</td><td>n. water arum</td></tr>
 <tr><td>callable</td><td>cãllåble</td><td>call-able</td><td>cãll-åble</td><td>a. subject to a demand for payment before due date</td></tr>
 <tr><td>callback</td><td>cãllback</td><td>call-back</td><td>cãll-back</td><td>n. a request to return a defective product</td></tr>
 <tr><td>called</td><td>cãll𝕖d</td><td>call-ed</td><td>cãll-𝕖d</td><td>a. having a given name or title</td></tr>
 <tr><td>caller</td><td>cãlle̊r</td><td>call-er</td><td>cãll-e̊r</td><td>n. a person who makes a phone call<br>n. a visitor</td></tr>
 <tr><td>calling</td><td>cãlling</td><td>call-ing</td><td>cãll-ing</td><td>n. a profession or vocation; a strong urge to do something</td></tr>
+<tr><td>callous</td><td>callo̊us</td><td>call-ous</td><td>call-o̊us</td><td>a. emotionally hardened</td></tr>
+<tr><td>callow</td><td>callōw</td><td>call-ow</td><td>call-ōw</td><td>a. young and inexperienced</td></tr>
 <tr><td>calls</td><td>cãllṡ</td><td>call-s</td><td>cãll-ṡ</td><td></td></tr>
-<tr><td>callisthenics</td><td>callisthenics</td><td>call-isthen-ics</td><td>call-isthen-ics</td><td>n. exercises designed to develop physical strength and grace</td></tr>
+<tr><td>callus</td><td>callůs</td><td>call-us</td><td>call-ůs</td><td>n. an area of thickened skin caused by friction or pressure<br>n. bony tissue formed during the healing of a fractured bone</td></tr>
+<tr><td>calloused</td><td>callo̊us𝕖ḋ</td><td>call-ous-ed</td><td>call-o̊us-𝕖ḋ</td><td>a. having calluses; having skin made tough and thick through wear</td></tr>
+<tr><td>callused</td><td>callůs𝕖ḋ</td><td>call-us-ed</td><td>call-ůs-𝕖ḋ</td><td>v. cause a callus to form on<br>v. form a callus or calluses</td></tr>
 <tr><td>callosity</td><td>callositẏ</td><td>call-os-ity</td><td>call-os-itẏ</td><td>n. a thickened and hardened area of skin; insensitivity</td></tr>
+<tr><td>callously</td><td>callo̊uslẏ</td><td>call-ous-ly</td><td>call-o̊us-lẏ</td><td>adv. in a callous way</td></tr>
+<tr><td>callousness</td><td>callo̊usnėss</td><td>call-ous-ness</td><td>call-o̊us-nėss</td><td>n. devoid of passion or feeling; hardheartedness</td></tr>
 <tr><td>callers</td><td>cãlle̊rṡ</td><td>call-er-s</td><td>cãll-e̊r-ṡ</td><td></td></tr>
 <tr><td>catcall</td><td>catcãll</td><td>cat-call</td><td>cat-cãll</td><td>n. a cry expressing disapproval<br>v. utter catcalls at</td></tr>
 <tr><td>recall</td><td>rėcãll</td><td>re-call</td><td>rė-cãll</td><td>n. the act of remembering something<br>vt. to bring back to mind<br>vt. to order someone to return</td></tr>
@@ -189,16 +204,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>recalling</td><td>rėcãlling</td><td>re-call-ing</td><td>rė-cãll-ing</td><td>v. remember; bring back to mind</td></tr>
 <tr><td>recalls</td><td>rēcãllṡ</td><td>re-call-s</td><td>rē-cãll-ṡ</td><td></td></tr>
 <tr><td>so-called</td><td>sō-cãll𝕖d</td><td>so-call-ed</td><td>sō-cãll-𝕖d</td><td>a. called thus but perhaps improperly</td></tr>
-<tr><td>calla</td><td>callå</td><td>calla</td><td>callå</td><td>n. water arum</td></tr>
 <tr><td>callaloo</td><td>callåloo</td><td>callaloo</td><td>callåloo</td><td>n. a Caribbean dish made from leafy vegetables</td></tr>
-<tr><td>calliope</td><td>cållīo̊pė</td><td>calliope</td><td>cållīo̊pė</td><td>n. a musical instrument consisting of a set of steam whistles played from a keyboard</td></tr>
-<tr><td>callow</td><td>callōw</td><td>callow</td><td>callōw</td><td>a. young and inexperienced</td></tr>
-<tr><td>callus</td><td>callůs</td><td>callus</td><td>callůs</td><td>n. an area of thickened skin caused by friction or pressure<br>n. bony tissue formed during the healing of a fractured bone</td></tr>
-<tr><td>callused</td><td>callůs𝕖ḋ</td><td>callus-ed</td><td>callůs-𝕖ḋ</td><td>v. cause a callus to form on<br>v. form a callus or calluses</td></tr>
-<tr><td>callous</td><td>callo̊us</td><td>call-ous</td><td>call-o̊us</td><td>a. emotionally hardened</td></tr>
-<tr><td>calloused</td><td>callo̊us𝕖ḋ</td><td>call-ous-ed</td><td>call-o̊us-𝕖ḋ</td><td>a. having calluses; having skin made tough and thick through wear</td></tr>
-<tr><td>callously</td><td>callo̊uslẏ</td><td>call-ous-ly</td><td>call-o̊us-lẏ</td><td>adv. in a callous way</td></tr>
-<tr><td>callousness</td><td>callo̊usnėss</td><td>call-ous-ness</td><td>call-o̊us-nėss</td><td>n. devoid of passion or feeling; hardheartedness</td></tr>
 <tr><td>calm</td><td>cà𝕝m</td><td>calm</td><td>cà𝕝m</td><td>a. not excited or agitated; peaceful<br>v. make or become calm</td></tr>
 <tr><td>calmed</td><td>cà𝕝m𝕖d</td><td>calm-ed</td><td>cà𝕝m-𝕖d</td><td></td></tr>
 <tr><td>calming</td><td>cà𝕝ming</td><td>calm-ing</td><td>cà𝕝m-ing</td><td>a. making calm or quiet</td></tr>
@@ -209,80 +215,81 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>becalmed</td><td>bėcà𝕝m𝕖d</td><td>be-calm-ed</td><td>bė-cà𝕝m-𝕖d</td><td>a. rendered motionless for lack of wind</td></tr>
 <tr><td>caloric</td><td>caloric</td><td>calor-ic</td><td>calor-ic</td><td>a. of or relating to calories in food</td></tr>
 <tr><td>calorie</td><td>calo̊rie</td><td>calor-ie</td><td>calo̊r-ie</td><td>n. a unit of energy used in measuring food energy</td></tr>
-<tr><td>calorimeter</td><td>calorimėte̊r</td><td>calor-i-meter</td><td>calor-i-mėte̊r</td><td>n. a measuring instrument that determines quantities of heat</td></tr>
+<tr><td>calorimeter</td><td>calorimėte̊r</td><td>calor-i-met-er</td><td>calor-i-mėt-e̊r</td><td>n. a measuring instrument that determines quantities of heat</td></tr>
 <tr><td>kilocalorie</td><td>kilo̊calo̊rie</td><td>kilo-calor-ie</td><td>kilo̊-calo̊r-ie</td><td>n. a unit of heat to raise one kilogram of water by one degree at one atmosphere</td></tr>
 <tr><td>noncaloric</td><td>noncaloric</td><td>non-calor-ic</td><td>non-calor-ic</td><td>a. of food have no (or few) calories</td></tr>
-<tr><td>calotte</td><td>calotte</td><td>calotte</td><td>calotte</td><td>n. a small close-fitting cap</td></tr>
 <tr><td>calumny</td><td>calůmnẏ</td><td>calumn-y</td><td>calůmn-ẏ</td><td>n. a false accusation or malicious misrepresentation of someone&#x27;s words or actions</td></tr>
 <tr><td>calumniate</td><td>calûmniāte</td><td>calumn-i-ate</td><td>calûmn-i-āte</td><td>vt. to make false and defamatory statements about someone</td></tr>
-<tr><td>calve</td><td>cà𝕝ve</td><td>calve</td><td>cà𝕝ve</td><td>v. release ice<br>v. birth</td></tr>
-<tr><td>calving</td><td>cà𝕝ving</td><td>calv-ing</td><td>cà𝕝v-ing</td><td>n. giving birth to a calf<br>n. the breaking away of a mass of ice from a glacier or iceberg</td></tr>
 <tr><td>Calvinism</td><td>Calviniṡm</td><td>Calvin-ism</td><td>Calvin-iṡm</td><td>n. the Protestant theological system of John Calvin</td></tr>
 <tr><td>calvinist</td><td>calvinist</td><td>calvin-ist</td><td>calvin-ist</td><td>n. an adherent of the theological doctrines of John Calvin<br>a. of or relating to Calvin or his doctrines</td></tr>
 <tr><td>calvinistic</td><td>calvinistic</td><td>calvin-ist-ic</td><td>calvin-ist-ic</td><td>a. of or relating to Calvinism</td></tr>
 <tr><td>apocalypse</td><td>åpocålẏpse</td><td>apo-calypse</td><td>åpo-cålẏpse</td><td>n. a cosmic cataclysm; a revelation</td></tr>
 <tr><td>apocalyptic</td><td>åpocålẏptic</td><td>apo-calyp-tic</td><td>åpo-cålẏp-tic</td><td>a. relating to an apocalypse or great destruction</td></tr>
 <tr><td>calypso</td><td>cålẏpsō</td><td>calypso</td><td>cålẏpsō</td><td>n. a style of Caribbean music<br>n. a sea nymph in Greek mythology</td></tr>
+<tr><td>eucalyptus</td><td>eūcålẏptůs</td><td>eu-calypt-us</td><td>eū-cålẏpt-ůs</td><td>n. wood of any of various eucalyptus trees valued as timber<br>n. a tree of the genus Eucalyptus</td></tr>
 <tr><td>calyx</td><td>calẏx</td><td>calyx</td><td>calẏx</td><td>n. (botany) the whorl of sepals of a flower collectively forming the outer floral envelope</td></tr>
-<tr><td>calzone</td><td>calzōnė</td><td>calzone</td><td>calzōnė</td><td>n. a folded pizza baked in an oven</td></tr>
+<tr><td>calzone</td><td>calzōnė</td><td>calz-one</td><td>calz-ōnė</td><td>n. a folded pizza baked in an oven</td></tr>
 <tr><td>cam</td><td>cam</td><td>cam</td><td>cam</td><td>n. a rotating disk shaped to convert circular into linear motion</td></tr>
-<tr><td>cameral</td><td>came̊rål</td><td>camer-al</td><td>came̊r-ål</td><td>a. relating to a legislative chamber</td></tr>
+<tr><td>Cambridge</td><td>Cāmbridge</td><td>Cam-bridge</td><td>Cām-bridge</td><td>n. a university city in England</td></tr>
 <tr><td>camel</td><td>came̊l</td><td>cam-el</td><td>cam-e̊l</td><td>n. a large animal with one or two humps used in desert regions</td></tr>
 <tr><td>camera</td><td>came̊rå</td><td>cam-er-a</td><td>cam-e̊r-å</td><td>n. a device for taking photographs or recording moving pictures</td></tr>
+<tr><td>cameral</td><td>came̊rål</td><td>cam-er-al</td><td>cam-e̊r-ål</td><td>a. relating to a legislative chamber</td></tr>
+<tr><td>camcorder</td><td>camcorde̊r</td><td>cam-cord-er</td><td>cam-cord-e̊r</td><td>n. a portable video camera and recorder</td></tr>
 <tr><td>camels</td><td>came̊lṡ</td><td>cam-el-s</td><td>cam-e̊l-ṡ</td><td></td></tr>
+<tr><td>cameraman</td><td>came̊råmån</td><td>cam-er-a-man</td><td>cam-e̊r-å-mån</td><td>n. a person who operates a camera for film or television</td></tr>
 <tr><td>cameras</td><td>came̊råṡ</td><td>cam-er-a-s</td><td>cam-e̊r-å-ṡ</td><td></td></tr>
+<tr><td>camerawork</td><td>came̊råwo̊rk</td><td>cam-er-a-work</td><td>cam-e̊r-å-wo̊rk</td><td>n. the art or technique of using a camera in filmmaking</td></tr>
+<tr><td>bicameral</td><td>bīcame̊rål</td><td>bi-cam-er-al</td><td>bī-cam-e̊r-ål</td><td>a. composed of two legislative bodies<br>a. consisting of two chambers</td></tr>
 <tr><td>digicam</td><td>digicam</td><td>digi-cam</td><td>digi-cam</td><td>n. a digital camera</td></tr>
 <tr><td>minicam</td><td>minicam</td><td>mini-cam</td><td>mini-cam</td><td>n. a small portable television camera</td></tr>
-<tr><td>camaraderie</td><td>camåràde̊rie</td><td>camaraderie</td><td>camåràde̊rie</td><td>n. the quality of affording easy familiarity and sociability</td></tr>
-<tr><td>camber</td><td>cambe̊r</td><td>camber</td><td>cambe̊r</td><td>n. a slight convexity (as of the surface of a road)<br>n. wheel alignment where wheels are closer at the bottom than the top<br>v. curve upward in the middle</td></tr>
-<tr><td>cambium</td><td>cambiům</td><td>cambium</td><td>cambiům</td><td>n. a formative one-cell tissue layer between xylem and phloem for secondary growth</td></tr>
-<tr><td>cambodian</td><td>cambōdiån</td><td>cambodian</td><td>cambōdiån</td><td>n. a native or inhabitant of Cambodia<br>a. of or relating to Cambodia</td></tr>
-<tr><td>cambrian</td><td>cambriån</td><td>cambrian</td><td>cambriån</td><td>a. of or relating to the Cambrian period in geology<br>a. of or relating to Wales</td></tr>
-<tr><td>Cambridge</td><td>Cāmbridge</td><td>Cambridge</td><td>Cāmbridge</td><td>n. a university city in England</td></tr>
-<tr><td>camcorder</td><td>camcorde̊r</td><td>camcord-er</td><td>camcord-e̊r</td><td>n. a portable video camera and recorder</td></tr>
-<tr><td>camellia</td><td>cåmēlliå</td><td>camellia</td><td>cåmēlliå</td><td>n. shrubs or small evergreen trees with solitary white, pink, or red flowers</td></tr>
+<tr><td>unicameral</td><td>ūnicame̊rål</td><td>uni-cam-er-al</td><td>ūni-cam-e̊r-ål</td><td>a. composed of one legislative body</td></tr>
+<tr><td>camber</td><td>cambe̊r</td><td>camb-er</td><td>camb-e̊r</td><td>n. a slight convexity (as of the surface of a road)<br>n. wheel alignment where wheels are closer at the bottom than the top<br>v. curve upward in the middle</td></tr>
+<tr><td>cambium</td><td>cambiům</td><td>camb-ium</td><td>camb-iům</td><td>n. a formative one-cell tissue layer between xylem and phloem for secondary growth</td></tr>
+<tr><td>cambodian</td><td>cambōdiån</td><td>cambod-ian</td><td>cambōd-iån</td><td>n. a native or inhabitant of Cambodia<br>a. of or relating to Cambodia</td></tr>
+<tr><td>cambrian</td><td>cambriån</td><td>cambr-ian</td><td>cambr-iån</td><td>a. of or relating to the Cambrian period in geology<br>a. of or relating to Wales</td></tr>
+<tr><td>camellia</td><td>cåmēlliå</td><td>camell-ia</td><td>cåmēll-iå</td><td>n. shrubs or small evergreen trees with solitary white, pink, or red flowers</td></tr>
 <tr><td>cameo</td><td>camėō</td><td>cameo</td><td>camėō</td><td>n. a small role in a film; a carved gem</td></tr>
-<tr><td>bicameral</td><td>bīcame̊rål</td><td>bi-camer-al</td><td>bī-came̊r-ål</td><td>a. composed of two legislative bodies<br>a. consisting of two chambers</td></tr>
-<tr><td>unicameral</td><td>ūnicame̊rål</td><td>uni-camer-al</td><td>ūni-came̊r-ål</td><td>a. composed of one legislative body</td></tr>
 <tr><td>cameroonian</td><td>came̊rooniån</td><td>cameroon-ian</td><td>came̊roon-iån</td><td>n. a native or inhabitant of Cameroon</td></tr>
 <tr><td>cami</td><td>càmi</td><td>cami</td><td>càmi</td><td>n. short for camisole; a sleeveless undergarment for women</td></tr>
-<tr><td>camisole</td><td>camisōle</td><td>camisole</td><td>camisōle</td><td>n. a short sleeveless undergarment for women<br>n. a short negligee</td></tr>
+<tr><td>camisole</td><td>camisōle</td><td>camis-ole</td><td>camis-ōle</td><td>n. a short sleeveless undergarment for women<br>n. a short negligee</td></tr>
 <tr><td>camo</td><td>càmō</td><td>camo</td><td>càmō</td><td>n. fabric with green, brown, and black splotches for concealment</td></tr>
 <tr><td>camomile</td><td>camo̊mīle</td><td>camomile</td><td>camo̊mīle</td><td>n. a Eurasian plant with apple-scented foliage and white-rayed flowers</td></tr>
-<tr><td>camouflage</td><td>camo̊uflàge</td><td>camouflage</td><td>camo̊uflàge</td><td>n. a device or material for concealment or deceit<br>v. disguise by exploiting natural surroundings</td></tr>
-<tr><td>camouflaged</td><td>camo̊uflàg𝕖d</td><td>camouflag-ed</td><td>camo̊uflàg-𝕖d</td><td>a. made invisible by means of protective coloring</td></tr>
+<tr><td>camouflage</td><td>camo̊uflàge</td><td>camoufl-age</td><td>camo̊ufl-àge</td><td>n. a device or material for concealment or deceit<br>v. disguise by exploiting natural surroundings</td></tr>
+<tr><td>camouflaged</td><td>camo̊uflàg𝕖d</td><td>camoufl-ag-ed</td><td>camo̊ufl-àg-𝕖d</td><td>a. made invisible by means of protective coloring</td></tr>
 <tr><td>camp</td><td>camp</td><td>camp</td><td>camp</td><td>n. a place where people stay in tents or huts<br>vi. to set up camp</td></tr>
 <tr><td>campaign</td><td>campāign</td><td>camp-aign</td><td>camp-āign</td><td>n. a series of organized activities to achieve a particular goal<br>v. to work in an organized way to achieve a goal</td></tr>
-<tr><td>campestral</td><td>campestrål</td><td>campestr-al</td><td>campestr-ål</td><td>a. relating to fields or the countryside</td></tr>
 <tr><td>camped</td><td>camp𝕖ḋ</td><td>camp-ed</td><td>camp-𝕖ḋ</td><td></td></tr>
 <tr><td>camper</td><td>campe̊r</td><td>camp-er</td><td>camp-e̊r</td><td>n. a person who camps; a motor vehicle equipped for camping</td></tr>
 <tr><td>campfire</td><td>campfīre</td><td>camp-fire</td><td>camp-fīre</td><td>n. a small outdoor fire for warmth or cooking at a camp</td></tr>
 <tr><td>camping</td><td>camping</td><td>camp-ing</td><td>camp-ing</td><td>n. the act of encamping and living in tents in a camp</td></tr>
+<tr><td>campion</td><td>campio̊n</td><td>camp-ion</td><td>camp-io̊n</td><td>n any plant of the genus Silene</td></tr>
+<tr><td>campo</td><td>campō</td><td>camp-o</td><td>camp-ō</td><td>n. a field or open country (in Spanish-speaking regions)</td></tr>
 <tr><td>camps</td><td>camps</td><td>camp-s</td><td>camp-s</td><td></td></tr>
 <tr><td>campsite</td><td>campsīte</td><td>camp-site</td><td>camp-sīte</td><td>n. a site where people on holiday can pitch a tent</td></tr>
 <tr><td>campus</td><td>campůs</td><td>camp-us</td><td>camp-ůs</td><td>n. a field on which the buildings of a university are situated</td></tr>
 <tr><td>campy</td><td>campẏ</td><td>camp-y</td><td>camp-ẏ</td><td>a. providing sophisticated amusement by being deliberately artificial</td></tr>
+<tr><td>campestral</td><td>campestrål</td><td>camp-estr-al</td><td>camp-estr-ål</td><td>a. relating to fields or the countryside</td></tr>
 <tr><td>campaigner</td><td>campāi𝕘ne̊r</td><td>camp-aign-er</td><td>camp-āi𝕘n-e̊r</td><td>n. a politician who is running for public office</td></tr>
 <tr><td>campuses</td><td>campůsėṡ</td><td>camp-us-es</td><td>camp-ůs-ėṡ</td><td></td></tr>
 <tr><td>campaigning</td><td>campāi𝕘ning</td><td>camp-aign-ing</td><td>camp-āi𝕘n-ing</td><td>n. the campaign of a candidate to be elected</td></tr>
 <tr><td>campaigns</td><td>campāi𝕘nṡ</td><td>camp-aign-s</td><td>camp-āi𝕘n-ṡ</td><td></td></tr>
+<tr><td>campesino</td><td>campėsĩnō</td><td>camp-es-in-o</td><td>camp-ės-ĩn-ō</td><td>n. a peasant farmer in Spanish-speaking countries</td></tr>
 <tr><td>decamp</td><td>dėcamp</td><td>de-camp</td><td>dė-camp</td><td>v. leave a camp<br>v. leave suddenly</td></tr>
 <tr><td>encamp</td><td>encamp</td><td>en-camp</td><td>en-camp</td><td>v. live in or as if in a tent</td></tr>
 <tr><td>encampment</td><td>encampme̊nt</td><td>en-camp-ment</td><td>en-camp-me̊nt</td><td>n a site where people on holiday can pitch a tent<br>n temporary living quarters specially built by the army for soldiers<br>n the act of encamping and living in tents in a camp</td></tr>
-<tr><td>hippocampal</td><td>hippo̊campål</td><td>hippo-camp-al</td><td>hippo̊-camp-ål</td><td>a. of or pertaining to the hippocampus</td></tr>
-<tr><td>campanula</td><td>campanūlå</td><td>campan-ula</td><td>campan-ūlå</td><td>n. any of various plants of the genus Campanula having blue or white bell-shaped flowers</td></tr>
+<tr><td>hippocampal</td><td>hippo̊campål</td><td>hipp-o-camp-al</td><td>hipp-o̊-camp-ål</td><td>a. of or pertaining to the hippocampus</td></tr>
+<tr><td>campanile</td><td>campånĩlė</td><td>campan-ile</td><td>campån-ĩlė</td><td>n. a bell tower; usually stands alone unattached to a building</td></tr>
+<tr><td>campanula</td><td>campanūlå</td><td>campan-ul-a</td><td>campan-ūl-å</td><td>n. any of various plants of the genus Campanula having blue or white bell-shaped flowers</td></tr>
 <tr><td>campanology</td><td>campånolo̊gẏ</td><td>campan-o-log-y</td><td>campån-o-lo̊g-ẏ</td><td>n. the art or practice of bell-ringing</td></tr>
-<tr><td>campanile</td><td>campånĩlė</td><td>campanile</td><td>campånĩlė</td><td>n. a bell tower; usually stands alone unattached to a building</td></tr>
-<tr><td>campesino</td><td>campėsĩnō</td><td>campesino</td><td>campėsĩnō</td><td>n. a peasant farmer in Spanish-speaking countries</td></tr>
 <tr><td>camphor</td><td>campho̊r</td><td>camphor</td><td>campho̊r</td><td>n. a resin obtained from the camphor tree; used in making celluloid and liniment</td></tr>
-<tr><td>campion</td><td>campio̊n</td><td>campion</td><td>campio̊n</td><td>n any plant of the genus Silene</td></tr>
-<tr><td>campo</td><td>campō</td><td>campo</td><td>campō</td><td>n. a field or open country (in Spanish-speaking regions)</td></tr>
 <tr><td>can</td><td>can</td><td>can</td><td>can</td><td>n. a cylindrical metal container<br>v. to preserve food in a sealed container<br>aux. to be able to; to know how to</td></tr>
 <tr><td>cane</td><td>cāne</td><td>cane</td><td>cāne</td><td>n. a walking stick<br>n. the hollow stem of certain plants such as bamboo or sugar cane<br>v. to beat with a cane</td></tr>
 <tr><td>canal</td><td>cånal</td><td>can-al</td><td>cån-al</td><td>n. an artificial waterway for boats or irrigation<br>v. to provide with a canal</td></tr>
+<tr><td>canard</td><td>cånàrd</td><td>can-ard</td><td>cån-àrd</td><td>n. a deliberately misleading fabrication</td></tr>
+<tr><td>canary</td><td>cånārẏ</td><td>can-ary</td><td>cån-ārẏ</td><td>n. a small finch with a pleasant song<br>a. of a light yellow color</td></tr>
+<tr><td>cando</td><td>candō</td><td>can-do</td><td>can-dō</td><td>n. a private apartment</td></tr>
 <tr><td>caned</td><td>cān𝕖d</td><td>can-ed</td><td>cān-𝕖d</td><td>v. beat with a cane</td></tr>
 <tr><td>canned</td><td>cann𝕖d</td><td>cann-ed</td><td>cann-𝕖d</td><td>a. preserved in a can or jar<br>a. recorded in advance for broadcast</td></tr>
-<tr><td>cannery</td><td>canne̊rẏ</td><td>cann-ery</td><td>cann-e̊rẏ</td><td>n. a factory where food is canned</td></tr>
 <tr><td>canid</td><td>canid</td><td>can-id</td><td>can-id</td><td>n. any of various mammals of the family Canidae including dogs and wolves</td></tr>
 <tr><td>canine</td><td>cānīne</td><td>can-ine</td><td>cān-īne</td><td>n. a dog; a pointed tooth<br>a. relating to dogs</td></tr>
 <tr><td>caning</td><td>cāning</td><td>can-ing</td><td>cān-ing</td><td>n. a beating with a cane as punishment<br>n. furniture made of woven cane</td></tr>
@@ -293,8 +300,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>canon</td><td>cano̊n</td><td>can-on</td><td>can-o̊n</td><td>n. a rule or body of rules or principles generally established as valid<br>n. a contrapuntal piece of music in which a melody is imitated exactly in other parts</td></tr>
 <tr><td>cans</td><td>canṡ</td><td>can-s</td><td>can-ṡ</td><td></td></tr>
 <tr><td>canst</td><td>canst</td><td>can-st</td><td>can-st</td><td>v. (archaic) second person singular present of can</td></tr>
-<tr><td>cantina</td><td>cantĩnå</td><td>can-tina</td><td>can-tĩnå</td><td>n. a bar or saloon in Spanish-speaking countries</td></tr>
-<tr><td>canto</td><td>cantō</td><td>can-to</td><td>can-tō</td><td>n. the highest part (usually the melody) in a piece of choral music<br>n. a major division of a long poem</td></tr>
 <tr><td>canton</td><td>canton</td><td>can-ton</td><td>can-ton</td><td>n. a small administrative division of a country<br>v. divide into cantons, of a country</td></tr>
 <tr><td>cany</td><td>cānẏ</td><td>can-y</td><td>cān-ẏ</td><td>a. made of cane; resembling cane</td></tr>
 <tr><td>canyon</td><td>canyo̊n</td><td>can-yon</td><td>can-yo̊n</td><td>n. a deep narrow valley with steep sides</td></tr>
@@ -307,71 +312,69 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>canonize</td><td>cano̊nīze</td><td>can-on-ize</td><td>can-o̊n-īze</td><td>v. to declare a dead person to be a saint</td></tr>
 <tr><td>cantaloupe</td><td>cantåloūpe</td><td>can-ta-loupe</td><td>can-tå-loūpe</td><td>n. a type of sweet melon with orange flesh</td></tr>
 <tr><td>cantonment</td><td>cantonme̊nt</td><td>can-ton-ment</td><td>can-ton-me̊nt</td><td>n. temporary living quarters specially built by the army for soldiers</td></tr>
-<tr><td>cantata</td><td>cantàtå</td><td>can-ta-ta</td><td>can-tà-tå</td><td>n. a musical composition for voices and orchestra based on a religious text</td></tr>
+<tr><td>canorous</td><td>cano̊ro̊us</td><td>can-or-ous</td><td>can-o̊r-o̊us</td><td>a. melodious; having a pleasant sound</td></tr>
+<tr><td>cannery</td><td>canne̊rẏ</td><td>cann-er-y</td><td>cann-e̊r-ẏ</td><td>n. a factory where food is canned</td></tr>
 <tr><td>canonical</td><td>cånonicål</td><td>can-on-ic-al</td><td>cån-on-ic-ål</td><td>a. conforming to orthodox or recognized rules<br>a. of or relating to a canon</td></tr>
 <tr><td>canonized</td><td>cano̊nīz𝕖d</td><td>can-on-iz-ed</td><td>can-o̊n-īz-𝕖d</td><td>v. declare (a deceased person) to be a saint<br>a. accorded sacrosanct or authoritative standing</td></tr>
 <tr><td>canonization</td><td>cano̊nīzātio̊n</td><td>can-on-iz-at-ion</td><td>can-o̊n-īz-āt-io̊n</td><td>n. the act of admitting a deceased person into the canon of saints</td></tr>
 <tr><td>ashcan</td><td>ashcan</td><td>ash-can</td><td>ash-can</td><td>n. a trash can</td></tr>
-<tr><td>incan</td><td>incan</td><td>in-can</td><td>in-can</td><td>a. relating to the Incas or their civilization</td></tr>
 <tr><td>noncanonical</td><td>noncånonicål</td><td>non-can-on-ic-al</td><td>non-cån-on-ic-ål</td><td>a. not conforming to an accepted rule or standard</td></tr>
 <tr><td>canaanite</td><td>cānåanīte</td><td>canaan-ite</td><td>cānåan-īte</td><td>n. a member of an ancient Semitic people inhabiting Canaan<br>n. a member of an extremist Jewish sect</td></tr>
 <tr><td>canada</td><td>canådå</td><td></td><td></td><td></td></tr>
 <tr><td>canadian</td><td>cånādiån</td><td></td><td></td><td>n. a native or inhabitant of Canada<br>a. of or pertaining to Canada or its people</td></tr>
 <tr><td>canape</td><td>canåpè</td><td>canape</td><td>canåpè</td><td>n. an appetizer consisting of a thin slice of bread or toast spread with savory food</td></tr>
-<tr><td>canard</td><td>cånàrd</td><td>canard</td><td>cånàrd</td><td>n. a deliberately misleading fabrication</td></tr>
-<tr><td>canary</td><td>cånārẏ</td><td>canary</td><td>cånārẏ</td><td>n. a small finch with a pleasant song<br>a. of a light yellow color</td></tr>
-<tr><td>canasta</td><td>cånastå</td><td>canasta</td><td>cånastå</td><td>n. a form of rummy using two decks and four jokers; jokers and deuces are wild</td></tr>
+<tr><td>canasta</td><td>cånastå</td><td>canast-a</td><td>cånast-å</td><td>n. a form of rummy using two decks and four jokers; jokers and deuces are wild</td></tr>
 <tr><td>Canberra</td><td>Canbe̊rrå</td><td>Canberra</td><td>Canbe̊rrå</td><td>n. the capital city of Australia</td></tr>
 <tr><td>cancel</td><td>cance̊l</td><td>canc-el</td><td>canc-e̊l</td><td>vt. to decide that a planned event will not take place<br>vt. to make something invalid</td></tr>
-<tr><td>canceled</td><td>cance̊l𝕖d</td><td>cancel-ed</td><td>cance̊l-𝕖d</td><td>v. to postpone or annul something scheduled; to declare null and void</td></tr>
-<tr><td>cancelled</td><td>cance̊ll𝕖d</td><td>cancell-ed</td><td>cance̊ll-𝕖d</td><td>v. postpone or annul something that was scheduled<br>a. no longer planned or scheduled</td></tr>
 <tr><td>cancer</td><td>cance̊r</td><td>canc-er</td><td>canc-e̊r</td><td>n. a serious disease caused by uncontrolled growth of cells</td></tr>
-<tr><td>cancellation</td><td>cancėllātio̊n</td><td>cancell-at-ion</td><td>cancėll-āt-io̊n</td><td>n. the act of calling off an arrangement</td></tr>
+<tr><td>canceled</td><td>cance̊l𝕖d</td><td>canc-el-ed</td><td>canc-e̊l-𝕖d</td><td>v. to postpone or annul something scheduled; to declare null and void</td></tr>
+<tr><td>cancelled</td><td>cance̊ll𝕖d</td><td>canc-ell-ed</td><td>canc-e̊ll-𝕖d</td><td>v. postpone or annul something that was scheduled<br>a. no longer planned or scheduled</td></tr>
 <tr><td>canceling</td><td>cance̊ling</td><td>canc-el-ing</td><td>canc-e̊l-ing</td><td></td></tr>
 <tr><td>cancerous</td><td>cance̊ro̊us</td><td>canc-er-ous</td><td>canc-e̊r-o̊us</td><td>a. relating to or affected with cancer<br>a. like a cancer; an evil that grows and spreads</td></tr>
 <tr><td>cancels</td><td>cance̊lṡ</td><td>canc-el-s</td><td>canc-e̊l-ṡ</td><td></td></tr>
 <tr><td>cancers</td><td>cance̊rṡ</td><td>canc-er-s</td><td>canc-e̊r-ṡ</td><td></td></tr>
+<tr><td>cancellation</td><td>cancėllātio̊n</td><td>canc-ell-at-ion</td><td>canc-ėll-āt-io̊n</td><td>n. the act of calling off an arrangement</td></tr>
 <tr><td>precancerous</td><td>prėcance̊ro̊us</td><td>pre-canc-er-ous</td><td>prė-canc-e̊r-o̊us</td><td>a. relating to a growth likely to become malignant if not treated</td></tr>
-<tr><td>candela</td><td>candelå</td><td>candel-a</td><td>candel-å</td><td>n. the SI unit of luminous intensity</td></tr>
+<tr><td>candid</td><td>candid</td><td>cand-id</td><td>cand-id</td><td>a. truthful and straightforward</td></tr>
 <tr><td>candies</td><td>candi𝕖ṡ</td><td>cand-ies</td><td>cand-i𝕖ṡ</td><td></td></tr>
 <tr><td>candle</td><td>candle</td><td>cand-le</td><td>cand-le</td><td>n. a cylinder of wax with a wick that is lit to produce light<br>vt. to examine eggs for freshness by holding them up to light</td></tr>
 <tr><td>candor</td><td>cando̊r</td><td>cand-or</td><td>cand-o̊r</td><td>n. the quality of being honest and straightforward in attitude and speech</td></tr>
 <tr><td>candy</td><td>candẏ</td><td>cand-y</td><td>cand-ẏ</td><td>n. a sweet food made with sugar</td></tr>
+<tr><td>candela</td><td>candelå</td><td>cand-el-a</td><td>cand-el-å</td><td>n. the SI unit of luminous intensity</td></tr>
+<tr><td>candida</td><td>candidå</td><td>cand-id-a</td><td>cand-id-å</td><td>n. any of the yeast-like fungi of the genus Candida</td></tr>
+<tr><td>candidacy</td><td>candidåcẏ</td><td>cand-id-acy</td><td>cand-id-åcẏ</td><td>n. the campaign of a candidate to be elected</td></tr>
 <tr><td>candidate</td><td>candidāte</td><td>cand-id-ate</td><td>cand-id-āte</td><td>n. a person who applies for a job or is nominated for election</td></tr>
 <tr><td>candied</td><td>candi𝕖d</td><td>cand-i-ed</td><td>cand-i-𝕖d</td><td>a. encrusted with sugar or syrup; preserved with sugar</td></tr>
+<tr><td>candidiasis</td><td>candidīåsis</td><td>cand-id-iasis</td><td>cand-id-īåsis</td><td>n. an infection caused by fungi of the genus Candida</td></tr>
+<tr><td>candidly</td><td>candidlẏ</td><td>cand-id-ly</td><td>cand-id-lẏ</td><td>adv. plainly and without reservation</td></tr>
 <tr><td>candlelight</td><td>candl𝕖lī𝕘𝕙t</td><td>cand-le-light</td><td>cand-l𝕖-lī𝕘𝕙t</td><td>n. the light provided by a burning candle</td></tr>
 <tr><td>candlelit</td><td>candl𝕖lit</td><td>cand-le-lit</td><td>cand-l𝕖-lit</td><td>a. illuminated by candlelight</td></tr>
 <tr><td>candles</td><td>candl𝕖ṡ</td><td>cand-le-s</td><td>cand-l𝕖-ṡ</td><td></td></tr>
+<tr><td>candlestick</td><td>candl𝕖stick</td><td>cand-le-stick</td><td>cand-l𝕖-stick</td><td>n. a holder with sockets for candles</td></tr>
+<tr><td>candelabra</td><td>candėlàbrå</td><td>cand-el-abr-a</td><td>cand-ėl-àbr-å</td><td>n. a branched candlestick with several lights</td></tr>
 <tr><td>candleholder</td><td>candl𝕖hōlde̊r</td><td>cand-le-hold-er</td><td>cand-l𝕖-hōld-e̊r</td><td>n. a holder for a candle</td></tr>
 <tr><td>candidates</td><td>candidāt𝕖s</td><td>cand-id-ate-s</td><td>cand-id-āt𝕖-s</td><td></td></tr>
-<tr><td>incandescent</td><td>incåndesce̊nt</td><td>in-candes-cent</td><td>in-cåndes-ce̊nt</td><td>a. emitting light as a result of being heated; brilliant</td></tr>
-<tr><td>incandescence</td><td>incåndesce̊nce</td><td>in-candesc-ence</td><td>in-cåndesc-e̊nce</td><td>n. the phenomenon of light emission by a body as its temperature is raised</td></tr>
-<tr><td>candelabra</td><td>candėlàbrå</td><td>candel-abra</td><td>candėl-àbrå</td><td>n. a branched candlestick with several lights</td></tr>
-<tr><td>candelabrum</td><td>candėlàbrům</td><td>candel-abrum</td><td>candėl-àbrům</td><td>n. branched candlestick; ornamental; has several lights</td></tr>
-<tr><td>candid</td><td>candid</td><td>candid</td><td>candid</td><td>a. truthful and straightforward</td></tr>
-<tr><td>candida</td><td>candidå</td><td>candida</td><td>candidå</td><td>n. any of the yeast-like fungi of the genus Candida</td></tr>
-<tr><td>candidacy</td><td>candidåcẏ</td><td>candid-acy</td><td>candid-åcẏ</td><td>n. the campaign of a candidate to be elected</td></tr>
-<tr><td>candidature</td><td>candidåtůre</td><td>candid-ature</td><td>candid-åtůre</td><td>n. the position or status of being a candidate</td></tr>
-<tr><td>candidiasis</td><td>candidīåsis</td><td>candid-iasis</td><td>candid-īåsis</td><td>n. an infection caused by fungi of the genus Candida</td></tr>
-<tr><td>candidly</td><td>candidlẏ</td><td>candid-ly</td><td>candid-lẏ</td><td>adv. plainly and without reservation</td></tr>
-<tr><td>cando</td><td>candō</td><td>cando</td><td>candō</td><td>n. a private apartment</td></tr>
+<tr><td>candelabrum</td><td>candėlàbrům</td><td>cand-el-abr-um</td><td>cand-ėl-àbr-ům</td><td>n. branched candlestick; ornamental; has several lights</td></tr>
+<tr><td>candidature</td><td>candidåtůre</td><td>cand-id-at-ure</td><td>cand-id-åt-ůre</td><td>n. the position or status of being a candidate</td></tr>
+<tr><td>incandescence</td><td>incåndesce̊nce</td><td>in-cand-esc-ence</td><td>in-cånd-esc-e̊nce</td><td>n. the phenomenon of light emission by a body as its temperature is raised</td></tr>
+<tr><td>incandescent</td><td>incåndesce̊nt</td><td>in-cand-esc-ent</td><td>in-cånd-esc-e̊nt</td><td>a. emitting light as a result of being heated; brilliant</td></tr>
 <tr><td>canker</td><td>canke̊r</td><td>cank-er</td><td>cank-e̊r</td><td>n. a fungal disease of plants<br>n. an ulceration of the mouth</td></tr>
 <tr><td>cannabis</td><td>cannåbis</td><td>canna-bis</td><td>cannå-bis</td><td>n. the most commonly used illicit drug; consisting of the dried leaves of the hemp plant</td></tr>
 <tr><td>cannon</td><td>canno̊n</td><td>cann-on</td><td>cann-o̊n</td><td>n. a large artillery gun that is usually on wheels<br>n. heavy automatic gun fired from an airplane</td></tr>
 <tr><td>canny</td><td>cannẏ</td><td>cann-y</td><td>cann-ẏ</td><td>a. showing shrewdness in dealing with others</td></tr>
 <tr><td>cannonade</td><td>canno̊nāde</td><td>cann-on-ade</td><td>cann-o̊n-āde</td><td>n. intense and continuous artillery fire<br>v. attack with cannons or artillery</td></tr>
+<tr><td>cannula</td><td>cannūlå</td><td>cann-ul-a</td><td>cann-ūl-å</td><td>n. a small tube inserted into a body cavity for draining fluid or introducing medication</td></tr>
 <tr><td>cannister</td><td>canniste̊r</td><td>cann-ist-er</td><td>cann-ist-e̊r</td><td>n. metal container for storing dry foods such as tea or flour</td></tr>
+<tr><td>cannoli</td><td>cannoli</td><td>cann-ol-i</td><td>cann-ol-i</td><td>n. a crispy pastry tube filled with sweetened ricotta cheese</td></tr>
 <tr><td>cannily</td><td>cannilẏ</td><td>cann-i-ly</td><td>cann-i-lẏ</td><td>adv. with foresight</td></tr>
+<tr><td>cannulation</td><td>cannūlātio̊n</td><td>cann-ul-at-ion</td><td>cann-ūl-āt-io̊n</td><td>n. the insertion of a cannula or tube into a hollow body organ</td></tr>
+<tr><td>cannelloni</td><td>cannėllōni</td><td>cann-ell-on-i</td><td>cann-ėll-ōn-i</td><td>n. tubular pasta filled with meat or cheese</td></tr>
 <tr><td>uncanny</td><td>ûncannẏ</td><td>un-cann-y</td><td>ûn-cann-ẏ</td><td>a. strange and difficult to explain</td></tr>
 <tr><td>uncannily</td><td>ûncannilẏ</td><td>un-cann-i-ly</td><td>ûn-cann-i-lẏ</td><td>adv. in an uncanny manner; strangely</td></tr>
-<tr><td>cannelloni</td><td>cannėllōni</td><td>cannelloni</td><td>cannėllōni</td><td>n. tubular pasta filled with meat or cheese</td></tr>
 <tr><td>cannibal</td><td>cannibål</td><td>cannib-al</td><td>cannib-ål</td><td>n. a person who eats human flesh<br>n. an animal that eats its own kind</td></tr>
-<tr><td>cannibalism</td><td>cannibåliṡm</td><td>cannibal-ism</td><td>cannibål-iṡm</td><td>n. the practice of eating the flesh of your own kind</td></tr>
+<tr><td>cannibalism</td><td>cannibåliṡm</td><td>cannib-al-ism</td><td>cannib-ål-iṡm</td><td>n. the practice of eating the flesh of your own kind</td></tr>
 <tr><td>cannibalize</td><td>cannibålīze</td><td>cannib-al-ize</td><td>cannib-ål-īze</td><td>v. to use parts of one thing to repair another</td></tr>
 <tr><td>cannibalistic</td><td>cannibålistic</td><td>cannib-al-ist-ic</td><td>cannib-ål-ist-ic</td><td>a. characteristic of cannibals or exhibiting cannibalism</td></tr>
-<tr><td>cannoli</td><td>cannoli</td><td>cannoli</td><td>cannoli</td><td>n. a crispy pastry tube filled with sweetened ricotta cheese</td></tr>
-<tr><td>cannula</td><td>cannūlå</td><td>cannula</td><td>cannūlå</td><td>n. a small tube inserted into a body cavity for draining fluid or introducing medication</td></tr>
-<tr><td>cannulation</td><td>cannūlātio̊n</td><td>cannul-at-ion</td><td>cannūl-āt-io̊n</td><td>n. the insertion of a cannula or tube into a hollow body organ</td></tr>
 <tr><td>canoe</td><td>cånõe</td><td>canoe</td><td>cånõe</td><td>n. a narrow boat pointed at both ends, propelled by a paddle<br>v. to travel by canoe</td></tr>
 <tr><td>canoeing</td><td>cånõ𝕖ing</td><td>canoe-ing</td><td>cånõ𝕖-ing</td><td>n. the activity of traveling by canoe</td></tr>
 <tr><td>canoeist</td><td>cånõeist</td><td>canoe-ist</td><td>cånõe-ist</td><td>n. someone paddling a canoe</td></tr>
@@ -379,26 +382,28 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>canoodle</td><td>cånoodle</td><td>canood-le</td><td>cånood-le</td><td>v. fondle or pet affectionately</td></tr>
 <tr><td>canopy</td><td>cano̊pẏ</td><td>canop-y</td><td>cano̊p-ẏ</td><td>n. a covering that provides shelter<br>n. the transparent covering of an aircraft cockpit</td></tr>
 <tr><td>canopied</td><td>cano̊pi𝕖d</td><td>canop-i-ed</td><td>cano̊p-i-𝕖d</td><td>a. covered with or as with a canopy</td></tr>
-<tr><td>canorous</td><td>cano̊ro̊us</td><td>canor-ous</td><td>cano̊r-o̊us</td><td>a. melodious; having a pleasant sound</td></tr>
 <tr><td>cant</td><td>cant</td><td>cant</td><td>cant</td><td>n. insincere talk about religion or morals<br>v. heel over</td></tr>
 <tr><td>canted</td><td>cantėd</td><td>cant-ed</td><td>cant-ėd</td><td>a. tilted or slanted from the vertical or horizontal</td></tr>
 <tr><td>canter</td><td>cante̊r</td><td>cant-er</td><td>cant-e̊r</td><td>n. a smooth three-beat gait between a trot and a gallop<br>v. to ride at a canter</td></tr>
 <tr><td>cantor</td><td>cantor</td><td>cant-or</td><td>cant-or</td><td>n. the synagogue official who conducts the liturgical service and sings the prayers</td></tr>
 <tr><td>canteen</td><td>cantēen</td><td>can-teen</td><td>can-tēen</td><td>n. a restaurant; a water flask</td></tr>
+<tr><td>cantina</td><td>cantĩnå</td><td>can-tina</td><td>can-tĩnå</td><td>n. a bar or saloon in Spanish-speaking countries</td></tr>
+<tr><td>canto</td><td>cantō</td><td>can-to</td><td>can-tō</td><td>n. the highest part (usually the melody) in a piece of choral music<br>n. a major division of a long poem</td></tr>
 <tr><td>canticle</td><td>canticle</td><td>cant-ic-le</td><td>cant-ic-le</td><td>n. a hymn derived from the Bible</td></tr>
 <tr><td>cantankerous</td><td>cantanke̊ro̊us</td><td>cant-anker-ous</td><td>cant-anke̊r-o̊us</td><td>a. having a difficult and contrary disposition; irritable</td></tr>
+<tr><td>cantata</td><td>cantàtå</td><td>can-ta-ta</td><td>can-tà-tå</td><td>n. a musical composition for voices and orchestra based on a religious text</td></tr>
+<tr><td>decant</td><td>dėcant</td><td>de-cant</td><td>dė-cant</td><td>v. pour out</td></tr>
 <tr><td>descant</td><td>descant</td><td>des-cant</td><td>des-cant</td><td>n. a decorative musical accompaniment (often improvised) added above a basic melody<br>v. sing in descant<br>v. talk at great length about something of one&#x27;s interest</td></tr>
+<tr><td>decanter</td><td>dėcante̊r</td><td>de-cant-er</td><td>dė-cant-e̊r</td><td>n. a bottle with a stopper for serving wine</td></tr>
 <tr><td>incantation</td><td>incantātio̊n</td><td>in-cant-at-ion</td><td>in-cant-āt-io̊n</td><td>n. a ritual recitation of words or sounds believed to have a magical effect</td></tr>
 <tr><td>incantatory</td><td>incantåto̊rẏ</td><td>in-cant-at-ory</td><td>in-cant-åt-o̊rẏ</td><td>a. Dealing by enchantment; magical.</td></tr>
 <tr><td>recant</td><td>rėcant</td><td>re-cant</td><td>rė-cant</td><td>v. to formally reject a formerly held belief</td></tr>
 <tr><td>recantation</td><td>rėcantātio̊n</td><td>re-cant-at-ion</td><td>rė-cant-āt-io̊n</td><td>n. a disavowal or taking back of a previous assertion</td></tr>
-<tr><td>cantilever</td><td>cantilēve̊r</td><td>cantilever</td><td>cantilēve̊r</td><td>n. projecting horizontal beam fixed at one end only<br>v. project as a cantilever</td></tr>
-<tr><td>cantilevered</td><td>cantilēve̊r𝕖d</td><td>cantilever-ed</td><td>cantilēve̊r-𝕖d</td><td>v project as a cantilever<br>v construct with girders and beams such that only one end is fixed</td></tr>
 <tr><td>canvas</td><td>canvås</td><td>canv-as</td><td>canv-ås</td><td>n. a strong, heavy fabric used for making tents, sails, etc.<br>n. a painting done on canvas</td></tr>
+<tr><td>canvass</td><td>canvåss</td><td>canv-ass</td><td>canv-åss</td><td>v. solicit votes from potential voters<br>v. examine or discuss in detail</td></tr>
 <tr><td>canvasser</td><td>canvåsse̊r</td><td>canv-ass-er</td><td>canv-åss-e̊r</td><td>n. a person who tries to persuade people to support a cause or candidate</td></tr>
-<tr><td>canvass</td><td>canvåss</td><td>canv-as-s</td><td>canv-ås-s</td><td>v. solicit votes from potential voters<br>v. examine or discuss in detail</td></tr>
-<tr><td>canvassing</td><td>canvåssing</td><td>canv-as-s-ing</td><td>canv-ås-s-ing</td><td>n. soliciting votes or opinions<br>v. solicit votes from potential voters</td></tr>
-<tr><td>canzonet</td><td>canzo̊net</td><td>canzon-et</td><td>canzo̊n-et</td><td>n. a short, light musical composition</td></tr>
+<tr><td>canvassing</td><td>canvåssing</td><td>canv-ass-ing</td><td>canv-åss-ing</td><td>n. soliciting votes or opinions<br>v. solicit votes from potential voters</td></tr>
+<tr><td>canzonet</td><td>canzo̊net</td><td>canz-on-et</td><td>canz-o̊n-et</td><td>n. a short, light musical composition</td></tr>
 <tr><td>cap</td><td>cap</td><td>cap</td><td>cap</td><td>n. a soft, flat hat<br>n. a cover or top for a container</td></tr>
 <tr><td>cape</td><td>cāpe</td><td>cape</td><td>cāpe</td><td>n. a strip of land projecting into a body of water<br>n. a sleeveless garment like a cloak but shorter</td></tr>
 <tr><td>capable</td><td>cāpåble</td><td>cap-able</td><td>cāp-åble</td><td>a. having capacity or ability<br>a. possibly accepting or permitting</td></tr>
@@ -409,13 +414,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>capful</td><td>capfůl</td><td>cap-ful</td><td>cap-fůl</td><td>n. the quantity that a cap will hold</td></tr>
 <tr><td>capping</td><td>capping</td><td>capp-ing</td><td>capp-ing</td><td>v. lie at the top of<br>v. restrict the number or amount of</td></tr>
 <tr><td>capelin</td><td>cāp𝕖lin</td><td>cape-lin</td><td>cāp𝕖-lin</td><td>n. very small northern fish; forage for sea birds and marine mammals and other fishes</td></tr>
+<tr><td>capo</td><td>càpō</td><td>cap-o</td><td>càp-ō</td><td>n. the head of a branch of an organized crime syndicate<br>n. a device on a guitar that shortens the strings</td></tr>
 <tr><td>capon</td><td>cāpon</td><td>cap-on</td><td>cāp-on</td><td>n. flesh of a castrated male chicken<br>n. castrated male chicken</td></tr>
 <tr><td>capes</td><td>cāp𝕖s</td><td>cape-s</td><td>cāp𝕖-s</td><td></td></tr>
 <tr><td>caps</td><td>caps</td><td>cap-s</td><td>cap-s</td><td></td></tr>
-<tr><td>capsaicin</td><td>capsāicin</td><td>cap-saicin</td><td>cap-sāicin</td><td>n. a colorless pungent compound from capsicum; source of the hotness of hot peppers</td></tr>
+<tr><td>capstone</td><td>capstōne</td><td>cap-stone</td><td>cap-stōne</td><td>n. a stone that forms the top of wall or building</td></tr>
 <tr><td>caption</td><td>captio̊n</td><td>cap-tion</td><td>cap-tio̊n</td><td>n. a title or brief description accompanying an illustration<br>vt. to provide with a caption</td></tr>
+<tr><td>caput</td><td>capùt</td><td>cap-ut</td><td>cap-ùt</td><td>n. the head or a head-like part</td></tr>
 <tr><td>capstan</td><td>capstån</td><td>cap-st-an</td><td>cap-st-ån</td><td>n. a windlass rotated in a horizontal plane; used on ships for weighing anchor</td></tr>
-<tr><td>capsized</td><td>capsīz𝕖d</td><td>cap-siz-ed</td><td>cap-sīz-𝕖d</td><td>v. overturn accidentally</td></tr>
 <tr><td>capability</td><td>cāpåbilitẏ</td><td>cap-abil-ity</td><td>cāp-åbil-itẏ</td><td>n. the quality of being capable -- physically or intellectually or legally<br>n. an aptitude that may be developed</td></tr>
 <tr><td>capacious</td><td>cåpācio̊us</td><td>cap-ac-ious</td><td>cåp-āc-io̊us</td><td>a. large in capacity; roomy</td></tr>
 <tr><td>capacity</td><td>cåpacitẏ</td><td>cap-ac-ity</td><td>cåp-ac-itẏ</td><td>n. the maximum amount that something can contain<br>n. the ability or power to do something</td></tr>
@@ -428,9 +434,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>escape</td><td>ėscāpe</td><td>es-cape</td><td>ės-cāpe</td><td>v. get away from danger or confinement<br>n. the act of escaping</td></tr>
 <tr><td>escapade</td><td>escåpāde</td><td>es-cap-ade</td><td>es-cåp-āde</td><td>n. a reckless adventure or prank</td></tr>
 <tr><td>escaped</td><td>escāp𝕖ḋ</td><td>es-cap-ed</td><td>es-cāp-𝕖ḋ</td><td>a. having escaped, especially from confinement</td></tr>
-<tr><td>escapee</td><td>ėscāpēe</td><td>es-cape-e</td><td>ės-cāpē-e</td><td>n. someone who escapes</td></tr>
+<tr><td>escapee</td><td>ėscāpēe</td><td>es-cap-ee</td><td>ės-cāp-ēe</td><td>n. someone who escapes</td></tr>
 <tr><td>escaping</td><td>escāping</td><td>es-cap-ing</td><td>es-cāp-ing</td><td>a. managing to get away</td></tr>
 <tr><td>escapism</td><td>escāpiṡm</td><td>es-cap-ism</td><td>es-cāp-iṡm</td><td>n. an inclination to retreat from unpleasant realities through diversion or fantasy</td></tr>
+<tr><td>escapist</td><td>escāpist</td><td>es-cap-ist</td><td>es-cāp-ist</td><td>n. a person who escapes into a world of fantasy</td></tr>
 <tr><td>escapement</td><td>escāp𝕖me̊nt</td><td>es-cape-ment</td><td>es-cāp𝕖-me̊nt</td><td>n. a mechanical device that regulates movement</td></tr>
 <tr><td>escapes</td><td>ėscāp𝕖s</td><td>es-cape-s</td><td>ės-cāp𝕖-s</td><td></td></tr>
 <tr><td>incapable</td><td>incāpåble</td><td>in-cap-able</td><td>in-cāp-åble</td><td>a. lacking the capacity or ability</td></tr>
@@ -443,12 +450,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>recap</td><td>rėcap</td><td>re-cap</td><td>rė-cap</td><td>n. a summary at the end that repeats the substance of a longer discussion<br>v. summarize briefly</td></tr>
 <tr><td>uncap</td><td>ûncap</td><td>un-cap</td><td>ûn-cap</td><td>vt. To remove a cap or cover from.</td></tr>
 <tr><td>uncapped</td><td>ûncapp𝕖ḋ</td><td>un-capp-ed</td><td>ûn-capp-𝕖ḋ</td><td>a. not capped; not having a cap</td></tr>
-<tr><td>undercapitalize</td><td>ûnde̊rcapitålīze</td><td>under-capit-al-ize</td><td>ûnde̊r-capit-ål-īze</td><td>vt. to provide insufficient capital</td></tr>
 <tr><td>inescapable</td><td>inescāpåble</td><td>in-es-cap-able</td><td>in-es-cāp-åble</td><td>a. impossible to avoid or evade</td></tr>
 <tr><td>inescapably</td><td>inescāpåblẏ</td><td>in-es-cap-ab-ly</td><td>in-es-cāp-åb-lẏ</td><td>adv. by necessity</td></tr>
-<tr><td>capellini</td><td>cāpe̊llĩni</td><td>capellini</td><td>cāpe̊llĩni</td><td>n. thin Italian pasta strands</td></tr>
+<tr><td>capellini</td><td>cāpe̊llĩni</td><td>capell-in-i</td><td>cāpe̊ll-ĩn-i</td><td>n. thin Italian pasta strands</td></tr>
 <tr><td>capillary</td><td>capillårẏ</td><td>capill-ary</td><td>capill-årẏ</td><td>n. any of the minute blood vessels connecting arterioles with venules<br>n. a tube of small internal diameter; holds liquid by capillary action<br>a. of or relating to hair</td></tr>
 <tr><td>capital</td><td>capital</td><td>capit-al</td><td>capit-al</td><td>n. wealth in the form of money or property<br>n. a city that is the seat of government<br>n. a large letter of the alphabet</td></tr>
+<tr><td>capitulate</td><td>cåpitūlāte</td><td>capit-ul-ate</td><td>cåpit-ūl-āte</td><td>v. to surrender under agreed conditions</td></tr>
 <tr><td>capitated</td><td>capitātėd</td><td>capit-at-ed</td><td>capit-āt-ėd</td><td>a. having a headlike protuberance</td></tr>
 <tr><td>capitalism</td><td>capitåliṡm</td><td>capit-al-ism</td><td>capit-ål-iṡm</td><td>n. an economic system in which trade and industry are controlled privately for profit</td></tr>
 <tr><td>capitalist</td><td>capitålist</td><td>capit-al-ist</td><td>capit-ål-ist</td><td>n. a person who invests capital in a business<br>a. of or relating to capitalism or capitalists</td></tr>
@@ -456,62 +463,58 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>capitation</td><td>capitātio̊n</td><td>capit-at-ion</td><td>capit-āt-io̊n</td><td>n. a tax levied on the basis of a fixed amount per person</td></tr>
 <tr><td>capitals</td><td>capitålṡ</td><td>capit-al-s</td><td>capit-ål-ṡ</td><td></td></tr>
 <tr><td>capitalized</td><td>capitålīz𝕖d</td><td>capit-al-iz-ed</td><td>capit-ål-īz-𝕖d</td><td>v. write in capital letters<br>v. supply with capital</td></tr>
-<tr><td>capitalistic</td><td>capitålistic</td><td>capit-al-is-tic</td><td>capit-ål-is-tic</td><td>a. favoring or practicing capitalism</td></tr>
+<tr><td>capitulation</td><td>cåpitùlātio̊n</td><td>capit-ul-at-ion</td><td>cåpit-ùl-āt-io̊n</td><td>n. the act of surrendering (usually under agreed conditions)<br>n. a document containing the terms of surrender</td></tr>
+<tr><td>capitalistic</td><td>capitålistic</td><td>capit-al-ist-ic</td><td>capit-ål-ist-ic</td><td>a. favoring or practicing capitalism</td></tr>
 <tr><td>capitalization</td><td>capitålīzātio̊n</td><td>capit-al-iz-at-ion</td><td>capit-ål-īz-āt-io̊n</td><td>n. writing in capital letters<br>n. an estimation of the value of a business</td></tr>
 <tr><td>decapitate</td><td>dėcapitāte</td><td>de-capit-ate</td><td>dė-capit-āte</td><td>v. to cut the head of</td></tr>
 <tr><td>decapitated</td><td>dėcapitātėd</td><td>de-capit-at-ed</td><td>dė-capit-āt-ėd</td><td>v. cut the head off<br>a. having had the head cut off</td></tr>
 <tr><td>decapitation</td><td>dėcapitātio̊n</td><td>de-capit-at-ion</td><td>dė-capit-āt-io̊n</td><td>n. execution by cutting off the victim&#x27;s head<br>n. killing by cutting off the head</td></tr>
 <tr><td>overcapitalize</td><td>ōve̊rcapitålīze</td><td>over-capit-al-ize</td><td>ōve̊r-capit-ål-īze</td><td>vt. to put too high a value on</td></tr>
+<tr><td>recapitulate</td><td>rėcåpitūlāte</td><td>re-capit-ul-ate</td><td>rė-cåpit-ūl-āte</td><td>v. summarize briefly</td></tr>
 <tr><td>recapitalize</td><td>rėcapitålīze</td><td>re-capit-al-ize</td><td>rė-capit-ål-īze</td><td>v. change the capital structure of a company</td></tr>
-<tr><td>recapitulation</td><td>rėcåpitūlātio̊n</td><td>re-capitul-at-ion</td><td>rė-cåpitūl-āt-io̊n</td><td>n. a summary that repeats the substance of a longer discussion</td></tr>
+<tr><td>recapitulation</td><td>rėcåpitūlātio̊n</td><td>re-capit-ul-at-ion</td><td>rė-cåpit-ūl-āt-io̊n</td><td>n. a summary that repeats the substance of a longer discussion</td></tr>
 <tr><td>recapitalization</td><td>rėcapitålīzātio̊n</td><td>re-capit-al-iz-at-ion</td><td>rė-capit-ål-īz-āt-io̊n</td><td>n. a restructuring of a company&#x27;s debt and equity mixture</td></tr>
-<tr><td>capitulate</td><td>cåpitūlāte</td><td>capitul-ate</td><td>cåpitūl-āte</td><td>v. to surrender under agreed conditions</td></tr>
-<tr><td>capitulation</td><td>cåpitùlātio̊n</td><td>capitul-at-ion</td><td>cåpitùl-āt-io̊n</td><td>n. the act of surrendering (usually under agreed conditions)<br>n. a document containing the terms of surrender</td></tr>
-<tr><td>recapitulate</td><td>rėcåpitūlāte</td><td>re-capitul-ate</td><td>rė-cåpitūl-āte</td><td>v. summarize briefly</td></tr>
+<tr><td>undercapitalize</td><td>ûnde̊rcapitålīze</td><td>under-capit-al-ize</td><td>ûnde̊r-capit-ål-īze</td><td>vt. to provide insufficient capital</td></tr>
 <tr><td>hypercapnia</td><td>hȳpe̊rcapniå</td><td>hyper-capn-ia</td><td>hȳpe̊r-capn-iå</td><td>n. an abnormally high level of carbon dioxide in the circulating blood</td></tr>
-<tr><td>capo</td><td>càpō</td><td>capo</td><td>càpō</td><td>n. the head of a branch of an organized crime syndicate<br>n. a device on a guitar that shortens the strings</td></tr>
-<tr><td>caponata</td><td>cāpo̊nàtå</td><td>caponata</td><td>cāpo̊nàtå</td><td>n. a Sicilian dish of eggplant with celery, olives, and capers</td></tr>
-<tr><td>cappuccino</td><td>cappūccĩnō</td><td>cappuccino</td><td>cappūccĩnō</td><td>n. espresso and hot milk topped with cinnamon, nutmeg, and whipped cream</td></tr>
-<tr><td>cappuccinos</td><td>cappūccĩnōṡ</td><td>cappuccino-s</td><td>cappūccĩnō-ṡ</td><td></td></tr>
+<tr><td>caponata</td><td>cāpo̊nàtå</td><td>capon-at-a</td><td>cāpo̊n-àt-å</td><td>n. a Sicilian dish of eggplant with celery, olives, and capers</td></tr>
+<tr><td>cappuccino</td><td>cappūccĩnō</td><td>cappucc-in-o</td><td>cappūcc-ĩn-ō</td><td>n. espresso and hot milk topped with cinnamon, nutmeg, and whipped cream</td></tr>
+<tr><td>cappuccinos</td><td>cappūccĩnōṡ</td><td>cappucc-in-o-s</td><td>cappūcc-ĩn-ō-ṡ</td><td></td></tr>
 <tr><td>caprice</td><td>cåprĩce</td><td>caprice</td><td>cåprĩce</td><td>n. a sudden desire</td></tr>
 <tr><td>capricious</td><td>cåpricio̊us</td><td>capric-ious</td><td>cåpric-io̊us</td><td>a. determined by chance or impulse or whim rather than by necessity or reason</td></tr>
 <tr><td>capriciously</td><td>cåpricio̊uslẏ</td><td>capric-ious-ly</td><td>cåpric-io̊us-lẏ</td><td>adv. in a capricious manner</td></tr>
 <tr><td>capriciousness</td><td>cåpricio̊usnėss</td><td>capric-ious-ness</td><td>cåpric-io̊us-nėss</td><td>n. the quality of being guided by sudden unpredictable impulses</td></tr>
-<tr><td>capriccio</td><td>cåpricciō</td><td>capriccio</td><td>cåpricciō</td><td>n. an instrumental composition not following any specific form, played with improvisation</td></tr>
+<tr><td>capriccio</td><td>cåpricciō</td><td>capricc-i-o</td><td>cåpricc-i-ō</td><td>n. an instrumental composition not following any specific form, played with improvisation</td></tr>
+<tr><td>capsid</td><td>capsid</td><td>caps-id</td><td>caps-id</td><td>n. the outer covering of protein surrounding the nucleic acid of a virus</td></tr>
+<tr><td>capsule</td><td>capsūle</td><td>caps-ule</td><td>caps-ūle</td><td>n. a small container for medicine<br>n. the part of a spacecraft that carries the crew</td></tr>
 <tr><td>capsular</td><td>capsūlår</td><td>caps-ul-ar</td><td>caps-ūl-år</td><td>a. resembling a capsule<br>a. of or relating to a capsule</td></tr>
-<tr><td>capsicum</td><td>capsicům</td><td>capsicum</td><td>capsicům</td><td>n. any of various tropical plants bearing peppers</td></tr>
-<tr><td>capsid</td><td>capsid</td><td>capsid</td><td>capsid</td><td>n. the outer covering of protein surrounding the nucleic acid of a virus</td></tr>
-<tr><td>capsule</td><td>capsūle</td><td>capsu-le</td><td>capsū-le</td><td>n. a small container for medicine<br>n. the part of a spacecraft that carries the crew</td></tr>
-<tr><td>encapsulate</td><td>encapsūlāte</td><td>en-capsul-ate</td><td>en-capsūl-āte</td><td>v. enclose in a capsule or other small container<br>v. put in a short or concise form; reduce in volume</td></tr>
-<tr><td>encapsulated</td><td>encapsūlātėd</td><td>en-capsul-at-ed</td><td>en-capsūl-āt-ėd</td><td>a. enclosed in a capsule or other small container</td></tr>
-<tr><td>encapsulation</td><td>encapsūlātio̊n</td><td>en-capsul-at-ion</td><td>en-capsūl-āt-io̊n</td><td>n. the condition of being enclosed in a capsule<br>n. the process of enclosing something</td></tr>
+<tr><td>capsaicin</td><td>capsāicin</td><td>cap-saic-in</td><td>cap-sāic-in</td><td>n. a colorless pungent compound from capsicum; source of the hotness of hot peppers</td></tr>
+<tr><td>capsicum</td><td>capsicům</td><td>caps-ic-um</td><td>caps-ic-ům</td><td>n. any of various tropical plants bearing peppers</td></tr>
+<tr><td>encapsulate</td><td>encapsūlāte</td><td>en-caps-ul-ate</td><td>en-caps-ūl-āte</td><td>v. enclose in a capsule or other small container<br>v. put in a short or concise form; reduce in volume</td></tr>
+<tr><td>encapsulated</td><td>encapsūlātėd</td><td>en-caps-ul-at-ed</td><td>en-caps-ūl-āt-ėd</td><td>a. enclosed in a capsule or other small container</td></tr>
+<tr><td>encapsulation</td><td>encapsūlātio̊n</td><td>en-caps-ul-at-ion</td><td>en-caps-ūl-āt-io̊n</td><td>n. the condition of being enclosed in a capsule<br>n. the process of enclosing something</td></tr>
 <tr><td>captain</td><td>captain</td><td>capt-ain</td><td>capt-ain</td><td>n. the leader of a team or group<br>n. a naval officer in command of a ship</td></tr>
-<tr><td>captivate</td><td>captivāte</td><td>captiv-ate</td><td>captiv-āte</td><td>v. attract; cause to be enamored</td></tr>
 <tr><td>captious</td><td>captio̊us</td><td>capt-ious</td><td>capt-io̊us</td><td>a. tending to find fault; critical</td></tr>
 <tr><td>captive</td><td>captive</td><td>capt-ive</td><td>capt-ive</td><td>n. a person who has been taken prisoner<br>a. held prisoner; unable to escape</td></tr>
-<tr><td>captivity</td><td>captivitẏ</td><td>captiv-ity</td><td>captiv-itẏ</td><td>n. the state of being kept as a prisoner</td></tr>
-<tr><td>capturing</td><td>captůring</td><td>captur-ing</td><td>captůr-ing</td><td>v. succeed in catching or seizing<br>v. take possession of</td></tr>
 <tr><td>captor</td><td>capto̊r</td><td>capt-or</td><td>capt-o̊r</td><td>n. a person who captures and holds people or animals</td></tr>
 <tr><td>capture</td><td>captůre</td><td>capt-ure</td><td>capt-ůre</td><td>v. take into one&#x27;s possession or control by force<br>n. the action of capturing someone or something</td></tr>
+<tr><td>captivate</td><td>captivāte</td><td>capt-iv-ate</td><td>capt-iv-āte</td><td>v. attract; cause to be enamored</td></tr>
 <tr><td>captaincy</td><td>captȧincẏ</td><td>capt-ain-cy</td><td>capt-ȧin-cẏ</td><td>n. the post of captain</td></tr>
-<tr><td>captivated</td><td>captivātėd</td><td>captiv-at-ed</td><td>captiv-āt-ėd</td><td>a. strongly attracted</td></tr>
 <tr><td>captured</td><td>captůr𝕖d</td><td>capt-ur-ed</td><td>capt-ůr-𝕖d</td><td></td></tr>
-<tr><td>captivating</td><td>captivāting</td><td>captiv-at-ing</td><td>captiv-āt-ing</td><td>a. capturing interest as if by a spell</td></tr>
-<tr><td>captivation</td><td>captivātio̊n</td><td>captiv-at-ion</td><td>captiv-āt-io̊n</td><td>n. the quality of being fascinating or attractive</td></tr>
+<tr><td>captivity</td><td>captivitẏ</td><td>capt-iv-ity</td><td>capt-iv-itẏ</td><td>n. the state of being kept as a prisoner</td></tr>
+<tr><td>capturing</td><td>captůring</td><td>capt-ur-ing</td><td>capt-ůr-ing</td><td>v. succeed in catching or seizing<br>v. take possession of</td></tr>
 <tr><td>captains</td><td>captainṡ</td><td>capt-ain-s</td><td>capt-ain-ṡ</td><td></td></tr>
 <tr><td>captures</td><td>captůr𝕖ṡ</td><td>capt-ure-s</td><td>capt-ůr𝕖-ṡ</td><td></td></tr>
+<tr><td>captivated</td><td>captivātėd</td><td>capt-iv-at-ed</td><td>capt-iv-āt-ėd</td><td>a. strongly attracted</td></tr>
+<tr><td>captivating</td><td>captivāting</td><td>capt-iv-at-ing</td><td>capt-iv-āt-ing</td><td>a. capturing interest as if by a spell</td></tr>
+<tr><td>captivation</td><td>captivātio̊n</td><td>capt-iv-at-ion</td><td>capt-iv-āt-io̊n</td><td>n. the quality of being fascinating or attractive</td></tr>
 <tr><td>recapture</td><td>rėcaptůre</td><td>re-capt-ure</td><td>rė-capt-ůre</td><td>v. to capture again<br>v. to bring back a feeling or memory</td></tr>
-<tr><td>capuchin</td><td>capůchin</td><td>capuchin</td><td>capůchin</td><td>n. monkey of Central America and South America having thick hair on the head<br>n. a hooded cloak for women</td></tr>
-<tr><td>caput</td><td>capùt</td><td>caput</td><td>capùt</td><td>n. the head or a head-like part</td></tr>
-<tr><td>capybara</td><td>capẏbàrå</td><td>capybara</td><td>capẏbàrå</td><td>n. the largest living rodent, native to South America</td></tr>
+<tr><td>capuchin</td><td>capůchin</td><td>capuch-in</td><td>capůch-in</td><td>n. monkey of Central America and South America having thick hair on the head<br>n. a hooded cloak for women</td></tr>
+<tr><td>capybara</td><td>capẏbàrå</td><td>capy-bara</td><td>capẏ-bàrå</td><td>n. the largest living rodent, native to South America</td></tr>
 <tr><td>car</td><td>càr</td><td>car</td><td>càr</td><td>n. a motor vehicle; a railroad vehicle</td></tr>
 <tr><td>care</td><td>cāre</td><td>care</td><td>cāre</td><td>n. the provision of what is necessary for the welfare and protection of someone<br>v. to feel concern or interest</td></tr>
 <tr><td>carafe</td><td>cårafe</td><td>car-afe</td><td>cår-afe</td><td>n. a bottle with a stopper; for serving wine or water</td></tr>
 <tr><td>carapace</td><td>caråpāce</td><td>car-apace</td><td>car-åpāce</td><td>n. hard outer covering or shell of certain animals such as turtles</td></tr>
 <tr><td>carat</td><td>carat</td><td>car-at</td><td>car-at</td><td>n. a unit of weight for precious stones = 200 mg</td></tr>
-<tr><td>carnage</td><td>càrnȧge</td><td>carn-age</td><td>càrn-ȧge</td><td>n. the savage killing of many people</td></tr>
-<tr><td>carpal</td><td>càrpål</td><td>carp-al</td><td>càrp-ål</td><td>a. of or relating to the wrist</td></tr>
-<tr><td>carbide</td><td>càrbīde</td><td>car-bide</td><td>càr-bīde</td><td>n. a binary compound of carbon with a more electropositive element</td></tr>
 <tr><td>cared</td><td>cār𝕖d</td><td>car-ed</td><td>cār-𝕖d</td><td></td></tr>
 <tr><td>careen</td><td>cårēen</td><td>care-en</td><td>cårē-en</td><td>v. move sideways or in an unsteady way</td></tr>
 <tr><td>career</td><td>cårēer</td><td>car-eer</td><td>cår-ēer</td><td>n. an occupation undertaken for a significant period of a person&#x27;s life</td></tr>
@@ -522,9 +525,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cargo</td><td>càrgō</td><td>car-go</td><td>càr-gō</td><td>n. goods carried on a ship, aircraft, or motor vehicle</td></tr>
 <tr><td>carhop</td><td>càrhop</td><td>car-hop</td><td>càr-hop</td><td>n. a waiter at a drive-in restaurant</td></tr>
 <tr><td>caring</td><td>cāring</td><td>car-ing</td><td>cār-ing</td><td>a. displaying kindness and concern for others</td></tr>
-<tr><td>carping</td><td>càrping</td><td>carp-ing</td><td>càrp-ing</td><td>a. tending to find fault and make trivial objections<br>v. raise trivial objections</td></tr>
 <tr><td>careless</td><td>cār𝕖lėss</td><td>care-less</td><td>cār𝕖-lėss</td><td>a. marked by lack of attention or consideration; not careful</td></tr>
 <tr><td>carless</td><td>càrlėss</td><td>car-less</td><td>càr-lėss</td><td>a. without a car</td></tr>
+<tr><td>carlike</td><td>càrlīke</td><td>car-like</td><td>càr-līke</td><td>a. resembling a car</td></tr>
 <tr><td>carman</td><td>càrmån</td><td>car-man</td><td>càr-mån</td><td>n. a person who drives a car or cart</td></tr>
 <tr><td>carob</td><td>carob</td><td>car-ob</td><td>car-ob</td><td>n. a long pod with sweet pulp; used as animal feed and a chocolate substitute</td></tr>
 <tr><td>carol</td><td>caro̊l</td><td>car-ol</td><td>car-o̊l</td><td>n. joyful religious song celebrating the birth of Christ<br>n. a joyful song (usually celebrating the birth of Christ)<br>v. sing carols</td></tr>
@@ -533,74 +536,62 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cars</td><td>càrṡ</td><td>car-s</td><td>càr-ṡ</td><td></td></tr>
 <tr><td>carte</td><td>càrte</td><td>car-te</td><td>càr-te</td><td>n. a list of dishes available at a restaurant</td></tr>
 <tr><td>careworn</td><td>cār𝕖worn</td><td>care-worn</td><td>cār𝕖-worn</td><td>a. showing the wearing effects of overwork or care or suffering</td></tr>
-<tr><td>carnaval</td><td>càrnāvål</td><td>car-nav-al</td><td>càr-nāv-ål</td><td>n. a festival held just before Lent with music, dancing, and costumes</td></tr>
-<tr><td>carousal</td><td>caròuṡål</td><td>car-ous-al</td><td>car-òuṡ-ål</td><td>n. a noisy drinking party; a revel</td></tr>
 <tr><td>caribou</td><td>cariboū</td><td>car-i-bou</td><td>car-i-boū</td><td>n. Arctic deer with large antlers in both sexes</td></tr>
 <tr><td>caregiver</td><td>cār𝕖give̊r</td><td>care-giv-er</td><td>cār𝕖-giv-e̊r</td><td>n. a person who takes care of a child or a sick person</td></tr>
 <tr><td>carmaker</td><td>càrmāke̊r</td><td>car-mak-er</td><td>càr-māk-e̊r</td><td>n a business engaged in the manufacture of automobiles</td></tr>
 <tr><td>caroler</td><td>carōle̊r</td><td>car-ol-er</td><td>car-ōl-e̊r</td><td>n. a person who sings carols</td></tr>
 <tr><td>caretaker</td><td>cār𝕖tāke̊r</td><td>care-tak-er</td><td>cār𝕖-tāk-e̊r</td><td>n. a person employed to take care of a building or property</td></tr>
-<tr><td>carnation</td><td>càrnātio̊n</td><td>carn-at-ion</td><td>càrn-āt-io̊n</td><td>n. a garden plant with fragrant flowers<br>a. pinkish in color</td></tr>
 <tr><td>careening</td><td>cårēening</td><td>care-en-ing</td><td>cårē-en-ing</td><td>v. move swiftly and in an uncontrolled way<br>v. turn a ship on its side for repair</td></tr>
 <tr><td>careerism</td><td>cårēeriṡm</td><td>car-eer-ism</td><td>cår-ēer-iṡm</td><td>n. the practice of advancing your career at the expense of your personal integrity</td></tr>
 <tr><td>careerist</td><td>cårēerist</td><td>car-eer-ist</td><td>cår-ēer-ist</td><td>n. a person whose main concern is advancing their career</td></tr>
 <tr><td>caressing</td><td>cåressing</td><td>car-ess-ing</td><td>cår-ess-ing</td><td>n. affectionate play (or foreplay without contact with the genital organs)</td></tr>
 <tr><td>caregiving</td><td>cār𝕖giving</td><td>care-giv-ing</td><td>cār𝕖-giv-ing</td><td>n. the activity of looking after a child or a person who is old, ill, or disabled</td></tr>
-<tr><td>carousing</td><td>cåròuṡing</td><td>car-ous-ing</td><td>cår-òuṡ-ing</td><td>v. engage in boisterous, drunken merrymaking</td></tr>
 <tr><td>caretaking</td><td>cār𝕖tāking</td><td>care-tak-ing</td><td>cār𝕖-tāk-ing</td><td>n. the work of caring for or looking after someone or something</td></tr>
 <tr><td>carefully</td><td>cār𝕖fůllẏ</td><td>care-ful-ly</td><td>cār𝕖-fůl-lẏ</td><td>adv. with great attention to detail or safety</td></tr>
 <tr><td>carelessly</td><td>cār𝕖lėsslẏ</td><td>care-less-ly</td><td>cār𝕖-lėss-lẏ</td><td>adv. without care or concern</td></tr>
 <tr><td>caramel</td><td>caråmel</td><td>car-a-mel</td><td>car-å-mel</td><td>n. burnt sugar used for coloring and flavoring<br>n. a chewy candy made from sugar and milk</td></tr>
-<tr><td>carbine</td><td>càrbīne</td><td>car-bi-ne</td><td>càr-bī-ne</td><td>n. light automatic rifle</td></tr>
 <tr><td>carefulness</td><td>cār𝕖fůlnėss</td><td>care-ful-ness</td><td>cār𝕖-fůl-nėss</td><td>n. the quality of being careful and painstaking</td></tr>
 <tr><td>carelessness</td><td>cār𝕖lėssnėss</td><td>care-less-ness</td><td>cār𝕖-lėss-nėss</td><td>n. the quality of not being careful</td></tr>
-<tr><td>carcinoma</td><td>càrcinōmå</td><td>car-cin-oma</td><td>càr-cin-ōmå</td><td>n. a malignant tumor arising from epithelial tissue</td></tr>
 <tr><td>carillon</td><td>carillo̊n</td><td>car-ill-on</td><td>car-ill-o̊n</td><td>n. set of bells hung in a bell tower</td></tr>
 <tr><td>carioca</td><td>cariōcå</td><td>car-i-oca</td><td>car-i-ōcå</td><td>n. a native or inhabitant of Rio de Janeiro<br>n. a lively dance resembling the samba</td></tr>
 <tr><td>careers</td><td>cårēerṡ</td><td>car-eer-s</td><td>cår-ēer-ṡ</td><td></td></tr>
-<tr><td>carotene</td><td>carōtēne</td><td>car-o-tene</td><td>car-ō-tēne</td><td>n. yellow or orange-red fat-soluble pigments in plants</td></tr>
 <tr><td>carouse</td><td>cåròuṡe</td><td>car-o-use</td><td>cår-ò-uṡe</td><td>n. revelry in drinking; a merry drinking party<br>v. engage in boisterous, drunken merrymaking</td></tr>
 <tr><td>caravan</td><td>caråvan</td><td>car-a-van</td><td>car-å-van</td><td>n. a procession of wagons or camels traveling together</td></tr>
 <tr><td>caravel</td><td>carave̊l</td><td>car-a-vel</td><td>car-a-ve̊l</td><td>n. a small sailing ship used by the Spanish and Portuguese in the 15th and 16th centuries</td></tr>
 <tr><td>caraway</td><td>caråwāy</td><td>car-a-way</td><td>car-å-wāy</td><td>n. a Eurasian plant with small white flowers yielding caraway seed</td></tr>
 <tr><td>caribbean</td><td>cari̊bbēån</td><td>car-ib-be-an</td><td>car-i̊b-bē-ån</td><td>n. the region consisting of the Caribbean Sea and its islands<br>a. relating to the Caribbean</td></tr>
+<tr><td>carousal</td><td>caròuṡål</td><td>car-o-us-al</td><td>car-ò-uṡ-ål</td><td>n. a noisy drinking party; a revel</td></tr>
 <tr><td>carousel</td><td>caro̊usel</td><td>car-o-us-el</td><td>car-o̊-us-el</td><td>n. a large rotating machine with seats for children to ride</td></tr>
-<tr><td>carcinogen</td><td>càrcino̊ge̊n</td><td>car-cin-o-gen</td><td>càr-cin-o̊-ge̊n</td><td>n. a substance that can cause cancer</td></tr>
-<tr><td>carolinian</td><td>caro̊liniån</td><td>car-o-lin-ian</td><td>car-o̊-lin-iån</td><td>a. of or relating to Carolina<br>n. a native or inhabitant of Carolina</td></tr>
 <tr><td>caramelize</td><td>caråme̊līze</td><td>car-a-mel-ize</td><td>car-å-me̊l-īze</td><td>v. to convert sugar into caramel</td></tr>
-<tr><td>carotenoid</td><td>cårote̊noid</td><td>car-o-ten-oid</td><td>cår-o-te̊n-oid</td><td>n. any of a class of highly unsaturated yellow to red pigments in plants and animals</td></tr>
+<tr><td>carousing</td><td>cåròuṡing</td><td>car-o-us-ing</td><td>cår-ò-uṡ-ing</td><td>v. engage in boisterous, drunken merrymaking</td></tr>
 <tr><td>caramels</td><td>caråmelṡ</td><td>car-a-mel-s</td><td>car-å-mel-ṡ</td><td></td></tr>
-<tr><td>carolingian</td><td>carōlingiån</td><td>car-o-lin-gi-an</td><td>car-ō-lin-gi-ån</td><td>a. of or relating to the Carolingian dynasty<br>n. a member of the Carolingian dynasty</td></tr>
 <tr><td>caramelized</td><td>caråme̊līz𝕖d</td><td>car-a-mel-iz-ed</td><td>car-å-me̊l-īz-𝕖d</td><td>a. cooked until sugar turns brown</td></tr>
-<tr><td>carcinogenic</td><td>càrcinōgenic</td><td>car-cin-o-gen-ic</td><td>càr-cin-ō-gen-ic</td><td>a. causing or tending to cause cancer</td></tr>
-<tr><td>carcinogenicity</td><td>càrcinōgenicitẏ</td><td>car-cin-o-gen-ic-ity</td><td>càr-cin-ō-gen-ic-itẏ</td><td>n. the ability to cause cancer</td></tr>
 <tr><td>daycare</td><td>dāycāre</td><td>day-care</td><td>dāy-cāre</td><td>n. childcare during the day while parents work</td></tr>
 <tr><td>hypercar</td><td>hȳpe̊rcàr</td><td>hyper-car</td><td>hȳpe̊r-càr</td><td>n. a car designed with extremely low energy consumption</td></tr>
 <tr><td>minicar</td><td>minicàr</td><td>mini-car</td><td>mini-càr</td><td>n. a car that is even smaller than a subcompact car</td></tr>
-<tr><td>precarious</td><td>prėcārio̊us</td><td>pre-car-ious</td><td>prė-cār-io̊us</td><td>a. not secure; beset with difficulties; dangerous</td></tr>
-<tr><td>precariously</td><td>prėcārio̊uslẏ</td><td>pre-car-ious-ly</td><td>prė-cār-io̊us-lẏ</td><td>adv. in a precarious manner</td></tr>
-<tr><td>precariousness</td><td>prėcārio̊usnėss</td><td>pre-car-ious-ness</td><td>prė-cār-io̊us-nėss</td><td>n. the state of being uncertain or insecure</td></tr>
 <tr><td>uncaring</td><td>ûncāring</td><td>un-car-ing</td><td>ûn-cār-ing</td><td>a. lacking affection or warm feeling<br>a. without care or thought for others</td></tr>
 <tr><td>eldercare</td><td>elde̊rcāre</td><td>eld-er-care</td><td>eld-e̊r-cāre</td><td>n. the care of elderly people</td></tr>
 <tr><td>motorcar</td><td>mōto̊rcàr</td><td>mot-or-car</td><td>mōt-o̊r-càr</td><td>n. a motor vehicle with four wheels; usually propelled by an internal combustion engine</td></tr>
-<tr><td>carabiner</td><td>caråbīne̊r</td><td>carabiner</td><td>caråbīne̊r</td><td>n. an oblong metal ring with a spring clip, used in climbing to attach a rope to a piton</td></tr>
-<tr><td>carabinero</td><td>caråbinerō</td><td>carabinero</td><td>caråbinerō</td><td>n. (Spanish) a member of a Spanish or Latin American police force</td></tr>
+<tr><td>carbine</td><td>càrbīne</td><td>carb-ine</td><td>càrb-īne</td><td>n. light automatic rifle</td></tr>
 <tr><td>carbuncle</td><td>càrbûncle</td><td>carb-uncle</td><td>càrb-ûncle</td><td>n. deep-red cabochon garnet cut without facets<br>n. an infection larger than a boil</td></tr>
-<tr><td>carbamazepine</td><td>càrbåmāzėpīne</td><td>carbamazepine</td><td>càrbåmāzėpīne</td><td>n. an anticonvulsant drug used to treat epilepsy and nerve pain</td></tr>
-<tr><td>carbohydrate</td><td>càrbōhȳdrāte</td><td>carbo-hydr-ate</td><td>càrbō-hȳdr-āte</td><td>n. a substance found in food such as bread, potatoes, and rice that provides energy</td></tr>
+<tr><td>carabiner</td><td>caråbīne̊r</td><td>carab-in-er</td><td>caråb-īn-e̊r</td><td>n. an oblong metal ring with a spring clip, used in climbing to attach a rope to a piton</td></tr>
+<tr><td>carabinero</td><td>caråbinerō</td><td>carab-in-er-o</td><td>caråb-in-er-ō</td><td>n. (Spanish) a member of a Spanish or Latin American police force</td></tr>
 <tr><td>carbon</td><td>càrbo̊n</td><td>carbon</td><td>càrbo̊n</td><td>n. an abundant nonmetallic tetravalent element occurring in three allotropic forms<br>n. a copy made with carbon paper</td></tr>
-<tr><td>carbonara</td><td>càrbo̊nàrå</td><td>carbon-ara</td><td>càrbo̊n-àrå</td><td>n. sauce for pasta; contains eggs and bacon or ham and grated cheese</td></tr>
 <tr><td>carbonate</td><td>càrbo̊nāte</td><td>carbon-ate</td><td>càrbo̊n-āte</td><td>n. a salt of carbonic acid<br>v. to treat with carbon dioxide</td></tr>
+<tr><td>carbide</td><td>càrbīde</td><td>carb-ide</td><td>càrb-īde</td><td>n. a binary compound of carbon with a more electropositive element</td></tr>
 <tr><td>carbonic</td><td>càrbonic</td><td>carbon-ic</td><td>càrbon-ic</td><td>a relating to or consisting of or yielding carbon</td></tr>
+<tr><td>carbonara</td><td>càrbo̊nàrå</td><td>carbon-ar-a</td><td>càrbo̊n-àr-å</td><td>n. sauce for pasta; contains eggs and bacon or ham and grated cheese</td></tr>
 <tr><td>carbonated</td><td>càrbo̊nātėd</td><td>carbon-at-ed</td><td>càrbo̊n-āt-ėd</td><td>a. having carbonation (especially artificially carbonated)</td></tr>
 <tr><td>carbonized</td><td>càrbo̊nīz𝕖d</td><td>carbon-iz-ed</td><td>càrbo̊n-īz-𝕖d</td><td>v. turn into carbon, as by burning</td></tr>
 <tr><td>carbonation</td><td>càrbo̊nātio̊n</td><td>carbon-at-ion</td><td>càrbo̊n-āt-io̊n</td><td>n. saturation with carbon dioxide (as soda water)</td></tr>
 <tr><td>carbonaceous</td><td>càrbo̊nāceo̊us</td><td>carbon-ace-ous</td><td>càrbo̊n-āce-o̊us</td><td>a. relating to or consisting of or yielding carbon</td></tr>
+<tr><td>carbohydrate</td><td>càrbōhȳdrāte</td><td>carb-o-hydr-ate</td><td>càrb-ō-hȳdr-āte</td><td>n. a substance found in food such as bread, potatoes, and rice that provides energy</td></tr>
 <tr><td>carbonization</td><td>càrbo̊nīzātio̊n</td><td>carbon-iz-at-ion</td><td>càrbo̊n-īz-āt-io̊n</td><td>n. the process of converting something to carbon</td></tr>
-<tr><td>carboniferous</td><td>càrbo̊nife̊ro̊us</td><td>carbon-if-er-ous</td><td>càrbo̊n-if-e̊r-o̊us</td><td>a. relating to the Carboniferous period<br>n. the Carboniferous geological period</td></tr>
+<tr><td>carboniferous</td><td>càrbo̊nife̊ro̊us</td><td>carbon-i-fer-ous</td><td>càrbo̊n-i-fe̊r-o̊us</td><td>a. relating to the Carboniferous period<br>n. the Carboniferous geological period</td></tr>
 <tr><td>bicarbonate</td><td>bīcàrbo̊nāte</td><td>bi-carbon-ate</td><td>bī-càrbo̊n-āte</td><td>n. a salt of carbonic acid containing the anion HCO3</td></tr>
+<tr><td>fluorocarbon</td><td>flùo̊ro̊càrbo̊n</td><td>fluor-o-carbon</td><td>flùo̊r-o̊-càrbo̊n</td><td>n. a halocarbon in which some hydrogen atoms have been replaced by fluorine</td></tr>
 <tr><td>radiocarbon</td><td>rādiōcàrbo̊n</td><td>radi-o-carbon</td><td>rādi-ō-càrbo̊n</td><td>n. a radioactive isotope of carbon</td></tr>
-<tr><td>fluorocarbon</td><td>flùo̊ro̊càrbo̊n</td><td>flu-o-ro-carbon</td><td>flù-o̊-ro̊-càrbo̊n</td><td>n. a halocarbon in which some hydrogen atoms have been replaced by fluorine</td></tr>
+<tr><td>chlorofluorocarbon</td><td>c𝕙lorōflùo̊ro̊càrbo̊n</td><td>chlor-o-fluor-o-carbon</td><td>c𝕙lor-ō-flùo̊r-o̊-càrbo̊n</td><td>n. a fluorocarbon with chlorine; formerly used as a refrigerant and aerosol propellant</td></tr>
 <tr><td>carboxylic</td><td>càrbo̊xẏlic</td><td>carbox-yl-ic</td><td>càrbo̊x-ẏl-ic</td><td>a relating to or containing the carboxyl group or carboxyl radical</td></tr>
 <tr><td>carbureted</td><td>càrbūre̊tėd</td><td>carburet-ed</td><td>càrbūre̊t-ėd</td><td>v. combine with carbon</td></tr>
 <tr><td>carburetor</td><td>càrbůreto̊r</td><td>carburet-or</td><td>càrbůret-o̊r</td><td>n. mixes air with gasoline vapor prior to explosion</td></tr>
@@ -608,50 +599,61 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>incarcerate</td><td>incàrce̊rāte</td><td>in-carcer-ate</td><td>in-càrce̊r-āte</td><td>v. lock up or confine, in or as in a jail</td></tr>
 <tr><td>incarcerated</td><td>incàrce̊rātėd</td><td>in-carcer-at-ed</td><td>in-càrce̊r-āt-ėd</td><td>v. past tense and past participle of incarcerate</td></tr>
 <tr><td>incarceration</td><td>incàrce̊rātio̊n</td><td>in-carcer-at-ion</td><td>in-càrce̊r-āt-io̊n</td><td>n. the state of being imprisoned</td></tr>
-<tr><td>carcinoid</td><td>càrcinoid</td><td>carcin-oid</td><td>càrcin-oid</td><td>n. a small tumor of the gastrointestinal mucosa with excessive serotonin secretion</td></tr>
-<tr><td>adenocarcinoma</td><td>ade̊nocàrcinōmå</td><td>adeno-carcin-oma</td><td>ade̊no-càrcin-ōmå</td><td>n. a malignant tumor originating in glandular epithelium</td></tr>
+<tr><td>carcinoid</td><td>càrcinoid</td><td>car-cin-oid</td><td>càr-cin-oid</td><td>n. a small tumor of the gastrointestinal mucosa with excessive serotonin secretion</td></tr>
+<tr><td>carcinoma</td><td>càrcinōmå</td><td>car-cin-oma</td><td>càr-cin-ōmå</td><td>n. a malignant tumor arising from epithelial tissue</td></tr>
+<tr><td>carcinogen</td><td>càrcino̊ge̊n</td><td>car-cin-o-gen</td><td>càr-cin-o̊-ge̊n</td><td>n. a substance that can cause cancer</td></tr>
+<tr><td>carcinogenic</td><td>càrcinōgenic</td><td>car-cin-o-gen-ic</td><td>càr-cin-ō-gen-ic</td><td>a. causing or tending to cause cancer</td></tr>
+<tr><td>carcinogenicity</td><td>càrcinōgenicitẏ</td><td>car-cin-o-gen-ic-ity</td><td>càr-cin-ō-gen-ic-itẏ</td><td>n. the ability to cause cancer</td></tr>
+<tr><td>adenocarcinoma</td><td>ade̊nocàrcinōmå</td><td>aden-o-car-cin-oma</td><td>ade̊n-o-càr-cin-ōmå</td><td>n. a malignant tumor originating in glandular epithelium</td></tr>
 <tr><td>card</td><td>càrd</td><td>card</td><td>càrd</td><td>n. a piece of stiff paper used for playing games or sending messages<br>n. a small rectangular piece of plastic used for identification or payment</td></tr>
-<tr><td>cardiac</td><td>càrdiac</td><td>card-iac</td><td>càrd-iac</td><td>a. of or relating to the heart</td></tr>
 <tr><td>cards</td><td>càrdṡ</td><td>card-s</td><td>càrd-ṡ</td><td></td></tr>
+<tr><td>cardiac</td><td>càrdiac</td><td>card-i-ac</td><td>càrd-i-ac</td><td>a. of or relating to the heart</td></tr>
 <tr><td>cardholder</td><td>càrdhōlde̊r</td><td>card-hold-er</td><td>càrd-hōld-e̊r</td><td>n. a person who holds a credit card or debit card</td></tr>
 <tr><td>cardigan</td><td>càrdigån</td><td>card-i-gan</td><td>càrd-i-gån</td><td>n. a knitted sweater fastened up the front</td></tr>
-<tr><td>cardiovascular</td><td>càrdiōvascūlår</td><td>card-i-o-vascular</td><td>càrd-i-ō-vascūlår</td><td>a. of or pertaining to or involving the heart and blood vessels</td></tr>
-<tr><td>bradycardia</td><td>bradẏcàrdiå</td><td>brady-cardia</td><td>bradẏ-càrdiå</td><td>n. abnormally slow heartbeat</td></tr>
+<tr><td>cardiopulmonary</td><td>càrdiōpûlmo̊nårẏ</td><td>card-i-o-pulmon-ary</td><td>càrd-i-ō-pûlmo̊n-årẏ</td><td>a. of or pertaining to or affecting both the heart and the lungs and their functions</td></tr>
+<tr><td>cardiologist</td><td>càrdiōlo̊gist</td><td>card-i-o-log-ist</td><td>càrd-i-ō-lo̊g-ist</td><td>n. a specialist in diseases of the heart</td></tr>
+<tr><td>cardioversion</td><td>càrdiōve̊rsio̊n</td><td>card-i-o-vers-ion</td><td>càrd-i-ō-ve̊rs-io̊n</td><td></td></tr>
+<tr><td>cardiology</td><td>càrdiōlo̊gẏ</td><td>card-i-o-log-y</td><td>càrd-i-ō-lo̊g-ẏ</td><td>n. the branch of medicine dealing with the heart and its diseases</td></tr>
+<tr><td>cardiovascular</td><td>càrdiōvascūlår</td><td>card-i-o-vasc-ul-ar</td><td>càrd-i-ō-vasc-ūl-år</td><td>a. of or pertaining to or involving the heart and blood vessels</td></tr>
+<tr><td>bradycardia</td><td>bradẏcàrdiå</td><td>brady-card-ia</td><td>bradẏ-càrd-iå</td><td>n. abnormally slow heartbeat</td></tr>
 <tr><td>discard</td><td>discàrd</td><td>dis-card</td><td>dis-càrd</td><td>n. something that is discarded<br>v. to throw away as useless</td></tr>
 <tr><td>discarded</td><td>discàrdėd</td><td>dis-card-ed</td><td>dis-càrd-ėd</td><td>a. thrown away</td></tr>
 <tr><td>discarding</td><td>discàrding</td><td>dis-card-ing</td><td>dis-càrd-ing</td><td>v throw or cast away</td></tr>
 <tr><td>endocarditis</td><td>endōcàrdītis</td><td>endo-card-itis</td><td>endō-càrd-ītis</td><td>n. inflammation of the endocardium and heart valves</td></tr>
-<tr><td>electrocardiogram</td><td>ėlectrōcàrdiōgram</td><td>electro-cardi-o-gram</td><td>ėlectrō-càrdi-ō-gram</td><td>n. a graphical recording of the cardiac cycle produced by an electrocardiograph</td></tr>
 <tr><td>keycard</td><td>kēycàrd</td><td>key-card</td><td>kēy-càrd</td><td>n. a small plastic card with a magnetically coded strip used to operate an electronic lock</td></tr>
 <tr><td>pericardial</td><td>pericàrdiål</td><td>peri-card-i-al</td><td>peri-càrd-i-ål</td><td>a. located around the heart or relating to or affecting the pericardium</td></tr>
+<tr><td>pericardium</td><td>pericàrdiům</td><td>peri-card-i-um</td><td>peri-càrd-i-ům</td><td>n. a serous membrane with two layers that surrounds the heart</td></tr>
 <tr><td>tachycardia</td><td>tac𝕙ẏcàrdiå</td><td>tachy-card-ia</td><td>tac𝕙ẏ-càrd-iå</td><td>n. abnormally rapid heartbeat</td></tr>
 <tr><td>undercard</td><td>ûnde̊rcàrd</td><td>under-card</td><td>ûnde̊r-càrd</td><td>n. the preliminary events before the main event (especially in boxing)</td></tr>
+<tr><td>echocardiogram</td><td>ec𝕙o̊càrdiōgram</td><td>ec-ho-card-i-o-gram</td><td>ec-𝕙o̊-càrd-i-ō-gram</td><td>n. a graphical image of the heart produced by an echocardiograph</td></tr>
+<tr><td>MasterCard</td><td>Maste̊rCàrd</td><td>Mast-er-Card</td><td>Mast-e̊r-Càrd</td><td>n. an international credit card company</td></tr>
 <tr><td>myocardium</td><td>mȳo̊càrdiům</td><td>my-o-card-ium</td><td>mȳ-o̊-càrd-iům</td><td>n. the middle muscular layer of the heart wall</td></tr>
 <tr><td>myocardial</td><td>mȳo̊càrdiål</td><td>my-o-card-i-al</td><td>mȳ-o̊-càrd-i-ål</td><td>a. of or relating to the myocardium</td></tr>
+<tr><td>electrocardiogram</td><td>ėlectrōcàrdiōgram</td><td>e-lectr-o-card-i-o-gram</td><td>ė-lectr-ō-càrd-i-ō-gram</td><td>n. a graphical recording of the cardiac cycle produced by an electrocardiograph</td></tr>
+<tr><td>electrocardiographic</td><td>ėlectrōcàrdiōgràphic</td><td>e-lectr-o-card-i-o-graph-ic</td><td>ė-lectr-ō-càrd-i-ō-gràph-ic</td><td>a. of or relating to an electrocardiograph</td></tr>
 <tr><td>cardamom</td><td>càrdamo̊m</td><td>cardamom</td><td>càrdamo̊m</td><td>n. rhizomatous herb of India having aromatic seeds used as seasoning</td></tr>
-<tr><td>cardiopulmonary</td><td>càrdiōpûlmo̊nårẏ</td><td>cardi-o-pulmon-ary</td><td>càrdi-ō-pûlmo̊n-årẏ</td><td>a. of or pertaining to or affecting both the heart and the lungs and their functions</td></tr>
-<tr><td>cardiologist</td><td>càrdiōlo̊gist</td><td>cardi-o-log-ist</td><td>càrdi-ō-lo̊g-ist</td><td>n. a specialist in diseases of the heart</td></tr>
-<tr><td>cardioversion</td><td>càrdiōve̊rsio̊n</td><td>cardi-o-vers-ion</td><td>càrdi-ō-ve̊rs-io̊n</td><td></td></tr>
-<tr><td>cardiology</td><td>càrdiōlo̊gẏ</td><td>cardi-o-log-y</td><td>càrdi-ō-lo̊g-ẏ</td><td>n. the branch of medicine dealing with the heart and its diseases</td></tr>
-<tr><td>echocardiogram</td><td>ec𝕙o̊càrdiōgram</td><td>echo-cardi-o-gram</td><td>ec𝕙o̊-càrdi-ō-gram</td><td>n. a graphical image of the heart produced by an echocardiograph</td></tr>
-<tr><td>pericardium</td><td>pericàrdiům</td><td>peri-cardi-um</td><td>peri-càrdi-ům</td><td>n. a serous membrane with two layers that surrounds the heart</td></tr>
 <tr><td>cardinal</td><td>càrdinål</td><td>cardin-al</td><td>càrdin-ål</td><td>n. a high-ranking church official; a bright red color<br>a. of greatest importance</td></tr>
 <tr><td>caret</td><td>care̊t</td><td>caret</td><td>care̊t</td><td>n. a mark (^) used to show where something is to be inserted</td></tr>
 <tr><td>caries</td><td>cāri𝕖ṡ</td><td>cari-es</td><td>cāri-𝕖ṡ</td><td>n. soft decayed area in a tooth; progressive decay can lead to the death of a tooth</td></tr>
-<tr><td>caricature</td><td>caricåtůre</td><td>caricat-ure</td><td>caricåt-ůre</td><td>n. a drawing that exaggerates someone&#x27;s features for comic effect<br>v. to draw a caricature of</td></tr>
-<tr><td>caricatural</td><td>caricåtūrål</td><td>caricat-ur-al</td><td>caricåt-ūr-ål</td><td>a. of or relating to caricature</td></tr>
-<tr><td>caricatured</td><td>caricåtůr𝕖d</td><td>caricat-ur-ed</td><td>caricåt-ůr-𝕖d</td><td>v. represent by means of a caricature</td></tr>
-<tr><td>caricaturist</td><td>caricåtūrist</td><td>caricat-ur-ist</td><td>caricåt-ūr-ist</td><td>n. someone who parodies in an exaggerated manner</td></tr>
+<tr><td>caricature</td><td>caricåtůre</td><td>caric-at-ure</td><td>caric-åt-ůre</td><td>n. a drawing that exaggerates someone&#x27;s features for comic effect<br>v. to draw a caricature of</td></tr>
+<tr><td>caricatural</td><td>caricåtūrål</td><td>caric-at-ur-al</td><td>caric-åt-ūr-ål</td><td>a. of or relating to caricature</td></tr>
+<tr><td>caricatured</td><td>caricåtůr𝕖d</td><td>caric-at-ur-ed</td><td>caric-åt-ůr-𝕖d</td><td>v. represent by means of a caricature</td></tr>
+<tr><td>caricaturist</td><td>caricåtūrist</td><td>caric-at-ur-ist</td><td>caric-åt-ūr-ist</td><td>n. someone who parodies in an exaggerated manner</td></tr>
 <tr><td>cark</td><td>càrk</td><td>cark</td><td>càrk</td><td>n. worry or anxiety</td></tr>
 <tr><td>Carl</td><td>Càrl</td><td>Carl</td><td>Càrl</td><td>n. a male given name</td></tr>
-<tr><td>Carla</td><td>Càrlå</td><td>Carla</td><td>Càrlå</td><td>n. a female given name</td></tr>
-<tr><td>carmelite</td><td>càrmėlīte</td><td>carmeli-te</td><td>càrmėlī-te</td><td>n. a member of a Roman Catholic mendicant order founded in the 12th century</td></tr>
+<tr><td>Carla</td><td>Càrlå</td><td>Carl-a</td><td>Càrl-å</td><td>n. a female given name</td></tr>
+<tr><td>carmelite</td><td>càrmėlīte</td><td>carmel-ite</td><td>càrmėl-īte</td><td>n. a member of a Roman Catholic mendicant order founded in the 12th century</td></tr>
 <tr><td>Carmen</td><td>Càrmen</td><td>Carmen</td><td>Càrmen</td><td>n. a female given name</td></tr>
+<tr><td>carmine</td><td>càrmīne</td><td>car-mine</td><td>càr-mīne</td><td>v. color carmine</td></tr>
+<tr><td>carnage</td><td>càrnȧge</td><td>carn-age</td><td>càrn-ȧge</td><td>n. the savage killing of many people</td></tr>
 <tr><td>carnal</td><td>càrnål</td><td>carn-al</td><td>càrn-ål</td><td>a. of or relating to the body or flesh</td></tr>
+<tr><td>carney</td><td>càrnėy</td><td>carn-ey</td><td>càrn-ėy</td><td>n. persuasive talk designed to deceive<br>v. persuade by coaxing or flattery</td></tr>
 <tr><td>carny</td><td>càrnẏ</td><td>carn-y</td><td>càrn-ẏ</td><td>n. a traveling show or carnival</td></tr>
 <tr><td>carnality</td><td>càrnalitẏ</td><td>carn-al-ity</td><td>càrn-al-itẏ</td><td>n. feeling morbid sexual desire or a propensity to lewdness</td></tr>
+<tr><td>carnation</td><td>càrnātio̊n</td><td>carn-at-ion</td><td>càrn-āt-io̊n</td><td>n. a garden plant with fragrant flowers<br>a. pinkish in color</td></tr>
 <tr><td>carnitine</td><td>càrnitĩne</td><td>carn-it-ine</td><td>càrn-it-ĩne</td><td>n. a compound that plays a role in fatty acid metabolism</td></tr>
 <tr><td>carnally</td><td>càrnållẏ</td><td>carn-al-ly</td><td>càrn-ål-lẏ</td><td>adv. in a carnal manner</td></tr>
+<tr><td>carnaval</td><td>càrnāvål</td><td>carn-a-val</td><td>càrn-ā-vål</td><td>n. a festival held just before Lent with music, dancing, and costumes</td></tr>
 <tr><td>carnival</td><td>càrnivål</td><td>carn-i-val</td><td>càrn-i-vål</td><td>n. a festival of merrymaking; a traveling amusement show</td></tr>
 <tr><td>carnivore</td><td>càrnivore</td><td>carn-i-vore</td><td>càrn-i-vore</td><td>n. an animal that feeds on flesh</td></tr>
 <tr><td>carnivalesque</td><td>càrnivālesq𝕦e</td><td>carn-i-val-esque</td><td>càrn-i-vāl-esq𝕦e</td><td>a. having the atmosphere of a carnival; festive and chaotic</td></tr>
@@ -663,23 +665,29 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>reincarnate</td><td>rēincàrnāte</td><td>re-in-carn-ate</td><td>rē-in-càrn-āte</td><td>v. be born anew in another body after death<br>a. having a new body</td></tr>
 <tr><td>reincarnated</td><td>rēincàrnātėd</td><td>re-in-carn-at-ed</td><td>rē-in-càrn-āt-ėd</td><td>v. be born anew in another body after death<br>v. cause to appear in a new form</td></tr>
 <tr><td>reincarnation</td><td>rēincàrnātio̊n</td><td>re-in-carn-at-ion</td><td>rē-in-càrn-āt-io̊n</td><td>n. rebirth of a soul in a new body</td></tr>
-<tr><td>carney</td><td>càrnėy</td><td>carne-y</td><td>càrnė-y</td><td>n. persuasive talk designed to deceive<br>v. persuade by coaxing or flattery</td></tr>
 <tr><td>carnelian</td><td>càrnēliån</td><td>carnel-ian</td><td>càrnēl-iån</td><td>n. a translucent red or orange variety of chalcedony</td></tr>
 <tr><td>Caroline</td><td>Caro̊līne</td><td>Carol-ine</td><td>Caro̊l-īne</td><td>n. a female given name</td></tr>
+<tr><td>carolinian</td><td>caro̊liniån</td><td>car-o-lin-ian</td><td>car-o̊-lin-iån</td><td>a. of or relating to Carolina<br>n. a native or inhabitant of Carolina</td></tr>
+<tr><td>carolingian</td><td>carōlingiån</td><td>car-o-lin-gi-an</td><td>car-ō-lin-gi-ån</td><td>a. of or relating to the Carolingian dynasty<br>n. a member of the Carolingian dynasty</td></tr>
 <tr><td>carom</td><td>carom</td><td>carom</td><td>carom</td><td>n. a shot in billiards in which the cue ball contacts one object ball and then the other<br>v. rebound after hitting<br>v. make a carom</td></tr>
 <tr><td>carotid</td><td>cårotid</td><td>carot-id</td><td>cårot-id</td><td>n. either of the two major arteries supplying blood to the head<br>a. of or relating to these arteries</td></tr>
 <tr><td>carp</td><td>càrp</td><td>carp</td><td>càrp</td><td>n. any of various freshwater fish of the family Cyprinidae<br>v. complain constantly</td></tr>
+<tr><td>carpal</td><td>càrpål</td><td>carp-al</td><td>càrp-ål</td><td>a. of or relating to the wrist</td></tr>
+<tr><td>carpel</td><td>càrpe̊l</td><td>carp-el</td><td>càrp-e̊l</td><td>n. a simple pistil or one element of a compound pistil</td></tr>
 <tr><td>carpet</td><td>càrpėt</td><td>carp-et</td><td>càrp-ėt</td><td>n. a thick fabric covering for floors<br>vt. cover with a carpet</td></tr>
+<tr><td>carping</td><td>càrping</td><td>carp-ing</td><td>càrp-ing</td><td>a. tending to find fault and make trivial objections<br>v. raise trivial objections</td></tr>
+<tr><td>carpetbag</td><td>càrpėtbag</td><td>carp-et-bag</td><td>càrp-ėt-bag</td><td>n. a traveling bag made of carpet<br>a. following the practices of carpetbaggers</td></tr>
 <tr><td>carpenter</td><td>càrpėnte̊r</td><td>carp-ent-er</td><td>càrp-ėnt-e̊r</td><td>n. a woodworker who makes or repairs wooden objects</td></tr>
 <tr><td>carpeted</td><td>càrpėtėd</td><td>carp-et-ed</td><td>càrp-ėt-ėd</td><td>a. covered with carpet</td></tr>
 <tr><td>carpeting</td><td>càrpėting</td><td>carp-et-ing</td><td>càrp-ėt-ing</td><td>n. carpet floor covering</td></tr>
+<tr><td>carpentry</td><td>càrpe̊ntrẏ</td><td>carp-ent-ry</td><td>càrp-e̊nt-rẏ</td><td>n. the craft of a carpenter: making things out of wood</td></tr>
 <tr><td>carpets</td><td>càrpėts</td><td>carp-et-s</td><td>càrp-ėt-s</td><td></td></tr>
+<tr><td>carpetbagger</td><td>càrpėtbagge̊r</td><td>carp-et-bagg-er</td><td>càrp-ėt-bagg-e̊r</td><td>n. an outsider who seeks power or success presumptuously</td></tr>
 <tr><td>acarpous</td><td>åcàrpo̊us</td><td>a-carp-ous</td><td>å-càrp-o̊us</td><td>a. producing no fruit or spores</td></tr>
-<tr><td>carpaccio</td><td>càrpàcciō</td><td>carpaccio</td><td>càrpàcciō</td><td>n. a dish of thinly sliced raw meat or fish served with a sauce</td></tr>
+<tr><td>metacarpal</td><td>metåcàrpål</td><td>meta-carp-al</td><td>metå-càrp-ål</td><td>n. any bone of the hand between the wrist and fingers<br>a. of or relating to the metacarpus</td></tr>
+<tr><td>uncarpeted</td><td>ûncàrpėtėd</td><td>un-carp-et-ed</td><td>ûn-càrp-ėt-ėd</td><td>a. not carpeted</td></tr>
+<tr><td>carpaccio</td><td>càrpàcciō</td><td>carpacc-io</td><td>càrpàcc-iō</td><td>n. a dish of thinly sliced raw meat or fish served with a sauce</td></tr>
 <tr><td>carpathian</td><td>càrpathiån</td><td>carpath-ian</td><td>càrpath-iån</td><td>a. of or relating to the Carpathian Mountains</td></tr>
-<tr><td>carpel</td><td>càrpe̊l</td><td>carpel</td><td>càrpe̊l</td><td>n. a simple pistil or one element of a compound pistil</td></tr>
-<tr><td>carpetbagger</td><td>càrpėtbagge̊r</td><td>carpet-bagg-er</td><td>càrpėt-bagg-e̊r</td><td>n. an outsider who seeks power or success presumptuously</td></tr>
-<tr><td>uncarpeted</td><td>ûncàrpėtėd</td><td>un-carpet-ed</td><td>ûn-càrpėt-ėd</td><td>a. not carpeted</td></tr>
 <tr><td>carrot</td><td>carro̊t</td><td>carrot</td><td>carro̊t</td><td>n. a long orange root vegetable</td></tr>
 <tr><td>carries</td><td>carri𝕖ṡ</td><td>carr-ies</td><td>carr-i𝕖ṡ</td><td></td></tr>
 <tr><td>carrion</td><td>carrio̊n</td><td>carr-ion</td><td>carr-io̊n</td><td>n. the dead and rotting body of an animal</td></tr>
@@ -690,6 +698,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>carrier</td><td>carrie̊r</td><td>carr-i-er</td><td>carr-i-e̊r</td><td>n. a person or company that transports goods or people<br>n. a person who carries something</td></tr>
 <tr><td>carryin</td><td>carrẏin</td><td>carr-y-in</td><td>carr-ẏ-in</td><td>n. the act of bringing something into a place</td></tr>
 <tr><td>carrying</td><td>carrẏing</td><td>carr-y-ing</td><td>carr-ẏ-ing</td><td>n. the act of transporting something from one place to another<br>a. having something with oneself</td></tr>
+<tr><td>carryover</td><td>carrẏōve̊r</td><td>carr-y-over</td><td>carr-ẏ-ōve̊r</td><td>n. something transferred or extended from an earlier time</td></tr>
+<tr><td>carotene</td><td>carōtēne</td><td>car-o-tene</td><td>car-ō-tēne</td><td>n. yellow or orange-red fat-soluble pigments in plants</td></tr>
+<tr><td>carotenoid</td><td>cårote̊noid</td><td>car-o-ten-oid</td><td>cår-o-te̊n-oid</td><td>n. any of a class of highly unsaturated yellow to red pigments in plants and animals</td></tr>
+<tr><td>carriageway</td><td>carriȧg𝕖wāy</td><td>carr-i-age-way</td><td>carr-i-ȧg𝕖-wāy</td><td>n. one side of a motorway where traffic travels in one direction in two or three lanes</td></tr>
 <tr><td>miscarry</td><td>miscarrẏ</td><td>mis-carr-y</td><td>mis-carr-ẏ</td><td>v. suffer a miscarriage<br>v. be unsuccessful</td></tr>
 <tr><td>miscarriage</td><td>miscarriȧge</td><td>mis-carr-i-age</td><td>mis-carr-i-ȧge</td><td>n. the spontaneous loss of a pregnancy<br>n. the failure of a plan</td></tr>
 <tr><td>undercarriage</td><td>ûnde̊rcarriȧge</td><td>under-carr-i-age</td><td>ûnde̊r-carr-i-ȧge</td><td>n. framework that serves as a support for the body of a vehicle</td></tr>
@@ -697,10 +709,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cartel</td><td>càrtel</td><td>cart-el</td><td>càrt-el</td><td>n. an association of businesses formed to limit competition</td></tr>
 <tr><td>carter</td><td>càrte̊r</td><td>cart-er</td><td>càrt-e̊r</td><td>n. someone whose work is driving carts</td></tr>
 <tr><td>cartload</td><td>càrtlōad</td><td>cart-load</td><td>càrt-lōad</td><td>n. the quantity that a cart holds</td></tr>
+<tr><td>carton</td><td>càrto̊n</td><td>cart-on</td><td>càrt-o̊n</td><td>n. a light box made of cardboard</td></tr>
 <tr><td>cartoon</td><td>càrtoon</td><td>cart-oon</td><td>càrt-oon</td><td>n. a humorous drawing or animated film<br>v. draw cartoons</td></tr>
+<tr><td>cartouche</td><td>càrtoūċhe</td><td>cart-ouche</td><td>càrt-oūċhe</td><td>n. a cartridge (usually with paper casing)</td></tr>
 <tr><td>carts</td><td>càrts</td><td>cart-s</td><td>càrt-s</td><td></td></tr>
+<tr><td>cartwheel</td><td>càrtw𝕙ēel</td><td>cart-wheel</td><td>càrt-w𝕙ēel</td><td>n. acrobatic revolutions with the body turned sideways and the arms and legs outstretched</td></tr>
+<tr><td>cartoonish</td><td>càrtoonish</td><td>cart-oon-ish</td><td>càrt-oon-ish</td><td>a. resembling a cartoon or cartoon art in style or effect</td></tr>
+<tr><td>cartoonist</td><td>càrtoonist</td><td>cart-oon-ist</td><td>càrt-oon-ist</td><td>n. a person who draws cartoons</td></tr>
+<tr><td>cartons</td><td>càrto̊nṡ</td><td>cart-on-s</td><td>càrt-o̊n-ṡ</td><td></td></tr>
 <tr><td>cartoons</td><td>càrtoonṡ</td><td>cart-oon-s</td><td>càrt-oon-ṡ</td><td></td></tr>
 <tr><td>cartographer</td><td>càrtogråphe̊r</td><td>cart-o-graph-er</td><td>càrt-o-gråph-e̊r</td><td>n. a person who makes maps</td></tr>
+<tr><td>cartographic</td><td>càrto̊graphic</td><td>cart-o-graph-ic</td><td>càrt-o̊-graph-ic</td><td>a. of or relating to the making of maps or charts</td></tr>
 <tr><td>cartography</td><td>càrtogråphẏ</td><td>cart-o-graph-y</td><td>càrt-o-gråph-ẏ</td><td>n. the making of maps and charts</td></tr>
 <tr><td>cartesian</td><td>càrtēṡiån</td><td>cartes-ian</td><td>càrtēṡ-iån</td><td>a. of or relating to René Descartes or his philosophy</td></tr>
 <tr><td>cartesianism</td><td>càrtēṡiåniṡm</td><td>cartes-ian-ism</td><td>càrtēṡ-iån-iṡm</td><td>n. the philosophy of Rene Descartes and his followers</td></tr>
@@ -708,11 +727,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>carthusian</td><td>càrthūṡiån</td><td>carth-us-ian</td><td>càrth-ūṡ-iån</td><td>n. a member of a contemplative order of monks founded in 1084</td></tr>
 <tr><td>cartilage</td><td>càrtilȧge</td><td>cartil-age</td><td>càrtil-ȧge</td><td>n. tough elastic tissue; mostly converted to bone in adults</td></tr>
 <tr><td>cartilaginous</td><td>càrtilagino̊us</td><td>cartil-ag-in-ous</td><td>càrtil-ag-in-o̊us</td><td>a. of or relating to cartilage<br>a. difficult to chew</td></tr>
-<tr><td>carton</td><td>càrto̊n</td><td>carton</td><td>càrto̊n</td><td>n. a light box made of cardboard</td></tr>
-<tr><td>cartons</td><td>càrto̊nṡ</td><td>carton-s</td><td>càrto̊n-ṡ</td><td></td></tr>
-<tr><td>cartoonish</td><td>càrtoonish</td><td>cartoon-ish</td><td>càrtoon-ish</td><td>a. resembling a cartoon or cartoon art in style or effect</td></tr>
-<tr><td>cartoonist</td><td>càrtoonist</td><td>cartoon-ist</td><td>càrtoon-ist</td><td>n. a person who draws cartoons</td></tr>
-<tr><td>cartouche</td><td>càrtoūċhe</td><td>cartouche</td><td>càrtoūċhe</td><td>n. a cartridge (usually with paper casing)</td></tr>
 <tr><td>cartridge</td><td>càrtridge</td><td>cartr-idge</td><td>càrtr-idge</td><td>n. a case containing explosive charge and a bullet; a replaceable module</td></tr>
 <tr><td>carve</td><td>càrve</td><td>carve</td><td>càrve</td><td>vt. to produce something by cutting it out of wood or stone</td></tr>
 <tr><td>carved</td><td>càrv𝕖d</td><td>carv-ed</td><td>càrv-𝕖d</td><td>a. made for or formed by carving</td></tr>
@@ -722,10 +736,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>uncarved</td><td>ûncàrv𝕖d</td><td>un-carv-ed</td><td>ûn-càrv-𝕖d</td><td>a. not carved</td></tr>
 <tr><td>caryatid</td><td>càrẏatid</td><td>caryat-id</td><td>càrẏat-id</td><td>n. a supporting column carved in the shape of a person</td></tr>
 <tr><td>case</td><td>cāse</td><td>case</td><td>cāse</td><td>n. an instance of a situation; a container; a matter for investigation<br>vt. to put into a case</td></tr>
+<tr><td>casebook</td><td>cās𝕖book</td><td>case-book</td><td>cās𝕖-book</td><td>n. a book in which detailed written records of a case are kept</td></tr>
+<tr><td>cased</td><td>cās𝕖ḋ</td><td>cas-ed</td><td>cās-𝕖ḋ</td><td>v. enclose in or as if in a case (case的过去式和过去分词)<br>a. enclosed in a case</td></tr>
+<tr><td>Casey</td><td>Cāsėy</td><td>Cas-ey</td><td>Cās-ėy</td><td>n. a surname</td></tr>
+<tr><td>casing</td><td>cāsing</td><td>cas-ing</td><td>cās-ing</td><td>n. the outermost covering or enclosing frame</td></tr>
+<tr><td>caseload</td><td>cās𝕖lōad</td><td>case-load</td><td>cās𝕖-lōad</td><td>n. the number of cases handled by a person or organization</td></tr>
+<tr><td>casement</td><td>cās𝕖me̊nt</td><td>case-ment</td><td>cās𝕖-me̊nt</td><td>n. a window sash that is hinged on one side</td></tr>
 <tr><td>cases</td><td>cāsėṡ</td><td>case-s</td><td>cāsė-ṡ</td><td></td></tr>
+<tr><td>casework</td><td>cās𝕖wo̊rk</td><td>case-work</td><td>cās𝕖-wo̊rk</td><td>n. close sociological study of a maladjusted person or family for diagnosis and treatment</td></tr>
 <tr><td>casual</td><td>cas̃ūål</td><td>cas-u-al</td><td>cas̃-ū-ål</td><td>a. relaxed and unconcerned; not planned<br>a. not formal; happening by chance</td></tr>
+<tr><td>caseworker</td><td>cās𝕖wo̊rke̊r</td><td>case-work-er</td><td>cās𝕖-wo̊rk-e̊r</td><td>n. a social worker who manages individual cases</td></tr>
+<tr><td>casino</td><td>cåsĩnō</td><td>cas-in-o</td><td>cås-ĩn-ō</td><td>n. a building for gambling and entertainment</td></tr>
+<tr><td>casanova</td><td>casånōvå</td><td>cas-a-nov-a</td><td>cas-å-nōv-å</td><td>n. a man who is notorious for his many seductions of women</td></tr>
 <tr><td>casually</td><td>cas̃ūållẏ</td><td>cas-u-al-ly</td><td>cas̃-ū-ål-lẏ</td><td>adv. in a relaxed way; not showing much interest</td></tr>
 <tr><td>casualness</td><td>cas̃ūålnėss</td><td>cas-u-al-ness</td><td>cas̃-ū-ål-nėss</td><td>n. a casual manner</td></tr>
+<tr><td>casuistry</td><td>cas̃ūistrẏ</td><td>cas-u-ist-ry</td><td>cas̃-ū-ist-rẏ</td><td>n. argumentation that is specious or excessively subtle and intended to be misleading<br>n. moral philosophy applying general ethical principles to resolve moral dilemmas</td></tr>
+<tr><td>casinos</td><td>cåsĩnōṡ</td><td>cas-in-o-s</td><td>cås-ĩn-ō-ṡ</td><td></td></tr>
 <tr><td>casualty</td><td>cas̃ūåltẏ</td><td>cas-u-al-ty</td><td>cas̃-ū-ål-tẏ</td><td>n. a person killed or injured in an accident or war</td></tr>
 <tr><td>encase</td><td>encāse</td><td>en-case</td><td>en-cāse</td><td>v. enclose in, or as if in, a case</td></tr>
 <tr><td>encasement</td><td>encās𝕖me̊nt</td><td>en-case-ment</td><td>en-cās𝕖-me̊nt</td><td>n. the act of enclosing something in a case</td></tr>
@@ -733,43 +759,32 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>occasional</td><td>o̊ccāsio̊nal</td><td>oc-cas-ion-al</td><td>o̊c-cās-io̊n-al</td><td>a. happening sometimes but not often</td></tr>
 <tr><td>occasions</td><td>o̊ccāsio̊nṡ</td><td>oc-cas-ion-s</td><td>o̊c-cās-io̊n-ṡ</td><td></td></tr>
 <tr><td>occasionally</td><td>o̊ccāsio̊nallẏ</td><td>oc-cas-ion-al-ly</td><td>o̊c-cās-io̊n-al-lẏ</td><td>adv. now and then or here and there</td></tr>
+<tr><td>lowercase</td><td>lōwe̊rcāse</td><td>low-er-case</td><td>lōw-e̊r-cāse</td><td>a. relating to small not capitalized letters</td></tr>
 <tr><td>uppercase</td><td>ûppe̊rcāse</td><td>upp-er-case</td><td>ûpp-e̊r-cāse</td><td>a. relating to capital letters<br>n. capital letters</td></tr>
-<tr><td>casanova</td><td>casånōvå</td><td>casanova</td><td>casånōvå</td><td>n. a man who is notorious for his many seductions of women</td></tr>
 <tr><td>casbah</td><td>casbå𝕙</td><td>casbah</td><td>casbå𝕙</td><td>n. an older or native quarter of many cities in northern Africa</td></tr>
-<tr><td>cascade</td><td>cåscāde</td><td>cascade</td><td>cåscāde</td><td>n. a small waterfall; a succession of stages<br>v. to fall or hang in a cascade</td></tr>
-<tr><td>cascading</td><td>cåscāding</td><td>cascad-ing</td><td>cåscād-ing</td><td>v. rush down in big quantities, like a cascade</td></tr>
-<tr><td>cascara</td><td>cascàrå</td><td>cascara</td><td>cascàrå</td><td>n. a laxative medicine</td></tr>
-<tr><td>casebook</td><td>cās𝕖book</td><td>case-book</td><td>cās𝕖-book</td><td>n. a book in which detailed written records of a case are kept</td></tr>
-<tr><td>cased</td><td>cās𝕖ḋ</td><td>cas-ed</td><td>cās-𝕖ḋ</td><td>v. enclose in or as if in a case (case的过去式和过去分词)<br>a. enclosed in a case</td></tr>
+<tr><td>cascade</td><td>cåscāde</td><td>casc-ade</td><td>cåsc-āde</td><td>n. a small waterfall; a succession of stages<br>v. to fall or hang in a cascade</td></tr>
+<tr><td>cascara</td><td>cascàrå</td><td>casc-ar-a</td><td>casc-àr-å</td><td>n. a laxative medicine</td></tr>
+<tr><td>cascading</td><td>cåscāding</td><td>casc-ad-ing</td><td>cåsc-ād-ing</td><td>v. rush down in big quantities, like a cascade</td></tr>
 <tr><td>casein</td><td>casēin</td><td>case-in</td><td>casē-in</td><td>n. a milk protein used in making plastics and adhesives</td></tr>
-<tr><td>casing</td><td>cāsing</td><td>cas-ing</td><td>cās-ing</td><td>n. the outermost covering or enclosing frame</td></tr>
-<tr><td>caseload</td><td>cās𝕖lōad</td><td>case-load</td><td>cās𝕖-lōad</td><td>n. the number of cases handled by a person or organization</td></tr>
-<tr><td>casement</td><td>cās𝕖me̊nt</td><td>case-ment</td><td>cās𝕖-me̊nt</td><td>n. a window sash that is hinged on one side</td></tr>
-<tr><td>casework</td><td>cās𝕖wo̊rk</td><td>case-work</td><td>cās𝕖-wo̊rk</td><td>n. close sociological study of a maladjusted person or family for diagnosis and treatment</td></tr>
-<tr><td>caseworker</td><td>cās𝕖wo̊rke̊r</td><td>case-work-er</td><td>cās𝕖-wo̊rk-e̊r</td><td>n. a social worker who manages individual cases</td></tr>
-<tr><td>lowercase</td><td>lōwe̊rcāse</td><td>lower-case</td><td>lōwe̊r-cāse</td><td>a. relating to small not capitalized letters</td></tr>
-<tr><td>Casey</td><td>Cāsėy</td><td>Casey</td><td>Cāsėy</td><td>n. a surname</td></tr>
 <tr><td>cash</td><td>cash</td><td>cash</td><td>cash</td><td>n. money in coins or notes<br>v. exchange a cheque for money</td></tr>
 <tr><td>cashbox</td><td>cashbox</td><td>cash-box</td><td>cash-box</td><td>n. a strongbox for holding cash</td></tr>
 <tr><td>cashed</td><td>cash𝕖ḋ</td><td>cash-ed</td><td>cash-𝕖ḋ</td><td></td></tr>
 <tr><td>cashes</td><td>cashėṡ</td><td>cash-es</td><td>cash-ėṡ</td><td></td></tr>
+<tr><td>cashew</td><td>cashew̄</td><td>cash-ew</td><td>cash-ew̄</td><td>n. a kidney-shaped nut edible when roasted</td></tr>
 <tr><td>cashier</td><td>cashie̊r</td><td>cash-ier</td><td>cash-ie̊r</td><td>n. a person handling payments in a shop or bank<br>v. to dismiss from a position in disgrace</td></tr>
 <tr><td>cashing</td><td>cashing</td><td>cash-ing</td><td>cash-ing</td><td></td></tr>
 <tr><td>cashless</td><td>cashlėss</td><td>cash-less</td><td>cash-lėss</td><td>a. operating without the use of cash</td></tr>
-<tr><td>cashew</td><td>cashew̄</td><td>cashew</td><td>cashew̄</td><td>n. a kidney-shaped nut edible when roasted</td></tr>
 <tr><td>cashmere</td><td>cashmēre</td><td>cashmere</td><td>cashmēre</td><td>n. a soft fabric made from the wool of the Cashmere goat</td></tr>
 <tr><td>cashmeres</td><td>cashmēreṡ</td><td>cashmere-s</td><td>cashmēre-ṡ</td><td></td></tr>
-<tr><td>casino</td><td>cåsĩnō</td><td>casino</td><td>cåsĩnō</td><td>n. a building for gambling and entertainment</td></tr>
-<tr><td>casinos</td><td>cåsĩnōṡ</td><td>casino-s</td><td>cåsĩnō-ṡ</td><td></td></tr>
 <tr><td>cask</td><td>cask</td><td>cask</td><td>cask</td><td>n. a barrel-shaped container made of wood</td></tr>
 <tr><td>casket</td><td>caskėt</td><td>cask-et</td><td>cask-ėt</td><td>n. a small box for holding valuables; a coffin</td></tr>
 <tr><td>cassette</td><td>cassette</td><td>cass-ette</td><td>cass-ette</td><td>n. a container that holds a magnetic tape used for recording or playing sound or video</td></tr>
+<tr><td>cassia</td><td>cassiå</td><td>cass-ia</td><td>cass-iå</td><td>n. Chinese tree with aromatic bark; yields a less desirable cinnamon than Ceylon cinnamon</td></tr>
+<tr><td>cassis</td><td>cassis</td><td>cass-is</td><td>cass-is</td><td>n. a blackcurrant, or a liqueur made from blackcurrants</td></tr>
+<tr><td>cassock</td><td>casso̊ck</td><td>cass-ock</td><td>cass-o̊ck</td><td>n. a black garment reaching down to the ankles; worn by priests or choristers</td></tr>
+<tr><td>casserole</td><td>casse̊rōle</td><td>cass-er-ole</td><td>cass-e̊r-ōle</td><td>n. a large deep dish used for cooking food slowly in an oven<br>n. food cooked in such a dish</td></tr>
 <tr><td>microcassette</td><td>mīcrōcåssette</td><td>micro-cass-ette</td><td>mīcrō-cåss-ette</td><td>n. a small cassette tape used for recording</td></tr>
-<tr><td>cassava</td><td>cassàvå</td><td>cassava</td><td>cassàvå</td><td>n. a tropical plant with fleshy roots yielding a nutritious starch</td></tr>
-<tr><td>casserole</td><td>casse̊rōle</td><td>casserole</td><td>casse̊rōle</td><td>n. a large deep dish used for cooking food slowly in an oven<br>n. food cooked in such a dish</td></tr>
-<tr><td>cassia</td><td>cassiå</td><td>cassia</td><td>cassiå</td><td>n. Chinese tree with aromatic bark; yields a less desirable cinnamon than Ceylon cinnamon</td></tr>
-<tr><td>cassis</td><td>cassis</td><td>cassis</td><td>cassis</td><td>n. a blackcurrant, or a liqueur made from blackcurrants</td></tr>
-<tr><td>cassock</td><td>casso̊ck</td><td>cassock</td><td>casso̊ck</td><td>n. a black garment reaching down to the ankles; worn by priests or choristers</td></tr>
+<tr><td>cassava</td><td>cassàvå</td><td>cassav-a</td><td>cassàv-å</td><td>n. a tropical plant with fleshy roots yielding a nutritious starch</td></tr>
 <tr><td>cassoulet</td><td>casso̊ulè𝕥</td><td>cassoul-et</td><td>casso̊ul-è𝕥</td><td>n. a rich casserole of white beans, meat, and herbs from southwest France</td></tr>
 <tr><td>cast</td><td>càst</td><td>cast</td><td>càst</td><td>v. throw something forcefully<br>n. the actors in a play or film<br>n. an object made by pouring liquid into a mold</td></tr>
 <tr><td>caster</td><td>caste̊r</td><td>cast-er</td><td>cast-e̊r</td><td>n. a pivoting roller attached to furniture to make it movable<br>n. a shaker with a perforated top for powdered sugar</td></tr>
@@ -777,9 +792,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>castle</td><td>càstle</td><td>cast-le</td><td>càst-le</td><td>n. a large building fortified against attack</td></tr>
 <tr><td>castor</td><td>casto̊r</td><td>cast-or</td><td>cast-o̊r</td><td>n. type genus of the Castoridae: beavers<br>n. a multiple star with 6 components; second brightest in Gemini; close to Pollux</td></tr>
 <tr><td>casts</td><td>casts</td><td>cast-s</td><td>cast-s</td><td></td></tr>
+<tr><td>castigate</td><td>castigāte</td><td>cast-ig-ate</td><td>cast-ig-āte</td><td>v. inflict severe punishment on</td></tr>
+<tr><td>castilian</td><td>castiliån</td><td>cast-il-ian</td><td>cast-il-iån</td><td>n. a native or inhabitant of Castile<br>a. of or relating to Castile or its people or language</td></tr>
 <tr><td>castings</td><td>castingṡ</td><td>cast-ing-s</td><td>cast-ing-ṡ</td><td></td></tr>
 <tr><td>castles</td><td>càstl𝕖ṡ</td><td>cast-le-s</td><td>càst-l𝕖-ṡ</td><td></td></tr>
 <tr><td>castaway</td><td>caståwāy</td><td>cast-a-way</td><td>cast-å-wāy</td><td>n. a shipwrecked person</td></tr>
+<tr><td>castigation</td><td>castigātio̊n</td><td>cast-ig-at-ion</td><td>cast-ig-āt-io̊n</td><td>n. a severe scolding<br>n. verbal punishment</td></tr>
 <tr><td>forecast</td><td>for𝕖càst</td><td>fore-cast</td><td>for𝕖-càst</td><td>v. to predict what will happen in the future<br>n. a prediction of future events</td></tr>
 <tr><td>forecasted</td><td>for𝕖castėd</td><td>fore-cast-ed</td><td>for𝕖-cast-ėd</td><td>v. predict in advance</td></tr>
 <tr><td>forecaster</td><td>for𝕖caste̊r</td><td>fore-cast-er</td><td>for𝕖-cast-e̊r</td><td>n. someone who makes predictions of the future</td></tr>
@@ -794,17 +812,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>newscast</td><td>new̄ṡcàst</td><td>new-s-cast</td><td>new̄-ṡ-càst</td><td>n. a broadcast of news or commentary on the news</td></tr>
 <tr><td>castanet</td><td>castånet</td><td>castan-et</td><td>castån-et</td><td>n. See Castanets.</td></tr>
 <tr><td>caste</td><td>caste</td><td>caste</td><td>caste</td><td>n. a hereditary social class system<br>n. a social class distinguished by rank or wealth</td></tr>
-<tr><td>castigate</td><td>castigāte</td><td>castig-ate</td><td>castig-āte</td><td>v. inflict severe punishment on</td></tr>
-<tr><td>castigation</td><td>castigātio̊n</td><td>castig-at-ion</td><td>castig-āt-io̊n</td><td>n. a severe scolding<br>n. verbal punishment</td></tr>
-<tr><td>castilian</td><td>castiliån</td><td>castil-ian</td><td>castil-iån</td><td>n. a native or inhabitant of Castile<br>a. of or relating to Castile or its people or language</td></tr>
 <tr><td>castrate</td><td>castrāte</td><td>castr-ate</td><td>castr-āte</td><td>vt. to remove the testicles of a male animal</td></tr>
 <tr><td>castrated</td><td>castrātėd</td><td>castr-at-ed</td><td>castr-āt-ėd</td><td>a. deprived of sexual capacity or sexual attributes</td></tr>
 <tr><td>castration</td><td>castrātio̊n</td><td>castr-at-ion</td><td>castr-āt-io̊n</td><td>n. neutering a male animal by removing the testicles</td></tr>
 <tr><td>castrato</td><td>castràtō</td><td>castr-at-o</td><td>castr-àt-ō</td><td>n. a male singer who was castrated before puberty and retains a soprano or alto voice</td></tr>
-<tr><td>casuistry</td><td>cas̃ūistrẏ</td><td>casu-ist-ry</td><td>cas̃ū-ist-rẏ</td><td>n. argumentation that is specious or excessively subtle and intended to be misleading<br>n. moral philosophy applying general ethical principles to resolve moral dilemmas</td></tr>
 <tr><td>cat</td><td>cat</td><td>cat</td><td>cat</td><td>n. a small domesticated carnivorous mammal with soft fur</td></tr>
 <tr><td>cater</td><td>cāte̊r</td><td>cat-er</td><td>cāt-e̊r</td><td>v. to provide food and drink for an event<br>v. to provide what is needed or desired</td></tr>
 <tr><td>catkin</td><td>catkin</td><td>cat-kin</td><td>cat-kin</td><td>n. a cylindrical spikelike inflorescence</td></tr>
+<tr><td>catlike</td><td>catlīke</td><td>cat-like</td><td>cat-līke</td><td>a. resembling a cat in movement or behavior</td></tr>
 <tr><td>catnap</td><td>catnap</td><td>cat-nap</td><td>cat-nap</td><td>n. sleeping for a short period of time<br>v. take a siesta</td></tr>
 <tr><td>catnip</td><td>catnip</td><td>cat-nip</td><td>cat-nip</td><td>n. a hairy aromatic perennial herb that is strongly attractive to cats</td></tr>
 <tr><td>cats</td><td>cats</td><td>cat-s</td><td>cat-s</td><td></td></tr>
@@ -817,14 +832,13 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>catering</td><td>cāte̊ring</td><td>cat-er-ing</td><td>cāt-e̊r-ing</td><td>n. providing food and services</td></tr>
 <tr><td>caters</td><td>cāte̊rṡ</td><td>cat-er-s</td><td>cāt-e̊r-ṡ</td><td></td></tr>
 <tr><td>caterwaul</td><td>cate̊rwãul</td><td>cat-er-waul</td><td>cat-e̊r-wãul</td><td>n. the yowling sound made by a cat in heat</td></tr>
+<tr><td>caterpillar</td><td>cate̊rpillår</td><td>cat-er-pill-ar</td><td>cat-e̊r-pill-år</td><td>n. the larva of a butterfly or moth</td></tr>
 <tr><td>caterers</td><td>cāte̊re̊rṡ</td><td>cat-er-er-s</td><td>cāt-e̊r-e̊r-ṡ</td><td></td></tr>
 <tr><td>tomcat</td><td>tomcat</td><td>tom-cat</td><td>tom-cat</td><td>n. male cat</td></tr>
 <tr><td>pussycat</td><td>pùssẏcat</td><td>puss-y-cat</td><td>pùss-ẏ-cat</td><td>n. a person who is regarded as easygoing and agreeable<br>n. a young or domesticated cat</td></tr>
-<tr><td>catalan</td><td>catålan</td><td>catalan</td><td>catålan</td><td>a. relating to Catalonia or its people or language<br>n. a native or inhabitant of Catalonia</td></tr>
+<tr><td>catalan</td><td>catålan</td><td>catal-an</td><td>catål-an</td><td>a. relating to Catalonia or its people or language<br>n. a native or inhabitant of Catalonia</td></tr>
 <tr><td>catalonian</td><td>catålōniån</td><td>cata-lon-ian</td><td>catå-lōn-iån</td><td>a. of or relating to Catalonia or its people or culture</td></tr>
-<tr><td>catalpa</td><td>catalpå</td><td>catalpa</td><td>catalpå</td><td>n. a tree with large leaves, white flowers and long slender pods</td></tr>
-<tr><td>catarrh</td><td>cåtàrr𝕙</td><td>catarrh</td><td>cåtàrr𝕙</td><td>n. inflammation of the nose and throat with increased mucus</td></tr>
-<tr><td>catatonic</td><td>catåtonic</td><td>cataton-ic</td><td>catåton-ic</td><td>a. characterized by catatonia especially either rigidity or extreme laxness of limbs</td></tr>
+<tr><td>catalpa</td><td>catalpå</td><td>catalp-a</td><td>catalp-å</td><td>n. a tree with large leaves, white flowers and long slender pods</td></tr>
 <tr><td>catch</td><td>catch</td><td>catch</td><td>catch</td><td>v. to capture or seize something that is moving<br>n. an act of catching something</td></tr>
 <tr><td>caught</td><td>cãu𝕘𝕙t</td><td>caught</td><td>cãu𝕘𝕙t</td><td>v. past tense and past participle of catch</td></tr>
 <tr><td>catchable</td><td>catchåble</td><td>catch-able</td><td>catch-åble</td><td>a. capable of being caught</td></tr>
@@ -837,18 +851,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>catchword</td><td>catchwo̊rd</td><td>catch-word</td><td>catch-wo̊rd</td><td>n. a favorite saying of a sect or political group<br>n. a word at the top of a dictionary page indicating the first or last item on that page</td></tr>
 <tr><td>catchy</td><td>catchẏ</td><td>catch-y</td><td>catch-ẏ</td><td>a. having concealed difficulty<br>a. having an appealing melody</td></tr>
 <tr><td>catchups</td><td>catchûps</td><td>catch-up-s</td><td>catch-ûp-s</td><td></td></tr>
-<tr><td>catsups</td><td>catsůps</td><td>cats-up-s</td><td>cats-ůp-s</td><td></td></tr>
 <tr><td>gnatcatcher</td><td>𝕘natcatche̊r</td><td>gnat-catch-er</td><td>𝕘nat-catch-e̊r</td><td>n. very small North American and South American warblers</td></tr>
 <tr><td>uncatchable</td><td>ûncatchåble</td><td>un-catch-able</td><td>ûn-catch-åble</td><td>a. not able to be caught</td></tr>
-<tr><td>ketchups</td><td>ketchûps</td><td>ketchup-s</td><td>ketchûp-s</td><td></td></tr>
 <tr><td>cate</td><td>cāte</td><td>cate</td><td>cāte</td><td>n. a choice food; a delicacy</td></tr>
-<tr><td>catechesis</td><td>catėc𝕙ēsis</td><td>catech-esis</td><td>catėc𝕙-ēsis</td><td>n. oral religious instruction (as before baptism or confirmation)</td></tr>
 <tr><td>catechin</td><td>catėchin</td><td>catech-in</td><td>catėch-in</td><td>n. a tannic acid that is extracted from black catechu as a white crystalline substance</td></tr>
-<tr><td>catechism</td><td>catėc𝕙iṡm</td><td>catech-ism</td><td>catėc𝕙-iṡm</td><td>n. a series of questions to elicit views<br>n. a book summarizing Christian principles in questions and answers</td></tr>
-<tr><td>catechist</td><td>catėc𝕙ist</td><td>catech-ist</td><td>catėc𝕙-ist</td><td>n. one who instructs people in the principles of religion</td></tr>
-<tr><td>catechumen</td><td>catėc𝕙ūme̊n</td><td>catech-u-men</td><td>catėc𝕙-ū-me̊n</td><td>n. a new convert being taught the principles of Christianity by a catechist</td></tr>
-<tr><td>catechetical</td><td>catėc𝕙eticål</td><td>catech-et-ic-al</td><td>catėc𝕙-et-ic-ål</td><td>a. of or relating to or involving catechesis</td></tr>
-<tr><td>catecholamine</td><td>catėc𝕙olåmĩne</td><td>catechol-am-ine</td><td>catėc𝕙ol-åm-ĩne</td><td>n. a group of chemicals including epinephrine and norepinephrine from the adrenal medulla</td></tr>
+<tr><td>catecholamine</td><td>catėc𝕙olåmĩne</td><td>catech-ol-am-ine</td><td>catėc𝕙-ol-åm-ĩne</td><td>n. a group of chemicals including epinephrine and norepinephrine from the adrenal medulla</td></tr>
 <tr><td>category</td><td>catėgo̊ry</td><td>categ-ory</td><td>catėg-o̊ry</td><td>n. a class or division of people or things with shared characteristics</td></tr>
 <tr><td>categorize</td><td>catėgo̊rīze</td><td>categ-or-ize</td><td>catėg-o̊r-īze</td><td>v. place into or assign to a category</td></tr>
 <tr><td>categorical</td><td>catėgoricål</td><td>categ-or-ic-al</td><td>catėg-or-ic-ål</td><td>a. unambiguously explicit and direct</td></tr>
@@ -860,27 +867,23 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>catenate</td><td>cate̊nāte</td><td>caten-ate</td><td>cate̊n-āte</td><td>vt. to connect in a series or chain</td></tr>
 <tr><td>concatenate</td><td>co̊ncate̊nāte</td><td>con-caten-ate</td><td>co̊n-cate̊n-āte</td><td>vt. to link together in a series or chain</td></tr>
 <tr><td>concatenation</td><td>co̊ncate̊nātio̊n</td><td>con-caten-at-ion</td><td>co̊n-cate̊n-āt-io̊n</td><td>n. a series of linked or connected things</td></tr>
-<tr><td>caterpillar</td><td>cate̊rpillår</td><td>cater-pillar</td><td>cate̊r-pillår</td><td>n. the larva of a butterfly or moth</td></tr>
 <tr><td>cathedral</td><td>cåthēdrål</td><td>cath-e-dr-al</td><td>cåth-ē-dr-ål</td><td>n. the principal church of a diocese</td></tr>
-<tr><td>catharsis</td><td>cathàrsis</td><td>catharsis</td><td>cathàrsis</td><td>n. purging of emotional tensions</td></tr>
 <tr><td>cathartic</td><td>cathàrtic</td><td>cathart-ic</td><td>cathàrt-ic</td><td>a. emotionally purging; strongly laxative<br>n. a laxative</td></tr>
+<tr><td>catharsis</td><td>cathàrsis</td><td>cathar-sis</td><td>cathàr-sis</td><td>n. purging of emotional tensions</td></tr>
 <tr><td>catheter</td><td>cathete̊r</td><td>cathet-er</td><td>cathet-e̊r</td><td>n. a thin tube inserted into the body to introduce or withdraw fluids</td></tr>
-<tr><td>cathexis</td><td>cathexis</td><td>cathexis</td><td>cathexis</td><td>n. the concentration of mental energy on one particular person or idea</td></tr>
-<tr><td>cathode</td><td>cathōde</td><td>cathode</td><td>cathōde</td><td>n. a negatively charged electrode that is the source of electrons in a device</td></tr>
 <tr><td>Catholic</td><td>Catho̊lic</td><td>Cathol-ic</td><td>Catho̊l-ic</td><td>a. relating to the Roman Catholic Church<br>n. a member of the Catholic Church</td></tr>
 <tr><td>Catholicism</td><td>Catholiciṡm</td><td>Cathol-ic-ism</td><td>Cathol-ic-iṡm</td><td>n. the faith and practices of the Catholic Church</td></tr>
 <tr><td>catholicity</td><td>catho̊licitẏ</td><td>cathol-ic-ity</td><td>catho̊l-ic-itẏ</td><td>n the beliefs and practices of a Catholic Church<br>n the quality of being universal; existing everywhere</td></tr>
 <tr><td>catholic</td><td>cath𝕠lic</td><td></td><td></td><td>a. relating to the Roman Catholic Church<br>n. a member of the Catholic Church</td></tr>
-<tr><td>cation</td><td>catīo̊n</td><td>cation</td><td>catīo̊n</td><td>n. a positively charged ion</td></tr>
 <tr><td>catsup</td><td>catsůp</td><td>catsup</td><td>catsůp</td><td>n. thick spicy sauce made from tomatoes</td></tr>
+<tr><td>catsups</td><td>catsůps</td><td>catsup-s</td><td>catsůp-s</td><td></td></tr>
 <tr><td>cattle</td><td>cattle</td><td>catt-le</td><td>catt-le</td><td>n. large domesticated animals raised for meat, milk, or leather</td></tr>
-<tr><td>cattleman</td><td>cattl𝕖mån</td><td>cattle-man</td><td>cattl𝕖-mån</td><td>n. a man who raises (or tends) cattle</td></tr>
+<tr><td>cattleman</td><td>cattl𝕖mån</td><td>catt-le-man</td><td>catt-l𝕖-mån</td><td>n. a man who raises (or tends) cattle</td></tr>
+<tr><td>caucus</td><td>cãucůs</td><td>cauc-us</td><td>cãuc-ůs</td><td>n. a closed political meeting<br>v. meet to select a candidate or promote a policy</td></tr>
 <tr><td>caucasian</td><td>cãucāṡiån</td><td>caucas-ian</td><td>cãucāṡ-iån</td><td>a. of or relating to white people; of the Caucasus<br>n. a white person</td></tr>
-<tr><td>caucus</td><td>cãucůs</td><td>caucus</td><td>cãucůs</td><td>n. a closed political meeting<br>v. meet to select a candidate or promote a policy</td></tr>
 <tr><td>caudal</td><td>cãudål</td><td>caud-al</td><td>cãud-ål</td><td>a. constituting or relating to a tail<br>a. situated in or directed toward the tail</td></tr>
-<tr><td>caudillo</td><td>cãudillō</td><td>caudillo</td><td>cãudillō</td><td>n. a Spanish or Latin American military dictator or political leader</td></tr>
+<tr><td>caudillo</td><td>cãudillō</td><td>caud-ill-o</td><td>cãud-ill-ō</td><td>n. a Spanish or Latin American military dictator or political leader</td></tr>
 <tr><td>caul</td><td>cãul</td><td>caul</td><td>cãul</td><td>n. the inner membrane of embryos in higher vertebrates</td></tr>
-<tr><td>cauldron</td><td>cãuldro̊n</td><td>cauldron</td><td>cãuldro̊n</td><td>n. a large pot for boiling</td></tr>
 <tr><td>caulk</td><td>cãu𝕝k</td><td>caulk</td><td>cãu𝕝k</td><td>v. to seal a gap with waterproof filler</td></tr>
 <tr><td>caulking</td><td>cãu𝕝king</td><td>caulk-ing</td><td>cãu𝕝k-ing</td><td>n. a waterproof filler and sealant used in building and repair</td></tr>
 <tr><td>cause</td><td>cãuse</td><td>cause</td><td>cãuse</td><td>n. a person or thing that gives rise to an action or condition<br>vt. to make something happen</td></tr>
@@ -898,22 +901,27 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>caustic</td><td>cãustic</td><td>caust-ic</td><td>cãust-ic</td><td>n. a substance that burns tissue<br>a. capable of destroying by chemical action</td></tr>
 <tr><td>caustically</td><td>cãusticållẏ</td><td>caust-ic-al-ly</td><td>cãust-ic-ål-lẏ</td><td>adv. in a caustic vitriolic manner</td></tr>
 <tr><td>encaustic</td><td>encãustic</td><td>en-caust-ic</td><td>en-cãust-ic</td><td>n. paint consisting of pigment mixed with melted beeswax, fixed with heat</td></tr>
-<tr><td>cautery</td><td>cãute̊rẏ</td><td>caut-ery</td><td>cãut-e̊rẏ</td><td>n. an instrument or substance used to destroy tissue by burning<br>n. the act of destroying tissue by burning</td></tr>
 <tr><td>caution</td><td>cãutio̊n</td><td>caut-ion</td><td>cãut-io̊n</td><td>n. the trait of being cautious; a warning<br>v. to warn strongly; to put on guard</td></tr>
 <tr><td>cautious</td><td>cãutio̊us</td><td>caut-ious</td><td>cãut-io̊us</td><td>a. showing careful forethought; avoiding excess</td></tr>
 <tr><td>cautionary</td><td>cãutio̊nårẏ</td><td>caut-ion-ary</td><td>cãut-io̊n-årẏ</td><td>a. serving as a warning</td></tr>
 <tr><td>cauterize</td><td>cãute̊rīze</td><td>caut-er-ize</td><td>cãut-e̊r-īze</td><td>v. burn, sear, or freeze (tissue) using a hot iron or electric current or a caustic agent</td></tr>
 <tr><td>cautiously</td><td>cãutio̊uslẏ</td><td>caut-ious-ly</td><td>cãut-io̊us-lẏ</td><td>adv. with caution or prudence</td></tr>
 <tr><td>cautiousness</td><td>cãutio̊usnėss</td><td>caut-ious-ness</td><td>cãut-io̊us-nėss</td><td>n. the trait of being cautious; being attentive to possible danger</td></tr>
+<tr><td>cautery</td><td>cãute̊rẏ</td><td>caut-er-y</td><td>cãut-e̊r-ẏ</td><td>n. an instrument or substance used to destroy tissue by burning<br>n. the act of destroying tissue by burning</td></tr>
 <tr><td>incautious</td><td>incãutio̊us</td><td>in-caut-ious</td><td>in-cãut-io̊us</td><td>a. lacking in caution</td></tr>
 <tr><td>precaution</td><td>prėcãutio̊n</td><td>pre-caut-ion</td><td>prė-cãut-io̊n</td><td>n. a measure taken to prevent something undesirable</td></tr>
 <tr><td>precautionary</td><td>prėcãutio̊nårẏ</td><td>pre-caut-ion-ary</td><td>prė-cãut-io̊n-årẏ</td><td>a. taken in advance to protect against possible danger</td></tr>
+<tr><td>electrocautery</td><td>ėlectrōcãute̊rẏ</td><td>e-lectr-o-caut-er-y</td><td>ė-lectr-ō-cãut-e̊r-ẏ</td><td>n. application of a needle heated by an electric current to destroy tissue</td></tr>
 <tr><td>cave</td><td>cāve</td><td>cave</td><td>cāve</td><td>n. a large hole in the side of a cliff or under the ground<br>v. to explore caves</td></tr>
+<tr><td>cava</td><td>càvå</td><td>cav-a</td><td>càv-å</td><td>n. a large vein that returns blood to the heart from the lower half of the body</td></tr>
 <tr><td>caver</td><td>cāve̊r</td><td>cav-er</td><td>cāv-e̊r</td><td>n. a person who explores caves</td></tr>
+<tr><td>cavern</td><td>cave̊rn</td><td>cav-ern</td><td>cav-e̊rn</td><td>n. a large cave<br>n. any large dark enclosed space</td></tr>
 <tr><td>caving</td><td>cāving</td><td>cav-ing</td><td>cāv-ing</td><td>n. the sport of exploring natural caves</td></tr>
 <tr><td>cavity</td><td>cavitẏ</td><td>cav-ity</td><td>cav-itẏ</td><td>n. an empty space within a solid body<br>n. a hole in a tooth</td></tr>
 <tr><td>caveman</td><td>cāv𝕖mån</td><td>cave-man</td><td>cāv𝕖-mån</td><td>n. someone who lives in a cave</td></tr>
 <tr><td>caves</td><td>cāv𝕖ṡ</td><td>cave-s</td><td>cāv𝕖-ṡ</td><td></td></tr>
+<tr><td>cavernous</td><td>cave̊rno̊us</td><td>cav-ern-ous</td><td>cav-e̊rn-o̊us</td><td>a. being or suggesting a cavern</td></tr>
+<tr><td>cavitation</td><td>cavitātio̊n</td><td>cav-it-at-ion</td><td>cav-it-āt-io̊n</td><td>n. the formation of cavities in a substance</td></tr>
 <tr><td>concave</td><td>concāve</td><td>con-cave</td><td>con-cāve</td><td>a. curving inward</td></tr>
 <tr><td>concavity</td><td>co̊ncavitẏ</td><td>con-cav-ity</td><td>co̊n-cav-itẏ</td><td>n. the property possessed by a concave shape</td></tr>
 <tr><td>excavate</td><td>excåvāte</td><td>ex-cav-ate</td><td>ex-cåv-āte</td><td>v. dig out; form by hollowing</td></tr>
@@ -921,19 +929,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>excavation</td><td>excåvātio̊n</td><td>ex-cav-at-ion</td><td>ex-cåv-āt-io̊n</td><td>n. the act of digging; a hole made by digging</td></tr>
 <tr><td>excavator</td><td>excåvāto̊r</td><td>ex-cav-at-or</td><td>ex-cåv-āt-o̊r</td><td>n. a machine used for digging</td></tr>
 <tr><td>unexcavated</td><td>ûnexcåvātėd</td><td>un-ex-cav-at-ed</td><td>ûn-ex-cåv-āt-ėd</td><td>a. not excavated or dug out</td></tr>
-<tr><td>cava</td><td>càvå</td><td>cava</td><td>càvå</td><td>n. a large vein that returns blood to the heart from the lower half of the body</td></tr>
+<tr><td>cavalcade</td><td>cavålcāde</td><td>caval-cade</td><td>cavål-cāde</td><td>n. a procession of people traveling on horseback</td></tr>
 <tr><td>cavalier</td><td>cavåliēr</td><td>caval-ier</td><td>cavål-iēr</td><td>n. a gallant or courtly gentleman<br>a. given to haughty disregard of others</td></tr>
-<tr><td>cavalry</td><td>cavålrẏ</td><td>cavalr-y</td><td>cavålr-ẏ</td><td>n. troops trained to fight on horseback</td></tr>
+<tr><td>cavalry</td><td>cavålrẏ</td><td>caval-ry</td><td>cavål-rẏ</td><td>n. troops trained to fight on horseback</td></tr>
 <tr><td>cavalierly</td><td>cavåliērlẏ</td><td>caval-ier-ly</td><td>cavål-iēr-lẏ</td><td>adv. in a proud and domineering manner</td></tr>
-<tr><td>cavalryman</td><td>cavålrẏmån</td><td>cavalr-y-man</td><td>cavålr-ẏ-mån</td><td>n. a soldier mounted on horseback</td></tr>
-<tr><td>cavalcade</td><td>cavålcāde</td><td>cavalcade</td><td>cavålcāde</td><td>n. a procession of people traveling on horseback</td></tr>
-<tr><td>caveat</td><td>cavėat</td><td>caveat</td><td>cavėat</td><td>n. a warning or caution</td></tr>
+<tr><td>cavalryman</td><td>cavålrẏmån</td><td>caval-ry-man</td><td>cavål-rẏ-mån</td><td>n. a soldier mounted on horseback</td></tr>
+<tr><td>caveat</td><td>cavėat</td><td>cave-at</td><td>cavė-at</td><td>n. a warning or caution</td></tr>
 <tr><td>cavendish</td><td>cave̊ndish</td><td>cavend-ish</td><td>cave̊nd-ish</td><td>n. a type of pressed tobacco</td></tr>
-<tr><td>cavern</td><td>cave̊rn</td><td>cavern</td><td>cave̊rn</td><td>n. a large cave<br>n. any large dark enclosed space</td></tr>
-<tr><td>cavernous</td><td>cave̊rno̊us</td><td>cavern-ous</td><td>cave̊rn-o̊us</td><td>a. being or suggesting a cavern</td></tr>
 <tr><td>caviar</td><td>caviàr</td><td>caviar</td><td>caviàr</td><td>n. the salted eggs of sturgeon, eaten as a delicacy</td></tr>
 <tr><td>cavil</td><td>cavi̊l</td><td>cavil</td><td>cavi̊l</td><td>v. raise trivial objections</td></tr>
-<tr><td>cavitation</td><td>cavitātio̊n</td><td>cavit-at-ion</td><td>cavit-āt-io̊n</td><td>n. the formation of cavities in a substance</td></tr>
 <tr><td>cavort</td><td>cåvort</td><td>cavort</td><td>cåvort</td><td>v. to play boisterously</td></tr>
 <tr><td>caw</td><td>cãw</td><td>caw</td><td>cãw</td><td>n. the sound made by corvine birds<br>vi. utter a cry characteristic of crows</td></tr>
 <tr><td>cawing</td><td>cãwing</td><td>caw-ing</td><td>cãw-ing</td><td>v. utter a cry, characteristic of crows, rooks, or ravens</td></tr>
@@ -953,18 +957,23 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>concealment</td><td>co̊ncēalme̊nt</td><td>con-ceal-ment</td><td>co̊n-cēal-me̊nt</td><td>n. the activity of keeping something secret</td></tr>
 <tr><td>unconcealed</td><td>ûnco̊ncēal𝕖d</td><td>un-con-ceal-ed</td><td>ûn-co̊n-cēal-𝕖d</td><td>a. not concealed or hidden</td></tr>
 <tr><td>ocean</td><td>ōcėån</td><td>o-ce-an</td><td>ō-cė-ån</td><td>n. a very large expanse of sea<br>n. a very large amount or number of something</td></tr>
+<tr><td>oceanarium</td><td>ōcėånāriům</td><td>o-ce-an-arium</td><td>ō-cė-ån-āriům</td><td>n. a large aquarium featuring marine animals</td></tr>
 <tr><td>Oceania</td><td>Ōcėāniå</td><td>O-ce-an-ia</td><td>Ō-cė-ān-iå</td><td>n. a region of the Pacific islands</td></tr>
 <tr><td>oceanic</td><td>ōcėanic</td><td>o-ce-an-ic</td><td>ō-cė-an-ic</td><td>a. relating to or occurring in the open ocean</td></tr>
 <tr><td>oceans</td><td>ōċe̊anṡ</td><td>o-ce-an-s</td><td>ō-ċe̊-an-ṡ</td><td></td></tr>
-<tr><td>ceanothus</td><td>cēanothůs</td><td>ceanothus</td><td>cēanothůs</td><td>n. a shrub of the genus Ceanothus</td></tr>
+<tr><td>transoceanic</td><td>tranṡōcėanic</td><td>trans-o-ce-an-ic</td><td>tranṡ-ō-cė-an-ic</td><td>a. on or from the other side of an ocean</td></tr>
+<tr><td>ceanothus</td><td>cēanothůs</td><td>ceanoth-us</td><td>cēanoth-ůs</td><td>n. a shrub of the genus Ceanothus</td></tr>
 <tr><td>cease</td><td>cēase</td><td>cease</td><td>cēase</td><td>v. bring or come to an end</td></tr>
 <tr><td>ceased</td><td>cēas𝕖ḋ</td><td>ceas-ed</td><td>cēas-𝕖ḋ</td><td></td></tr>
 <tr><td>ceasing</td><td>cēasing</td><td>ceas-ing</td><td>cēas-ing</td><td></td></tr>
 <tr><td>ceaseless</td><td>cēas𝕖lėss</td><td>cease-less</td><td>cēas𝕖-lėss</td><td>a. uninterrupted in time and indefinitely long continuing</td></tr>
 <tr><td>ceases</td><td>cēasėṡ</td><td>cease-s</td><td>cēasė-ṡ</td><td></td></tr>
+<tr><td>cessation</td><td>cessātio̊n</td><td>cess-at-ion</td><td>cess-āt-io̊n</td><td>n. a stopping or bringing to an end</td></tr>
 <tr><td>ceaselessly</td><td>cēas𝕖lėsslẏ</td><td>cease-less-ly</td><td>cēas𝕖-lėss-lẏ</td><td>adv. with unflagging resolve; without stopping</td></tr>
 <tr><td>decease</td><td>dėcēase</td><td>de-cease</td><td>dė-cēase</td><td>n. the event of dying or departure from life<br>v. pass from physical life</td></tr>
 <tr><td>deceased</td><td>dėcēas𝕖ḋ</td><td>de-ceas-ed</td><td>dė-cēas-𝕖ḋ</td><td>n. someone who is no longer alive<br>a. dead</td></tr>
+<tr><td>incessant</td><td>incessånt</td><td>in-cess-ant</td><td>in-cess-ånt</td><td>a. continuing without pause or interruption</td></tr>
+<tr><td>incessantly</td><td>incessåntlẏ</td><td>in-cess-ant-ly</td><td>in-cess-ånt-lẏ</td><td>adv. without interruption</td></tr>
 <tr><td>surcease</td><td>sůrcēase</td><td>sur-cease</td><td>sůr-cēase</td><td>n. a stopping</td></tr>
 <tr><td>unceasing</td><td>ûncēasing</td><td>un-ceas-ing</td><td>ûn-cēas-ing</td><td>a. continuing forever or indefinitely</td></tr>
 <tr><td>unceasingly</td><td>ûncēasinglẏ</td><td>un-ceas-ing-ly</td><td>ûn-cēas-ing-lẏ</td><td>adv. with unflagging resolve</td></tr>
@@ -972,16 +981,19 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cede</td><td>cēde</td><td>cede</td><td>cēde</td><td>v. give over; surrender or relinquish to the physical control of another</td></tr>
 <tr><td>cedar</td><td>cēdår</td><td>ced-ar</td><td>cēd-år</td><td>n. any of numerous trees of the family Cupressaceae that resemble cedars</td></tr>
 <tr><td>ceded</td><td>cēdėd</td><td>ced-ed</td><td>cēd-ėd</td><td>v. give over; surrender or relinquish to the physical control of another</td></tr>
+<tr><td>cession</td><td>cessio̊n</td><td>cess-ion</td><td>cess-io̊n</td><td>n. the act of ceding</td></tr>
 <tr><td>abscess</td><td>abscess</td><td>abs-cess</td><td>abs-cess</td><td>n. a localized collection of pus surrounded by inflamed tissue</td></tr>
 <tr><td>accede</td><td>åccēde</td><td>ac-cede</td><td>åc-cēde</td><td>v. to agree to a demand or request</td></tr>
 <tr><td>access</td><td>access</td><td>ac-cess</td><td>ac-cess</td><td>n. the right or opportunity to use or see something<br>n. a way of entering or leaving<br>vt. to obtain or retrieve information</td></tr>
 <tr><td>antecede</td><td>antėcēde</td><td>ante-cede</td><td>antė-cēde</td><td>vt. to come before in time or order</td></tr>
+<tr><td>accessary</td><td>åccessårẏ</td><td>ac-cess-ary</td><td>åc-cess-årẏ</td><td>n. a person who helps another commit a crime<br>a. supplementary or additional</td></tr>
 <tr><td>abscessed</td><td>abscess𝕖ḋ</td><td>abs-cess-ed</td><td>abs-cess-𝕖ḋ</td><td>a. infected and filled with pus</td></tr>
 <tr><td>accesses</td><td>accessėṡ</td><td>ac-cess-es</td><td>ac-cess-ėṡ</td><td></td></tr>
 <tr><td>antecedence</td><td>antėcēde̊nce</td><td>ante-ced-ence</td><td>antė-cēd-e̊nce</td><td>n. the act of going before in time</td></tr>
 <tr><td>antecedent</td><td>antėcēde̊nt</td><td>ante-ced-ent</td><td>antė-cēd-e̊nt</td><td>n. a preceding occurrence or cause or event<br>n. anything that precedes something similar in time</td></tr>
 <tr><td>accessible</td><td>åccessi̊ble</td><td>ac-cess-ible</td><td>åc-cess-i̊ble</td><td>a. easy to reach or enter<br>a. easy to understand</td></tr>
 <tr><td>accession</td><td>åccessio̊n</td><td>ac-cess-ion</td><td>åc-cess-io̊n</td><td>n. a process of increasing by addition<br>n. the right or act of entering upon a position or office</td></tr>
+<tr><td>acedia</td><td>åcēdiå</td><td>a-ced-ia</td><td>å-cēd-iå</td><td>n. spiritual sloth; listlessness and apathy</td></tr>
 <tr><td>accessory</td><td>åccesso̊ry</td><td>ac-cess-ory</td><td>åc-cess-o̊ry</td><td>n. a supplementary part added to something<br>n. a thing worn or carried to complement an outfit</td></tr>
 <tr><td>accessibility</td><td>accessi̊bilitẏ</td><td>ac-cess-ibil-ity</td><td>ac-cess-i̊bil-itẏ</td><td>n. the quality of being easy to approach or use</td></tr>
 <tr><td>accessorize</td><td>åccesso̊rīze</td><td>ac-cess-or-ize</td><td>åc-cess-o̊r-īze</td><td>v. wear or provide with accessories</td></tr>
@@ -996,19 +1008,23 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>excessively</td><td>ėxcessiv𝕖lẏ</td><td>ex-cess-ive-ly</td><td>ėx-cess-iv𝕖-lẏ</td><td>adv. to a degree exceeding normal or proper limits</td></tr>
 <tr><td>excessiveness</td><td>excessiv𝕖nėss</td><td>ex-cess-ive-ness</td><td>ex-cess-iv𝕖-nėss</td><td>n. immoderation as a consequence of going beyond sufficient or permitted limits</td></tr>
 <tr><td>intercede</td><td>inte̊rcēde</td><td>inter-cede</td><td>inte̊r-cēde</td><td>v. to act between parties with a view to reconciling differences</td></tr>
+<tr><td>intercession</td><td>inte̊rcessio̊n</td><td>inter-cess-ion</td><td>inte̊r-cess-io̊n</td><td>n. a prayer to God on behalf of another person; the act of mediating</td></tr>
+<tr><td>intercessor</td><td>inte̊rcesso̊r</td><td>inter-cess-or</td><td>inte̊r-cess-o̊r</td><td>n. a negotiator who acts as a link between parties</td></tr>
+<tr><td>intercessory</td><td>inte̊rcesso̊rẏ</td><td>inter-cess-ory</td><td>inte̊r-cess-o̊rẏ</td><td>a. pertaining to or characterized by intercession</td></tr>
 <tr><td>necessary</td><td>necėssårẏ</td><td>ne-cess-ary</td><td>ne-cėss-årẏ</td><td>a. that must be; essential<br>a. unavoidably determined by prior circumstances</td></tr>
 <tr><td>necessity</td><td>nėcessitẏ</td><td>ne-cess-ity</td><td>nė-cess-itẏ</td><td>n. the fact of being required or indispensable<br>n. something that is needed</td></tr>
 <tr><td>necessitate</td><td>ne̊cessitāte</td><td>ne-cess-it-ate</td><td>ne̊-cess-it-āte</td><td>v. make necessary; require as inevitable</td></tr>
 <tr><td>necessarily</td><td>necėssårilẏ</td><td>ne-cess-ari-ly</td><td>ne-cėss-åri-lẏ</td><td>adv. as an inevitable result; inevitably</td></tr>
+<tr><td>necessitous</td><td>ne̊cėssito̊us</td><td>ne-cess-it-ous</td><td>ne̊-cėss-it-o̊us</td><td>a. in need; impoverished</td></tr>
 <tr><td>precede</td><td>prėcēde</td><td>pre-cede</td><td>prė-cēde</td><td>v. to come before something in time or order</td></tr>
 <tr><td>proceed</td><td>pro̊cēed</td><td>pro-ceed</td><td>pro̊-cēed</td><td>v. move ahead; travel onward in time or space<br>v. follow a certain course</td></tr>
 <tr><td>process</td><td>prōcess</td><td>pro-cess</td><td>prō-cess</td><td>n. a series of actions or steps taken in order to achieve a result<br>vt. to treat or prepare something by a particular method</td></tr>
-<tr><td>procedural</td><td>pro̊cēdůrål</td><td>pro-cedur-al</td><td>pro̊-cēdůr-ål</td><td>a. relating to procedure</td></tr>
 <tr><td>precedence</td><td>precėde̊nce</td><td>pre-ced-ence</td><td>pre-cėd-e̊nce</td><td>n. status established in order of importance or urgency</td></tr>
 <tr><td>precedent</td><td>precėde̊nt</td><td>pre-ced-ent</td><td>pre-cėd-e̊nt</td><td>n. an earlier event or action regarded as a guide<br>a. preceding in time or order</td></tr>
 <tr><td>processed</td><td>prōcess𝕖ḋ</td><td>pro-cess-ed</td><td>prō-cess-𝕖ḋ</td><td>a. treated or prepared by a special process</td></tr>
 <tr><td>processes</td><td>prōcessėṡ</td><td>pro-cess-es</td><td>prō-cess-ėṡ</td><td></td></tr>
 <tr><td>preceding</td><td>prėcēding</td><td>pre-ced-ing</td><td>prė-cēd-ing</td><td>a. existing or coming before</td></tr>
+<tr><td>precession</td><td>prėcessio̊n</td><td>pre-cess-ion</td><td>prė-cess-io̊n</td><td>n. the motion of a spinning body in which it wobbles so that the axis sweeps out a cone<br>n. the act of preceding in time or order</td></tr>
 <tr><td>proceeding</td><td>pro̊cēeding</td><td>pro-ceed-ing</td><td>pro̊-cēed-ing</td><td>n. a legal action or process</td></tr>
 <tr><td>processing</td><td>prōcessing</td><td>pro-cess-ing</td><td>prō-cess-ing</td><td>n. the act of preparing or treating something according to a procedure</td></tr>
 <tr><td>procession</td><td>pro̊cessio̊n</td><td>pro-cess-ion</td><td>pro̊-cess-io̊n</td><td>n. a group of people or vehicles moving in a line</td></tr>
@@ -1016,12 +1032,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>proceeds</td><td>prōcēedṡ</td><td>pro-ceed-s</td><td>prō-cēed-ṡ</td><td>n. the income arising from a transaction</td></tr>
 <tr><td>procedure</td><td>pro̊cēdůre</td><td>pro-ced-ure</td><td>pro̊-cēd-ůre</td><td>n. a series of actions conducted in a certain order or manner</td></tr>
 <tr><td>processional</td><td>pro̊cessio̊nål</td><td>pro-cess-ion-al</td><td>pro̊-cess-io̊n-ål</td><td>a. of or relating to a procession<br>n. religious music used in a procession</td></tr>
+<tr><td>procedural</td><td>pro̊cēdůrål</td><td>pro-ced-ur-al</td><td>pro̊-cēd-ůr-ål</td><td>a. relating to procedure</td></tr>
+<tr><td>processual</td><td>prōcessūål</td><td>pro-cess-u-al</td><td>prō-cess-ū-ål</td><td>a. relating to or involving a process or processes</td></tr>
 <tr><td>precedential</td><td>prėcėdentiål</td><td>pre-ced-ent-ial</td><td>prė-cėd-ent-iål</td><td>a. having precedence</td></tr>
-<tr><td>procedurally</td><td>pro̊cēdůrållẏ</td><td>pro-cedur-al-ly</td><td>pro̊-cēdůr-ål-lẏ</td><td>adv. in a procedural manner; according to established procedures</td></tr>
 <tr><td>proceedings</td><td>pro̊cēedingṡ</td><td>pro-ceed-ing-s</td><td>pro̊-cēed-ing-ṡ</td><td>n. legal action taken in a court<br>n. a written record of what happened at a meeting</td></tr>
 <tr><td>procedures</td><td>pro̊cēdůr𝕖ṡ</td><td>pro-ced-ure-s</td><td>pro̊-cēd-ůr𝕖-ṡ</td><td></td></tr>
+<tr><td>procedurally</td><td>pro̊cēdůrållẏ</td><td>pro-ced-ur-al-ly</td><td>pro̊-cēd-ůr-ål-lẏ</td><td>adv. in a procedural manner; according to established procedures</td></tr>
 <tr><td>recede</td><td>rėcēde</td><td>re-cede</td><td>rė-cēde</td><td>v. become faint or more distant</td></tr>
+<tr><td>recess</td><td>rēcess</td><td>re-cess</td><td>rē-cess</td><td>n. a break from proceedings<br>n. a small concavity</td></tr>
+<tr><td>recessed</td><td>rēcess𝕖ḋ</td><td>re-cess-ed</td><td>rē-cess-𝕖ḋ</td><td>a. resembling an alcove</td></tr>
+<tr><td>recesses</td><td>rēcessėṡ</td><td>re-cess-es</td><td>rē-cess-ėṡ</td><td></td></tr>
 <tr><td>receding</td><td>rėcēding</td><td>re-ced-ing</td><td>rė-cēd-ing</td><td>a. gradually moving back or becoming more distant</td></tr>
+<tr><td>recession</td><td>rėcessio̊n</td><td>re-cess-ion</td><td>rė-cess-io̊n</td><td>n. a period of temporary economic decline, with reduced trade and industrial activity</td></tr>
+<tr><td>recessive</td><td>rėcessive</td><td>re-cess-ive</td><td>rė-cess-ive</td><td>a. (of genes) producing its characteristic phenotype only when its allele is identical</td></tr>
+<tr><td>recessional</td><td>rėcessio̊nål</td><td>re-cess-ion-al</td><td>rė-cess-io̊n-ål</td><td>n. a hymn sung at the end of a service<br>a. of or relating to receding</td></tr>
+<tr><td>recessionary</td><td>rėcessio̊nårẏ</td><td>re-cess-ion-ary</td><td>rė-cess-io̊n-årẏ</td><td>a. of or pertaining to a recession</td></tr>
 <tr><td>secede</td><td>secēde</td><td>se-cede</td><td>se-cēde</td><td>v. withdraw from an organization or communion</td></tr>
 <tr><td>succeed</td><td>sůccēed</td><td>suc-ceed</td><td>sůc-cēed</td><td>v. attain success or reach a desired goal<br>v. be the successor (of)</td></tr>
 <tr><td>success</td><td>sůccess</td><td>suc-cess</td><td>sůc-cess</td><td>n. the accomplishment of an aim or purpose<br>n. a person or thing that achieves desired results</td></tr>
@@ -1039,14 +1064,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>secessionist</td><td>secessio̊nist</td><td>se-cess-ion-ist</td><td>se-cess-io̊n-ist</td><td>n. an advocate of secessionism</td></tr>
 <tr><td>successfully</td><td>sůccessfůllẏ</td><td>suc-cess-ful-ly</td><td>sůc-cess-fůl-lẏ</td><td>adv. in a successful manner</td></tr>
 <tr><td>successively</td><td>sůccessiv𝕖lẏ</td><td>suc-cess-ive-ly</td><td>sůc-cess-iv𝕖-lẏ</td><td>adv. in proper order or sequence</td></tr>
-<tr><td>abecedarian</td><td>ābēcēdāriån</td><td>a-be-ced-ar-ian</td><td>ā-bē-cēd-ār-iån</td><td>n. a person who is learning the alphabet or basic skills<br>a. relating to the alphabet</td></tr>
+<tr><td>succedaneum</td><td>sůccedånēům</td><td>suc-ced-ane-um</td><td>sůc-ced-ånē-ům</td><td>n. a substitute</td></tr>
+<tr><td>coprocessor</td><td>cōprōcesso̊r</td><td>co-pro-cess-or</td><td>cō-prō-cess-o̊r</td><td>n. an additional processor that works alongside the main processor</td></tr>
 <tr><td>inaccessible</td><td>inaccessi̊ble</td><td>in-ac-cess-ible</td><td>in-ac-cess-i̊ble</td><td>a. not able to be reached or obtained</td></tr>
 <tr><td>inaccessibility</td><td>inaccessi̊bilitẏ</td><td>in-ac-cess-ibil-ity</td><td>in-ac-cess-i̊bil-itẏ</td><td>n. the quality of not being available when needed</td></tr>
 <tr><td>microprocessor</td><td>mīcrōprōcesso̊r</td><td>micro-pro-cess-or</td><td>mīcrō-prō-cess-o̊r</td><td>n. an integrated circuit semiconductor chip that performs the bulk of the processing</td></tr>
+<tr><td>multiprocessor</td><td>mûltiprōcesso̊r</td><td>multi-pro-cess-or</td><td>mûlti-prō-cess-o̊r</td><td>n. a computer that uses two or more processing units under integrated control</td></tr>
 <tr><td>predecessor</td><td>prēdėcesso̊r</td><td>pre-de-cess-or</td><td>prē-dė-cess-o̊r</td><td>n. a person who held a job or office before the current holder</td></tr>
 <tr><td>reprocess</td><td>rėprōcess</td><td>re-pro-cess</td><td>rė-prō-cess</td><td>v. process again or anew</td></tr>
 <tr><td>unnecessary</td><td>ûnnecėssårẏ</td><td>un-ne-cess-ary</td><td>ûn-ne-cėss-årẏ</td><td>a. not needed or necessary</td></tr>
 <tr><td>unnecessarily</td><td>ûnnecėssårilẏ</td><td>un-ne-cess-ari-ly</td><td>ûn-ne-cėss-åri-lẏ</td><td>adv. in an unnecessary manner; without any necessity</td></tr>
+<tr><td>unprocessed</td><td>ûnprōcess𝕖ḋ</td><td>un-pro-cess-ed</td><td>ûn-prō-cess-𝕖ḋ</td><td>a. not altered from an original or natural state</td></tr>
 <tr><td>unprecedented</td><td>ûnprecėde̊ntėd</td><td>un-pre-ced-ent-ed</td><td>ûn-pre-cėd-e̊nt-ėd</td><td>a. never having happened or existed before</td></tr>
 <tr><td>unprecedentedly</td><td>ûnprecėde̊ntėdlẏ</td><td>un-pre-ced-ent-ed-ly</td><td>ûn-pre-cėd-e̊nt-ėd-lẏ</td><td>adv. in an unprecedented manner</td></tr>
 <tr><td>unsuccessful</td><td>ûnsůccessfůl</td><td>un-suc-cess-ful</td><td>ûn-sůc-cess-fůl</td><td>a. not successful; having failed or having an unfavorable outcome</td></tr>
@@ -1054,8 +1082,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>emcee</td><td>emcēe</td><td>em-cee</td><td>em-cēe</td><td>v. act as a master of ceremonies</td></tr>
 <tr><td>exceed</td><td>ėxcēed</td><td>ex-ceed</td><td>ėx-cēed</td><td>vt. to go beyond what is allowed or expected</td></tr>
 <tr><td>exceedingly</td><td>ėxcēedinglẏ</td><td>ex-ceed-ing-ly</td><td>ėx-cēed-ing-lẏ</td><td>adv. to an extreme degree</td></tr>
-<tr><td>ceftriaxone</td><td>ceftriaxōne</td><td>ceftriaxone</td><td>ceftriaxōne</td><td>n. an antibiotic used for severe infections</td></tr>
-<tr><td>ceiba</td><td>cēibå</td><td>ceiba</td><td>cēibå</td><td>n. tropical American trees with palmately compound leaves and showy bell-shaped flowers</td></tr>
+<tr><td>ceftriaxone</td><td>ceftriaxōne</td><td>cef-triax-one</td><td>cef-triax-ōne</td><td>n. an antibiotic used for severe infections</td></tr>
+<tr><td>ceiba</td><td>cēibå</td><td>ceib-a</td><td>cēib-å</td><td>n. tropical American trees with palmately compound leaves and showy bell-shaped flowers</td></tr>
 <tr><td>ceiling</td><td>cēiling</td><td>ceil-ing</td><td>cēil-ing</td><td>n. the overhead upper surface of a covered space<br>n. an upper limit on what is allowed</td></tr>
 <tr><td>ceilings</td><td>cēilingṡ</td><td>ceil-ing-s</td><td>cēil-ing-ṡ</td><td></td></tr>
 <tr><td>ceilidh</td><td>cèili𝕕𝕙</td><td>ceilidh</td><td>cèili𝕕𝕙</td><td>n. an informal social gathering with Scottish or Irish folk music and dancing</td></tr>
@@ -1104,16 +1132,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>excellently</td><td>exce̊lle̊ntlẏ</td><td>ex-cell-ent-ly</td><td>ex-ce̊ll-e̊nt-lẏ</td><td>adv. extremely well</td></tr>
 <tr><td>celadon</td><td>celado̊n</td><td>celadon</td><td>celado̊n</td><td>n. a pale sea-green color; also porcelain or fine pottery of this tint</td></tr>
 <tr><td>celeb</td><td>celeb</td><td>celeb</td><td>celeb</td><td>n. a celebrity; a famous person</td></tr>
-<tr><td>celebrant</td><td>cele̊brånt</td><td>celebr-ant</td><td>cele̊br-ånt</td><td>n. a person who is celebrating<br>n. an officiating priest celebrating the Eucharist</td></tr>
-<tr><td>celebrated</td><td>cele̊brātėd</td><td>celebrat-ed</td><td>cele̊brāt-ėd</td><td>a. widely known and esteemed</td></tr>
-<tr><td>celebrating</td><td>cele̊brāting</td><td>celebrat-ing</td><td>cele̊brāt-ing</td><td>v behave as expected during of holidays or rites<br>v have a celebration<br>v assign great social importance to</td></tr>
-<tr><td>celebration</td><td>cele̊brātio̊n</td><td>celebrat-ion</td><td>cele̊brāt-io̊n</td><td>n. a joyful occasion for special festivities to mark some happy event<br>n. any joyous diversion</td></tr>
-<tr><td>celebrity</td><td>ce̊lebritẏ</td><td>celebr-ity</td><td>ce̊lebr-itẏ</td><td>n. a widely known person<br>n. the state or quality of being widely honored and acclaimed</td></tr>
-<tr><td>celebratory</td><td>cele̊bråto̊rẏ</td><td>celebrat-ory</td><td>cele̊bråt-o̊rẏ</td><td>a. used for celebrating</td></tr>
-<tr><td>celebrities</td><td>ce̊lebriti𝕖ṡ</td><td>celebr-it-ies</td><td>ce̊lebr-it-i𝕖ṡ</td><td></td></tr>
-<tr><td>celebrations</td><td>cele̊brātio̊nṡ</td><td>celebrat-ion-s</td><td>cele̊brāt-io̊n-ṡ</td><td></td></tr>
-<tr><td>uncelebrated</td><td>ûncele̊brātėd</td><td>un-celebrat-ed</td><td>ûn-cele̊brāt-ėd</td><td>a. not celebrated or widely known</td></tr>
 <tr><td>celerity</td><td>celeritẏ</td><td>celer-ity</td><td>celer-itẏ</td><td>n. swiftness of movement or action</td></tr>
+<tr><td>celery</td><td>cele̊rẏ</td><td>celer-y</td><td>cele̊r-ẏ</td><td>n. widely cultivated herb with aromatic leaf stalks that are eaten raw or cooked</td></tr>
 <tr><td>celeriac</td><td>celēriac</td><td>celer-i-ac</td><td>celēr-i-ac</td><td>n. thickened edible aromatic root of a variety of celery plant</td></tr>
 <tr><td>accelerant</td><td>åccele̊rånt</td><td>ac-celer-ant</td><td>åc-cele̊r-ånt</td><td>n. a substance that accelerates a process, especially one that speeds combustion</td></tr>
 <tr><td>accelerate</td><td>accele̊rāte</td><td>ac-celer-ate</td><td>ac-cele̊r-āte</td><td>v. to increase in rate or speed</td></tr>
@@ -1125,10 +1145,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>accelerometer</td><td>åccele̊romėte̊r</td><td>ac-celer-o-met-er</td><td>åc-cele̊r-o-mėt-e̊r</td><td>n. an instrument for measuring the acceleration of aircraft or rockets</td></tr>
 <tr><td>decelerate</td><td>dėcele̊rāte</td><td>de-celer-ate</td><td>dė-cele̊r-āte</td><td>v. to reduce the speed of</td></tr>
 <tr><td>deceleration</td><td>dėcele̊rātio̊n</td><td>de-celer-at-ion</td><td>dė-cele̊r-āt-io̊n</td><td>n. a decrease in the rate of speed</td></tr>
-<tr><td>celery</td><td>cele̊rẏ</td><td>celery</td><td>cele̊rẏ</td><td>n. widely cultivated herb with aromatic leaf stalks that are eaten raw or cooked</td></tr>
 <tr><td>celestial</td><td>ce̊lestiål</td><td>celest-i-al</td><td>ce̊lest-i-ål</td><td>a. of or relating to the sky<br>a. relating to or inhabiting a divine heaven</td></tr>
 <tr><td>subcelestial</td><td>sûbcėlestiål</td><td>sub-celest-i-al</td><td>sûb-cėlest-i-ål</td><td>a. of this world, not heavenly</td></tr>
-<tr><td>celiac</td><td>celiac</td><td>celiac</td><td>celiac</td><td>a. of or relating to the abdomen</td></tr>
+<tr><td>celiac</td><td>celiac</td><td>celi-ac</td><td>celi-ac</td><td>a. of or relating to the abdomen</td></tr>
 <tr><td>celibacy</td><td>celibåcẏ</td><td>celib-acy</td><td>celib-åcẏ</td><td>n. an unmarried status</td></tr>
 <tr><td>celibate</td><td>celibåte</td><td>celib-ate</td><td>celib-åte</td><td>n. a person who abstains from sexual relations<br>a. abstaining from sexual relations</td></tr>
 <tr><td>cell</td><td>cell</td><td>cell</td><td>cell</td><td>n. the smallest unit of living matter<br>n. a small room in a prison<br>n. a device that produces electricity by chemical reaction</td></tr>
@@ -1136,175 +1155,169 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cellblock</td><td>cellblock</td><td>cell-block</td><td>cell-block</td><td>n. a division of a prison consisting of several cells</td></tr>
 <tr><td>cellist</td><td>cellist</td><td>cell-ist</td><td>cell-ist</td><td>n. someone who plays a violoncello</td></tr>
 <tr><td>cellmate</td><td>cellmāte</td><td>cell-mate</td><td>cell-māte</td><td>n. a person who shares a prison cell with another</td></tr>
+<tr><td>cello</td><td>cellō</td><td>cell-o</td><td>cell-ō</td><td>n. a large stringed instrument; seated player holds it upright while playing</td></tr>
 <tr><td>cellphone</td><td>cellphōne</td><td>cell-phone</td><td>cell-phōne</td><td>n. a portable telephone</td></tr>
 <tr><td>cells</td><td>cellṡ</td><td>cell-s</td><td>cell-ṡ</td><td></td></tr>
-<tr><td>cellular</td><td>cellūlår</td><td>cell-u-lar</td><td>cell-ū-lår</td><td>a. relating to or made of cells</td></tr>
-<tr><td>cellularity</td><td>cellūlaritẏ</td><td>cell-u-lar-ity</td><td>cell-ū-lar-itẏ</td><td>n. the state of having cells</td></tr>
+<tr><td>cellular</td><td>cellūlår</td><td>cell-ul-ar</td><td>cell-ūl-år</td><td>a. relating to or made of cells</td></tr>
+<tr><td>cellulite</td><td>cellūlīte</td><td>cell-ul-ite</td><td>cell-ūl-īte</td><td>n. lumpy deposits of body fat especially on women&#x27;s thighs etc.</td></tr>
+<tr><td>cellulitis</td><td>cellūlītis</td><td>cell-ul-itis</td><td>cell-ūl-ītis</td><td>n. an inflammation of body tissue characterized by swelling and redness</td></tr>
+<tr><td>celluloid</td><td>cellūloid</td><td>cell-ul-oid</td><td>cell-ūl-oid</td><td>n. a tough transparent plastic used for film</td></tr>
+<tr><td>cellulose</td><td>cellūlōse</td><td>cell-ul-ose</td><td>cell-ūl-ōse</td><td>n. a polysaccharide that is the chief constituent of all plant tissues and fibers</td></tr>
+<tr><td>cellophane</td><td>cello̊phāne</td><td>cell-o-phane</td><td>cell-o̊-phāne</td><td>n. a transparent paperlike product used for wrapping</td></tr>
+<tr><td>cellularity</td><td>cellūlaritẏ</td><td>cell-ul-ar-ity</td><td>cell-ūl-ar-itẏ</td><td>n. the state of having cells</td></tr>
 <tr><td>acellular</td><td>åcellūlår</td><td>a-cell-ul-ar</td><td>å-cell-ūl-år</td><td>a. not made up of or divided into cells</td></tr>
 <tr><td>extracellular</td><td>extråcellūlår</td><td>extra-cell-ul-ar</td><td>extrå-cell-ūl-år</td><td>a. located or occurring outside a cell or cells</td></tr>
 <tr><td>intercellular</td><td>inte̊rcellūlår</td><td>inter-cell-ul-ar</td><td>inte̊r-cell-ūl-år</td><td>a. located between cells</td></tr>
 <tr><td>intracellular</td><td>intråcellūlår</td><td>intra-cell-ul-ar</td><td>intrå-cell-ūl-år</td><td>a. located or occurring within a cell or cells</td></tr>
-<tr><td>microcellular</td><td>mīcrōcellūlår</td><td>micro-cellular</td><td>mīcrō-cellūlår</td><td>a. having or composed of very small cells</td></tr>
-<tr><td>multicellular</td><td>mûlticellūlår</td><td>multi-cellular</td><td>mûlti-cellūlår</td><td>a. consisting of many cells</td></tr>
-<tr><td>unicellular</td><td>ūnicellūlår</td><td>uni-cellul-ar</td><td>ūni-cellūl-år</td><td>a. having or consisting of a single cell</td></tr>
+<tr><td>microcellular</td><td>mīcrōcellūlår</td><td>micro-cell-ul-ar</td><td>mīcrō-cell-ūl-år</td><td>a. having or composed of very small cells</td></tr>
+<tr><td>multicellular</td><td>mûlticellūlår</td><td>multi-cell-ul-ar</td><td>mûlti-cell-ūl-år</td><td>a. consisting of many cells</td></tr>
+<tr><td>unicellular</td><td>ūnicellūlår</td><td>uni-cell-ul-ar</td><td>ūni-cell-ūl-år</td><td>a. having or consisting of a single cell</td></tr>
 <tr><td>hepatocellular</td><td>hepåtōcellūlår</td><td>hepat-o-cell-ul-ar</td><td>hepåt-ō-cell-ūl-år</td><td>a. of or relating to liver cells</td></tr>
 <tr><td>photocell</td><td>phōtōcell</td><td>phot-o-cell</td><td>phōt-ō-cell</td><td>n. a transducer used to detect and measure light and other radiations</td></tr>
-<tr><td>miscellaneous</td><td>misce̊llānėo̊us</td><td>mis-cellan-eous</td><td>mis-ce̊llān-ėo̊us</td><td>a. consisting of various kinds</td></tr>
-<tr><td>miscellany</td><td>miscellånẏ</td><td>mis-cellan-y</td><td>mis-cellån-ẏ</td><td>n. a collection containing a variety of sorts of things</td></tr>
-<tr><td>cello</td><td>cellō</td><td>cello</td><td>cellō</td><td>n. a large stringed instrument; seated player holds it upright while playing</td></tr>
-<tr><td>cellophane</td><td>cello̊phāne</td><td>cellophane</td><td>cello̊phāne</td><td>n. a transparent paperlike product used for wrapping</td></tr>
-<tr><td>cellulitis</td><td>cellūlītis</td><td>cellul-itis</td><td>cellūl-ītis</td><td>n. an inflammation of body tissue characterized by swelling and redness</td></tr>
-<tr><td>celluloid</td><td>cellūloid</td><td>cellul-oid</td><td>cellūl-oid</td><td>n. a tough transparent plastic used for film</td></tr>
-<tr><td>cellulose</td><td>cellūlōse</td><td>cellul-ose</td><td>cellūl-ōse</td><td>n. a polysaccharide that is the chief constituent of all plant tissues and fibers</td></tr>
-<tr><td>cellulite</td><td>cellūlīte</td><td>cellulite</td><td>cellūlīte</td><td>n. lumpy deposits of body fat especially on women&#x27;s thighs etc.</td></tr>
 <tr><td>excelsior</td><td>excelsio̊r</td><td>ex-cels-ior</td><td>ex-cels-io̊r</td><td>n. thin curly wood shavings used for packing or stuffing</td></tr>
 <tr><td>celsius</td><td>celsiůs</td><td>celsi-us</td><td>celsi-ůs</td><td>a. relating to a temperature scale<br>n. a degree on the Celsius scale</td></tr>
 <tr><td>celt</td><td>celt</td><td>celt</td><td>celt</td><td>n. a member of a group of peoples occupying parts of western Europe in pre-Roman times</td></tr>
 <tr><td>celtic</td><td>celtic</td><td>celt-ic</td><td>celt-ic</td><td>a. relating to the Celts or their languages<br>n. a group of related languages</td></tr>
 <tr><td>cement</td><td>cėment</td><td>cem-ent</td><td>cėm-ent</td><td>n. a powder used with water and sand to make concrete<br>v. to join or strengthen with cement</td></tr>
+<tr><td>cemented</td><td>cėmentėd</td><td>cem-ent-ed</td><td>cėm-ent-ėd</td><td>v. bind or join with or as if with cement</td></tr>
 <tr><td>cementation</td><td>cėme̊ntātio̊n</td><td>cem-ent-at-ion</td><td>cėm-e̊nt-āt-io̊n</td><td>n. the process of binding things together with cement</td></tr>
-<tr><td>cemented</td><td>cėmentėd</td><td>cement-ed</td><td>cėment-ėd</td><td>v. bind or join with or as if with cement</td></tr>
 <tr><td>cemetery</td><td>cemėte̊rẏ</td><td>cemet-ery</td><td>cemėt-e̊rẏ</td><td>n. a place where dead people are buried</td></tr>
 <tr><td>cemeteries</td><td>cemėte̊ri𝕖ṡ</td><td>cemet-er-ies</td><td>cemėt-e̊r-i𝕖ṡ</td><td></td></tr>
 <tr><td>cenozoic</td><td>ceno̊zōic</td><td>cen-o-zo-ic</td><td>cen-o̊-zō-ic</td><td>a. relating to the most recent geological era<br>n. the Cenozoic era</td></tr>
-<tr><td>eocene</td><td>ēo̊cēne</td><td>eo-cen-e</td><td>ēo̊-cēn-e</td><td>a. relating to the earliest epoch of the Tertiary period</td></tr>
-<tr><td>transcend</td><td>transcend</td><td>trans-cend</td><td>trans-cend</td><td>v. to go beyond the range or limits of something</td></tr>
-<tr><td>transcendence</td><td>transcende̊nce</td><td>trans-cend-ence</td><td>trans-cend-e̊nce</td><td>n. a state of being or existence above and beyond the limits of material experience</td></tr>
-<tr><td>transcendent</td><td>transcende̊nt</td><td>trans-cend-ent</td><td>trans-cend-e̊nt</td><td>a. exceeding usual limits; beyond ordinary experience</td></tr>
-<tr><td>transcending</td><td>transcending</td><td>trans-cend-ing</td><td>trans-cend-ing</td><td>v. be greater in scope or size than some standard</td></tr>
-<tr><td>transcendental</td><td>transce̊ndentål</td><td>trans-cend-ent-al</td><td>trans-ce̊nd-ent-ål</td><td>a. emphasizing the intuitive and spiritual above the empirical and material</td></tr>
-<tr><td>transcendentalism</td><td>transce̊ndentåliṡm</td><td>trans-cend-ent-al-ism</td><td>trans-ce̊nd-ent-ål-iṡm</td><td>n. a philosophy emphasizing the intuitive and spiritual above the empirical and material</td></tr>
-<tr><td>transcendentalist</td><td>transce̊ndentålist</td><td>trans-cend-ent-al-ist</td><td>trans-ce̊nd-ent-ål-ist</td><td>n. advocate of transcendentalism</td></tr>
-<tr><td>transcendentally</td><td>transce̊ndentållẏ</td><td>trans-cend-ent-al-ly</td><td>trans-ce̊nd-ent-ål-lẏ</td><td>adv. in a transcendental way</td></tr>
-<tr><td>incendiary</td><td>incendiårẏ</td><td>in-cendi-ary</td><td>in-cendi-årẏ</td><td>a. involving deliberate burning of property<br>a. capable of catching fire spontaneously</td></tr>
-<tr><td>decennial</td><td>dėcenniål</td><td>de-cenn-i-al</td><td>dė-cenn-i-ål</td><td>a. happening every ten years<br>n. a tenth anniversary</td></tr>
+<tr><td>eocene</td><td>ēo̊cēne</td><td>eo-cene</td><td>ēo̊-cēne</td><td>a. relating to the earliest epoch of the Tertiary period</td></tr>
+<tr><td>incendiary</td><td>incendiårẏ</td><td>in-cend-i-ary</td><td>in-cend-i-årẏ</td><td>a. involving deliberate burning of property<br>a. capable of catching fire spontaneously</td></tr>
 <tr><td>cenote</td><td>cenōte</td><td>cenote</td><td>cenōte</td><td>n. a natural pit or sinkhole resulting from the collapse of limestone</td></tr>
 <tr><td>cenotes</td><td>cenōt𝕖s</td><td>cenote-s</td><td>cenōt𝕖-s</td><td>n. a natural pit or sinkhole found in limestone areas</td></tr>
 <tr><td>censer</td><td>cense̊r</td><td>cens-er</td><td>cens-e̊r</td><td>n. a container for burning incense, especially one swung on a chain in a religious ritual</td></tr>
 <tr><td>censor</td><td>censo̊r</td><td>cens-or</td><td>cens-o̊r</td><td>n. an official who examines material to remove objectionable content<br>v. to examine and remove objectionable material</td></tr>
-<tr><td>ascensive</td><td>åscensive</td><td>as-cens-ive</td><td>ås-cens-ive</td><td>a. rising; progressive; tending to emphasize</td></tr>
+<tr><td>censure</td><td>censůre</td><td>cens-ure</td><td>cens-ůre</td><td>n. harsh criticism or disapproval</td></tr>
+<tr><td>census</td><td>censůs</td><td>cens-us</td><td>cens-ůs</td><td>n. an official count of a population</td></tr>
+<tr><td>censored</td><td>censo̊r𝕖d</td><td>cens-or-ed</td><td>cens-o̊r-𝕖d</td><td>a. examined and suppressed if considered objectionable</td></tr>
+<tr><td>censoring</td><td>censo̊ring</td><td>cens-or-ing</td><td>cens-o̊r-ing</td><td>n. the act of deleting or suppressing material considered objectionable</td></tr>
+<tr><td>censorious</td><td>censorio̊us</td><td>cens-or-ious</td><td>cens-or-io̊us</td><td>a. harshly critical or expressing censure</td></tr>
+<tr><td>censorship</td><td>censo̊rship</td><td>cens-or-ship</td><td>cens-o̊r-ship</td><td>n. deleting parts of publications or correspondence or theatrical performances</td></tr>
 <tr><td>incense</td><td>incense</td><td>in-cense</td><td>in-cense</td><td>n. a substance producing a fragrant odor when burned<br>vt. to make angry</td></tr>
 <tr><td>incensed</td><td>incens𝕖ḋ</td><td>in-cens-ed</td><td>in-cens-𝕖ḋ</td><td>a. very angry; enraged</td></tr>
 <tr><td>uncensored</td><td>ûncenso̊r𝕖d</td><td>un-cens-or-ed</td><td>ûn-cens-o̊r-𝕖d</td><td>a. not subject to censorship</td></tr>
-<tr><td>censored</td><td>censo̊r𝕖d</td><td>censor-ed</td><td>censo̊r-𝕖d</td><td>a. examined and suppressed if considered objectionable</td></tr>
-<tr><td>censoring</td><td>censo̊ring</td><td>censor-ing</td><td>censo̊r-ing</td><td>n. the act of deleting or suppressing material considered objectionable</td></tr>
-<tr><td>censorious</td><td>censorio̊us</td><td>censor-ious</td><td>censor-io̊us</td><td>a. harshly critical or expressing censure</td></tr>
-<tr><td>censorship</td><td>censo̊rship</td><td>censor-ship</td><td>censo̊r-ship</td><td>n. deleting parts of publications or correspondence or theatrical performances</td></tr>
-<tr><td>censure</td><td>censůre</td><td>censure</td><td>censůre</td><td>n. harsh criticism or disapproval</td></tr>
-<tr><td>census</td><td>censůs</td><td>census</td><td>censůs</td><td>n. an official count of a population</td></tr>
-<tr><td>concensus</td><td>co̊ncensůs</td><td>con-census</td><td>co̊n-censůs</td><td>n. a general agreement</td></tr>
 <tr><td>cent</td><td>cent</td><td>cent</td><td>cent</td><td>n. a monetary unit equal to one hundredth of a dollar</td></tr>
+<tr><td>centre</td><td>centre̊</td><td>centre</td><td>centre̊</td><td>n. the middle point of something<br>v. to place in the middle</td></tr>
 <tr><td>centaur</td><td>centãur</td><td>cent-aur</td><td>cent-ãur</td><td>n. a mythical being that is half man and half horse</td></tr>
 <tr><td>central</td><td>centrål</td><td>centr-al</td><td>centr-ål</td><td>a. at or constituting the center; principal or most important</td></tr>
-<tr><td>centerboard</td><td>cente̊rbōard</td><td>center-board</td><td>cente̊r-bōard</td><td>n. a retractable fin keel used on sailboats to prevent drifting to leeward</td></tr>
 <tr><td>center</td><td>cente̊r</td><td>cent-er</td><td>cent-e̊r</td><td>n. the middle point or part of something<br>vt. to place in the middle</td></tr>
-<tr><td>centerfield</td><td>cente̊rfiēld</td><td>center-field</td><td>cente̊r-fiēld</td><td>n. the fielding position in the central third of the outfield</td></tr>
-<tr><td>centerfold</td><td>cente̊rfōld</td><td>center-fold</td><td>cente̊r-fōld</td><td>n. a magazine center spread; especially a foldout of a large photograph</td></tr>
 <tr><td>centigrade</td><td>centigrāde</td><td>centi-grade</td><td>centi-grāde</td><td>a. relating to a temperature scale with 100 degrees</td></tr>
 <tr><td>centric</td><td>centric</td><td>centr-ic</td><td>centr-ic</td><td>a. having or situated at or near a center</td></tr>
+<tr><td>centrism</td><td>centriṡm</td><td>centr-ism</td><td>centr-iṡm</td><td>n. a political philosophy of avoiding extremes by taking a moderate position</td></tr>
 <tr><td>centrist</td><td>centrist</td><td>centr-ist</td><td>centr-ist</td><td>n. a person who takes a position in the political center<br>a. supporting a moderate course</td></tr>
-<tr><td>centerline</td><td>cente̊rlīne</td><td>center-line</td><td>cente̊r-līne</td><td>n. a line that bisects a plane figure</td></tr>
-<tr><td>centiliter</td><td>centilite̊r</td><td>centi-liter</td><td>centi-lite̊r</td><td>n. a unit of volume equal to one hundredth of a liter</td></tr>
-<tr><td>centimeter</td><td>centimēte̊r</td><td>centi-meter</td><td>centi-mēte̊r</td><td>n. a metric unit of length equal to one hundredth of a meter</td></tr>
 <tr><td>centimetre</td><td>centimētre</td><td>centi-metre</td><td>centi-mētre</td><td>n. a unit of length equal to one hundredth of a meter</td></tr>
-<tr><td>centerpiece</td><td>cente̊rpiēce</td><td>center-piece</td><td>cente̊r-piēce</td><td>n. the central or most important feature</td></tr>
+<tr><td>centroid</td><td>centroid</td><td>centr-oid</td><td>centr-oid</td><td>n. the center of mass of an object of uniform density</td></tr>
 <tr><td>centipede</td><td>centipēde</td><td>centi-pede</td><td>centi-pēde</td><td>n. a long, many-legged insect</td></tr>
 <tr><td>cents</td><td>cents</td><td>cent-s</td><td>cent-s</td><td></td></tr>
+<tr><td>centrum</td><td>centrům</td><td>centr-um</td><td>centr-ům</td><td>n. the main body of a vertebra</td></tr>
 <tr><td>century</td><td>centůrẏ</td><td>cent-ury</td><td>cent-ůrẏ</td><td>n. a period of one hundred years</td></tr>
-<tr><td>centenarian</td><td>cente̊nāriån</td><td>cent-en-arian</td><td>cent-e̊n-āriån</td><td>n. someone who is at least 100 years old<br>a. being at least 100 years old</td></tr>
 <tr><td>centenary</td><td>centēnårẏ</td><td>cent-en-ary</td><td>cent-ēn-årẏ</td><td>n. the 100th anniversary<br>a. of or relating to a period of 100 years</td></tr>
+<tr><td>centerboard</td><td>cente̊rbōard</td><td>cent-er-board</td><td>cent-e̊r-bōard</td><td>n. a retractable fin keel used on sailboats to prevent drifting to leeward</td></tr>
 <tr><td>centered</td><td>cente̊r𝕖d</td><td>cent-er-ed</td><td>cent-e̊r-𝕖d</td><td>a. being or placed in the center</td></tr>
+<tr><td>centiliter</td><td>centilite̊r</td><td>centi-lit-er</td><td>centi-lit-e̊r</td><td>n. a unit of volume equal to one hundredth of a liter</td></tr>
+<tr><td>centimeter</td><td>centimēte̊r</td><td>centi-met-er</td><td>centi-mēt-e̊r</td><td>n. a metric unit of length equal to one hundredth of a meter</td></tr>
+<tr><td>centerfield</td><td>cente̊rfiēld</td><td>cent-er-field</td><td>cent-e̊r-fiēld</td><td>n. the fielding position in the central third of the outfield</td></tr>
+<tr><td>centerfold</td><td>cente̊rfōld</td><td>cent-er-fold</td><td>cent-e̊r-fōld</td><td>n. a magazine center spread; especially a foldout of a large photograph</td></tr>
+<tr><td>centralise</td><td>centrålīṡe</td><td>centr-al-ise</td><td>centr-ål-īṡe</td><td>vt. to bring activities under central control</td></tr>
+<tr><td>centralism</td><td>centråliṡm</td><td>centr-al-ism</td><td>centr-ål-iṡm</td><td>n. the political policy of concentrating power in a central organization</td></tr>
+<tr><td>centralist</td><td>centrålist</td><td>centr-al-ist</td><td>centr-ål-ist</td><td>a. advocating centralization</td></tr>
+<tr><td>centrality</td><td>centralitẏ</td><td>centr-al-ity</td><td>centr-al-itẏ</td><td>n. the property of being central</td></tr>
+<tr><td>centralize</td><td>centrålīze</td><td>centr-al-ize</td><td>centr-ål-īze</td><td>v. make central</td></tr>
 <tr><td>centering</td><td>cente̊ring</td><td>cent-er-ing</td><td>cent-e̊r-ing</td><td>n. the action of placing something at the center</td></tr>
 <tr><td>centuries</td><td>centůri𝕖ṡ</td><td>cent-ur-ies</td><td>cent-ůr-i𝕖ṡ</td><td></td></tr>
 <tr><td>centurion</td><td>centūrio̊n</td><td>cent-ur-ion</td><td>cent-ūr-io̊n</td><td>n. (ancient Rome) the leader of 100 soldiers</td></tr>
+<tr><td>centrally</td><td>centrållẏ</td><td>centr-al-ly</td><td>centr-ål-lẏ</td><td>adv. in or near a center</td></tr>
+<tr><td>centerline</td><td>cente̊rlīne</td><td>cent-er-line</td><td>cent-e̊r-līne</td><td>n. a line that bisects a plane figure</td></tr>
+<tr><td>centerpiece</td><td>cente̊rpiēce</td><td>cent-er-piece</td><td>cent-e̊r-piēce</td><td>n. the central or most important feature</td></tr>
 <tr><td>centers</td><td>cente̊rṡ</td><td>cent-er-s</td><td>cent-e̊r-ṡ</td><td></td></tr>
 <tr><td>centennial</td><td>centenniål</td><td>cent-enn-i-al</td><td>cent-enn-i-ål</td><td>n. the 100th anniversary<br>a. relating to a 100-year period</td></tr>
+<tr><td>centralized</td><td>centrålīz𝕖d</td><td>centr-al-iz-ed</td><td>centr-ål-īz-𝕖d</td><td>a. drawn toward a center or brought under the control of a central authority</td></tr>
+<tr><td>centenarian</td><td>cente̊nāriån</td><td>cent-en-ar-ian</td><td>cent-e̊n-ār-iån</td><td>n. someone who is at least 100 years old<br>a. being at least 100 years old</td></tr>
+<tr><td>centralizing</td><td>centrålīzing</td><td>centr-al-iz-ing</td><td>centr-ål-īz-ing</td><td>a. tending to draw to a central point</td></tr>
+<tr><td>centralization</td><td>centrålīzātio̊n</td><td>centr-al-iz-at-ion</td><td>centr-ål-īz-āt-io̊n</td><td>n. the act of consolidating power under a central control</td></tr>
 <tr><td>accent</td><td>acce̊nt</td><td>ac-cent</td><td>ac-ce̊nt</td><td>n. a distinctive way of pronouncing words<br>n. emphasis placed on a syllable</td></tr>
-<tr><td>afrocentric</td><td>afrōcentric</td><td>afro-centric</td><td>afrō-centric</td><td>a. centered on or emphasizing African culture and its contributions</td></tr>
 <tr><td>accented</td><td>acce̊ntėd</td><td>ac-cent-ed</td><td>ac-ce̊nt-ėd</td><td>a. bearing a stress or accent</td></tr>
+<tr><td>afrocentric</td><td>afrōcentric</td><td>afro-centr-ic</td><td>afrō-centr-ic</td><td>a. centered on or emphasizing African culture and its contributions</td></tr>
 <tr><td>accents</td><td>acce̊nts</td><td>ac-cent-s</td><td>ac-ce̊nt-s</td><td></td></tr>
 <tr><td>accentual</td><td>accentūål</td><td>ac-cent-u-al</td><td>ac-cent-ū-ål</td><td>a. of or pertaining to accent or stress<br>a. (of verse) having a metric system based on stress rather than syllables or quantity</td></tr>
 <tr><td>accentuate</td><td>accentūāte</td><td>ac-cent-u-ate</td><td>ac-cent-ū-āte</td><td>v. to emphasize or make more noticeable</td></tr>
 <tr><td>accentuated</td><td>accentūātėd</td><td>ac-cent-u-at-ed</td><td>ac-cent-ū-āt-ėd</td><td>v. to stress, single out as important</td></tr>
 <tr><td>accentuation</td><td>accentūātio̊n</td><td>ac-cent-u-at-ion</td><td>ac-cent-ū-āt-io̊n</td><td>n. the use or application of an accent; emphasis</td></tr>
-<tr><td>biocentric</td><td>bīōcentric</td><td>bio-centric</td><td>bīō-centric</td><td>a. considering all forms of life as having intrinsic value</td></tr>
-<tr><td>bicentennial</td><td>bīce̊ntenniål</td><td>bi-centenn-i-al</td><td>bī-ce̊ntenn-i-ål</td><td>n. the 200th anniversary (or the celebration of it)<br>a. of or relating to or completing a period of 200 years</td></tr>
+<tr><td>biocentric</td><td>bīōcentric</td><td>bio-centr-ic</td><td>bīō-centr-ic</td><td>a. considering all forms of life as having intrinsic value</td></tr>
+<tr><td>bicentennial</td><td>bīce̊ntenniål</td><td>bi-cent-enn-i-al</td><td>bī-ce̊nt-enn-i-ål</td><td>n. the 200th anniversary (or the celebration of it)<br>a. of or relating to or completing a period of 200 years</td></tr>
 <tr><td>concentrate</td><td>conce̊ntrāte</td><td>con-centr-ate</td><td>con-ce̊ntr-āte</td><td>v. focus one&#x27;s attention on something<br>v. gather together in a mass<br>n. a concentrated substance</td></tr>
 <tr><td>concentric</td><td>co̊ncentric</td><td>con-centr-ic</td><td>co̊n-centr-ic</td><td>a. having a common center</td></tr>
 <tr><td>concentrated</td><td>conce̊ntrātėd</td><td>con-centr-at-ed</td><td>con-ce̊ntr-āt-ėd</td><td>a. gathered together or made less diffuse<br>a. intensely focused</td></tr>
 <tr><td>concentrating</td><td>conce̊ntrāting</td><td>con-centr-at-ing</td><td>con-ce̊ntr-āt-ing</td><td></td></tr>
 <tr><td>concentration</td><td>conce̊ntrātio̊n</td><td>con-centr-at-ion</td><td>con-ce̊ntr-āt-io̊n</td><td>n. complete attention; intense mental effort<br>n. the strength of a solution; number of molecules of a substance in a given volume</td></tr>
+<tr><td>concentrator</td><td>conce̊ntrāto̊r</td><td>con-centr-at-or</td><td>con-ce̊ntr-āt-o̊r</td><td>n. a device that concentrates a substance or gathers things together</td></tr>
 <tr><td>concentrates</td><td>conce̊ntrāt𝕖s</td><td>con-centr-ate-s</td><td>con-ce̊ntr-āt𝕖-s</td><td></td></tr>
 <tr><td>decent</td><td>dēce̊nt</td><td>de-cent</td><td>dē-ce̊nt</td><td>a. acceptable or of a good enough standard<br>a. treating people fairly and with respect</td></tr>
+<tr><td>decency</td><td>dēce̊ncẏ</td><td>de-cen-cy</td><td>dē-ce̊n-cẏ</td><td>n. behavior that is polite and morally acceptable</td></tr>
 <tr><td>decently</td><td>dēce̊ntlẏ</td><td>de-cent-ly</td><td>dē-ce̊nt-lẏ</td><td>adv. in a decent manner</td></tr>
 <tr><td>decentered</td><td>dėcente̊r𝕖d</td><td>de-cent-er-ed</td><td>dė-cent-e̊r-𝕖d</td><td>a. having the center displaced</td></tr>
-<tr><td>decentralized</td><td>dėcentrålīz𝕖d</td><td>de-cent-raliz-ed</td><td>dė-cent-rålīz-𝕖d</td><td>a. having power dispersed from a central authority to local authorities</td></tr>
+<tr><td>decentralize</td><td>dėcentrålīze</td><td>de-centr-al-ize</td><td>dė-centr-ål-īze</td><td>v. to make less central; to distribute authority away from a central location</td></tr>
 <tr><td>decentering</td><td>dėcente̊ring</td><td>de-cent-er-ing</td><td>dė-cent-e̊r-ing</td><td>n. the process of shifting attention away from the self</td></tr>
-<tr><td>decentralize</td><td>dėcentrålīze</td><td>de-cent-ral-ize</td><td>dė-cent-rål-īze</td><td>v. to make less central; to distribute authority away from a central location</td></tr>
-<tr><td>decentralization</td><td>dėcentrålīzātio̊n</td><td>de-cent-raliz-at-ion</td><td>dė-cent-rålīz-āt-io̊n</td><td>n. the spread of power away from the center</td></tr>
+<tr><td>decentralized</td><td>dėcentrålīz𝕖d</td><td>de-centr-al-iz-ed</td><td>dė-centr-ål-īz-𝕖d</td><td>a. having power dispersed from a central authority to local authorities</td></tr>
+<tr><td>decentralization</td><td>dėcentrålīzātio̊n</td><td>de-centr-al-iz-at-ion</td><td>dė-centr-ål-īz-āt-io̊n</td><td>n. the spread of power away from the center</td></tr>
+<tr><td>epicenter</td><td>epicente̊r</td><td>epi-cent-er</td><td>epi-cent-e̊r</td><td>n. the point on the Earth&#x27;s surface directly above the focus of an earthquake</td></tr>
 <tr><td>eccentric</td><td>eccentric</td><td>ec-centr-ic</td><td>ec-centr-ic</td><td>n. a person with an unusual or odd personality<br>a. not having a common center; not concentric</td></tr>
 <tr><td>egocentric</td><td>ēgōcentric</td><td>ego-centr-ic</td><td>ēgō-centr-ic</td><td>a. self-centered; having little regard for others<br>n. a self-centered person</td></tr>
+<tr><td>egocentrism</td><td>ēgōcentriṡm</td><td>ego-centr-ism</td><td>ēgō-centr-iṡm</td><td>n. concern for your own interests and welfare</td></tr>
+<tr><td>eurocentric</td><td>eūrōcentric</td><td>euro-centr-ic</td><td>eūrō-centr-ic</td><td>a. focusing on European culture or history to the exclusion of other cultures</td></tr>
+<tr><td>eccentricity</td><td>ecce̊ntricitẏ</td><td>ec-centr-ic-ity</td><td>ec-ce̊ntr-ic-itẏ</td><td>n. strange and unconventional behavior</td></tr>
+<tr><td>egocentricity</td><td>ēgōce̊ntricitẏ</td><td>ego-centr-ic-ity</td><td>ēgō-ce̊ntr-ic-itẏ</td><td>n. the quality of being egocentric</td></tr>
+<tr><td>eccentrically</td><td>eccentricållẏ</td><td>ec-centr-ic-al-ly</td><td>ec-centr-ic-ål-lẏ</td><td>adv. in an eccentric manner</td></tr>
 <tr><td>incentive</td><td>incentive</td><td>in-cent-ive</td><td>in-cent-ive</td><td>n. a positive motivational influence</td></tr>
 <tr><td>multicenter</td><td>mûlticente̊r</td><td>multi-cent-er</td><td>mûlti-cent-e̊r</td><td>a. involving or occurring at more than one center</td></tr>
 <tr><td>percent</td><td>pe̊rcent</td><td>per-cent</td><td>pe̊r-cent</td><td>n. one part in every hundred</td></tr>
 <tr><td>percentage</td><td>pe̊rcentȧge</td><td>per-cent-age</td><td>pe̊r-cent-ȧge</td><td>n. a rate or proportion per hundred</td></tr>
 <tr><td>percentile</td><td>pe̊rcentīle</td><td>per-cent-ile</td><td>pe̊r-cent-īle</td><td>n. any of the 99 numbered points that divide an ordered set of scores into 100 parts</td></tr>
 <tr><td>percents</td><td>pe̊rcents</td><td>per-cent-s</td><td>pe̊r-cent-s</td><td></td></tr>
+<tr><td>quattrocento</td><td>quattrōcentō</td><td>quattro-cent-o</td><td>quattrō-cent-ō</td><td>n. the 15th century in Italian art and literature</td></tr>
 <tr><td>quincentenary</td><td>quince̊ntēnårẏ</td><td>quin-cent-en-ary</td><td>quin-ce̊nt-ēn-årẏ</td><td>n. the 500th anniversary (or the celebration of it)<br>a. of or relating to a 500th anniversary</td></tr>
 <tr><td>quincentennial</td><td>quince̊ntenniål</td><td>quin-cent-enn-i-al</td><td>quin-ce̊nt-enn-i-ål</td><td>n. the 500th anniversary (or the celebration of it)<br>a. of or relating to a 500th anniversary</td></tr>
 <tr><td>recent</td><td>rēce̊nt</td><td>re-cent</td><td>rē-ce̊nt</td><td>a. having happened or come into existence only a short time ago</td></tr>
+<tr><td>recency</td><td>rēce̊ncẏ</td><td>re-cen-cy</td><td>rē-ce̊n-cẏ</td><td>n. a time immediately before the present<br>n. the property of having happened or appeared not long ago</td></tr>
 <tr><td>recenter</td><td>rēcente̊r</td><td>re-cent-er</td><td>rē-cent-e̊r</td><td></td></tr>
 <tr><td>recentest</td><td>rēce̊ntėst</td><td>re-cent-est</td><td>rē-ce̊nt-ėst</td><td></td></tr>
 <tr><td>recently</td><td>rēce̊ntlẏ</td><td>re-cent-ly</td><td>rē-ce̊nt-lẏ</td><td>adv. in the recent past; not long ago</td></tr>
 <tr><td>supercenter</td><td>sūpe̊rcente̊r</td><td>super-cent-er</td><td>sūpe̊r-cent-e̊r</td><td>n. a very large retail store combining a supermarket and a department store</td></tr>
 <tr><td>sesquicentennial</td><td>sesquice̊ntenniål</td><td>sesqui-cent-enn-i-al</td><td>sesqui-ce̊nt-enn-i-ål</td><td>n. the 150th anniversary (or the celebration of it)</td></tr>
-<tr><td>disincentive</td><td>disincentive</td><td>dis-in-cent-ive</td><td>dis-in-cent-ive</td><td>n. a negative motivational influence</td></tr>
-<tr><td>indecent</td><td>indēce̊nt</td><td>in-de-cent</td><td>in-dē-ce̊nt</td><td>a. not in keeping with accepted standards of what is right or proper<br>a. offending against sexual mores in conduct or appearance</td></tr>
-<tr><td>indecently</td><td>indēce̊ntlẏ</td><td>in-de-cent-ly</td><td>in-dē-ce̊nt-lẏ</td><td>adv. in an indecent manner</td></tr>
-<tr><td>unaccented</td><td>ûnacce̊ntėd</td><td>un-ac-cent-ed</td><td>ûn-ac-ce̊nt-ėd</td><td>a. pronounced with little or no stress</td></tr>
-<tr><td>centre</td><td>centre̊</td><td>centre</td><td>centre̊</td><td>n. the middle point of something<br>v. to place in the middle</td></tr>
-<tr><td>centrism</td><td>centriṡm</td><td>centr-ism</td><td>centr-iṡm</td><td>n. a political philosophy of avoiding extremes by taking a moderate position</td></tr>
-<tr><td>centroid</td><td>centroid</td><td>centr-oid</td><td>centr-oid</td><td>n. the center of mass of an object of uniform density</td></tr>
-<tr><td>centrum</td><td>centrům</td><td>centr-um</td><td>centr-ům</td><td>n. the main body of a vertebra</td></tr>
-<tr><td>centralise</td><td>centrålīṡe</td><td>centr-al-ise</td><td>centr-ål-īṡe</td><td>vt. to bring activities under central control</td></tr>
-<tr><td>centralism</td><td>centråliṡm</td><td>centr-al-ism</td><td>centr-ål-iṡm</td><td>n. the political policy of concentrating power in a central organization</td></tr>
-<tr><td>centralist</td><td>centrålist</td><td>centr-al-ist</td><td>centr-ål-ist</td><td>a. advocating centralization</td></tr>
-<tr><td>centrality</td><td>centralitẏ</td><td>centr-al-ity</td><td>centr-al-itẏ</td><td>n. the property of being central</td></tr>
-<tr><td>centralize</td><td>centrålīze</td><td>centr-al-ize</td><td>centr-ål-īze</td><td>v. make central</td></tr>
-<tr><td>centrally</td><td>centrållẏ</td><td>centr-al-ly</td><td>centr-ål-lẏ</td><td>adv. in or near a center</td></tr>
-<tr><td>centralized</td><td>centrålīz𝕖d</td><td>centr-al-iz-ed</td><td>centr-ål-īz-𝕖d</td><td>a. drawn toward a center or brought under the control of a central authority</td></tr>
-<tr><td>centralizing</td><td>centrålīzing</td><td>centr-al-iz-ing</td><td>centr-ål-īz-ing</td><td>a. tending to draw to a central point</td></tr>
-<tr><td>centrifugation</td><td>centrifūgātio̊n</td><td>centr-i-fug-at-ion</td><td>centr-i-fūg-āt-io̊n</td><td>n. the process of separating substances of different densities by the use of a centrifuge</td></tr>
-<tr><td>centralization</td><td>centrålīzātio̊n</td><td>centr-al-iz-at-ion</td><td>centr-ål-īz-āt-io̊n</td><td>n. the act of consolidating power under a central control</td></tr>
-<tr><td>concentrator</td><td>conce̊ntrāto̊r</td><td>con-centr-at-or</td><td>con-ce̊ntr-āt-o̊r</td><td>n. a device that concentrates a substance or gathers things together</td></tr>
-<tr><td>epicenter</td><td>epicente̊r</td><td>epi-cent-er</td><td>epi-cent-e̊r</td><td>n. the point on the Earth&#x27;s surface directly above the focus of an earthquake</td></tr>
-<tr><td>egocentricity</td><td>ēgōce̊ntricitẏ</td><td>ego-centric-ity</td><td>ēgō-ce̊ntric-itẏ</td><td>n. the quality of being egocentric</td></tr>
-<tr><td>egocentrism</td><td>ēgōcentriṡm</td><td>ego-centr-ism</td><td>ēgō-centr-iṡm</td><td>n. concern for your own interests and welfare</td></tr>
-<tr><td>eurocentric</td><td>eūrōcentric</td><td>euro-centr-ic</td><td>eūrō-centr-ic</td><td>a. focusing on European culture or history to the exclusion of other cultures</td></tr>
-<tr><td>eccentricity</td><td>ecce̊ntricitẏ</td><td>ec-centr-ic-ity</td><td>ec-ce̊ntr-ic-itẏ</td><td>n. strange and unconventional behavior</td></tr>
-<tr><td>eccentrically</td><td>eccentricållẏ</td><td>ec-centr-ic-al-ly</td><td>ec-centr-ic-ål-lẏ</td><td>adv. in an eccentric manner</td></tr>
-<tr><td>logocentric</td><td>logōcentric</td><td>logo-centr-ic</td><td>logō-centr-ic</td><td>a. centered on language or the logic of language as a primary means of understanding</td></tr>
+<tr><td>trecento</td><td>trecentō</td><td>tre-cent-o</td><td>tre-cent-ō</td><td>n. the 14th century in Italian art and literature</td></tr>
 <tr><td>androcentric</td><td>andrōcentric</td><td>andr-o-centr-ic</td><td>andr-ō-centr-ic</td><td>a. centered on or emphasizing male interests or perspectives</td></tr>
 <tr><td>anthropocentric</td><td>anthro̊po̊centric</td><td>anthrop-o-centr-ic</td><td>anthro̊p-o̊-centr-ic</td><td>a. human-centered</td></tr>
 <tr><td>anthropocentrism</td><td>anthro̊pōce̊ntriṡm</td><td>anthrop-o-centr-ism</td><td>anthro̊p-ō-ce̊ntr-iṡm</td><td>n. an inclination to evaluate reality exclusively in terms of human values</td></tr>
+<tr><td>disincentive</td><td>disincentive</td><td>dis-in-cent-ive</td><td>dis-in-cent-ive</td><td>n. a negative motivational influence</td></tr>
 <tr><td>ecocentric</td><td>ecōcentric</td><td>ec-o-centr-ic</td><td>ec-ō-centr-ic</td><td>a. centered on the environment or nature rather than humans</td></tr>
 <tr><td>ethnocentric</td><td>ethno̊centric</td><td>ethn-o-centr-ic</td><td>ethn-o̊-centr-ic</td><td>a. centered on a specific ethnic group, usually one&#x27;s own</td></tr>
 <tr><td>ethnocentrism</td><td>ethno̊centriṡm</td><td>ethn-o-centr-ism</td><td>ethn-o̊-centr-iṡm</td><td>n. belief in the superiority of one&#x27;s own ethnic group</td></tr>
 <tr><td>heliocentric</td><td>hēliōcentric</td><td>heli-o-centr-ic</td><td>hēli-ō-centr-ic</td><td>a. having the sun as the center</td></tr>
+<tr><td>indecent</td><td>indēce̊nt</td><td>in-de-cent</td><td>in-dē-ce̊nt</td><td>a. not in keeping with accepted standards of what is right or proper<br>a. offending against sexual mores in conduct or appearance</td></tr>
+<tr><td>indecency</td><td>indēce̊ncẏ</td><td>in-de-cen-cy</td><td>in-dē-ce̊n-cẏ</td><td>n. the quality of being indecent</td></tr>
+<tr><td>indecently</td><td>indēce̊ntlẏ</td><td>in-de-cent-ly</td><td>in-dē-ce̊nt-lẏ</td><td>adv. in an indecent manner</td></tr>
+<tr><td>logocentric</td><td>logōcentric</td><td>log-o-centr-ic</td><td>log-ō-centr-ic</td><td>a. centered on language or the logic of language as a primary means of understanding</td></tr>
 <tr><td>phallocentric</td><td>phallōcentric</td><td>phall-o-centr-ic</td><td>phall-ō-centr-ic</td><td>a. centered on or emphasizing the male perspective or experience</td></tr>
 <tr><td>theocentric</td><td>thēo̊centric</td><td>the-o-centr-ic</td><td>thē-o̊-centr-ic</td><td>a. having God as the central focus</td></tr>
+<tr><td>unaccented</td><td>ûnacce̊ntėd</td><td>un-ac-cent-ed</td><td>ûn-ac-ce̊nt-ėd</td><td>a. pronounced with little or no stress</td></tr>
 <tr><td>CEO</td><td>CEO</td><td>CEO</td><td>CEO</td><td>n. chief executive officer, the head of a company</td></tr>
 <tr><td>CEOs</td><td>CĒŌṡ</td><td>CEO-s</td><td>CĒŌ-ṡ</td><td></td></tr>
 <tr><td>forceps</td><td>forceps</td><td>for-cep-s</td><td>for-cep-s</td><td>n. a pair of pincers used in medical treatment</td></tr>
 <tr><td>encephalitis</td><td>encephålītis</td><td>en-cephal-itis</td><td>en-cephål-ītis</td><td>n. inflammation of the brain usually caused by a virus</td></tr>
-<tr><td>encephalopathy</td><td>encephålopåthẏ</td><td>en-cephalopath-y</td><td>en-cephålopåth-ẏ</td><td>n any disorder or disease of the brain</td></tr>
+<tr><td>encephalopathy</td><td>encephålopåthẏ</td><td>en-cephal-o-path-y</td><td>en-cephål-o-påth-ẏ</td><td>n any disorder or disease of the brain</td></tr>
 <tr><td>cephalic</td><td>cephalic</td><td>cephal-ic</td><td>cephal-ic</td><td>a. relating to the head</td></tr>
 <tr><td>autocephalous</td><td>ãutōcephålo̊us</td><td>auto-cephal-ous</td><td>ãutō-cephål-o̊us</td><td>a. self-governing; independent of external authority (of a church)</td></tr>
-<tr><td>hydrocephalus</td><td>hȳdrōcephålůs</td><td>hydro-cephal-us</td><td>hȳdrō-cephål-ůs</td><td>n. abnormal accumulation of cerebrospinal fluid in the brain ventricles</td></tr>
 <tr><td>microcephaly</td><td>mīcrōcephålẏ</td><td>micro-cephal-y</td><td>mīcrō-cephål-ẏ</td><td>n. an abnormally small head and underdeveloped brain</td></tr>
-<tr><td>electroencephalogram</td><td>ėlectrōencėphalo̊gram</td><td>electr-o-en-cephal-o-gram</td><td>ėlectr-ō-en-cėphal-o̊-gram</td><td>n. a graphical record of electrical activity of the brain</td></tr>
-<tr><td>cephalopod</td><td>cephålo̊pod</td><td>cephalopod</td><td>cephålo̊pod</td><td>n. a marine mollusk with a well-developed head and eyes and sucker-bearing tentacles</td></tr>
-<tr><td>cephalosporin</td><td>cephålosporin</td><td>cephalosporin</td><td>cephålosporin</td><td>n. a broad-spectrum antibiotic related to penicillin</td></tr>
+<tr><td>anencephalic</td><td>āne̊ncėphalic</td><td>an-en-cephal-ic</td><td>ān-e̊n-cėphal-ic</td><td>a. characterized by partial or total absence of a brain</td></tr>
+<tr><td>anencephaly</td><td>āne̊ncephålẏ</td><td>an-en-cephal-y</td><td>ān-e̊n-cephål-ẏ</td><td>n. a defect in brain development resulting in small or missing brain hemispheres</td></tr>
+<tr><td>hydrocephalus</td><td>hȳdrōcephålůs</td><td>hy-dro-cephal-us</td><td>hȳ-drō-cephål-ůs</td><td>n. abnormal accumulation of cerebrospinal fluid in the brain ventricles</td></tr>
+<tr><td>electroencephalogram</td><td>ėlectrōencėphalo̊gram</td><td>e-lectr-o-en-cephal-o-gram</td><td>ė-lectr-ō-en-cėphal-o̊-gram</td><td>n. a graphical record of electrical activity of the brain</td></tr>
+<tr><td>biceps</td><td>bīceps</td><td>bi-ceps</td><td>bī-ceps</td><td>n. a muscle with two heads, especially the one that flexes the forearm</td></tr>
+<tr><td>triceps</td><td>trīceps</td><td>tri-ceps</td><td>trī-ceps</td><td>n. a skeletal muscle having three origins</td></tr>
+<tr><td>quadriceps</td><td>quãdriceps</td><td>quadr-i-ceps</td><td>quãdr-i-ceps</td><td>n. a muscle of the thigh that extends the leg</td></tr>
 <tr><td>accept</td><td>åccept</td><td>ac-cept</td><td>åc-cept</td><td>vt. to consent to receive or undertake something offered<br>vi. to say yes to an offer or invitation</td></tr>
 <tr><td>acceptable</td><td>åcceptåble</td><td>ac-cept-able</td><td>åc-cept-åble</td><td>a. good enough to be accepted; satisfactory</td></tr>
 <tr><td>acceptance</td><td>åcceptånce</td><td>ac-cept-ance</td><td>åc-cept-ånce</td><td>n. the act of accepting something willingly<br>n. agreement to accept something</td></tr>
@@ -1317,14 +1330,16 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>acceptances</td><td>åcceptåncėṡ</td><td>ac-cept-ance-s</td><td>åc-cept-åncė-ṡ</td><td></td></tr>
 <tr><td>concept</td><td>concept</td><td>con-cept</td><td>con-cept</td><td>n. an abstract idea or general notion</td></tr>
 <tr><td>conception</td><td>co̊nceptio̊n</td><td>con-cept-ion</td><td>co̊n-cept-io̊n</td><td>n. a general idea or understanding of something<br>n. the act of becoming pregnant; fertilization</td></tr>
+<tr><td>contraception</td><td>contråceptio̊n</td><td>contra-cept-ion</td><td>contrå-cept-io̊n</td><td>n. birth control by the use of devices, drugs, or surgery</td></tr>
+<tr><td>contraceptive</td><td>contråceptive</td><td>contra-cept-ive</td><td>contrå-cept-ive</td><td>n. an agent or device intended to prevent conception<br>a. capable of preventing conception</td></tr>
 <tr><td>concepts</td><td>concepts</td><td>con-cept-s</td><td>con-cept-s</td><td></td></tr>
 <tr><td>conceptual</td><td>co̊nceptūål</td><td>con-cept-u-al</td><td>co̊n-cept-ū-ål</td><td>a. relating to concepts or ideas</td></tr>
-<tr><td>conceptualism</td><td>co̊nceptūåliṡm</td><td>con-cept-ual-ism</td><td>co̊n-cept-ūål-iṡm</td><td>n. the doctrine that general terms indicate the existence of mental entities</td></tr>
-<tr><td>conceptualist</td><td>co̊nceptūålist</td><td>con-cept-ual-ist</td><td>co̊n-cept-ūål-ist</td><td>n. one who maintains the theory of conceptualism</td></tr>
-<tr><td>conceptualize</td><td>co̊nceptūålīze</td><td>con-cept-ual-ize</td><td>co̊n-cept-ūål-īze</td><td>v. to form a concept or idea</td></tr>
-<tr><td>conceptually</td><td>co̊nceptūållẏ</td><td>con-cept-ual-ly</td><td>co̊n-cept-ūål-lẏ</td><td>adv. in a conceptual manner; in terms of concepts</td></tr>
-<tr><td>conceptualization</td><td>co̊nceptūålīzātio̊n</td><td>con-cept-ualiz-at-ion</td><td>co̊n-cept-ūålīz-āt-io̊n</td><td>n. inventing or contriving an idea or explanation and formulating it mentally</td></tr>
+<tr><td>conceptualism</td><td>co̊nceptūåliṡm</td><td>con-cept-u-al-ism</td><td>co̊n-cept-ū-ål-iṡm</td><td>n. the doctrine that general terms indicate the existence of mental entities</td></tr>
+<tr><td>conceptualist</td><td>co̊nceptūålist</td><td>con-cept-u-al-ist</td><td>co̊n-cept-ū-ål-ist</td><td>n. one who maintains the theory of conceptualism</td></tr>
+<tr><td>conceptualize</td><td>co̊nceptūålīze</td><td>con-cept-u-al-ize</td><td>co̊n-cept-ū-ål-īze</td><td>v. to form a concept or idea</td></tr>
+<tr><td>conceptually</td><td>co̊nceptūållẏ</td><td>con-cept-u-al-ly</td><td>co̊n-cept-ū-ål-lẏ</td><td>adv. in a conceptual manner; in terms of concepts</td></tr>
 <tr><td>conceptualized</td><td>co̊nceptūålīz𝕖d</td><td>con-cept-u-al-iz-ed</td><td>co̊n-cept-ū-ål-īz-𝕖d</td><td>v have the idea for</td></tr>
+<tr><td>conceptualization</td><td>co̊nceptūålīzātio̊n</td><td>con-cept-u-al-iz-at-ion</td><td>co̊n-cept-ū-ål-īz-āt-io̊n</td><td>n. inventing or contriving an idea or explanation and formulating it mentally</td></tr>
 <tr><td>deception</td><td>dėceptio̊n</td><td>de-cept-ion</td><td>dė-cept-io̊n</td><td>n. the act of deceiving</td></tr>
 <tr><td>deceptive</td><td>dėceptive</td><td>de-cept-ive</td><td>dė-cept-ive</td><td>a. giving an appearance that is misleading</td></tr>
 <tr><td>deceptively</td><td>dėceptiv𝕖lẏ</td><td>de-cept-ive-ly</td><td>dė-cept-iv𝕖-lẏ</td><td>adv. in a misleading way</td></tr>
@@ -1346,13 +1361,13 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>perceptible</td><td>pe̊rceptible</td><td>per-cept-ible</td><td>pe̊r-cept-ible</td><td>a. capable of being perceived by the mind or senses</td></tr>
 <tr><td>perception</td><td>pe̊rceptio̊n</td><td>per-cept-ion</td><td>pe̊r-cept-io̊n</td><td>n. the ability to see, hear, or become aware of something<br>n. a way of understanding something</td></tr>
 <tr><td>perceptive</td><td>pe̊rceptive</td><td>per-cept-ive</td><td>pe̊r-cept-ive</td><td>a. having keen insight or understanding</td></tr>
-<tr><td>proprioceptive</td><td>prōprio̊ceptive</td><td>proprio-cept-ive</td><td>prōprio̊-cept-ive</td><td>a. of or relating to proprioception</td></tr>
 <tr><td>preceptor</td><td>prėcepto̊r</td><td>pre-cept-or</td><td>prė-cept-o̊r</td><td>n. teacher at a university or college (especially at Cambridge or Oxford)</td></tr>
 <tr><td>perceptual</td><td>pe̊rceptūål</td><td>per-cept-u-al</td><td>pe̊r-cept-ū-ål</td><td>a. of or relating to the act of perceiving</td></tr>
 <tr><td>perceptibly</td><td>pe̊rceptiblẏ</td><td>per-cept-ib-ly</td><td>pe̊r-cept-ib-lẏ</td><td>adv. in a noticeable manner</td></tr>
 <tr><td>perceptively</td><td>pe̊rceptiv𝕖lẏ</td><td>per-cept-ive-ly</td><td>pe̊r-cept-iv𝕖-lẏ</td><td>adv. in a perceptive manner</td></tr>
 <tr><td>perceptiveness</td><td>pe̊rceptiv𝕖nėss</td><td>per-cept-ive-ness</td><td>pe̊r-cept-iv𝕖-nėss</td><td>n. the quality of insight and sympathetic understanding</td></tr>
 <tr><td>perceptually</td><td>pe̊rceptūållẏ</td><td>per-cept-u-al-ly</td><td>pe̊r-cept-ū-ål-lẏ</td><td>adv. in a perceptual manner</td></tr>
+<tr><td>receptacle</td><td>rėceptåcle</td><td>re-cept-acle</td><td>rė-cept-åcle</td><td>n. a container for keeping things in</td></tr>
 <tr><td>reception</td><td>rėceptio̊n</td><td>re-cept-ion</td><td>rė-cept-io̊n</td><td>n. the action of receiving something or someone<br>n. a formal social gathering to welcome guests</td></tr>
 <tr><td>receptive</td><td>rėceptive</td><td>re-cept-ive</td><td>rė-cept-ive</td><td>a. open to arguments, ideas, or change<br>a. ready or willing to receive favorably</td></tr>
 <tr><td>receptor</td><td>rėcepto̊r</td><td>re-cept-or</td><td>rė-cept-o̊r</td><td>n. a cell or group of cells that receives stimuli</td></tr>
@@ -1363,10 +1378,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>receptionists</td><td>rėceptio̊nists</td><td>re-cept-ion-ist-s</td><td>rė-cept-io̊n-ist-s</td><td></td></tr>
 <tr><td>susceptible</td><td>sůsceptible</td><td>sus-cept-ible</td><td>sůs-cept-ible</td><td>a. likely to be influenced or affected by something</td></tr>
 <tr><td>susceptive</td><td>sůsceptive</td><td>sus-cept-ive</td><td>sůs-cept-ive</td><td>a. capable of being affected</td></tr>
-<tr><td>susceptibility</td><td>sůscepti̊bilitẏ</td><td>sus-cept-ibil-ity</td><td>sůs-cept-i̊bil-itẏ</td><td>n. the state of being easily affected or influenced</td></tr>
+<tr><td>susceptibility</td><td>sůscepti̊bilitẏ</td><td>sus-cept-ib-ility</td><td>sůs-cept-i̊b-ilitẏ</td><td>n. the state of being easily affected or influenced</td></tr>
 <tr><td>apperception</td><td>åppe̊rceptio̊n</td><td>ap-per-cept-ion</td><td>åp-pe̊r-cept-io̊n</td><td>n. the process of relating new perceptions to past experience</td></tr>
-<tr><td>contraception</td><td>contråceptio̊n</td><td>con-tra-cept-ion</td><td>con-trå-cept-io̊n</td><td>n. birth control by the use of devices, drugs, or surgery</td></tr>
-<tr><td>contraceptive</td><td>contråceptive</td><td>con-tra-cept-ive</td><td>con-trå-cept-ive</td><td>n. an agent or device intended to prevent conception<br>a. capable of preventing conception</td></tr>
 <tr><td>imperceptible</td><td>impe̊rceptible</td><td>im-per-cept-ible</td><td>im-pe̊r-cept-ible</td><td>a. impossible or difficult to perceive</td></tr>
 <tr><td>imperceptive</td><td>impe̊rceptive</td><td>im-per-cept-ive</td><td>im-pe̊r-cept-ive</td><td>a. lacking perception; unobservant</td></tr>
 <tr><td>imperceptibly</td><td>impe̊rceptiblẏ</td><td>im-per-cept-ib-ly</td><td>im-pe̊r-cept-ib-lẏ</td><td>adv. in an imperceptible manner</td></tr>
@@ -1374,6 +1387,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>misperception</td><td>mispe̊rceptio̊n</td><td>mis-per-cept-ion</td><td>mis-pe̊r-cept-io̊n</td><td>n. a mistaken perception</td></tr>
 <tr><td>preconception</td><td>prēco̊nceptio̊n</td><td>pre-con-cept-ion</td><td>prē-co̊n-cept-io̊n</td><td>n. an opinion formed beforehand without adequate evidence</td></tr>
 <tr><td>proprioception</td><td>prōprio̊ceptio̊n</td><td>propri-o-cept-ion</td><td>prōpri-o̊-cept-io̊n</td><td>n. the ability to sense the position and movement of the body</td></tr>
+<tr><td>proprioceptive</td><td>prōprio̊ceptive</td><td>propri-o-cept-ive</td><td>prōpri-o̊-cept-ive</td><td>a. of or relating to proprioception</td></tr>
 <tr><td>reconceptualization</td><td>reco̊nceptūålīzātio̊n</td><td>re-con-cept-u-al-iz-at-ion</td><td>re-co̊n-cept-ū-ål-īz-āt-io̊n</td><td>n. the act of reconceptualizing</td></tr>
 <tr><td>unacceptable</td><td>ûnåcceptåble</td><td>un-ac-cept-able</td><td>ûn-åc-cept-åble</td><td>a. not acceptable or welcome</td></tr>
 <tr><td>unaccepted</td><td>ûnåcceptėd</td><td>un-ac-cept-ed</td><td>ûn-åc-cept-ėd</td><td>a. not accepted</td></tr>
@@ -1382,29 +1396,27 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unexceptionable</td><td>ûnėxceptio̊nåble</td><td>un-ex-cept-ion-able</td><td>ûn-ėx-cept-io̊n-åble</td><td>a. completely acceptable; not open to exception or reproach</td></tr>
 <tr><td>unexceptional</td><td>ûnexceptio̊nål</td><td>un-ex-cept-ion-al</td><td>ûn-ex-cept-io̊n-ål</td><td>a. not special in any way; ordinary</td></tr>
 <tr><td>unreceptive</td><td>ûnrėceptive</td><td>un-re-cept-ive</td><td>ûn-rė-cept-ive</td><td>a. not receptive</td></tr>
-<tr><td>receptacle</td><td>rėceptåcle</td><td>re-ceptac-le</td><td>rė-ceptåc-le</td><td>n. a container for keeping things in</td></tr>
+<tr><td>cereus</td><td>cerėůs</td><td>cer-e-us</td><td>cer-ė-ůs</td><td>n. a cactus with tall branching stems and nocturnal flowers</td></tr>
 <tr><td>ceramic</td><td>cėramic</td><td>ceram-ic</td><td>cėram-ic</td><td>n. an object made of clay and hardened by heat<br>a. of or relating to ceramics</td></tr>
 <tr><td>ceramist</td><td>cėramist</td><td>ceram-ist</td><td>cėram-ist</td><td>n. a craftsman who shapes pottery on a potter&#x27;s wheel and bakes it in a kiln</td></tr>
 <tr><td>ceramicist</td><td>cėramicist</td><td>ceram-ic-ist</td><td>cėram-ic-ist</td><td>n. a craftsman who makes pottery</td></tr>
 <tr><td>ceramics</td><td>cėramics</td><td>ceram-ic-s</td><td>cėram-ic-s</td><td>n. the art of making and decorating pottery</td></tr>
-<tr><td>acerbic</td><td>åce̊rbic</td><td>a-cerb-ic</td><td>å-ce̊rb-ic</td><td>a. sour or bitter in taste; harsh or corrosive in tone</td></tr>
 <tr><td>cereal</td><td>cērēal</td><td>cereal</td><td>cērēal</td><td>n. a plant that produces grain, such as wheat or corn<br>n. a breakfast food made from grain</td></tr>
 <tr><td>cereals</td><td>cērēalṡ</td><td>cereal-s</td><td>cērēal-ṡ</td><td></td></tr>
-<tr><td>cerebellar</td><td>cerėbellår</td><td>cerebell-ar</td><td>cerėbell-år</td><td>a. relating to the cerebellum</td></tr>
-<tr><td>cerebellum</td><td>cerėbellům</td><td>cerebell-um</td><td>cerėbell-ům</td><td>n. a major part of the brain situated above the medulla oblongata and beneath the cerebrum</td></tr>
-<tr><td>cerebellopontine</td><td>cerėbello̊pontĩne</td><td>cerebellopontine</td><td>cerėbello̊pontĩne</td><td>a. of or relating to the cerebellum and the pons</td></tr>
+<tr><td>cerebellar</td><td>cerėbellår</td><td>cereb-ell-ar</td><td>cerėb-ell-år</td><td>a. relating to the cerebellum</td></tr>
+<tr><td>cerebellum</td><td>cerėbellům</td><td>cereb-ell-um</td><td>cerėb-ell-ům</td><td>n. a major part of the brain situated above the medulla oblongata and beneath the cerebrum</td></tr>
+<tr><td>cerebellopontine</td><td>cerėbello̊pontĩne</td><td>cereb-ell-o-pont-ine</td><td>cerėb-ell-o̊-pont-ĩne</td><td>a. of or relating to the cerebellum and the pons</td></tr>
 <tr><td>cerebral</td><td>cerėbrål</td><td>cerebr-al</td><td>cerėbr-ål</td><td>a. involving intelligence rather than emotions or instinct<br>a. of or relating to the cerebrum or brain</td></tr>
 <tr><td>cerebrum</td><td>ce̊rēbrům</td><td>cerebr-um</td><td>ce̊rēbr-ům</td><td>n. the front part of the brain consisting of two hemispheres; dominant in humans</td></tr>
 <tr><td>cerebration</td><td>cerėbrātio̊n</td><td>cerebr-at-ion</td><td>cerėbr-āt-io̊n</td><td>n. the process of thinking; mental activity</td></tr>
 <tr><td>ceremony</td><td>cerėmo̊nẏ</td><td>cer-e-mony</td><td>cer-ė-mo̊nẏ</td><td>n. a formal event performed on a special occasion<br>n. the proper or conventional behavior on some solemn occasion</td></tr>
 <tr><td>ceremonies</td><td>cerėmo̊ni𝕖ṡ</td><td>cer-e-mon-ies</td><td>cer-ė-mo̊n-i𝕖ṡ</td><td></td></tr>
-<tr><td>ceremonial</td><td>cerėmōniål</td><td>ceremon-i-al</td><td>cerėmōn-i-ål</td><td>a. relating to or used for formal events or ceremonies<br>n. a ceremony</td></tr>
-<tr><td>ceremonious</td><td>cerėmōnio̊us</td><td>ceremon-i-ous</td><td>cerėmōn-i-o̊us</td><td>a. rigidly formal or bound by convention</td></tr>
-<tr><td>ceremonially</td><td>cerėmōniållẏ</td><td>ceremon-i-al-ly</td><td>cerėmōn-i-ål-lẏ</td><td>adv. in a ceremonial manner</td></tr>
-<tr><td>ceremoniously</td><td>cerėmōnio̊uslẏ</td><td>ceremon-i-ous-ly</td><td>cerėmōn-i-o̊us-lẏ</td><td>adv. in a ceremonious manner</td></tr>
-<tr><td>unceremonious</td><td>ûncerėmōnio̊us</td><td>un-ceremon-i-ous</td><td>ûn-cerėmōn-i-o̊us</td><td>a. without ceremony or formality</td></tr>
-<tr><td>unceremoniously</td><td>ûncerėmōnio̊uslẏ</td><td>un-ceremon-i-ous-ly</td><td>ûn-cerėmōn-i-o̊us-lẏ</td><td>adv. in an unceremonious manner</td></tr>
-<tr><td>cereus</td><td>cerėůs</td><td>cereus</td><td>cerėůs</td><td>n. a cactus with tall branching stems and nocturnal flowers</td></tr>
+<tr><td>ceremonial</td><td>cerėmōniål</td><td>cer-e-mon-i-al</td><td>cer-ė-mōn-i-ål</td><td>a. relating to or used for formal events or ceremonies<br>n. a ceremony</td></tr>
+<tr><td>ceremonious</td><td>cerėmōnio̊us</td><td>cer-e-mon-i-ous</td><td>cer-ė-mōn-i-o̊us</td><td>a. rigidly formal or bound by convention</td></tr>
+<tr><td>ceremonially</td><td>cerėmōniållẏ</td><td>cer-e-mon-i-al-ly</td><td>cer-ė-mōn-i-ål-lẏ</td><td>adv. in a ceremonial manner</td></tr>
+<tr><td>ceremoniously</td><td>cerėmōnio̊uslẏ</td><td>cer-e-mon-i-ous-ly</td><td>cer-ė-mōn-i-o̊us-lẏ</td><td>adv. in a ceremonious manner</td></tr>
+<tr><td>unceremonious</td><td>ûncerėmōnio̊us</td><td>un-cer-e-mon-i-ous</td><td>ûn-cer-ė-mōn-i-o̊us</td><td>a. without ceremony or formality</td></tr>
+<tr><td>unceremoniously</td><td>ûncerėmōnio̊uslẏ</td><td>un-cer-e-mon-i-ous-ly</td><td>ûn-cer-ė-mōn-i-o̊us-lẏ</td><td>adv. in an unceremonious manner</td></tr>
 <tr><td>cerise</td><td>ce̊rĩṡe</td><td>cerise</td><td>ce̊rĩṡe</td><td>n. a red the color of ripe cherries</td></tr>
 <tr><td>concern</td><td>co̊nce̊rn</td><td>con-cern</td><td>co̊n-ce̊rn</td><td>n. anxiety or worry about something<br>vt. to relate to or affect someone</td></tr>
 <tr><td>concerned</td><td>co̊nce̊rn𝕖d</td><td>con-cern-ed</td><td>co̊n-ce̊rn-𝕖d</td><td>a. worried or anxious<br>a. involved or interested in something</td></tr>
@@ -1425,67 +1437,47 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>certain</td><td>ce̊rtåin</td><td>cert-ain</td><td>ce̊rt-åin</td><td>a. known for sure; established as true or reliable<br>a. some but not all; particular but not specified</td></tr>
 <tr><td>certify</td><td>ce̊rtifȳ</td><td>cert-ify</td><td>ce̊rt-ifȳ</td><td>v. to attest or confirm officially</td></tr>
 <tr><td>certitude</td><td>ce̊rtitūde</td><td>cert-itude</td><td>ce̊rt-itūde</td><td>n. total certainty or greater certainty than circumstances warrant</td></tr>
-<tr><td>certiorari</td><td>ce̊rtio̊ràri</td><td>cert-ior-ari</td><td>ce̊rt-io̊r-àri</td><td>n. a writ from a superior court demanding the record of a case from an inferior court</td></tr>
 <tr><td>certifying</td><td>ce̊rtifȳing</td><td>cert-ify-ing</td><td>ce̊rt-ifȳ-ing</td><td>v. provide evidence for; confirm<br>v. authorize officially</td></tr>
 <tr><td>certainly</td><td>ce̊rtåinlẏ</td><td>cert-ain-ly</td><td>ce̊rt-åin-lẏ</td><td>adv. without doubt; definitely</td></tr>
 <tr><td>certainty</td><td>ce̊rtåintẏ</td><td>cert-aint-y</td><td>ce̊rt-åint-ẏ</td><td>n. the state of being completely certain<br>n. something that is certain</td></tr>
 <tr><td>certifiable</td><td>ce̊rtifīåble</td><td>cert-if-i-able</td><td>ce̊rt-if-ī-åble</td><td>a. capable of being guaranteed or certified</td></tr>
 <tr><td>certificate</td><td>ce̊rtificāte</td><td>cert-if-ic-ate</td><td>ce̊rt-if-ic-āte</td><td>n. an official document attesting to certain facts<br>v. to provide with an official document</td></tr>
-<tr><td>certified</td><td>ce̊rtifī𝕖d</td><td>cert-i-fi-ed</td><td>ce̊rt-i-fī-𝕖d</td><td>a. officially recognized as having met certain requirements</td></tr>
-<tr><td>certification</td><td>ce̊rtificātio̊n</td><td>cert-i-fic-at-ion</td><td>ce̊rt-i-fic-āt-io̊n</td><td>n. the act of providing an official document as proof</td></tr>
+<tr><td>certiorari</td><td>ce̊rtio̊ràri</td><td>cert-i-or-ari</td><td>ce̊rt-i-o̊r-àri</td><td>n. a writ from a superior court demanding the record of a case from an inferior court</td></tr>
+<tr><td>certified</td><td>ce̊rtifī𝕖d</td><td>cert-if-i-ed</td><td>ce̊rt-if-ī-𝕖d</td><td>a. officially recognized as having met certain requirements</td></tr>
+<tr><td>certification</td><td>ce̊rtificātio̊n</td><td>cert-if-ic-at-ion</td><td>ce̊rt-if-ic-āt-io̊n</td><td>n. the act of providing an official document as proof</td></tr>
 <tr><td>certifiably</td><td>ce̊rtifīåblẏ</td><td>cert-if-i-ab-ly</td><td>ce̊rt-if-ī-åb-lẏ</td><td>adv. in a manner that can be certified or proven</td></tr>
 <tr><td>certificates</td><td>ce̊rtificåt𝕖s</td><td>cert-if-ic-ate-s</td><td>ce̊rt-if-ic-åt𝕖-s</td><td></td></tr>
 <tr><td>ascertain</td><td>asce̊rtāin</td><td>as-cert-ain</td><td>as-ce̊rt-āin</td><td>v. learn or discover with certainty</td></tr>
 <tr><td>ascertainable</td><td>asce̊rtāinåble</td><td>as-cert-ain-able</td><td>as-ce̊rt-āin-åble</td><td>a. capable of being ascertained or found out</td></tr>
 <tr><td>concert</td><td>conce̊rt</td><td>con-cert</td><td>con-ce̊rt</td><td>n. a performance of music by players or singers not involving theatrical staging<br>v. contrive (a plan) by mutual agreement</td></tr>
-<tr><td>concertacion</td><td>concèrtàciōn</td><td>con-cert-acion</td><td>con-cèrt-àciōn</td><td>n. a process of political negotiation and consensus-building</td></tr>
 <tr><td>concerted</td><td>co̊nce̊rtėd</td><td>con-cert-ed</td><td>co̊n-ce̊rt-ėd</td><td>a. involving the joint activity of two or more</td></tr>
 <tr><td>concertina</td><td>conce̊rtĩnå</td><td>con-cert-ina</td><td>con-ce̊rt-ĩnå</td><td>n. free-reed instrument played like an accordion by pushing its ends together<br>v. collapse like a concertina</td></tr>
 <tr><td>concerto</td><td>co̊nce̊rtō</td><td>con-cert-o</td><td>co̊n-ce̊rt-ō</td><td>n. a composition for orchestra and a soloist</td></tr>
 <tr><td>concerts</td><td>conce̊rts</td><td>con-cert-s</td><td>con-ce̊rt-s</td><td></td></tr>
+<tr><td>concertacion</td><td>concèrtàciōn</td><td>con-cert-a-cion</td><td>con-cèrt-à-ciōn</td><td>n. a process of political negotiation and consensus-building</td></tr>
+<tr><td>concertmaster</td><td>co̊nce̊rtmaste̊r</td><td>con-cert-mast-er</td><td>co̊n-ce̊rt-mast-e̊r</td><td>n. the leader of the first violin section of an orchestra</td></tr>
 <tr><td>decertify</td><td>dėce̊rtifȳ</td><td>de-cert-ify</td><td>dė-ce̊rt-ifȳ</td><td>v. cause to be no longer approved or accepted</td></tr>
-<tr><td>decertification</td><td>dėce̊rtificātio̊n</td><td>de-certific-at-ion</td><td>dė-ce̊rtific-āt-io̊n</td><td>n. the withdrawal of certification</td></tr>
+<tr><td>decertification</td><td>dėce̊rtificātio̊n</td><td>de-cert-if-ic-at-ion</td><td>dė-ce̊rt-if-ic-āt-io̊n</td><td>n. the withdrawal of certification</td></tr>
 <tr><td>incertitude</td><td>ince̊rtitūde</td><td>in-cert-itude</td><td>in-ce̊rt-itūde</td><td>n. uncertainty; doubt</td></tr>
-<tr><td>recertification</td><td>rėce̊rtificātio̊n</td><td>re-cert-i-fic-at-ion</td><td>rė-ce̊rt-i-fic-āt-io̊n</td><td>n. the act of renewing certification</td></tr>
+<tr><td>recertification</td><td>rėce̊rtificātio̊n</td><td>re-cert-if-ic-at-ion</td><td>rė-ce̊rt-if-ic-āt-io̊n</td><td>n. the act of renewing certification</td></tr>
 <tr><td>uncertain</td><td>ûnce̊rtain</td><td>un-cert-ain</td><td>ûn-ce̊rt-ain</td><td>a. not able to be relied on; not known or definite</td></tr>
 <tr><td>uncertainly</td><td>ûnce̊rtåinlẏ</td><td>un-cert-ain-ly</td><td>ûn-ce̊rt-åin-lẏ</td><td>adv. in an uncertain manner</td></tr>
-<tr><td>uncertainty</td><td>ûnce̊rtåintẏ</td><td>un-cert-ain-ty</td><td>ûn-ce̊rt-åin-tẏ</td><td>n. the state of being uncertain; doubt</td></tr>
-<tr><td>uncertified</td><td>ûnce̊rtifī𝕖d</td><td>un-cert-i-fi-ed</td><td>ûn-ce̊rt-i-fī-𝕖d</td><td>a. lacking requisite official documentation or endorsement</td></tr>
+<tr><td>uncertainty</td><td>ûnce̊rtåintẏ</td><td>un-cert-aint-y</td><td>ûn-ce̊rt-åint-ẏ</td><td>n. the state of being uncertain; doubt</td></tr>
+<tr><td>uncertified</td><td>ûnce̊rtifī𝕖d</td><td>un-cert-if-i-ed</td><td>ûn-ce̊rt-if-ī-𝕖d</td><td>a. lacking requisite official documentation or endorsement</td></tr>
 <tr><td>disconcert</td><td>disco̊nce̊rt</td><td>dis-con-cert</td><td>dis-co̊n-ce̊rt</td><td>v. cause to feel embarrassment<br>v. cause to lose one&#x27;s composure</td></tr>
 <tr><td>disconcerted</td><td>disco̊nce̊rtėd</td><td>dis-con-cert-ed</td><td>dis-co̊n-ce̊rt-ėd</td><td>a. having self-possession upset; thrown into confusion</td></tr>
 <tr><td>disconcerting</td><td>disco̊nce̊rting</td><td>dis-con-cert-ing</td><td>dis-co̊n-ce̊rt-ing</td><td>a. causing one to feel unsettled or confused</td></tr>
 <tr><td>disconcertingly</td><td>disco̊nce̊rtinglẏ</td><td>dis-con-cert-ing-ly</td><td>dis-co̊n-ce̊rt-ing-lẏ</td><td>adv. in a disturbing or embarrassing manner</td></tr>
-<tr><td>cerulean</td><td>ce̊rūlėån</td><td>cerulean</td><td>ce̊rūlėån</td><td>a. of a deep blue color</td></tr>
+<tr><td>cerulean</td><td>ce̊rūlėån</td><td>cerul-ean</td><td>ce̊rūl-ėån</td><td>a. of a deep blue color</td></tr>
 <tr><td>cerumen</td><td>cerūmen</td><td>cerum-en</td><td>cerūm-en</td><td>n. a soft yellow wax secreted by glands in the ear canal</td></tr>
 <tr><td>cervine</td><td>ce̊rvīne</td><td>cerv-ine</td><td>ce̊rv-īne</td><td>a. relating to or resembling deer</td></tr>
+<tr><td>cervix</td><td>ce̊rvix</td><td>cerv-ix</td><td>ce̊rv-ix</td><td>n. necklike opening to the uterus</td></tr>
 <tr><td>cervical</td><td>ce̊rvicål</td><td>cerv-ic-al</td><td>ce̊rv-ic-ål</td><td>a. relating to the neck; of or relating to the cervix of the uterus</td></tr>
-<tr><td>cervix</td><td>ce̊rvix</td><td>cervix</td><td>ce̊rvix</td><td>n. necklike opening to the uterus</td></tr>
-<tr><td>cesarean</td><td>cesārēån</td><td>cesarean</td><td>cesārēån</td><td>a. relating to abdominal delivery<br>n. the delivery of a baby by abdominal surgery</td></tr>
+<tr><td>cesarean</td><td>cesārēån</td><td>cesar-ean</td><td>cesār-ēån</td><td>a. relating to abdominal delivery<br>n. the delivery of a baby by abdominal surgery</td></tr>
 <tr><td>cesium</td><td>cēṡiům</td><td>cesi-um</td><td>cēṡi-ům</td><td>n. a soft silver-white metallic element; the most electropositive and alkaline metal</td></tr>
 <tr><td>cess</td><td>cess</td><td>cess</td><td>cess</td><td>n. a tax or levy</td></tr>
-<tr><td>cession</td><td>cessio̊n</td><td>cess-ion</td><td>cess-io̊n</td><td>n. the act of ceding</td></tr>
 <tr><td>cesspit</td><td>cesspit</td><td>cess-pit</td><td>cess-pit</td><td>n. a pit for receiving sewage or waste</td></tr>
 <tr><td>cesspool</td><td>cesspool</td><td>cess-pool</td><td>cess-pool</td><td>n. a covered cistern; waste water and sewage flow into it</td></tr>
-<tr><td>cessation</td><td>cessātio̊n</td><td>cess-at-ion</td><td>cess-āt-io̊n</td><td>n. a stopping or bringing to an end</td></tr>
-<tr><td>accessary</td><td>åccessårẏ</td><td>ac-cess-ary</td><td>åc-cess-årẏ</td><td>n. a person who helps another commit a crime<br>a. supplementary or additional</td></tr>
-<tr><td>incessant</td><td>incessånt</td><td>in-cess-ant</td><td>in-cess-ånt</td><td>a. continuing without pause or interruption</td></tr>
-<tr><td>intercession</td><td>inte̊rcessio̊n</td><td>inter-cess-ion</td><td>inte̊r-cess-io̊n</td><td>n. a prayer to God on behalf of another person; the act of mediating</td></tr>
-<tr><td>intercessor</td><td>inte̊rcesso̊r</td><td>inter-cess-or</td><td>inte̊r-cess-o̊r</td><td>n. a negotiator who acts as a link between parties</td></tr>
-<tr><td>intercessory</td><td>inte̊rcesso̊rẏ</td><td>inter-cess-ory</td><td>inte̊r-cess-o̊rẏ</td><td>a. pertaining to or characterized by intercession</td></tr>
-<tr><td>incessantly</td><td>incessåntlẏ</td><td>in-cess-ant-ly</td><td>in-cess-ånt-lẏ</td><td>adv. without interruption</td></tr>
-<tr><td>necessitous</td><td>ne̊cėssito̊us</td><td>ne-cess-it-ous</td><td>ne̊-cėss-it-o̊us</td><td>a. in need; impoverished</td></tr>
-<tr><td>precession</td><td>prėcessio̊n</td><td>pre-cess-ion</td><td>prė-cess-io̊n</td><td>n. the motion of a spinning body in which it wobbles so that the axis sweeps out a cone<br>n. the act of preceding in time or order</td></tr>
-<tr><td>processual</td><td>prōcessūål</td><td>pro-cess-u-al</td><td>prō-cess-ū-ål</td><td>a. relating to or involving a process or processes</td></tr>
-<tr><td>recess</td><td>rēcess</td><td>re-cess</td><td>rē-cess</td><td>n. a break from proceedings<br>n. a small concavity</td></tr>
-<tr><td>recessed</td><td>rēcess𝕖ḋ</td><td>re-cess-ed</td><td>rē-cess-𝕖ḋ</td><td>a. resembling an alcove</td></tr>
-<tr><td>recesses</td><td>rēcessėṡ</td><td>re-cess-es</td><td>rē-cess-ėṡ</td><td></td></tr>
-<tr><td>recession</td><td>rėcessio̊n</td><td>re-cess-ion</td><td>rė-cess-io̊n</td><td>n. a period of temporary economic decline, with reduced trade and industrial activity</td></tr>
-<tr><td>recessive</td><td>rėcessive</td><td>re-cess-ive</td><td>rė-cess-ive</td><td>a. (of genes) producing its characteristic phenotype only when its allele is identical</td></tr>
-<tr><td>recessional</td><td>rėcessio̊nål</td><td>re-cess-ion-al</td><td>rė-cess-io̊n-ål</td><td>n. a hymn sung at the end of a service<br>a. of or relating to receding</td></tr>
-<tr><td>recessionary</td><td>rėcessio̊nårẏ</td><td>re-cess-ion-ary</td><td>rė-cess-io̊n-årẏ</td><td>a. of or pertaining to a recession</td></tr>
-<tr><td>coprocessor</td><td>cōprōcesso̊r</td><td>co-pro-cess-or</td><td>cō-prō-cess-o̊r</td><td>n. an additional processor that works alongside the main processor</td></tr>
-<tr><td>multiprocessor</td><td>mûltiprōcesso̊r</td><td>multi-pro-cess-or</td><td>mûlti-prō-cess-o̊r</td><td>n. a computer that uses two or more processing units under integrated control</td></tr>
-<tr><td>unprocessed</td><td>ûnprōcess𝕖ḋ</td><td>un-pro-cess-ed</td><td>ûn-prō-cess-𝕖ḋ</td><td>a. not altered from an original or natural state</td></tr>
 <tr><td>ancestor</td><td>ancėsto̊r</td><td>an-cest-or</td><td>an-cėst-o̊r</td><td>n. a person from whom one is descended</td></tr>
 <tr><td>ancestral</td><td>ancestrål</td><td>an-cest-r-al</td><td>an-cest-r-ål</td><td>a. of or belonging to an ancestor; inherited</td></tr>
 <tr><td>ancestress</td><td>ancestre̊ss</td><td>an-cest-r-ess</td><td>an-cest-r-e̊ss</td><td>n. a woman ancestor</td></tr>
@@ -1493,13 +1485,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>ancestry</td><td>ancestrẏ</td><td>an-cest-r-y</td><td>an-cest-r-ẏ</td><td>n. one&#x27;s family or ethnic descent</td></tr>
 <tr><td>incest</td><td>incest</td><td>in-cest</td><td>in-cest</td><td>n. sexual intercourse between persons too closely related to marry</td></tr>
 <tr><td>incestuous</td><td>incestūo̊us</td><td>in-cest-u-ous</td><td>in-cest-ū-o̊us</td><td>a. relating to or involving incest</td></tr>
-<tr><td>cetacean</td><td>cėtācėån</td><td>cetacean</td><td>cėtācėån</td><td>n. a large aquatic mammal with fin-like forelimbs: whales, dolphins, porpoises</td></tr>
+<tr><td>cetacean</td><td>cėtācėån</td><td>cet-ace-an</td><td>cėt-ācė-ån</td><td>n. a large aquatic mammal with fin-like forelimbs: whales, dolphins, porpoises</td></tr>
+<tr><td>etcetera</td><td>etcėte̊rå</td><td>et-ceter-a</td><td>et-cėte̊r-å</td><td>n. additional unspecified odds and ends; more of the same</td></tr>
+<tr><td>etceteras</td><td>etcėte̊råṡ</td><td>et-ceter-a-s</td><td>et-cėte̊r-å-ṡ</td><td>n. additional items; extras</td></tr>
 <tr><td>ceviche</td><td>ce̊vĩchè</td><td>ceviche</td><td>ce̊vĩchè</td><td>n. a dish of raw fish marinated in citrus juice with onions and peppers</td></tr>
 <tr><td>chad</td><td>chad</td><td>chad</td><td>chad</td><td>n. a small piece of paper that is chaff produced by punching holes in paper tape or cards</td></tr>
 <tr><td>chador</td><td>chador</td><td>chador</td><td>chador</td><td>n. a cloth used as a head covering and veil by Muslim women</td></tr>
 <tr><td>chadian</td><td>chādiån</td><td>chad-ian</td><td>chād-iån</td><td>n. a native or inhabitant of Chad</td></tr>
-<tr><td>chaebol</td><td>chāebol</td><td>chaebol</td><td>chāebol</td><td>n. a large Korean business conglomerate</td></tr>
-<tr><td>polychaete</td><td>polẏc𝕙aēte</td><td>poly-chaet-e</td><td>polẏ-c𝕙aēt-e</td><td>n. a marine annelid with paired appendages bearing bristles</td></tr>
+<tr><td>chaebol</td><td>chāebol</td><td>chae-bol</td><td>chāe-bol</td><td>n. a large Korean business conglomerate</td></tr>
+<tr><td>polychaete</td><td>polẏc𝕙aēte</td><td>poly-chaete</td><td>polẏ-c𝕙aēte</td><td>n. a marine annelid with paired appendages bearing bristles</td></tr>
 <tr><td>chafe</td><td>chāfe</td><td>chafe</td><td>chāfe</td><td>n. soreness and warmth caused by friction<br>v. become or make sore by or as if by rubbing<br>v. feel extreme irritation or anger</td></tr>
 <tr><td>chafed</td><td>chāf𝕖ḋ</td><td>chaf-ed</td><td>chāf-𝕖ḋ</td><td>v. rub and cause irritation<br>a. painful from having the skin abraded</td></tr>
 <tr><td>chafing</td><td>chāfing</td><td>chaf-ing</td><td>chāf-ing</td><td>n. soreness or irritation of the skin caused by friction</td></tr>
@@ -1518,26 +1512,26 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>chairback</td><td>chāirback</td><td>chair-back</td><td>chāir-back</td><td>n. the back of a chair</td></tr>
 <tr><td>chairlift</td><td>chāirlift</td><td>chair-lift</td><td>chāir-lift</td><td>n. a ski lift with seats hung from an overhead cable</td></tr>
 <tr><td>chairman</td><td>chāirmån</td><td>chair-man</td><td>chāir-mån</td><td>n. the person who leads a meeting or organization</td></tr>
-<tr><td>chairperson</td><td>chāirpe̊rso̊n</td><td>chair-person</td><td>chāir-pe̊rso̊n</td><td>n the officer who presides at the meetings of an organization</td></tr>
 <tr><td>chairs</td><td>chāirṡ</td><td>chair-s</td><td>chāir-ṡ</td><td></td></tr>
-<tr><td>chairwoman</td><td>chāirwõmån</td><td>chair-woman</td><td>chāir-wõmån</td><td>n the officer who presides at the meetings of an organization</td></tr>
+<tr><td>chairwoman</td><td>chāirwõmån</td><td>chair-wo-man</td><td>chāir-wõ-mån</td><td>n the officer who presides at the meetings of an organization</td></tr>
 <tr><td>chairmanship</td><td>chāirmånship</td><td>chair-man-ship</td><td>chāir-mån-ship</td><td>n. the position of chairman</td></tr>
+<tr><td>chairperson</td><td>chāirpe̊rso̊n</td><td>chair-per-son</td><td>chāir-pe̊r-so̊n</td><td>n the officer who presides at the meetings of an organization</td></tr>
 <tr><td>armchair</td><td>àrmchāir</td><td>arm-chair</td><td>àrm-chāir</td><td>n. chair with a support on each side for arms</td></tr>
 <tr><td>chaise</td><td>ċhāiṡe</td><td>chaise</td><td>ċhāiṡe</td><td>n. a carriage consisting of two wheels drawn by a single horse</td></tr>
 <tr><td>chakra</td><td>chakrå</td><td>chakra</td><td>chakrå</td><td>n. one of seven centers of spiritual power in the body according to yoga philosophy</td></tr>
+<tr><td>chalet</td><td>ċhalè𝕥</td><td>chal-et</td><td>ċhal-è𝕥</td><td>n. a Swiss house with a sloping roof and wide eaves</td></tr>
 <tr><td>nonchalance</td><td>nonċhålånce</td><td>non-chal-ance</td><td>non-ċhål-ånce</td><td>n. the trait of remaining calm and seeming not to care; a casual lack of concern</td></tr>
 <tr><td>nonchalant</td><td>nonċhålånt</td><td>non-chal-ant</td><td>non-ċhål-ånt</td><td>a. marked by blithe unconcern</td></tr>
 <tr><td>nonchalantly</td><td>nonċhålåntlẏ</td><td>non-chal-ant-ly</td><td>non-ċhål-ånt-lẏ</td><td>adv. in a composed and unconcerned manner</td></tr>
 <tr><td>chalcedonian</td><td>c𝕙alcėdōniån</td><td>chalcedon-ian</td><td>c𝕙alcėdōn-iån</td><td>a. of or relating to Chalcedon or the Council of Chalcedon</td></tr>
 <tr><td>chalcedony</td><td>chalcedo̊nẏ</td><td>chalcedon-y</td><td>chalcedo̊n-ẏ</td><td>n. a milky or greyish translucent to transparent quartz</td></tr>
-<tr><td>chaldean</td><td>c𝕙aldēån</td><td>chaldean</td><td>c𝕙aldēån</td><td>n. a member of an ancient Semitic people who settled in Babylonia<br>a. of or relating to ancient Chaldea or its people</td></tr>
-<tr><td>chalet</td><td>ċhalè𝕥</td><td>chalet</td><td>ċhalè𝕥</td><td>n. a Swiss house with a sloping roof and wide eaves</td></tr>
+<tr><td>chaldean</td><td>c𝕙aldēån</td><td>chald-ean</td><td>c𝕙ald-ēån</td><td>n. a member of an ancient Semitic people who settled in Babylonia<br>a. of or relating to ancient Chaldea or its people</td></tr>
 <tr><td>chalice</td><td>chalice</td><td>chalice</td><td>chalice</td><td>n. a bowl-shaped drinking vessel; especially the Eucharistic cup</td></tr>
 <tr><td>chalk</td><td>chãlk</td><td>chalk</td><td>chãlk</td><td>n. a soft white limestone used for writing or drawing<br>v. to write or draw with chalk</td></tr>
 <tr><td>chalkboard</td><td>chã𝕝kbōard</td><td>chalk-board</td><td>chã𝕝k-bōard</td><td>n. a sheet of slate for writing with chalk</td></tr>
 <tr><td>chalks</td><td>chãlks</td><td>chalk-s</td><td>chãlk-s</td><td></td></tr>
 <tr><td>chalky</td><td>chãlkẏ</td><td>chalk-y</td><td>chãlk-ẏ</td><td>a. of something having the color of chalk<br>a. like chalk in texture</td></tr>
-<tr><td>challah</td><td>𝕔hàllå𝕙</td><td>challah</td><td>𝕔hàllå𝕙</td><td>n. a braided loaf of white bread, traditionally eaten by Jewish people on the Sabbath</td></tr>
+<tr><td>challah</td><td>𝕔hàllå𝕙</td><td>chall-ah</td><td>𝕔hàll-å𝕙</td><td>n. a braided loaf of white bread, traditionally eaten by Jewish people on the Sabbath</td></tr>
 <tr><td>challenge</td><td>challėnge</td><td>chall-enge</td><td>chall-ėnge</td><td>n. a difficult task that tests someone&#x27;s abilities<br>n. an invitation to compete<br>vt. to invite someone to compete<br>vt. to question the truth of something</td></tr>
 <tr><td>challenged</td><td>challėng𝕖d</td><td>chall-eng-ed</td><td>chall-ėng-𝕖d</td><td>v. take exception to<br>v. issue a challenge to</td></tr>
 <tr><td>challenger</td><td>challėnge̊r</td><td>chall-eng-er</td><td>chall-ėng-e̊r</td><td>n. the contestant you hope to defeat</td></tr>
@@ -1547,36 +1541,35 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unchallengeable</td><td>ûnchallėng𝕖åble</td><td>un-chall-enge-able</td><td>ûn-chall-ėng𝕖-åble</td><td>a. not open to challenge</td></tr>
 <tr><td>unchallenged</td><td>ûnchallėng𝕖d</td><td>un-chall-eng-ed</td><td>ûn-chall-ėng-𝕖d</td><td>a. generally agreed upon; not disputed</td></tr>
 <tr><td>chamber</td><td>chāmbe̊r</td><td>chamb-er</td><td>chāmb-e̊r</td><td>n. a natural or artificial enclosed space<br>n. a room where a judge transacts business<br>n. a deliberative or legislative or administrative or judicial assembly</td></tr>
-<tr><td>chambermaid</td><td>chāmbe̊rmāid</td><td>chamber-maid</td><td>chāmbe̊r-māid</td><td>n. a maid who is employed to clean and care for bedrooms (now primarily in hotels)</td></tr>
-<tr><td>chamberpot</td><td>chāmbe̊rpot</td><td>chamber-pot</td><td>chāmbe̊r-pot</td><td>n. a bowl kept in a bedroom and used as a toilet</td></tr>
+<tr><td>chambered</td><td>chāmbe̊r𝕖d</td><td>chamb-er-ed</td><td>chāmb-e̊r-𝕖d</td><td>a. having compartmental chambers</td></tr>
+<tr><td>chamberlain</td><td>chāmbe̊rlȧin</td><td>chamb-er-lain</td><td>chāmb-e̊r-lȧin</td><td>n. the treasurer of a municipal corporation<br>n. an officer who manages the household of a king or nobleman</td></tr>
+<tr><td>chambermaid</td><td>chāmbe̊rmāid</td><td>chamb-er-maid</td><td>chāmb-e̊r-māid</td><td>n. a maid who is employed to clean and care for bedrooms (now primarily in hotels)</td></tr>
+<tr><td>chamberpot</td><td>chāmbe̊rpot</td><td>chamb-er-pot</td><td>chāmb-e̊r-pot</td><td>n. a bowl kept in a bedroom and used as a toilet</td></tr>
 <tr><td>chambers</td><td>chāmbe̊rṡ</td><td>chamb-er-s</td><td>chāmb-e̊r-ṡ</td><td></td></tr>
 <tr><td>antechamber</td><td>antėchāmbe̊r</td><td>ante-chamb-er</td><td>antė-chāmb-e̊r</td><td>n a large entrance or reception room or area</td></tr>
-<tr><td>chambered</td><td>chāmbe̊r𝕖d</td><td>chamber-ed</td><td>chāmbe̊r-𝕖d</td><td>a. having compartmental chambers</td></tr>
-<tr><td>chamberlain</td><td>chāmbe̊rlȧin</td><td>chamberlain</td><td>chāmbe̊rlȧin</td><td>n. the treasurer of a municipal corporation<br>n. an officer who manages the household of a king or nobleman</td></tr>
 <tr><td>chambray</td><td>ċhambrāy</td><td>chambray</td><td>ċhambrāy</td><td>n. a lightweight fabric woven with white threads across a colored warp</td></tr>
-<tr><td>chameleon</td><td>c𝕙åmēlēo̊n</td><td>chameleon</td><td>c𝕙åmēlēo̊n</td><td>n. lizard able to change skin color<br>n. a changeable or inconstant person</td></tr>
 <tr><td>chamfer</td><td>chamfe̊r</td><td>chamfer</td><td>chamfe̊r</td><td>n. two surfaces meeting at an angle different from 90 degrees<br>v. cut a bevel on; shape to a bevel</td></tr>
+<tr><td>chamomile</td><td>c𝕙amo̊mīle</td><td>chamo-mile</td><td>c𝕙amo̊-mīle</td><td>n. a plant with apple-scented foliage and white flowers used medicinally</td></tr>
 <tr><td>chamois</td><td>ċhamoi𝕤</td><td>chamois</td><td>ċhamoi𝕤</td><td>n. soft suede leather formerly from antelope skin, now from sheepskin</td></tr>
-<tr><td>chamomile</td><td>c𝕙amo̊mīle</td><td>chamomile</td><td>c𝕙amo̊mīle</td><td>n. a plant with apple-scented foliage and white flowers used medicinally</td></tr>
 <tr><td>champ</td><td>champ</td><td>champ</td><td>champ</td><td>v. chafe at the bit, like horses</td></tr>
+<tr><td>champagne</td><td>ċhampā𝕘ne</td><td>champ-agne</td><td>ċhamp-ā𝕘ne</td><td>n. a sparkling white wine from the Champagne region of France</td></tr>
+<tr><td>champaign</td><td>champāi𝕘n</td><td>champ-aign</td><td>champ-āi𝕘n</td><td>n. open level country; a plain<br>a. relating to or resembling a plain</td></tr>
 <tr><td>champion</td><td>champio̊n</td><td>champ-ion</td><td>champ-io̊n</td><td>n. someone who has won first place in a competition<br>n. someone who fights for a cause<br>v. protect or fight for as a champion</td></tr>
+<tr><td>champagnes</td><td>ċhampā𝕘n𝕖ṡ</td><td>champ-agne-s</td><td>ċhamp-ā𝕘n𝕖-ṡ</td><td></td></tr>
 <tr><td>champions</td><td>champio̊nṡ</td><td>champ-ion-s</td><td>champ-io̊n-ṡ</td><td></td></tr>
 <tr><td>championship</td><td>champio̊nship</td><td>champ-ion-ship</td><td>champ-io̊n-ship</td><td>n. the position of champion<br>n. a contest to determine a champion</td></tr>
 <tr><td>championships</td><td>champio̊nships</td><td>champ-ion-ship-s</td><td>champ-io̊n-ship-s</td><td></td></tr>
-<tr><td>champagne</td><td>ċhampā𝕘ne</td><td>champagne</td><td>ċhampā𝕘ne</td><td>n. a sparkling white wine from the Champagne region of France</td></tr>
-<tr><td>champagnes</td><td>ċhampā𝕘n𝕖ṡ</td><td>champagne-s</td><td>ċhampā𝕘n𝕖-ṡ</td><td></td></tr>
-<tr><td>champaign</td><td>champāi𝕘n</td><td>champaign</td><td>champāi𝕘n</td><td>n. open level country; a plain<br>a. relating to or resembling a plain</td></tr>
+<tr><td>chancel</td><td>chànce̊l</td><td>chanc-el</td><td>chànc-e̊l</td><td>n. the area around the altar for clergy and choir; often enclosed by a lattice or railing</td></tr>
 <tr><td>chancery</td><td>chance̊rẏ</td><td>chanc-ery</td><td>chanc-e̊rẏ</td><td>n. a court with jurisdiction in equity<br>n. an office of archives for public or ecclesiastic records</td></tr>
+<tr><td>chancellor</td><td>chancello̊r</td><td>chanc-ell-or</td><td>chanc-ell-o̊r</td><td>n. the head of state in several countries; the head of a university</td></tr>
+<tr><td>chancellery</td><td>chànce̊lle̊rẏ</td><td>chanc-ell-er-y</td><td>chànc-e̊ll-e̊r-ẏ</td><td>n. a government building housing the office of a chancellor</td></tr>
 <tr><td>chance</td><td>chànce</td><td>chance</td><td>chànce</td><td>n. a possibility of something happening; an opportunity<br>v. to do something by accident</td></tr>
 <tr><td>chances</td><td>chàncėṡ</td><td>chance-s</td><td>chàncė-ṡ</td><td></td></tr>
 <tr><td>chancy</td><td>chancẏ</td><td>chanc-y</td><td>chanc-ẏ</td><td>a. of uncertain outcome; fraught with risk</td></tr>
 <tr><td>mischance</td><td>mischànce</td><td>mis-chance</td><td>mis-chànce</td><td>n an unpredictable outcome that is unfortunate<br>n an instance of misfortune</td></tr>
 <tr><td>perchance</td><td>pe̊rchance</td><td>per-chance</td><td>pe̊r-chance</td><td>adv. by chance; perhaps</td></tr>
-<tr><td>chancel</td><td>chànce̊l</td><td>chancel</td><td>chànce̊l</td><td>n. the area around the altar for clergy and choir; often enclosed by a lattice or railing</td></tr>
-<tr><td>chancellor</td><td>chancello̊r</td><td>chancell-or</td><td>chancell-o̊r</td><td>n. the head of state in several countries; the head of a university</td></tr>
-<tr><td>chancellery</td><td>chànce̊lle̊rẏ</td><td>chancell-er-y</td><td>chànce̊ll-e̊r-ẏ</td><td>n. a government building housing the office of a chancellor</td></tr>
-<tr><td>chandelier</td><td>ċhande̊liēr</td><td>chandel-i-er</td><td>ċhande̊l-i-ēr</td><td>n. a branched lighting fixture that hangs from the ceiling</td></tr>
-<tr><td>chandler</td><td>chandle̊r</td><td>chandl-er</td><td>chandl-e̊r</td><td>n. a person who sells specialized goods</td></tr>
+<tr><td>chandler</td><td>chandle̊r</td><td>chand-l-er</td><td>chand-l-e̊r</td><td>n. a person who sells specialized goods</td></tr>
+<tr><td>chandelier</td><td>ċhande̊liēr</td><td>chand-el-i-er</td><td>ċhand-e̊l-i-ēr</td><td>n. a branched lighting fixture that hangs from the ceiling</td></tr>
 <tr><td>change</td><td>chānge</td><td>change</td><td>chānge</td><td>n. the act of becoming different; money returned; a replacement<br>v. to make different; to exchange; to transform</td></tr>
 <tr><td>changeable</td><td>chāng𝕖åble</td><td>change-able</td><td>chāng𝕖-åble</td><td>a. such that alteration is possible; having a marked tendency to change<br>a. varying in color when seen in different lights or from different angles</td></tr>
 <tr><td>changed</td><td>chāng𝕖d</td><td>chang-ed</td><td>chāng-𝕖d</td><td>a. made or become different</td></tr>
@@ -1590,8 +1583,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>exchange</td><td>ėxchānge</td><td>ex-change</td><td>ėx-chānge</td><td>n. the act of giving one thing and receiving another in return<br>v. give something in return for something received</td></tr>
 <tr><td>exchangeable</td><td>exchāng𝕖åble</td><td>ex-change-able</td><td>ex-chāng𝕖-åble</td><td>a. suitable to be exchanged<br>a. capable of replacing or changing places with something else</td></tr>
 <tr><td>exchanged</td><td>exchāng𝕖d</td><td>ex-chang-ed</td><td>ex-chāng-𝕖d</td><td>v. give in return for something received</td></tr>
+<tr><td>exchanger</td><td>exchānge̊r</td><td>ex-chang-er</td><td>ex-chāng-e̊r</td><td>n. one whose business is to exchange the money of one country for that of another country</td></tr>
 <tr><td>exchanging</td><td>ėxchānging</td><td>ex-chang-ing</td><td>ėx-chāng-ing</td><td></td></tr>
-<tr><td>exchanger</td><td>exchānge̊r</td><td>ex-change-r</td><td>ex-chānge̊-r</td><td>n. one whose business is to exchange the money of one country for that of another country</td></tr>
 <tr><td>exchanges</td><td>ėxchāngėṡ</td><td>ex-change-s</td><td>ėx-chāngė-ṡ</td><td></td></tr>
 <tr><td>interchange</td><td>inte̊rchānge</td><td>inter-change</td><td>inte̊r-chānge</td><td>n. the mutual exchange of information or goods<br>v. to exchange with one another</td></tr>
 <tr><td>interchangeable</td><td>inte̊rchāng𝕖åble</td><td>inter-change-able</td><td>inte̊r-chāng𝕖-åble</td><td>a. capable of being exchanged with each other</td></tr>
@@ -1601,15 +1594,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unchanged</td><td>ûnchāng𝕖d</td><td>un-chang-ed</td><td>ûn-chāng-𝕖d</td><td>a. not made or become different</td></tr>
 <tr><td>unchanging</td><td>ûnchānging</td><td>un-chang-ing</td><td>ûn-chāng-ing</td><td>a. remaining the same; constant</td></tr>
 <tr><td>channel</td><td>channe̊l</td><td>chann-el</td><td>chann-e̊l</td><td>n. a passage for water (or other fluids) to flow through<br>n. a deep and relatively narrow body of water that allows the best passage for vessels<br>n. a means of communication or access</td></tr>
+<tr><td>channeled</td><td>channe̊l𝕖d</td><td>chann-el-ed</td><td>chann-e̊l-𝕖d</td><td>v. transmit or serve as the medium for transmission<br>v. direct the flow of (channel的过去式和过去分词)</td></tr>
+<tr><td>channeler</td><td>channe̊le̊r</td><td>chann-el-er</td><td>chann-e̊l-e̊r</td><td>n. one who or that which channels</td></tr>
+<tr><td>channeling</td><td>channe̊ling</td><td>chann-el-ing</td><td>chann-e̊l-ing</td><td>v. direct the flow of<br>v. transmit or serve as the medium for transmission</td></tr>
 <tr><td>channels</td><td>channe̊lṡ</td><td>chann-el-s</td><td>chann-e̊l-ṡ</td><td></td></tr>
-<tr><td>channeled</td><td>channe̊l𝕖d</td><td>channel-ed</td><td>channe̊l-𝕖d</td><td>v. transmit or serve as the medium for transmission<br>v. direct the flow of (channel的过去式和过去分词)</td></tr>
-<tr><td>channeler</td><td>channe̊le̊r</td><td>channel-er</td><td>channe̊l-e̊r</td><td>n. one who or that which channels</td></tr>
-<tr><td>channeling</td><td>channe̊ling</td><td>channel-ing</td><td>channe̊l-ing</td><td>v. direct the flow of<br>v. transmit or serve as the medium for transmission</td></tr>
-<tr><td>channelization</td><td>channėlīzātio̊n</td><td>channel-iz-at-ion</td><td>channėl-īz-āt-io̊n</td><td>n. management through specified channels of communication</td></tr>
-<tr><td>chanson</td><td>chanso̊n</td><td>chanson</td><td>chanso̊n</td><td>n. a French song</td></tr>
+<tr><td>channelization</td><td>channėlīzātio̊n</td><td>chann-el-iz-at-ion</td><td>chann-ėl-īz-āt-io̊n</td><td>n. management through specified channels of communication</td></tr>
+<tr><td>chanson</td><td>chanso̊n</td><td>chans-on</td><td>chans-o̊n</td><td>n. a French song</td></tr>
 <tr><td>chant</td><td>chant</td><td>chant</td><td>chant</td><td>n. a repeated rhythmic phrase<br>v. to sing or say repeatedly</td></tr>
-<tr><td>chanteuse</td><td>ċhànteuṡe</td><td>chanteuse</td><td>ċhànteuṡe</td><td>n. a female singer, especially in a nightclub or cabaret</td></tr>
 <tr><td>chanter</td><td>chante̊r</td><td>chant-er</td><td>chant-e̊r</td><td>n. reed pipe with finger holes on which the melody is played</td></tr>
+<tr><td>chanteuse</td><td>ċhànteuṡe</td><td>chant-euse</td><td>ċhànt-euṡe</td><td>n. a female singer, especially in a nightclub or cabaret</td></tr>
 <tr><td>chantey</td><td>ċhantėy</td><td>chant-ey</td><td>ċhant-ėy</td><td>n. a rhythmical work song originally sung by sailors</td></tr>
 <tr><td>chanting</td><td>chanting</td><td>chant-ing</td><td>chant-ing</td><td>n. the act of singing in a monotonous tone<br>v. recite with musical intonation</td></tr>
 <tr><td>enchant</td><td>ėnchànt</td><td>en-chant</td><td>ėn-chànt</td><td>v. hold spellbound</td></tr>
@@ -1617,43 +1610,49 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>enchanter</td><td>enchante̊r</td><td>en-chant-er</td><td>en-chant-e̊r</td><td>n. a sorcerer or magician</td></tr>
 <tr><td>enchanting</td><td>enchanting</td><td>en-chant-ing</td><td>en-chant-ing</td><td>a. capturing interest as if by a spell</td></tr>
 <tr><td>enchantment</td><td>enchantme̊nt</td><td>en-chant-ment</td><td>en-chant-me̊nt</td><td>n. a feeling of great pleasure; a magical spell</td></tr>
-<tr><td>enchantress</td><td>enchantre̊ss</td><td>en-chant-ress</td><td>en-chant-re̊ss</td><td>n. a woman who is considered to be dangerously seductive<br>n. a female sorcerer or magician</td></tr>
+<tr><td>enchantress</td><td>enchantre̊ss</td><td>en-chant-r-ess</td><td>en-chant-r-e̊ss</td><td>n. a woman who is considered to be dangerously seductive<br>n. a female sorcerer or magician</td></tr>
 <tr><td>enchantingly</td><td>enchantinglẏ</td><td>en-chant-ing-ly</td><td>en-chant-ing-lẏ</td><td>adv. in a bewitching manner</td></tr>
 <tr><td>disenchant</td><td>disenchànt</td><td>dis-en-chant</td><td>dis-en-chànt</td><td>vt. to free from illusion or false belief</td></tr>
 <tr><td>disenchanted</td><td>disėnchantėd</td><td>dis-en-chant-ed</td><td>dis-ėn-chant-ėd</td><td>a. freed from enchantment</td></tr>
 <tr><td>disenchantment</td><td>disėnchantme̊nt</td><td>dis-en-chant-ment</td><td>dis-ėn-chant-me̊nt</td><td>n. freeing from false belief or illusions</td></tr>
-<tr><td>chanterelle</td><td>ċhànte̊relle</td><td>chanterelle</td><td>ċhànte̊relle</td><td>n. widely distributed edible mushroom rich yellow in color with a pleasant apricot aroma</td></tr>
+<tr><td>chanterelle</td><td>ċhànte̊relle</td><td>chanter-elle</td><td>ċhànte̊r-elle</td><td>n. widely distributed edible mushroom rich yellow in color with a pleasant apricot aroma</td></tr>
 <tr><td>chaos</td><td>c𝕙āos</td><td>chaos</td><td>c𝕙āos</td><td>n. a state of complete confusion and disorder</td></tr>
 <tr><td>chaotic</td><td>c𝕙āotic</td><td>chaot-ic</td><td>c𝕙āot-ic</td><td>a. in a state of complete confusion and disorder</td></tr>
 <tr><td>chaotically</td><td>c𝕙āoticållẏ</td><td>chaot-ic-al-ly</td><td>c𝕙āot-ic-ål-lẏ</td><td>adv. in a wild and confused manner</td></tr>
 <tr><td>chap</td><td>chap</td><td>chap</td><td>chap</td><td>n. a boy or man<br>n. a crack in the skin caused by cold<br>v. to crack and become dry</td></tr>
 <tr><td>chapbook</td><td>chapbook</td><td>chap-book</td><td>chap-book</td><td>n. a small inexpensive book of fiction, poetry, or folk tales</td></tr>
+<tr><td>chapel</td><td>chape̊l</td><td>chap-el</td><td>chap-e̊l</td><td>n. a small place of worship</td></tr>
+<tr><td>chaperon</td><td>ċhape̊rōn</td><td>chap-eron</td><td>ċhap-e̊rōn</td><td>n. one who accompanies and supervises a young woman or gatherings of young people</td></tr>
+<tr><td>chaperone</td><td>ċhape̊rōne</td><td>chap-erone</td><td>ċhap-e̊rōne</td><td>n. one who accompanies and supervises<br>vt. to act as a chaperone</td></tr>
 <tr><td>chapped</td><td>chapp𝕖ḋ</td><td>chapp-ed</td><td>chapp-𝕖ḋ</td><td>a. used of skin roughened as a result of cold or exposure</td></tr>
 <tr><td>chapstick</td><td>chapstick</td><td>chap-stick</td><td>chap-stick</td><td>n. a stick of wax used to protect the lips from drying</td></tr>
 <tr><td>chappy</td><td>chappẏ</td><td>chapp-y</td><td>chapp-ẏ</td><td>n. a man or boy; a fellow</td></tr>
+<tr><td>chaplain</td><td>chaplȧin</td><td>chap-l-ain</td><td>chap-l-ȧin</td><td>n. a clergyman ministering to some institution</td></tr>
+<tr><td>chapeau</td><td>ċhapeau</td><td>chap-ea-u</td><td>ċhap-ea-u</td><td>n. headdress that protects the head from bad weather; has shaped crown and usually a brim</td></tr>
+<tr><td>chaplaincy</td><td>chaplȧincẏ</td><td>chap-l-ain-cy</td><td>chap-l-ȧin-cẏ</td><td>n. the position of chaplain</td></tr>
+<tr><td>unchaperoned</td><td>ûnċhape̊rōn𝕖d</td><td>un-chap-eron-ed</td><td>ûn-ċhap-e̊rōn-𝕖d</td><td>a. without a chaperone or adult companion</td></tr>
 <tr><td>chaparral</td><td>ċhapårral</td><td>chaparr-al</td><td>ċhapårr-al</td><td>n. dense vegetation consisting of stunted trees or bushes</td></tr>
 <tr><td>chapati</td><td>chåpàti</td><td>chapati</td><td>chåpàti</td><td>n. flat pancake-like bread cooked on a griddle</td></tr>
-<tr><td>chapeau</td><td>ċhapeau</td><td>chapeau</td><td>ċhapeau</td><td>n. headdress that protects the head from bad weather; has shaped crown and usually a brim</td></tr>
-<tr><td>chapel</td><td>chape̊l</td><td>chapel</td><td>chape̊l</td><td>n. a small place of worship</td></tr>
-<tr><td>chaperon</td><td>ċhape̊rōn</td><td>chaperon</td><td>ċhape̊rōn</td><td>n. one who accompanies and supervises a young woman or gatherings of young people</td></tr>
-<tr><td>chaperone</td><td>ċhape̊rōne</td><td>chaperone</td><td>ċhape̊rōne</td><td>n. one who accompanies and supervises<br>vt. to act as a chaperone</td></tr>
-<tr><td>unchaperoned</td><td>ûnċhape̊rōn𝕖d</td><td>un-chaperon-ed</td><td>ûn-ċhape̊rōn-𝕖d</td><td>a. without a chaperone or adult companion</td></tr>
-<tr><td>chaplain</td><td>chaplȧin</td><td>chaplain</td><td>chaplȧin</td><td>n. a clergyman ministering to some institution</td></tr>
-<tr><td>chaplaincy</td><td>chaplȧincẏ</td><td>chaplain-cy</td><td>chaplȧin-cẏ</td><td>n. the position of chaplain</td></tr>
-<tr><td>chaplinesque</td><td>chaplīnesq𝕦e</td><td>chaplinesque</td><td>chaplīnesq𝕦e</td><td>a. resembling or characteristic of Charlie Chaplin or his films</td></tr>
+<tr><td>chaplinesque</td><td>chaplīnesq𝕦e</td><td>chaplin-esque</td><td>chaplīn-esq𝕦e</td><td>a. resembling or characteristic of Charlie Chaplin or his films</td></tr>
 <tr><td>chapter</td><td>chapte̊r</td><td>chapt-er</td><td>chapt-e̊r</td><td>n. a subdivision of a written work; usually numbered and titled<br>n. any distinct period in history or in a person&#x27;s life<br>n. a local branch of some fraternity or association</td></tr>
 <tr><td>chapters</td><td>chapte̊rṡ</td><td>chapt-er-s</td><td>chapt-e̊r-ṡ</td><td></td></tr>
 <tr><td>subchapter</td><td>sûbchapte̊r</td><td>sub-chapt-er</td><td>sûb-chapt-e̊r</td><td>n. a section of a chapter</td></tr>
 <tr><td>chaque</td><td>ċhàque</td><td>chaque</td><td>ċhàque</td><td>a. each; every (French)</td></tr>
 <tr><td>char</td><td>chàr</td><td>char</td><td>chàr</td><td>n. a charred substance<br>n. any of several small trout-like fish of the genus Salvelinus<br>v. burn to charcoal<br>v. burn slightly and superficially so as to affect color</td></tr>
+<tr><td>charade</td><td>ċhåràde</td><td>char-ade</td><td>ċhår-àde</td><td>n. a word acted out in a guessing game</td></tr>
 <tr><td>charred</td><td>chàrr𝕖d</td><td>charr-ed</td><td>chàrr-𝕖d</td><td>a. burned or scorched on the surface</td></tr>
+<tr><td>chariot</td><td>chario̊t</td><td>char-iot</td><td>char-io̊t</td><td>n. a two-wheeled horse-drawn vehicle used in ancient times</td></tr>
 <tr><td>charism</td><td>chàriṡm</td><td>char-ism</td><td>chàr-iṡm</td><td>n. an extraordinary power given by the Holy Spirit; a personal charm or appeal</td></tr>
 <tr><td>charity</td><td>charitẏ</td><td>char-ity</td><td>char-itẏ</td><td>n. the voluntary giving of help to those in need<br>n. an organization set up to provide help to the needy</td></tr>
-<tr><td>charwoman</td><td>chàrwõmån</td><td>char-woman</td><td>chàr-wõmån</td><td>n. a woman employed to clean offices or houses</td></tr>
 <tr><td>chary</td><td>chārẏ</td><td>char-y</td><td>chār-ẏ</td><td>a. characterized by great caution and wariness</td></tr>
+<tr><td>charisma</td><td>c𝕙årismå</td><td>char-ism-a</td><td>c𝕙år-ism-å</td><td>n. a personal quality that inspires devotion in others</td></tr>
 <tr><td>charitable</td><td>charitåble</td><td>char-it-able</td><td>char-it-åble</td><td>a. relating to charity; generous in giving<br>a. tolerant and forgiving</td></tr>
 <tr><td>character</td><td>charȧcte̊r</td><td>char-act-er</td><td>char-ȧct-e̊r</td><td>n. the mental and moral qualities distinctive to an individual<br>n. a person in a novel, play, or film</td></tr>
+<tr><td>charioteer</td><td>chario̊tēer</td><td>char-iot-eer</td><td>char-io̊t-ēer</td><td>n. the driver of a chariot</td></tr>
 <tr><td>charities</td><td>chariti𝕖ṡ</td><td>char-it-ies</td><td>char-it-i𝕖ṡ</td><td></td></tr>
+<tr><td>charwoman</td><td>chàrwõmån</td><td>char-wo-man</td><td>chàr-wõ-mån</td><td>n. a woman employed to clean offices or houses</td></tr>
+<tr><td>charades</td><td>ċhåràd𝕖ṡ</td><td>char-ade-s</td><td>ċhår-àd𝕖-ṡ</td><td>n. a game in which players act out a phrase for others to guess</td></tr>
+<tr><td>charismatic</td><td>c𝕙arismatic</td><td>char-ism-at-ic</td><td>c𝕙ar-ism-at-ic</td><td>a. possessing an extraordinary ability to attract</td></tr>
 <tr><td>characterise</td><td>c𝕙arȧcte̊rīṡe</td><td>char-act-er-ise</td><td>c𝕙ar-ȧct-e̊r-īṡe</td><td>vt. to describe the distinctive character of</td></tr>
 <tr><td>characterize</td><td>charȧcte̊rīze</td><td>char-act-er-ize</td><td>char-ȧct-e̊r-īze</td><td>v. be characteristic of<br>v. describe or portray the character or qualities of</td></tr>
 <tr><td>charitably</td><td>charitåblẏ</td><td>char-it-ab-ly</td><td>char-it-åb-lẏ</td><td>adv. in a charitable manner</td></tr>
@@ -1670,9 +1669,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>uncharitably</td><td>ûncharitåblẏ</td><td>un-char-it-ab-ly</td><td>ûn-char-it-åb-lẏ</td><td>adv. in an uncharitable manner</td></tr>
 <tr><td>uncharacteristic</td><td>ûnc𝕙arȧcte̊ristic</td><td>un-char-act-er-ist-ic</td><td>ûn-c𝕙ar-ȧct-e̊r-ist-ic</td><td>a. distinctive and not typical</td></tr>
 <tr><td>uncharacteristically</td><td>ûnc𝕙arȧcte̊risticållẏ</td><td>un-char-act-er-ist-ic-al-ly</td><td>ûn-c𝕙ar-ȧct-e̊r-ist-ic-ål-lẏ</td><td>adv. in an uncharacteristic manner</td></tr>
-<tr><td>charade</td><td>ċhåràde</td><td>charade</td><td>ċhåràde</td><td>n. a word acted out in a guessing game</td></tr>
-<tr><td>charades</td><td>ċhåràd𝕖ṡ</td><td>charade-s</td><td>ċhåràd𝕖-ṡ</td><td>n. a game in which players act out a phrase for others to guess</td></tr>
-<tr><td>charcuterie</td><td>ċhàrcūte̊rie</td><td>charcuterie</td><td>ċhàrcūte̊rie</td><td>n. a delicatessen that specializes in meats</td></tr>
+<tr><td>charcuterie</td><td>ċhàrcūte̊rie</td><td>char-cut-erie</td><td>ċhàr-cūt-e̊rie</td><td>n. a delicatessen that specializes in meats</td></tr>
 <tr><td>chard</td><td>chàrd</td><td>chard</td><td>chàrd</td><td>n. beet lacking swollen root; grown as a vegetable for its edible leaves and stalks</td></tr>
 <tr><td>chardonnay</td><td>ċhàrdo̊nnāy</td><td>chardonnay</td><td>ċhàrdo̊nnāy</td><td>n. dry white table wine made from Chardonnay grapes</td></tr>
 <tr><td>charge</td><td>chàrge</td><td>charge</td><td>chàrge</td><td>n. the price asked for goods or services<br>n. a formal accusation of a crime<br>n. the property of matter responsible for electric phenomena<br>vt. to ask for payment<br>vt. to formally accuse of a crime<br>vi. to rush forward</td></tr>
@@ -1696,11 +1693,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>supercharger</td><td>sūpe̊rchàrge̊r</td><td>super-charg-er</td><td>sūpe̊r-chàrg-e̊r</td><td>n. a compressor forcing increased oxygen into the cylinders of an engine</td></tr>
 <tr><td>undercharge</td><td>ûnde̊rchàrge</td><td>under-charge</td><td>ûnde̊r-chàrge</td><td>vt. to charge less than the proper amount</td></tr>
 <tr><td>uncharged</td><td>ûnchàrg𝕖d</td><td>un-charg-ed</td><td>ûn-chàrg-𝕖d</td><td>a. having no charge</td></tr>
-<tr><td>turbocharger</td><td>tůrbōchàrge̊r</td><td>turb-o-charg-er</td><td>tůrb-ō-chàrg-e̊r</td><td></td></tr>
-<tr><td>chariot</td><td>chario̊t</td><td>chariot</td><td>chario̊t</td><td>n. a two-wheeled horse-drawn vehicle used in ancient times</td></tr>
-<tr><td>charioteer</td><td>chario̊tēer</td><td>chariot-eer</td><td>chario̊t-ēer</td><td>n. the driver of a chariot</td></tr>
-<tr><td>charisma</td><td>c𝕙årismå</td><td>charisma</td><td>c𝕙årismå</td><td>n. a personal quality that inspires devotion in others</td></tr>
-<tr><td>charismatic</td><td>c𝕙arismatic</td><td>charismat-ic</td><td>c𝕙arismat-ic</td><td>a. possessing an extraordinary ability to attract</td></tr>
 <tr><td>charlatan</td><td>ċhàrlåtån</td><td>charlatan</td><td>ċhàrlåtån</td><td>n. a flamboyant deceiver; one who attracts customers with tricks or jokes</td></tr>
 <tr><td>charm</td><td>chàrm</td><td>charm</td><td>chàrm</td><td>n. the power or quality of delighting or attracting others<br>n. a small ornament worn on a bracelet or chain<br>v. to delight greatly</td></tr>
 <tr><td>charmed</td><td>chàrm𝕖d</td><td>charm-ed</td><td>chàrm-𝕖d</td><td>a. filled with wonder and delight; captivated</td></tr>
@@ -1709,14 +1701,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>charmless</td><td>chàrmlėss</td><td>charm-less</td><td>chàrm-lėss</td><td>a. destitute of charms or attractiveness</td></tr>
 <tr><td>charms</td><td>chàrmṡ</td><td>charm-s</td><td>chàrm-ṡ</td><td></td></tr>
 <tr><td>charmingly</td><td>chàrminglẏ</td><td>charm-ing-ly</td><td>chàrm-ing-lẏ</td><td>adv. in a charming manner</td></tr>
-<tr><td>charnel</td><td>chàrne̊l</td><td>charnel</td><td>chàrne̊l</td><td>a. gruesomely indicative of death or the dead</td></tr>
+<tr><td>charnel</td><td>chàrne̊l</td><td>charn-el</td><td>chàrn-e̊l</td><td>a. gruesomely indicative of death or the dead</td></tr>
 <tr><td>chart</td><td>chàrt</td><td>chart</td><td>chàrt</td><td>n. a visual display of information<br>n. a map designed to assist navigation by air or sea<br>v. make a chart of<br>v. plan in detail</td></tr>
 <tr><td>charted</td><td>chàrtėd</td><td>chart-ed</td><td>chàrt-ėd</td><td>v. make a chart of<br>v. plan in detail</td></tr>
 <tr><td>charter</td><td>chàrte̊r</td><td>chart-er</td><td>chàrt-e̊r</td><td>n. a written grant of rights by a ruler<br>vt. hire or rent</td></tr>
 <tr><td>charting</td><td>chàrting</td><td>chart-ing</td><td>chàrt-ing</td><td>v. make a chart of</td></tr>
-<tr><td>chartplotter</td><td>chàrtplotte̊r</td><td>chart-plotter</td><td>chàrt-plotte̊r</td><td>n. an electronic device used in navigation that displays charts and plots a course</td></tr>
 <tr><td>charts</td><td>chàrts</td><td>chart-s</td><td>chàrt-s</td><td></td></tr>
 <tr><td>chartered</td><td>chàrte̊r𝕖d</td><td>chart-er-ed</td><td>chàrt-e̊r-𝕖d</td><td>a. hired for the exclusive temporary use of a group of travelers</td></tr>
+<tr><td>chartplotter</td><td>chàrtplotte̊r</td><td>chart-plott-er</td><td>chàrt-plott-e̊r</td><td>n. an electronic device used in navigation that displays charts and plots a course</td></tr>
 <tr><td>uncharted</td><td>ûnchàrtėd</td><td>un-chart-ed</td><td>ûn-chàrt-ėd</td><td>a. not yet surveyed or investigated</td></tr>
 <tr><td>unchartered</td><td>ûnchàrte̊r𝕖d</td><td>un-chart-er-ed</td><td>ûn-chàrt-e̊r-𝕖d</td><td>a. not chartered</td></tr>
 <tr><td>chartreuse</td><td>ċhàrtreūse</td><td>chartreuse</td><td>ċhàrtreūse</td><td>n. a green or yellow liqueur<br>a. of a yellowish green color</td></tr>
@@ -1734,9 +1726,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>chasm</td><td>c𝕙aṡm</td><td>chasm</td><td>c𝕙aṡm</td><td>n. a deep opening in the earth&#x27;s surface</td></tr>
 <tr><td>chasse</td><td>ċhasse</td><td>chasse</td><td>ċhasse</td><td>n. (ballet) quick gliding steps with one foot always leading<br>v. perform a chasse step, in ballet</td></tr>
 <tr><td>chassis</td><td>ċhassi𝕤</td><td>chassis</td><td>ċhassi𝕤</td><td>n. the skeleton of a motor vehicle consisting of a steel frame supported on springs</td></tr>
-<tr><td>chastised</td><td>chastīṡ𝕖d</td><td>chastis-ed</td><td>chastīṡ-𝕖d</td><td>v. censure severely</td></tr>
 <tr><td>chastise</td><td>chastīṡe</td><td>chast-ise</td><td>chast-īṡe</td><td>vt. to rebuke or punish severely</td></tr>
 <tr><td>chastity</td><td>chastitẏ</td><td>chast-ity</td><td>chast-itẏ</td><td>n. abstaining from sexual relations</td></tr>
+<tr><td>chastised</td><td>chastīṡ𝕖d</td><td>chast-is-ed</td><td>chast-īṡ-𝕖d</td><td>v. censure severely</td></tr>
 <tr><td>chastisement</td><td>chastīṡ𝕖me̊nt</td><td>chast-ise-ment</td><td>chast-īṡ𝕖-me̊nt</td><td>n. verbal punishment<br>n. a rebuke for making a mistake</td></tr>
 <tr><td>chaste</td><td>chāste</td><td>chaste</td><td>chāste</td><td>a. morally pure; abstaining from unlawful sexual intercourse</td></tr>
 <tr><td>chasten</td><td>chās𝕥e̊n</td><td>chast-en</td><td>chās𝕥-e̊n</td><td>v. to restrain; to subdue</td></tr>
@@ -1748,19 +1740,18 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>chatting</td><td>chatting</td><td>chatt-ing</td><td>chatt-ing</td><td>v talk socially without exchanging too much information</td></tr>
 <tr><td>chats</td><td>chats</td><td>chat-s</td><td>chat-s</td><td></td></tr>
 <tr><td>chatty</td><td>chattẏ</td><td>chatt-y</td><td>chatt-ẏ</td><td>a. full of trivial conversation<br>a. prone to friendly informal communication</td></tr>
+<tr><td>chatelaine</td><td>ċhate̊lāine</td><td>chat-el-aine</td><td>ċhat-e̊l-āine</td><td>n. the mistress of a chateau or large country house<br>n. a chain formerly worn at the waist by women</td></tr>
+<tr><td>chateau</td><td>ċhateau</td><td>chat-ea-u</td><td>ċhat-ea-u</td><td>n. an impressive country house or castle in France</td></tr>
 <tr><td>chitchat</td><td>chitchat</td><td>chit-chat</td><td>chit-chat</td><td>n. light informal conversation for social occasions</td></tr>
-<tr><td>chateau</td><td>ċhateau</td><td>chateau</td><td>ċhateau</td><td>n. an impressive country house or castle in France</td></tr>
-<tr><td>chatelaine</td><td>ċhate̊lāine</td><td>chatelaine</td><td>ċhate̊lāine</td><td>n. the mistress of a chateau or large country house<br>n. a chain formerly worn at the waist by women</td></tr>
-<tr><td>chatterbox</td><td>chatte̊rbox</td><td>chatter-box</td><td>chatte̊r-box</td><td>n. an obnoxious and foolish and loquacious talker</td></tr>
+<tr><td>chattel</td><td>chatte̊l</td><td>chatt-el</td><td>chatt-e̊l</td><td>n. personal as opposed to real property; any tangible movable property</td></tr>
 <tr><td>chatter</td><td>chatte̊r</td><td>chatt-er</td><td>chatt-e̊r</td><td>v. to talk rapidly and continuously<br>n. rapid continuous talk or noise</td></tr>
-<tr><td>chattel</td><td>chatte̊l</td><td>chattel</td><td>chatte̊l</td><td>n. personal as opposed to real property; any tangible movable property</td></tr>
-<tr><td>chattering</td><td>chatte̊ring</td><td>chatter-ing</td><td>chatte̊r-ing</td><td>n. rapid continuous noises made by parts of a machine or by animals<br>v. to talk rapidly and incessantly</td></tr>
-<tr><td>chauffeur</td><td>ċhauffe̊ur</td><td>chauffeur</td><td>ċhauffe̊ur</td><td>n. a person employed to drive a car</td></tr>
-<tr><td>chauffeured</td><td>ċhauffe̊ur𝕖d</td><td>chauffeur-ed</td><td>ċhauffe̊ur-𝕖d</td><td>v. drive someone in a vehicle</td></tr>
+<tr><td>chatterbox</td><td>chatte̊rbox</td><td>chatt-er-box</td><td>chatt-e̊r-box</td><td>n. an obnoxious and foolish and loquacious talker</td></tr>
+<tr><td>chattering</td><td>chatte̊ring</td><td>chatt-er-ing</td><td>chatt-e̊r-ing</td><td>n. rapid continuous noises made by parts of a machine or by animals<br>v. to talk rapidly and incessantly</td></tr>
+<tr><td>chauffeur</td><td>ċhauffe̊ur</td><td>chauff-eur</td><td>ċhauff-e̊ur</td><td>n. a person employed to drive a car</td></tr>
+<tr><td>chauffeured</td><td>ċhauffe̊ur𝕖d</td><td>chauff-eur-ed</td><td>ċhauff-e̊ur-𝕖d</td><td>v. drive someone in a vehicle</td></tr>
 <tr><td>chauvinism</td><td>ċhauviniṡm</td><td>chauvin-ism</td><td>ċhauvin-iṡm</td><td>n. fanatical patriotism</td></tr>
 <tr><td>chauvinist</td><td>ċhauvinist</td><td>chauvin-ist</td><td>ċhauvin-ist</td><td>n. a person with a prejudiced belief in the superiority of his or her own kind</td></tr>
 <tr><td>chauvinistic</td><td>ċhauvinistic</td><td>chauvin-ist-ic</td><td>ċhauvin-ist-ic</td><td>a. fanatically patriotic<br>a. convinced of the superiority of one&#x27;s own gender or kind</td></tr>
-<tr><td>chaw</td><td>chãw</td><td>chaw</td><td>chãw</td><td>v. chew without swallowing</td></tr>
 <tr><td>chayote</td><td>chaȳōtė</td><td>chayote</td><td>chaȳōtė</td><td>n. a pear-shaped green fruit of a tropical American vine</td></tr>
 <tr><td>cheap</td><td>chēap</td><td>cheap</td><td>chēap</td><td>a. low in price<br>a. of poor quality</td></tr>
 <tr><td>cheapen</td><td>chēape̊n</td><td>cheap-en</td><td>chēap-e̊n</td><td>v. lower the grade of something; reduce its worth</td></tr>
@@ -1782,7 +1773,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cheque</td><td>cheque</td><td>cheque</td><td>cheque</td><td>n. a written order directing a bank to pay money (British spelling of check)</td></tr>
 <tr><td>checkable</td><td>checkåble</td><td>check-able</td><td>check-åble</td><td>a. capable of being checked or verified</td></tr>
 <tr><td>checkbook</td><td>checkbook</td><td>check-book</td><td>check-book</td><td>n. a book issued to holders of checking accounts</td></tr>
-<tr><td>checkerboard</td><td>checke̊rbōard</td><td>checker-board</td><td>checke̊r-bōard</td><td>n. a board having 64 squares of two alternating colors</td></tr>
 <tr><td>chequebook</td><td>chequ𝕖book</td><td>cheque-book</td><td>chequ𝕖-book</td><td>n. a book of blank checks</td></tr>
 <tr><td>checked</td><td>check𝕖ḋ</td><td>check-ed</td><td>check-𝕖ḋ</td><td>a. patterned with alternating squares of color</td></tr>
 <tr><td>checker</td><td>checke̊r</td><td>check-er</td><td>check-e̊r</td><td>n. one of the round pieces used in the game of checkers<br>n. a person who checks something</td></tr>
@@ -1797,7 +1787,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>checks</td><td>checks</td><td>check-s</td><td>check-s</td><td></td></tr>
 <tr><td>check-up</td><td>check-ûp</td><td>check-up</td><td>check-ûp</td><td>n. a thorough examination, especially of health</td></tr>
 <tr><td>checkup</td><td>checkûp</td><td>check-up</td><td>check-ûp</td><td>n. a thorough physical examination</td></tr>
+<tr><td>checkerboard</td><td>checke̊rbōard</td><td>check-er-board</td><td>check-e̊r-bōard</td><td>n. a board having 64 squares of two alternating colors</td></tr>
 <tr><td>checkered</td><td>checke̊r𝕖d</td><td>check-er-ed</td><td>check-e̊r-𝕖d</td><td>a. marked by changeable fortune</td></tr>
+<tr><td>exchequer</td><td>excheque̊r</td><td>ex-chequ-er</td><td>ex-chequ-e̊r</td><td>n the funds of a government or institution or individual</td></tr>
 <tr><td>uncheck</td><td>ûncheck</td><td>un-check</td><td>ûn-check</td><td>v. remove a check mark from; deselect</td></tr>
 <tr><td>unchecked</td><td>ûncheck𝕖ḋ</td><td>un-check-ed</td><td>ûn-check-𝕖ḋ</td><td>a. not restrained or held back</td></tr>
 <tr><td>cheddar</td><td>cheddår</td><td>cheddar</td><td>cheddår</td><td>n. hard smooth-textured cheese</td></tr>
@@ -1823,55 +1815,58 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cheeriness</td><td>chēerinėss</td><td>cheer-i-ness</td><td>chēer-i-nėss</td><td>n. the state of being cheery</td></tr>
 <tr><td>cheerleaders</td><td>chēerlēade̊rṡ</td><td>cheer-lead-er-s</td><td>chēer-lēad-e̊r-ṡ</td><td></td></tr>
 <tr><td>cheese</td><td>chēese</td><td>cheese</td><td>chēese</td><td>n. a solid food made from milk</td></tr>
-<tr><td>cheeses</td><td>chēeṡėṡ</td><td>cheese-s</td><td>chēeṡė-ṡ</td><td></td></tr>
-<tr><td>cheeseburger</td><td>chēeṡ𝕖bůrge̊r</td><td>cheese-burger</td><td>chēeṡ𝕖-bůrge̊r</td><td>n. a hamburger with melted cheese on it</td></tr>
 <tr><td>cheesecake</td><td>chēeṡ𝕖cāke</td><td>cheese-cake</td><td>chēeṡ𝕖-cāke</td><td>n. a rich dessert cake made with cream cheese</td></tr>
 <tr><td>cheesecloth</td><td>chēeṡ𝕖cloth</td><td>cheese-cloth</td><td>chēeṡ𝕖-cloth</td><td>n. a coarse loosely woven cotton gauze originally used to wrap cheeses</td></tr>
-<tr><td>cheesemaker</td><td>chēeṡ𝕖māke̊r</td><td>cheese-maker</td><td>chēeṡ𝕖-māke̊r</td><td>n. a person who makes cheese</td></tr>
+<tr><td>cheeses</td><td>chēeṡėṡ</td><td>cheese-s</td><td>chēeṡė-ṡ</td><td></td></tr>
 <tr><td>cheesy</td><td>chēeṡẏ</td><td>chees-y</td><td>chēeṡ-ẏ</td><td>a. of very poor quality; cheap and tasteless</td></tr>
+<tr><td>cheeseburger</td><td>chēeṡ𝕖bůrge̊r</td><td>cheese-burg-er</td><td>chēeṡ𝕖-bůrg-e̊r</td><td>n. a hamburger with melted cheese on it</td></tr>
 <tr><td>cheesier</td><td>chēeṡie̊r</td><td>chees-i-er</td><td>chēeṡ-i-e̊r</td><td></td></tr>
 <tr><td>cheesiest</td><td>chēeṡiėst</td><td>chees-i-est</td><td>chēeṡ-i-ėst</td><td></td></tr>
-<tr><td>cheeseburgers</td><td>chēeṡ𝕖bůrge̊rṡ</td><td>cheese-burger-s</td><td>chēeṡ𝕖-bůrge̊r-ṡ</td><td></td></tr>
+<tr><td>cheesemaker</td><td>chēeṡ𝕖māke̊r</td><td>cheese-mak-er</td><td>chēeṡ𝕖-māk-e̊r</td><td>n. a person who makes cheese</td></tr>
 <tr><td>cheesecakes</td><td>chēeṡ𝕖cāk𝕖s</td><td>cheese-cake-s</td><td>chēeṡ𝕖-cāk𝕖-s</td><td></td></tr>
+<tr><td>cheeseburgers</td><td>chēeṡ𝕖bůrge̊rṡ</td><td>cheese-burg-er-s</td><td>chēeṡ𝕖-bůrg-e̊r-ṡ</td><td></td></tr>
 <tr><td>cheetah</td><td>chēetå𝕙</td><td>cheetah</td><td>chēetå𝕙</td><td>n. a long-legged spotted cat; the swiftest mammal</td></tr>
 <tr><td>chef</td><td>ċhef</td><td>chef</td><td>ċhef</td><td>n. a professional cook</td></tr>
 <tr><td>chefs</td><td>ċhefs</td><td>chef-s</td><td>ċhef-s</td><td></td></tr>
-<tr><td>chekhovian</td><td>chekhōviån</td><td>chekhovian</td><td>chekhōviån</td><td>a. of or relating to Anton Chekhov or his literary style</td></tr>
+<tr><td>chekhovian</td><td>chekhōviån</td><td>chekhov-ian</td><td>chekhōv-iån</td><td>a. of or relating to Anton Chekhov or his literary style</td></tr>
 <tr><td>chelation</td><td>c𝕙ēlātio̊n</td><td>chel-at-ion</td><td>c𝕙ēl-āt-io̊n</td><td>n. the process of removing a heavy metal from the bloodstream</td></tr>
 <tr><td>chemist</td><td>chemist</td><td>chem-ist</td><td>chem-ist</td><td>n. a scientist specializing in chemistry; a person who prepares and sells medicines</td></tr>
-<tr><td>chemurgy</td><td>c𝕙emůrgẏ</td><td>chem-urgy</td><td>c𝕙em-ůrgẏ</td><td>n. the use of agricultural products in industry</td></tr>
+<tr><td>chemo</td><td>c𝕙ēmō</td><td>chem-o</td><td>c𝕙ēm-ō</td><td>n. the use of chemical agents to treat or control disease</td></tr>
 <tr><td>chemical</td><td>chemicål</td><td>chem-ic-al</td><td>chem-ic-ål</td><td>n. material produced by or used in a reaction involving changes in atoms or molecules<br>a. relating to or used in chemistry</td></tr>
 <tr><td>chemistry</td><td>chemistrẏ</td><td>chem-ist-ry</td><td>chem-ist-rẏ</td><td>n. the branch of science that deals with substances and their properties<br>n. the way two people interact with each other</td></tr>
+<tr><td>chemurgy</td><td>c𝕙emůrgẏ</td><td>chem-urg-y</td><td>c𝕙em-ůrg-ẏ</td><td>n. the use of agricultural products in industry</td></tr>
 <tr><td>chemistries</td><td>c𝕙emistri𝕖ṡ</td><td>chem-ist-r-ies</td><td>c𝕙em-ist-r-i𝕖ṡ</td><td></td></tr>
 <tr><td>chemically</td><td>c𝕙emicållẏ</td><td>chem-ic-al-ly</td><td>c𝕙em-ic-ål-lẏ</td><td>adv. with respect to chemistry</td></tr>
 <tr><td>chemicals</td><td>c𝕙emicålṡ</td><td>chem-ic-al-s</td><td>c𝕙em-ic-ål-ṡ</td><td></td></tr>
-<tr><td>agrochemical</td><td>agro̊c𝕙emicål</td><td>agro-chem-ic-al</td><td>agro̊-c𝕙em-ic-ål</td><td>n. a chemical used in agriculture</td></tr>
+<tr><td>chemotherapy</td><td>c𝕙ēmōtheråpẏ</td><td>chem-o-therap-y</td><td>c𝕙ēm-ō-theråp-ẏ</td><td>n. the use of chemical agents to treat or control disease</td></tr>
+<tr><td>alchemist</td><td>alc𝕙ėmist</td><td>al-chem-ist</td><td>al-c𝕙ėm-ist</td><td>n. one who practiced alchemy, seeking the elixir of life and the philosopher&#x27;s stone</td></tr>
+<tr><td>alchemy</td><td>alc𝕙e̊mẏ</td><td>al-chem-y</td><td>al-c𝕙e̊m-ẏ</td><td>n. a pseudoscientific forerunner of chemistry in medieval times</td></tr>
+<tr><td>alchemical</td><td>alc𝕙emicål</td><td>al-chem-ic-al</td><td>al-c𝕙em-ic-ål</td><td>a. related to or concerned with alchemy</td></tr>
 <tr><td>biochemist</td><td>bīōc𝕙emist</td><td>bio-chem-ist</td><td>bīō-c𝕙em-ist</td><td>n. someone with special training in biochemistry</td></tr>
 <tr><td>biochemical</td><td>bīōc𝕙emicål</td><td>bio-chem-ic-al</td><td>bīō-c𝕙em-ic-ål</td><td>a. of or relating to biochemistry</td></tr>
 <tr><td>biochemistry</td><td>bīōc𝕙emistrẏ</td><td>bio-chem-ist-ry</td><td>bīō-c𝕙em-ist-rẏ</td><td>n. the study of chemical processes in living organisms</td></tr>
 <tr><td>biochemically</td><td>bīōc𝕙emicållẏ</td><td>bio-chem-ic-al-ly</td><td>bīō-c𝕙em-ic-ål-lẏ</td><td>adv. with respect to biochemistry</td></tr>
-<tr><td>electrochemical</td><td>ėlectrōc𝕙emicål</td><td>electro-chem-ic-al</td><td>ėlectrō-c𝕙em-ic-ål</td><td>a. of or involving electrochemistry</td></tr>
 <tr><td>nonchemical</td><td>nonc𝕙emicål</td><td>non-chem-ic-al</td><td>non-c𝕙em-ic-ål</td><td>a. not involving or produced by chemicals</td></tr>
-<tr><td>petrochemical</td><td>petrōc𝕙emicål</td><td>petro-chem-ic-al</td><td>petrō-c𝕙em-ic-ål</td><td>n. any compound obtained from petroleum</td></tr>
-<tr><td>phytochemical</td><td>phȳto̊c𝕙emicål</td><td>phyto-chem-ic-al</td><td>phȳto̊-c𝕙em-ic-ål</td><td>n. a chemical substance obtained from plants that is biologically active but not nutritive</td></tr>
-<tr><td>neurochemical</td><td>neūro̊c𝕙emicål</td><td>neur-o-chemical</td><td>neūr-o̊-c𝕙emicål</td><td>n. any organic substance that occurs in neural activity</td></tr>
+<tr><td>agrochemical</td><td>agro̊c𝕙emicål</td><td>agr-o-chem-ic-al</td><td>agr-o̊-c𝕙em-ic-ål</td><td>n. a chemical used in agriculture</td></tr>
+<tr><td>neurochemical</td><td>neūro̊c𝕙emicål</td><td>neur-o-chem-ic-al</td><td>neūr-o̊-c𝕙em-ic-ål</td><td>n. any organic substance that occurs in neural activity</td></tr>
+<tr><td>neurochemistry</td><td>neūro̊c𝕙emistrẏ</td><td>neur-o-chem-ist-ry</td><td>neūr-o̊-c𝕙em-ist-rẏ</td><td>n. the branch of biochemistry dealing with the chemistry of the nervous system</td></tr>
+<tr><td>petrochemical</td><td>petrōc𝕙emicål</td><td>petr-o-chem-ic-al</td><td>petr-ō-c𝕙em-ic-ål</td><td>n. any compound obtained from petroleum</td></tr>
+<tr><td>phytochemical</td><td>phȳto̊c𝕙emicål</td><td>phyt-o-chem-ic-al</td><td>phȳt-o̊-c𝕙em-ic-ål</td><td>n. a chemical substance obtained from plants that is biologically active but not nutritive</td></tr>
 <tr><td>radiochemical</td><td>rādiōc𝕙emicål</td><td>radi-o-chem-ic-al</td><td>rādi-ō-c𝕙em-ic-ål</td><td>a. relating to radiochemistry</td></tr>
+<tr><td>electrochemical</td><td>ėlectrōc𝕙emicål</td><td>e-lectr-o-chem-ic-al</td><td>ė-lectr-ō-c𝕙em-ic-ål</td><td>a. of or involving electrochemistry</td></tr>
 <tr><td>chemise</td><td>ċhe̊mĩṡe</td><td>chemise</td><td>ċhe̊mĩṡe</td><td>n. a woman&#x27;s sleeveless undergarment<br>n. a loose-fitting dress hanging straight from the shoulders</td></tr>
-<tr><td>chemo</td><td>c𝕙ēmō</td><td>chemo</td><td>c𝕙ēmō</td><td>n. the use of chemical agents to treat or control disease</td></tr>
-<tr><td>chemotherapy</td><td>c𝕙ēmōtheråpẏ</td><td>chemo-therapy</td><td>c𝕙ēmō-theråpẏ</td><td>n. the use of chemical agents to treat or control disease</td></tr>
 <tr><td>chenille</td><td>ċhe̊nĩlle</td><td>chenille</td><td>ċhe̊nĩlle</td><td>n. a soft tufted cord used in embroidery<br>n. a heavy fabric woven with chenille cord; used in rugs and bedspreads</td></tr>
-<tr><td>exchequer</td><td>excheque̊r</td><td>ex-chequer</td><td>ex-cheque̊r</td><td>n the funds of a government or institution or individual</td></tr>
 <tr><td>cherish</td><td>cherish</td><td>cher-ish</td><td>cher-ish</td><td>v. be fond of; be attached to</td></tr>
 <tr><td>cherished</td><td>cherish𝕖ḋ</td><td>cher-ish-ed</td><td>cher-ish-𝕖ḋ</td><td>a. characterized by feeling or showing fond affection for</td></tr>
 <tr><td>cherishes</td><td>cherishėṡ</td><td>cher-ish-es</td><td>cher-ish-ėṡ</td><td></td></tr>
 <tr><td>cherishing</td><td>cherishing</td><td>cher-ish-ing</td><td>cher-ish-ing</td><td></td></tr>
 <tr><td>recherche</td><td>re̊ċherċhè</td><td>re-cherche</td><td>re̊-ċherċhè</td><td>a. rare, exquisite, or exotic</td></tr>
-<tr><td>cherimoya</td><td>cherimoẏå</td><td>cherimoya</td><td>cherimoẏå</td><td>n. large tropical fruit with leathery skin and soft pulp</td></tr>
+<tr><td>cherimoya</td><td>cherimoẏå</td><td>cheri-moya</td><td>cheri-moẏå</td><td>n. large tropical fruit with leathery skin and soft pulp</td></tr>
 <tr><td>cherokee</td><td>cherōkēe</td><td>cherokee</td><td>cherōkēe</td><td>n. a member of a Native American people; their language</td></tr>
 <tr><td>cheroot</td><td>ċhe̊root</td><td>cheroot</td><td>ċhe̊root</td><td>n. a cigar with both ends cut flat</td></tr>
 <tr><td>cherries</td><td>cherri𝕖ṡ</td><td>cherr-ies</td><td>cherr-i𝕖ṡ</td><td></td></tr>
-<tr><td>cherrywood</td><td>cherrẏwood</td><td>cherry-wood</td><td>cherrẏ-wood</td><td>n. the wood of the cherry tree</td></tr>
 <tr><td>cherry</td><td>cherrẏ</td><td>cherr-y</td><td>cherr-ẏ</td><td>n. a small round fruit with red or dark skin</td></tr>
+<tr><td>cherrywood</td><td>cherrẏwood</td><td>cherr-y-wood</td><td>cherr-ẏ-wood</td><td>n. the wood of the cherry tree</td></tr>
 <tr><td>chert</td><td>che̊rt</td><td>chert</td><td>che̊rt</td><td>n. a variety of silica containing microcrystalline quartz</td></tr>
 <tr><td>cherub</td><td>cherûb</td><td>cherub</td><td>cherûb</td><td>n. a sweet innocent baby<br>n. an angel of the second order, usually portrayed as a winged child</td></tr>
 <tr><td>cherubic</td><td>che̊rūbic</td><td>cherub-ic</td><td>che̊rūb-ic</td><td>a. having the innocence or plump prettiness of a young angel</td></tr>
@@ -1882,10 +1877,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>chestnut</td><td>chestnût</td><td>chest-nut</td><td>chest-nût</td><td>n. edible nut of any of various chestnut trees<br>n. the brown color of chestnuts</td></tr>
 <tr><td>chests</td><td>chests</td><td>chest-s</td><td>chest-s</td><td></td></tr>
 <tr><td>chesty</td><td>chestẏ</td><td>chest-y</td><td>chest-ẏ</td><td>a. having a large or well-developed chest<br>a. showing feelings of unwarranted importance out of overbearing pride</td></tr>
-<tr><td>chesterfield</td><td>cheste̊rfiēld</td><td>chesterfield</td><td>cheste̊rfiēld</td><td>n. an overstuffed sofa with upright armrests<br>n. a fitted overcoat with a velvet collar</td></tr>
+<tr><td>chesterfield</td><td>cheste̊rfiēld</td><td>chester-field</td><td>cheste̊r-fiēld</td><td>n. an overstuffed sofa with upright armrests<br>n. a fitted overcoat with a velvet collar</td></tr>
 <tr><td>spirochete</td><td>spīro̊c𝕙ēte</td><td>spir-o-chete</td><td>spīr-o̊-c𝕙ēte</td><td>n. parasitic or free-living bacteria; many pathogenic to humans</td></tr>
 <tr><td>chevre</td><td>ċhevre̊</td><td>chevre</td><td>ċhevre̊</td><td>n. cheese made from goats&#x27; milk</td></tr>
 <tr><td>chevron</td><td>ċhevron</td><td>chevron</td><td>ċhevron</td><td>n. a V-shaped badge indicating military rank</td></tr>
+<tr><td>chaw</td><td>chãw</td><td>chaw</td><td>chãw</td><td>v. chew without swallowing</td></tr>
 <tr><td>chew</td><td>chew̄</td><td>chew</td><td>chew̄</td><td>v. bite and grind food with the teeth<br>n. the act of chewing</td></tr>
 <tr><td>chewable</td><td>chew̄åble</td><td>chew-able</td><td>chew̄-åble</td><td>a. easy to cut or chew</td></tr>
 <tr><td>chewed</td><td>chew̄𝕖d</td><td>chew-ed</td><td>chew̄-𝕖d</td><td>v. chew (food); to bite and grind with the teeth</td></tr>
@@ -1894,15 +1890,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>chews</td><td>chew̄ṡ</td><td>chew-s</td><td>chew̄-ṡ</td><td></td></tr>
 <tr><td>chewy</td><td>chew̄ẏ</td><td>chew-y</td><td>chew̄-ẏ</td><td>a. requiring much chewing</td></tr>
 <tr><td>chi</td><td>c𝕙ī</td><td>chi</td><td>c𝕙ī</td><td>n. the 22nd letter of the Greek alphabet</td></tr>
-<tr><td>chiaroscuro</td><td>c𝕙iàro̊scùrō</td><td>chiaroscuro</td><td>c𝕙iàro̊scùrō</td><td>n. a monochrome picture made by using several different shades of the same color</td></tr>
-<tr><td>chiasmus</td><td>c𝕙īaṡmůs</td><td>chiasmus</td><td>c𝕙īaṡmůs</td><td>n. inversion in the second of two parallel phrases</td></tr>
+<tr><td>chiaroscuro</td><td>c𝕙iàro̊scùrō</td><td>chiar-o-scur-o</td><td>c𝕙iàr-o̊-scùr-ō</td><td>n. a monochrome picture made by using several different shades of the same color</td></tr>
 <tr><td>chiastic</td><td>c𝕙īastic</td><td>chiast-ic</td><td>c𝕙īast-ic</td><td>a. of or relating to a chiasmus or rhetorical inversion</td></tr>
+<tr><td>chiasmus</td><td>c𝕙īaṡmůs</td><td>chiasm-us</td><td>c𝕙īaṡm-ůs</td><td>n. inversion in the second of two parallel phrases</td></tr>
 <tr><td>chic</td><td>ċhĩc</td><td>chic</td><td>ċhĩc</td><td>a. elegantly and stylishly fashionable</td></tr>
 <tr><td>chicest</td><td>ċhĩcėst</td><td>chic-est</td><td>ċhĩc-ėst</td><td>a. most elegant and stylish</td></tr>
 <tr><td>chicory</td><td>chico̊rẏ</td><td>chic-ory</td><td>chic-o̊rẏ</td><td>n. the dried root of the chicory plant: used as a coffee substitute<br>n. perennial Old World herb having rayed flower heads with blue florets</td></tr>
 <tr><td>Chicago</td><td>Ċhicàgō</td><td>Chicago</td><td>Ċhicàgō</td><td>n. a large city in Illinois, USA</td></tr>
 <tr><td>chicanery</td><td>ċhicāne̊rẏ</td><td>chican-ery</td><td>ċhicān-e̊rẏ</td><td>n. the use of tricks to deceive someone</td></tr>
-<tr><td>chicano</td><td>chicànō</td><td>chicano</td><td>chicànō</td><td>n. a person of Mexican descent</td></tr>
+<tr><td>chicano</td><td>chicànō</td><td>chican-o</td><td>chicàn-ō</td><td>n. a person of Mexican descent</td></tr>
 <tr><td>chicha</td><td>chĩchå</td><td>chicha</td><td>chĩchå</td><td>n. an oriental tobacco pipe with a long tube, where smoke is cooled through water</td></tr>
 <tr><td>chiche</td><td>ċhĩċhe</td><td>chiche</td><td>ċhĩċhe</td><td>n. a trite or hackneyed expression</td></tr>
 <tr><td>chick</td><td>chick</td><td>chick</td><td>chick</td><td>n. a young bird, especially a chicken</td></tr>
@@ -1910,21 +1906,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>chickpea</td><td>chickpēa</td><td>chick-pea</td><td>chick-pēa</td><td>n. a large roundish legume; usually dried</td></tr>
 <tr><td>chicks</td><td>chicks</td><td>chick-s</td><td>chick-s</td><td></td></tr>
 <tr><td>chickweed</td><td>chickwēed</td><td>chick-weed</td><td>chick-wēed</td><td>n. any of various plants of the genus Stellaria</td></tr>
+<tr><td>chickenpox</td><td>chickėnpox</td><td>chick-en-pox</td><td>chick-ėn-pox</td><td>n. an acute contagious disease causing a rash on the face and body</td></tr>
 <tr><td>chickens</td><td>chickėnṡ</td><td>chick-en-s</td><td>chick-ėn-ṡ</td><td></td></tr>
-<tr><td>chickadee</td><td>chickådēe</td><td>chickadee</td><td>chickådēe</td><td>n. any of various small grey-and-black songbirds of North America</td></tr>
-<tr><td>chickenpox</td><td>chickėnpox</td><td>chicken-pox</td><td>chickėn-pox</td><td>n. an acute contagious disease causing a rash on the face and body</td></tr>
-<tr><td>chickenshit</td><td>chickėnshit</td><td>chicken-shit</td><td>chickėn-shit</td><td>n. a false statement that is considered to indicate timidity or fear</td></tr>
+<tr><td>chickenshit</td><td>chickėnshit</td><td>chick-en-shit</td><td>chick-ėn-shit</td><td>n. a false statement that is considered to indicate timidity or fear</td></tr>
+<tr><td>chickadee</td><td>chickådēe</td><td>chick-a-dee</td><td>chick-å-dēe</td><td>n. any of various small grey-and-black songbirds of North America</td></tr>
 <tr><td>chicle</td><td>chicle</td><td>chicle</td><td>chicle</td><td>n. gum-like substance from the sapodilla</td></tr>
 <tr><td>chico</td><td>chĩcō</td><td>chico</td><td>chĩcō</td><td>n. a plant of the goosefoot family used as food</td></tr>
 <tr><td>chicopee</td><td>chicōpēe</td><td>chicopee</td><td>chicōpēe</td><td>n. a city in Massachusetts, USA</td></tr>
 <tr><td>chide</td><td>chīde</td><td>chide</td><td>chīde</td><td>v. to scold or rebuke</td></tr>
 <tr><td>chief</td><td>chiēf</td><td>chief</td><td>chiēf</td><td>a. most important; main<br>n. a leader or ruler of a people or clan</td></tr>
-<tr><td>chieftaincy</td><td>chiēftåincẏ</td><td>chieftain-cy</td><td>chiēftåin-cẏ</td><td>n. the position of chieftain</td></tr>
 <tr><td>chiefdom</td><td>chiēfdo̊m</td><td>chief-dom</td><td>chiēf-do̊m</td><td>n. the position or office of a chief<br>n. the territory ruled by a chief</td></tr>
 <tr><td>chiefly</td><td>chiēflẏ</td><td>chief-ly</td><td>chiēf-lẏ</td><td>adv. for the most part</td></tr>
 <tr><td>chiefs</td><td>chiēfs</td><td>chief-s</td><td>chiēf-s</td><td></td></tr>
-<tr><td>chieftainship</td><td>chiēftåinship</td><td>chieftain-ship</td><td>chiēftåin-ship</td><td>n. the position of chieftain</td></tr>
 <tr><td>chieftain</td><td>chiēftåin</td><td>chief-tain</td><td>chiēf-tåin</td><td>n the leader of a group of people<br>n the head of a tribe or clan</td></tr>
+<tr><td>chieftaincy</td><td>chiēftåincẏ</td><td>chief-tain-cy</td><td>chiēf-tåin-cẏ</td><td>n. the position of chieftain</td></tr>
+<tr><td>chieftainship</td><td>chiēftåinship</td><td>chief-tain-ship</td><td>chiēf-tåin-ship</td><td>n. the position of chieftain</td></tr>
 <tr><td>achieve</td><td>åchiēve</td><td>a-chieve</td><td>å-chiēve</td><td>vt. to successfully bring about or reach<br>vi. to attain a goal through effort</td></tr>
 <tr><td>achievable</td><td>åchiēvåble</td><td>a-chiev-able</td><td>å-chiēv-åble</td><td>a. capable of being achieved</td></tr>
 <tr><td>achieved</td><td>åchiēv𝕖d</td><td>a-chiev-ed</td><td>å-chiēv-𝕖d</td><td>a. gained with effort</td></tr>
@@ -1944,21 +1940,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>underachieving</td><td>ûnde̊råchiēving</td><td>under-a-chiev-ing</td><td>ûnde̊r-å-chiēv-ing</td><td>v. perform less well or with less success than expected</td></tr>
 <tr><td>underachievement</td><td>ûnde̊råchiēv𝕖me̊nt</td><td>under-a-chieve-ment</td><td>ûnde̊r-å-chiēv𝕖-me̊nt</td><td>n. poorer than expected performance</td></tr>
 <tr><td>chiffon</td><td>ċhiffon</td><td>chiffon</td><td>ċhiffon</td><td>n. a sheer fabric of silk or rayon</td></tr>
-<tr><td>chiffonade</td><td>ċhiffo̊nàde</td><td>chiffonade</td><td>ċhiffo̊nàde</td><td>n. shredded vegetables or herbs used as a garnish</td></tr>
-<tr><td>chiffonier</td><td>ċhiffo̊nie̊r</td><td>chiffonier</td><td>ċhiffo̊nie̊r</td><td>n. a tall elegant chest of drawers</td></tr>
+<tr><td>chiffonade</td><td>ċhiffo̊nàde</td><td>chiffon-ade</td><td>ċhiffo̊n-àde</td><td>n. shredded vegetables or herbs used as a garnish</td></tr>
+<tr><td>chiffonier</td><td>ċhiffo̊nie̊r</td><td>chiffon-ier</td><td>ċhiffo̊n-ie̊r</td><td>n. a tall elegant chest of drawers</td></tr>
 <tr><td>chigger</td><td>chigge̊r</td><td>chigger</td><td>chigge̊r</td><td>n. a tiny mite that burrows under the skin and causes intense itching</td></tr>
 <tr><td>chignon</td><td>ċhĩgnon</td><td>chignon</td><td>ċhĩgnon</td><td>n. a roll of hair worn at the nape of the neck</td></tr>
 <tr><td>chihuahua</td><td>chi𝕙uà𝕙uå</td><td>chihuahua</td><td>chi𝕙uà𝕙uå</td><td>n. an old breed of tiny short-haired dog with protruding eyes from Mexico</td></tr>
-<tr><td>chihuahuan</td><td>chi𝕙uà𝕙uån</td><td>chihuahuan</td><td>chi𝕙uà𝕙uån</td><td>a. relating to the Chihuahuan Desert in northern Mexico and the southwestern US</td></tr>
+<tr><td>chihuahuan</td><td>chi𝕙uà𝕙uån</td><td>chihuahu-an</td><td>chi𝕙uà𝕙u-ån</td><td>a. relating to the Chihuahuan Desert in northern Mexico and the southwestern US</td></tr>
+<tr><td>enchilada</td><td>enchilàdå</td><td>en-chil-ada</td><td>en-chil-àdå</td><td>n. a tortilla rolled and filled with meat and chili sauce</td></tr>
 <tr><td>child</td><td>chīld</td><td>child</td><td>chīld</td><td>n. a young human being; a son or daughter of any age</td></tr>
+<tr><td>childe</td><td>chīlde</td><td>childe</td><td>chīlde</td><td>n. (archaic) a youth of noble birth; the eldest son of a nobleman</td></tr>
 <tr><td>childbed</td><td>chīldbed</td><td>child-bed</td><td>chīld-bed</td><td>n concluding state of pregnancy; from the onset of contractions to the birth of a child</td></tr>
 <tr><td>childbirth</td><td>chīldbi̊rth</td><td>child-birth</td><td>chīld-bi̊rth</td><td>n. the act of giving birth</td></tr>
-<tr><td>childe</td><td>chīlde</td><td>child-e</td><td>chīld-e</td><td>n. (archaic) a youth of noble birth; the eldest son of a nobleman</td></tr>
-<tr><td>children</td><td>childre̊n</td><td>childr-en</td><td>childr-e̊n</td><td>n. young human beings; sons and daughters</td></tr>
 <tr><td>childhood</td><td>chīldhood</td><td>child-hood</td><td>chīld-hood</td><td>n. the period of being a child</td></tr>
 <tr><td>childish</td><td>chīldish</td><td>child-ish</td><td>chīld-ish</td><td>a. indicating a lack of maturity</td></tr>
 <tr><td>childless</td><td>chīldlėss</td><td>child-less</td><td>chīld-lėss</td><td>a. without offspring</td></tr>
 <tr><td>childlike</td><td>chīldlīke</td><td>child-like</td><td>chīld-līke</td><td>a. like a child, especially in innocence and trustfulness</td></tr>
+<tr><td>children</td><td>childre̊n</td><td>child-r-en</td><td>child-r-e̊n</td><td>n. young human beings; sons and daughters</td></tr>
 <tr><td>childbearing</td><td>chīldbeāring</td><td>child-bear-ing</td><td>chīld-beār-ing</td><td>n. the process of giving birth to a child<br>a. relating to childbirth</td></tr>
 <tr><td>childrearing</td><td>chīldrēaring</td><td>child-rear-ing</td><td>chīld-rēar-ing</td><td>n. the activity of raising a child</td></tr>
 <tr><td>childishly</td><td>chīldishlẏ</td><td>child-ish-ly</td><td>chīld-ish-lẏ</td><td>adv. in a childlike manner</td></tr>
@@ -1968,8 +1965,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>chile</td><td>chilė</td><td>chile</td><td>chilė</td><td>n. a very hot pepper<br>n. a country in South America</td></tr>
 <tr><td>chilean</td><td>chilėån</td><td>chile-an</td><td>chilė-ån</td><td>a. of or relating to Chile or its people<br>n. a native or inhabitant of Chile</td></tr>
 <tr><td>chili</td><td>chili</td><td>chili</td><td>chili</td><td>n. a hot pepper<br>n. a spicy dish made with ground beef and peppers</td></tr>
+<tr><td>chilli</td><td>chilli</td><td>chilli</td><td>chilli</td><td>n very hot and finely tapering pepper of special pungency</td></tr>
 <tr><td>chilies</td><td>chili𝕖ṡ</td><td>chili-es</td><td>chili-𝕖ṡ</td><td></td></tr>
-<tr><td>chillies</td><td>chilli𝕖ṡ</td><td>chill-ies</td><td>chill-i𝕖ṡ</td><td></td></tr>
+<tr><td>chillies</td><td>chilli𝕖ṡ</td><td>chilli-es</td><td>chilli-𝕖ṡ</td><td></td></tr>
 <tr><td>chiles</td><td>chileṡ</td><td>chile-s</td><td>chile-ṡ</td><td></td></tr>
 <tr><td>chilis</td><td>chiliṡ</td><td>chili-s</td><td>chili-ṡ</td><td></td></tr>
 <tr><td>chill</td><td>chill</td><td>chill</td><td>chill</td><td>n. an unpleasant feeling of coldness<br>vt. make cold</td></tr>
@@ -1981,35 +1979,34 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>chillier</td><td>chillie̊r</td><td>chill-i-er</td><td>chill-i-e̊r</td><td></td></tr>
 <tr><td>chilliest</td><td>chilliėst</td><td>chill-i-est</td><td>chill-i-ėst</td><td></td></tr>
 <tr><td>chillingly</td><td>chillinglẏ</td><td>chill-ing-ly</td><td>chill-ing-lẏ</td><td>adv. in a chilling manner</td></tr>
-<tr><td>chilli</td><td>chilli</td><td>chilli</td><td>chilli</td><td>n very hot and finely tapering pepper of special pungency</td></tr>
 <tr><td>chime</td><td>chīme</td><td>chime</td><td>chīme</td><td>n. a set of bells that produce musical sounds<br>v. to make a ringing sound</td></tr>
 <tr><td>chiming</td><td>chīming</td><td>chim-ing</td><td>chīm-ing</td><td>v. emit a sound</td></tr>
+<tr><td>chimera</td><td>c𝕙īmērå</td><td>chimer-a</td><td>c𝕙īmēr-å</td><td>n. a grotesque product of the imagination<br>n. a fire-breathing monster with a lion&#x27;s head, goat&#x27;s body, and serpent&#x27;s tail</td></tr>
 <tr><td>chimeric</td><td>c𝕙īmeric</td><td>chimer-ic</td><td>c𝕙īmer-ic</td><td>a. being or relating to or like a chimera</td></tr>
 <tr><td>chimerical</td><td>c𝕙īmericål</td><td>chimer-ic-al</td><td>c𝕙īmer-ic-ål</td><td>a. produced by a wildly fanciful imagination</td></tr>
-<tr><td>chimera</td><td>c𝕙īmērå</td><td>chimera</td><td>c𝕙īmērå</td><td>n. a grotesque product of the imagination<br>n. a fire-breathing monster with a lion&#x27;s head, goat&#x27;s body, and serpent&#x27;s tail</td></tr>
 <tr><td>chimney</td><td>chimnėy</td><td>chim-ney</td><td>chim-nėy</td><td>n. a vertical flue that provides a path through which smoke from a fire is carried away</td></tr>
 <tr><td>chimp</td><td>chimp</td><td>chimp</td><td>chimp</td><td>n. a small intelligent African ape</td></tr>
-<tr><td>chimps</td><td>chimps</td><td>chimp-s</td><td>chimp-s</td><td></td></tr>
 <tr><td>chimpanzee</td><td>chimpånzēe</td><td>chimpanzee</td><td>chimpånzēe</td><td>n. an intelligent ape of equatorial African forests</td></tr>
+<tr><td>chimps</td><td>chimps</td><td>chimp-s</td><td>chimp-s</td><td></td></tr>
 <tr><td>chin</td><td>chin</td><td>chin</td><td>chin</td><td>n. the part of the face below the mouth</td></tr>
-<tr><td>chinaberry</td><td>chīnåbe̊rrẏ</td><td>china-berry</td><td>chīnå-be̊rrẏ</td><td>n. a tree of India and China with purple blossoms; naturalized in the southern US</td></tr>
 <tr><td>chinless</td><td>chinlėss</td><td>chin-less</td><td>chin-lėss</td><td>a. having a receding chin</td></tr>
 <tr><td>chins</td><td>chinṡ</td><td>chin-s</td><td>chin-ṡ</td><td></td></tr>
 <tr><td>chinstrap</td><td>chinstrap</td><td>chin-strap</td><td>chin-strap</td><td>n. a strap that holds a hat on the chin</td></tr>
-<tr><td>Chinatown</td><td>Chīnåtòwn</td><td>China-town</td><td>Chīnå-tòwn</td><td>n. a district of a city where many Chinese people live</td></tr>
 <tr><td>chinup</td><td>chinûp</td><td>chin-up</td><td>chin-ûp</td><td>n. an exercise in which one hangs by the hands from a horizontal bar and pulls oneself up</td></tr>
 <tr><td>China</td><td>Chīnå</td><td>Chin-a</td><td>Chīn-å</td><td>n. fine porcelain or ceramic ware; the country of China</td></tr>
 <tr><td>Chinese</td><td>Chīnēṡe</td><td>Chin-ese</td><td>Chīn-ēṡe</td><td>a. relating to China or its people or language<br>n. the people of China<br>n. the language of China</td></tr>
-<tr><td>chinaman</td><td>chīnåmån</td><td>china-man</td><td>chīnå-mån</td><td>n. (in cricket) a left-arm unorthodox spin delivery</td></tr>
+<tr><td>chinoiserie</td><td>ċhinoiṡe̊rie</td><td>chin-ois-erie</td><td>ċhin-oiṡ-e̊rie</td><td>n. a style in art reflecting Chinese influence; elaborately decorated and patterned</td></tr>
+<tr><td>chinaman</td><td>chīnåmån</td><td>chin-a-man</td><td>chīn-å-mån</td><td>n. (in cricket) a left-arm unorthodox spin delivery</td></tr>
+<tr><td>Chinatown</td><td>Chīnåtòwn</td><td>Chin-a-town</td><td>Chīn-å-tòwn</td><td>n. a district of a city where many Chinese people live</td></tr>
+<tr><td>chinaberry</td><td>chīnåbe̊rrẏ</td><td>chin-a-berr-y</td><td>chīn-å-be̊rr-ẏ</td><td>n. a tree of India and China with purple blossoms; naturalized in the southern US</td></tr>
+<tr><td>indochinese</td><td>indōchīnēṡe</td><td>ind-o-chin-ese</td><td>ind-ō-chīn-ēṡe</td><td>a. of or relating to Indochina or its inhabitants</td></tr>
 <tr><td>china</td><td>chīnå</td><td></td><td></td><td>n. fine porcelain or ceramic ware; the country of China</td></tr>
 <tr><td>chinchilla</td><td>chinchillå</td><td>chinchilla</td><td>chinchillå</td><td>n. small rodent with soft pearly grey fur<br>n. the expensive silvery grey fur of the chinchilla</td></tr>
 <tr><td>chine</td><td>chīne</td><td>chine</td><td>chīne</td><td>n. cut of meat or fish including at least part of the backbone<br>n. backbone of an animal<br>v. cut through the backbone of an animal</td></tr>
-<tr><td>indochinese</td><td>indōchīnēṡe</td><td>indo-chinese</td><td>indō-chīnēṡe</td><td>a. of or relating to Indochina or its inhabitants</td></tr>
 <tr><td>chinese</td><td>chīnēṡe</td><td></td><td></td><td>a. relating to China or its people or language<br>n. the people of China<br>n. the language of China</td></tr>
 <tr><td>ching</td><td>ching</td><td>ching</td><td>ching</td><td>n. a ringing sound; a high clear ringing sound</td></tr>
 <tr><td>chink</td><td>chink</td><td>chink</td><td>chink</td><td>n. (ethnic slur) offensive term for a person of Chinese descent<br>n. a narrow opening as e.g. between planks in a wall<br>n. a short light metallic sound</td></tr>
 <tr><td>chino</td><td>chĩnō</td><td>chino</td><td>chĩnō</td><td>n. a coarse twilled cotton fabric used for trousers</td></tr>
-<tr><td>chinoiserie</td><td>ċhinoiṡe̊rie</td><td>chinoiserie</td><td>ċhinoiṡe̊rie</td><td>n. a style in art reflecting Chinese influence; elaborately decorated and patterned</td></tr>
 <tr><td>chinook</td><td>chinook</td><td>chinook</td><td>chinook</td><td>n. a warm dry wind blowing down the east side of the Rocky Mountains<br>n. a large Pacific salmon</td></tr>
 <tr><td>chintz</td><td>chintz</td><td>chintz</td><td>chintz</td><td>n. a brightly printed and glazed cotton fabric</td></tr>
 <tr><td>chintzy</td><td>chintzẏ</td><td>chintz-y</td><td>chintz-ẏ</td><td>a. of very poor quality; flimsy<br>a. embarrassingly stingy</td></tr>
@@ -2018,20 +2015,20 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>chipped</td><td>chipp𝕖ḋ</td><td>chipp-ed</td><td>chipp-𝕖ḋ</td><td>a. having a small piece broken off</td></tr>
 <tr><td>chipper</td><td>chippe̊r</td><td>chipp-er</td><td>chipp-e̊r</td><td>a. having a cheerful, lively, and self-confident air</td></tr>
 <tr><td>chipping</td><td>chipping</td><td>chipp-ing</td><td>chipp-ing</td><td>n. the act of chipping something<br>v. break off (a piece from a whole)</td></tr>
-<tr><td>chipmaker</td><td>chipmāke̊r</td><td>chip-maker</td><td>chip-māke̊r</td><td>n. a company that manufactures semiconductor chips</td></tr>
 <tr><td>chips</td><td>chips</td><td>chip-s</td><td>chip-s</td><td>n. thin strips of fried potato; small pieces</td></tr>
 <tr><td>chipset</td><td>chipset</td><td>chip-set</td><td>chip-set</td><td>n. a set of integrated circuits designed to work together</td></tr>
 <tr><td>chippy</td><td>chippẏ</td><td>chipp-y</td><td>chipp-ẏ</td><td>a. easily annoyed (informal)<br>n. a promiscuous woman (informal)</td></tr>
+<tr><td>chipmaker</td><td>chipmāke̊r</td><td>chip-mak-er</td><td>chip-māk-e̊r</td><td>n. a company that manufactures semiconductor chips</td></tr>
 <tr><td>biochip</td><td>bīōchip</td><td>bio-chip</td><td>bīō-chip</td><td>n. a microchip that uses DNA strands to recognize genes</td></tr>
 <tr><td>microchip</td><td>mīcrōchip</td><td>micro-chip</td><td>mīcrō-chip</td><td>n. a small piece of silicon containing electronic circuits</td></tr>
 <tr><td>chipmunk</td><td>chipmûnk</td><td>chipmunk</td><td>chipmûnk</td><td>n. a small striped squirrel-like rodent</td></tr>
 <tr><td>chipotle</td><td>chipōtlè</td><td>chipotle</td><td>chipōtlè</td><td>n. a ripe jalapeno that has been dried for use in cooking</td></tr>
 <tr><td>chiral</td><td>c𝕙īrål</td><td>chir-al</td><td>c𝕙īr-ål</td><td>a. relating to or exhibiting chirality</td></tr>
 <tr><td>chirality</td><td>c𝕙īralitẏ</td><td>chir-al-ity</td><td>c𝕙īr-al-itẏ</td><td>n. the property of asymmetry in which an object cannot be superimposed on its mirror image</td></tr>
-<tr><td>chiromancy</td><td>c𝕙īrōmåncẏ</td><td>chiro-mancy</td><td>c𝕙īrō-måncẏ</td><td>n. the practice of telling fortunes from the lines on palms</td></tr>
-<tr><td>chironomid</td><td>c𝕙īro̊nomid</td><td>chironomid</td><td>c𝕙īro̊nomid</td><td>n. any of a family of small flies whose larvae live in water</td></tr>
-<tr><td>chiropractic</td><td>c𝕙īro̊practic</td><td>chiropract-ic</td><td>c𝕙īro̊pract-ic</td><td>n. a method of treatment that manipulates body structures to relieve pain</td></tr>
-<tr><td>chiropractor</td><td>c𝕙īro̊practo̊r</td><td>chiropract-or</td><td>c𝕙īro̊pract-o̊r</td><td>n. a therapist who practices chiropractic</td></tr>
+<tr><td>chiromancy</td><td>c𝕙īrōmåncẏ</td><td>chir-o-manc-y</td><td>c𝕙īr-ō-månc-ẏ</td><td>n. the practice of telling fortunes from the lines on palms</td></tr>
+<tr><td>chiropractic</td><td>c𝕙īro̊practic</td><td>chir-o-pr-act-ic</td><td>c𝕙īr-o̊-pr-act-ic</td><td>n. a method of treatment that manipulates body structures to relieve pain</td></tr>
+<tr><td>chiropractor</td><td>c𝕙īro̊practo̊r</td><td>chir-o-pr-act-or</td><td>c𝕙īr-o̊-pr-act-o̊r</td><td>n. a therapist who practices chiropractic</td></tr>
+<tr><td>chironomid</td><td>c𝕙īro̊nomid</td><td>chironom-id</td><td>c𝕙īro̊nom-id</td><td>n. any of a family of small flies whose larvae live in water</td></tr>
 <tr><td>chirp</td><td>chi̊rp</td><td>chirp</td><td>chi̊rp</td><td>n. a short sharp sound made by a bird or insect<br>v. to make a chirping sound</td></tr>
 <tr><td>chirping</td><td>chi̊rping</td><td>chirp-ing</td><td>chi̊rp-ing</td><td>n. a short high-pitched sound made by a bird or insect</td></tr>
 <tr><td>chirpy</td><td>chi̊rpẏ</td><td>chirp-y</td><td>chi̊rp-ẏ</td><td>a. (birds or insects) characterized by or tending to chirp</td></tr>
@@ -2039,79 +2036,81 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>chiseled</td><td>chiṡe̊l𝕖d</td><td>chisel-ed</td><td>chiṡe̊l-𝕖d</td><td>a. having a clean and distinct outline as if precisely cut</td></tr>
 <tr><td>chit</td><td>chit</td><td>chit</td><td>chit</td><td>n. a dismissive term for a girl who is immature or who lacks respect</td></tr>
 <tr><td>chitter</td><td>chitte̊r</td><td>chitt-er</td><td>chitt-e̊r</td><td>v. make high-pitched sounds, as of birds</td></tr>
-<tr><td>chitin</td><td>c𝕙ītin</td><td>chitin</td><td>c𝕙ītin</td><td>n. a tough semitransparent substance forming the exoskeletons of arthropods</td></tr>
-<tr><td>chitinous</td><td>c𝕙ītino̊us</td><td>chitin-ous</td><td>c𝕙ītin-o̊us</td><td>a. of or resembling chitin</td></tr>
-<tr><td>chitlins</td><td>chitlinṡ</td><td>chitlins</td><td>chitlinṡ</td><td>n. small intestines of hogs prepared as food</td></tr>
+<tr><td>chitin</td><td>c𝕙ītin</td><td>chit-in</td><td>c𝕙īt-in</td><td>n. a tough semitransparent substance forming the exoskeletons of arthropods</td></tr>
+<tr><td>chitinous</td><td>c𝕙ītino̊us</td><td>chit-in-ous</td><td>c𝕙īt-in-o̊us</td><td>a. of or resembling chitin</td></tr>
+<tr><td>chitlins</td><td>chitlinṡ</td><td>chitlin-s</td><td>chitlin-ṡ</td><td>n. small intestines of hogs prepared as food</td></tr>
 <tr><td>chivalric</td><td>ċhivalric</td><td>chivalr-ic</td><td>ċhivalr-ic</td><td>a. characteristic of the time of chivalry and knighthood in the Middle Ages</td></tr>
 <tr><td>chivalrous</td><td>ċhivålro̊us</td><td>chivalr-ous</td><td>ċhivålr-o̊us</td><td>a. being attentive to women like an ideal knight; courteous and gallant</td></tr>
 <tr><td>chivalry</td><td>ċhivålrẏ</td><td>chivalr-y</td><td>ċhivålr-ẏ</td><td>n. courtesy towards women<br>n. the medieval principles governing knighthood and knightly conduct</td></tr>
 <tr><td>chives</td><td>chīv𝕖ṡ</td><td>chive-s</td><td>chīv𝕖-ṡ</td><td>n. a perennial plant with hollow leaves used as a seasoning</td></tr>
-<tr><td>chlamydia</td><td>c𝕙lamẏdiå</td><td>chlamydia</td><td>c𝕙lamẏdiå</td><td>n. a sexually transmitted infection caused by bacteria</td></tr>
+<tr><td>chlamydia</td><td>c𝕙lamẏdiå</td><td>chlamyd-ia</td><td>c𝕙lamẏd-iå</td><td>n. a sexually transmitted infection caused by bacteria</td></tr>
 <tr><td>chloral</td><td>c𝕙lorål</td><td>chlor-al</td><td>c𝕙lor-ål</td><td>n. a colorless oily liquid obtained by the action of chlorine upon alcohol</td></tr>
 <tr><td>chlorate</td><td>c𝕙lorāte</td><td>chlor-ate</td><td>c𝕙lor-āte</td><td>n. a salt containing chlorine and oxygen</td></tr>
+<tr><td>chlordane</td><td>c𝕙lordāne</td><td>chlor-dane</td><td>c𝕙lor-dāne</td><td>n. a chlorinated hydrocarbon used as an insecticide</td></tr>
+<tr><td>chloride</td><td>c𝕙lorīde</td><td>chlor-ide</td><td>c𝕙lor-īde</td><td>n. any compound containing a chlorine atom<br>n. any salt of hydrochloric acid (containing the chloride ion)</td></tr>
+<tr><td>chlorine</td><td>c𝕙lorĩne</td><td>chlor-ine</td><td>c𝕙lor-ĩne</td><td>n. a chemical element, a toxic greenish-yellow gas used to purify water</td></tr>
 <tr><td>chlorite</td><td>c𝕙lorīte</td><td>chlor-ite</td><td>c𝕙lor-īte</td><td>n. a generally green or black mineral</td></tr>
+<tr><td>chlorinate</td><td>c𝕙lorināte</td><td>chlor-in-ate</td><td>c𝕙lor-in-āte</td><td>v. treat or combine with chlorine<br>v. disinfect with chlorine</td></tr>
+<tr><td>chloroform</td><td>c𝕙lorōform</td><td>chlor-o-form</td><td>c𝕙lor-ō-form</td><td>n. a volatile liquid haloform (CHCl3); formerly used as an anesthetic<br>v. anesthetize with chloroform</td></tr>
+<tr><td>chlorpyrifos</td><td>c𝕙lorpẏrifos</td><td>chlor-pyri-fos</td><td>c𝕙lor-pẏri-fos</td><td>n. a common organophosphate insecticide</td></tr>
 <tr><td>chlorosis</td><td>c𝕙lorōsis</td><td>chlor-os-is</td><td>c𝕙lor-ōs-is</td><td>n. a condition in which plants lose their green color</td></tr>
+<tr><td>chloroplast</td><td>c𝕙lorōplast</td><td>chlor-o-plast</td><td>c𝕙lor-ō-plast</td><td>n. a plastid containing chlorophyll; carries out photosynthesis in plants</td></tr>
+<tr><td>chlorinated</td><td>c𝕙lorinātėd</td><td>chlor-in-at-ed</td><td>c𝕙lor-in-āt-ėd</td><td>v. treat or combine with chlorine<br>v. disinfect with chlorine</td></tr>
+<tr><td>chlorination</td><td>c𝕙lorinātio̊n</td><td>chlor-in-at-ion</td><td>c𝕙lor-in-āt-io̊n</td><td>n. the addition or substitution of chlorine in organic compounds<br>n. disinfection of water by the addition of small amounts of chlorine</td></tr>
 <tr><td>heptachlor</td><td>heptåc𝕙lor</td><td>hepta-chlor</td><td>heptå-c𝕙lor</td><td>n. a synthetic chlorinated insecticide</td></tr>
 <tr><td>hypochlorite</td><td>hȳpōc𝕙lōrīte</td><td>hypo-chlor-ite</td><td>hȳpō-c𝕙lōr-īte</td><td>n. any salt or ester of hypochlorous acid</td></tr>
 <tr><td>perchlorate</td><td>pe̊rc𝕙lorāte</td><td>per-chlor-ate</td><td>pe̊r-c𝕙lor-āte</td><td>n. a salt of perchloric acid</td></tr>
 <tr><td>tetrachloride</td><td>tetråc𝕙lorīde</td><td>tetra-chlor-ide</td><td>tetrå-c𝕙lor-īde</td><td>n. any compound that contains four chlorine atoms per molecule</td></tr>
-<tr><td>trichloroethylene</td><td>tric𝕙lorōethẏlēne</td><td>tri-chlor-o-ethylene</td><td>tri-c𝕙lor-ō-ethẏlēne</td><td>n. a heavy colorless toxic liquid used as a solvent and for dry cleaning</td></tr>
-<tr><td>organochlorine</td><td>organōc𝕙lorĩne</td><td>organ-o-chlor-ine</td><td>organ-ō-c𝕙lor-ĩne</td><td>a. of or relating to organic compounds containing chlorine<br>n. an organochlorine compound</td></tr>
-<tr><td>chloramine</td><td>c𝕙loråmĩne</td><td>chloramine</td><td>c𝕙loråmĩne</td><td>n. any of several compounds of chlorine and nitrogen; used as an antiseptic</td></tr>
-<tr><td>chloramphenicol</td><td>c𝕙loråmphenicol</td><td>chloramphenicol</td><td>c𝕙loråmphenicol</td><td>n. an oral antibiotic (trade name Chloromycetin) used to treat serious infections</td></tr>
-<tr><td>chlordane</td><td>c𝕙lordāne</td><td>chlordane</td><td>c𝕙lordāne</td><td>n. a chlorinated hydrocarbon used as an insecticide</td></tr>
-<tr><td>chloride</td><td>c𝕙lorīde</td><td>chloride</td><td>c𝕙lorīde</td><td>n. any compound containing a chlorine atom<br>n. any salt of hydrochloric acid (containing the chloride ion)</td></tr>
-<tr><td>chlorinate</td><td>c𝕙lorināte</td><td>chlorin-ate</td><td>c𝕙lorin-āte</td><td>v. treat or combine with chlorine<br>v. disinfect with chlorine</td></tr>
-<tr><td>chlorinated</td><td>c𝕙lorinātėd</td><td>chlorinat-ed</td><td>c𝕙lorināt-ėd</td><td>v. treat or combine with chlorine<br>v. disinfect with chlorine</td></tr>
-<tr><td>chlorination</td><td>c𝕙lorinātio̊n</td><td>chlorin-at-ion</td><td>c𝕙lorin-āt-io̊n</td><td>n. the addition or substitution of chlorine in organic compounds<br>n. disinfection of water by the addition of small amounts of chlorine</td></tr>
-<tr><td>chlorine</td><td>c𝕙lorĩne</td><td>chlorine</td><td>c𝕙lorĩne</td><td>n. a chemical element, a toxic greenish-yellow gas used to purify water</td></tr>
-<tr><td>chlorofluorocarbon</td><td>c𝕙lorōflùo̊ro̊càrbo̊n</td><td>chlorofluorocarbon</td><td>c𝕙lorōflùo̊ro̊càrbo̊n</td><td>n. a fluorocarbon with chlorine; formerly used as a refrigerant and aerosol propellant</td></tr>
-<tr><td>chloroform</td><td>c𝕙lorōform</td><td>chloroform</td><td>c𝕙lorōform</td><td>n. a volatile liquid haloform (CHCl3); formerly used as an anesthetic<br>v. anesthetize with chloroform</td></tr>
-<tr><td>chlorophyll</td><td>c𝕙lorōphẏll</td><td>chlorophyll</td><td>c𝕙lorōphẏll</td><td>n. the green pigment found in plants</td></tr>
-<tr><td>chloroplast</td><td>c𝕙lorōplast</td><td>chloroplast</td><td>c𝕙lorōplast</td><td>n. a plastid containing chlorophyll; carries out photosynthesis in plants</td></tr>
-<tr><td>chloroquine</td><td>c𝕙loro̊quine</td><td>chloroquine</td><td>c𝕙loro̊quine</td><td>n. an antimalarial drug used to treat malaria, amebic dysentery and lupus</td></tr>
-<tr><td>chlorpyrifos</td><td>c𝕙lorpẏrifos</td><td>chlorpyrifos</td><td>c𝕙lorpẏrifos</td><td>n. a common organophosphate insecticide</td></tr>
+<tr><td>trichloroethylene</td><td>tric𝕙lorōethẏlēne</td><td>tri-chlor-o-eth-yl-ene</td><td>tri-c𝕙lor-ō-eth-ẏl-ēne</td><td>n. a heavy colorless toxic liquid used as a solvent and for dry cleaning</td></tr>
+<tr><td>hydrochloric</td><td>hȳdrōc𝕙loric</td><td>hy-dro-chlor-ic</td><td>hȳ-drō-c𝕙lor-ic</td><td>a. relating to hydrochloric acid</td></tr>
+<tr><td>hydrochloride</td><td>hȳdro̊c𝕙lorīde</td><td>hy-dro-chlor-ide</td><td>hȳ-dro̊-c𝕙lor-īde</td><td>n. a complex consisting of an organic base in association with hydrogen chloride</td></tr>
+<tr><td>organochlorine</td><td>organōc𝕙lorĩne</td><td>org-an-o-chlor-ine</td><td>org-an-ō-c𝕙lor-ĩne</td><td>a. of or relating to organic compounds containing chlorine<br>n. an organochlorine compound</td></tr>
+<tr><td>honcho</td><td>honchō</td><td>hon-cho</td><td>hon-chō</td><td>n a person who exercises control over workers</td></tr>
 <tr><td>chocolate</td><td>choco̊lȧte</td><td>cho-col-ate</td><td>cho-co̊l-ȧte</td><td>n. a food made from roasted ground cacao beans<br>n. a medium brown to dark-brown color</td></tr>
+<tr><td>chocoholic</td><td>chocōholic</td><td>choc-o-hol-ic</td><td>choc-ō-hol-ic</td><td>n. a person who is addicted to chocolate</td></tr>
 <tr><td>chocolates</td><td>choco̊låt𝕖s</td><td>cho-col-ate-s</td><td>cho-co̊l-åt𝕖-s</td><td></td></tr>
-<tr><td>chock</td><td>chock</td><td>chock</td><td>chock</td><td>n. a block of wood used to prevent the sliding or rolling of a heavy object<br>v. secure with chocks<br>v. support on chocks</td></tr>
-<tr><td>chocoholic</td><td>chocōholic</td><td>chocoholic</td><td>chocōholic</td><td>n. a person who is addicted to chocolate</td></tr>
-<tr><td>chocolaty</td><td>choco̊låtẏ</td><td>chocolat-y</td><td>choco̊låt-ẏ</td><td>a. having the taste or qualities of chocolate</td></tr>
+<tr><td>chocolaty</td><td>choco̊låtẏ</td><td>cho-col-at-y</td><td>cho-co̊l-åt-ẏ</td><td>a. having the taste or qualities of chocolate</td></tr>
 <tr><td>chocolatier</td><td>choco̊låtie̊r</td><td>cho-col-at-i-er</td><td>cho-co̊l-åt-i-e̊r</td><td>n. a person or company that makes chocolate</td></tr>
-<tr><td>choicest</td><td>choicėst</td><td>choic-est</td><td>choic-ėst</td><td>a. of superior grade; most appealing</td></tr>
+<tr><td>chock</td><td>chock</td><td>chock</td><td>chock</td><td>n. a block of wood used to prevent the sliding or rolling of a heavy object<br>v. secure with chocks<br>v. support on chocks</td></tr>
 <tr><td>choice</td><td>choice</td><td>choice</td><td>choice</td><td>n. an act of choosing between two or more possibilities<br>a. of high quality; excellent</td></tr>
+<tr><td>choicest</td><td>choicėst</td><td>choic-est</td><td>choic-ėst</td><td>a. of superior grade; most appealing</td></tr>
 <tr><td>choices</td><td>choicėṡ</td><td>choice-s</td><td>choicė-ṡ</td><td></td></tr>
 <tr><td>choir</td><td>c𝕙oīr</td><td>choir</td><td>c𝕙oīr</td><td>n. a group of singers who perform together<br>v. to sing in a choir</td></tr>
-<tr><td>choirmaster</td><td>c𝕙oīrmàste̊r</td><td>choir-master</td><td>c𝕙oīr-màste̊r</td><td>n. the musical director of a choir</td></tr>
 <tr><td>choirs</td><td>choirṡ</td><td>choir-s</td><td>choir-ṡ</td><td></td></tr>
+<tr><td>choirmaster</td><td>c𝕙oīrmàste̊r</td><td>choir-mast-er</td><td>c𝕙oīr-màst-e̊r</td><td>n. the musical director of a choir</td></tr>
 <tr><td>choke</td><td>chōke</td><td>choke</td><td>chōke</td><td>v. to have difficulty breathing because of a blocked airway<br>v. to compress or squeeze tightly</td></tr>
-<tr><td>chokecherry</td><td>chōk𝕖cherrẏ</td><td>choke-cherry</td><td>chōk𝕖-cherrẏ</td><td>n. the fruit of the chokecherry tree<br>n. a wild cherry of eastern North America with small bitter black berries</td></tr>
 <tr><td>choked</td><td>chōk𝕖ḋ</td><td>chok-ed</td><td>chōk-𝕖ḋ</td><td>a. stopped up; clogged up</td></tr>
 <tr><td>choker</td><td>chōke̊r</td><td>chok-er</td><td>chōk-e̊r</td><td>n. necklace that fits tightly around a woman&#x27;s neck<br>n. a high tight collar</td></tr>
 <tr><td>chokehold</td><td>chōk𝕖hōld</td><td>choke-hold</td><td>chōk𝕖-hōld</td><td>n. a restraining hold with the arm around the neck in a tight grip, usually from behind</td></tr>
 <tr><td>choking</td><td>chōking</td><td>chok-ing</td><td>chōk-ing</td><td>n. a condition caused by blocking the airways to the lungs</td></tr>
 <tr><td>chokes</td><td>chōk𝕖s</td><td>choke-s</td><td>chōk𝕖-s</td><td></td></tr>
-<tr><td>acetylcholine</td><td>acėtẏlc𝕙o̊lĩne</td><td>acetyl-chol-ine</td><td>acėtẏl-c𝕙o̊l-ĩne</td><td>n. a neurotransmitter derived from choline</td></tr>
-<tr><td>melancholia</td><td>melånc𝕙ōliå</td><td>melan-chol-ia</td><td>melån-c𝕙ōl-iå</td><td>n. extreme depression characterized by tearful sadness and irrational fears</td></tr>
-<tr><td>hypercholesterolaemic</td><td>hȳpe̊rc𝕙o̊leste̊ro̊laēmic</td><td>hyper-chole-ster-ol-aem-ic</td><td>hȳpe̊r-c𝕙o̊le-ste̊r-o̊l-aēm-ic</td><td>a. having an abnormally high level of cholesterol in the blood</td></tr>
+<tr><td>chokecherry</td><td>chōk𝕖cherrẏ</td><td>choke-cherr-y</td><td>chōk𝕖-cherr-ẏ</td><td>n. the fruit of the chokecherry tree<br>n. a wild cherry of eastern North America with small bitter black berries</td></tr>
+<tr><td>choline</td><td>c𝕙ōlĩne</td><td>chol-ine</td><td>c𝕙ōl-ĩne</td><td>n. a B-complex vitamin essential in the metabolism of fat</td></tr>
+<tr><td>acetylcholine</td><td>acėtẏlc𝕙o̊lĩne</td><td>acet-yl-chol-ine</td><td>acėt-ẏl-c𝕙o̊l-ĩne</td><td>n. a neurotransmitter derived from choline</td></tr>
+<tr><td>succinylcholine</td><td>sůccinẏlc𝕙olĩne</td><td>succin-yl-chol-ine</td><td>sůccin-ẏl-c𝕙ol-ĩne</td><td>n. a muscle relaxant used as an adjunct to anesthesia during certain surgical procedures</td></tr>
+<tr><td>cholera</td><td>c𝕙ole̊rå</td><td>choler-a</td><td>c𝕙ole̊r-å</td><td>n. an acute intestinal infection caused by contaminated water or food</td></tr>
 <tr><td>choleric</td><td>c𝕙ole̊ric</td><td>choler-ic</td><td>c𝕙ole̊r-ic</td><td>a. easily moved to anger</td></tr>
-<tr><td>cholera</td><td>c𝕙ole̊rå</td><td>cholera</td><td>c𝕙ole̊rå</td><td>n. an acute intestinal infection caused by contaminated water or food</td></tr>
-<tr><td>cholesterol</td><td>c𝕙o̊leste̊rol</td><td>cholesterol</td><td>c𝕙o̊leste̊rol</td><td>n. an animal sterol synthesized by the liver; the most abundant steroid in animal tissues</td></tr>
-<tr><td>choline</td><td>c𝕙ōlĩne</td><td>choline</td><td>c𝕙ōlĩne</td><td>n. a B-complex vitamin essential in the metabolism of fat</td></tr>
 <tr><td>cholla</td><td>chollå</td><td>cholla</td><td>chollå</td><td>n. arborescent cacti having very spiny cylindrical stem segments</td></tr>
 <tr><td>chomp</td><td>chomp</td><td>chomp</td><td>chomp</td><td>v. to chew noisily</td></tr>
 <tr><td>chondrite</td><td>c𝕙ondrīte</td><td>chondr-ite</td><td>c𝕙ondr-īte</td><td>n. a rock of meteoric origin containing chondrules</td></tr>
-<tr><td>chondritic</td><td>c𝕙o̊ndritic</td><td>chondrit-ic</td><td>c𝕙o̊ndrit-ic</td><td>a. having a granular structure like that of chondrites</td></tr>
 <tr><td>chondrule</td><td>c𝕙ondrūle</td><td>chondr-ule</td><td>c𝕙ondr-ūle</td><td>n. small granule found in some meteoric rocks</td></tr>
+<tr><td>chondritic</td><td>c𝕙o̊ndritic</td><td>chondr-it-ic</td><td>c𝕙o̊ndr-it-ic</td><td>a. having a granular structure like that of chondrites</td></tr>
 <tr><td>achondrite</td><td>āc𝕙ondrīte</td><td>a-chondr-ite</td><td>ā-c𝕙ondr-īte</td><td>n. a stony meteorite without chondrules</td></tr>
+<tr><td>dichondra</td><td>dic𝕙ondrå</td><td>di-chondr-a</td><td>di-c𝕙ondr-å</td><td>n. a creeping perennial herb with hairy stems and round leaves; used as a grass substitute</td></tr>
+<tr><td>hypochondria</td><td>hȳpōc𝕙ondriå</td><td>hypo-chondr-ia</td><td>hȳpō-c𝕙ondr-iå</td><td>n. chronic and abnormal anxiety about imaginary symptoms and ailments</td></tr>
+<tr><td>hypochondriac</td><td>hȳpōc𝕙ondriac</td><td>hypo-chondr-i-ac</td><td>hȳpō-c𝕙ondr-i-ac</td><td>n. a patient with imaginary symptoms and ailments<br>a. suffering from hypochondria</td></tr>
+<tr><td>hypochondriacal</td><td>hȳpōc𝕙ondrīåcål</td><td>hypo-chondr-i-ac-al</td><td>hȳpō-c𝕙ondr-ī-åc-ål</td><td>a. suffering from hypochondria</td></tr>
+<tr><td>mitochondria</td><td>mīto̊c𝕙ondriå</td><td>mit-o-chondr-i-a</td><td>mīt-o̊-c𝕙ondr-i-å</td><td>n. an organelle responsible for producing energy in a cell</td></tr>
 <tr><td>mitochondrial</td><td>mīto̊c𝕙ondriål</td><td>mit-o-chondr-i-al</td><td>mīt-o̊-c𝕙ondr-i-ål</td><td>a. of or relating to mitochondria</td></tr>
+<tr><td>mitochondrion</td><td>mīto̊c𝕙ondrio̊n</td><td>mit-o-chondr-i-on</td><td>mīt-o̊-c𝕙ondr-i-o̊n</td><td>n. an organelle containing enzymes responsible for producing energy</td></tr>
 <tr><td>choose</td><td>choose</td><td>choose</td><td>choose</td><td>v. to select from a number of alternatives<br>v. to decide on a course of action</td></tr>
 <tr><td>chose</td><td>chōṡe</td><td>chose</td><td>chōṡe</td><td></td></tr>
-<tr><td>chosen</td><td>chōṡe̊n</td><td>chosen</td><td>chōṡe̊n</td><td>a. selected as the best or most desired<br>n. one who is the object of choice</td></tr>
 <tr><td>chooser</td><td>chooṡe̊r</td><td>choos-er</td><td>chooṡ-e̊r</td><td>n. a person who chooses or selects out</td></tr>
+<tr><td>chosen</td><td>chōṡe̊n</td><td>chos-en</td><td>chōṡ-e̊n</td><td>a. selected as the best or most desired<br>n. one who is the object of choice</td></tr>
 <tr><td>choosing</td><td>chooṡing</td><td>choos-ing</td><td>chooṡ-ing</td><td>n. the act of making a choice</td></tr>
 <tr><td>chooses</td><td>chooṡėṡ</td><td>choose-s</td><td>chooṡė-ṡ</td><td></td></tr>
 <tr><td>choosy</td><td>chooṡẏ</td><td>choos-y</td><td>chooṡ-ẏ</td><td>a. difficult to please</td></tr>
-<tr><td>unchosen</td><td>ûnchōṡe̊n</td><td>un-chosen</td><td>ûn-chōṡe̊n</td><td>a. not chosen or selected</td></tr>
+<tr><td>unchosen</td><td>ûnchōṡe̊n</td><td>un-chos-en</td><td>ûn-chōṡ-e̊n</td><td>a. not chosen or selected</td></tr>
 <tr><td>chop</td><td>chop</td><td>chop</td><td>chop</td><td>vt. to cut something into pieces with a sharp tool<br>n. a thick slice of meat with a bone</td></tr>
 <tr><td>chopped</td><td>chopp𝕖ḋ</td><td>chopp-ed</td><td>chopp-𝕖ḋ</td><td>a. cut into small pieces with a knife or other sharp implement</td></tr>
 <tr><td>chopper</td><td>choppe̊r</td><td>chopp-er</td><td>chopp-e̊r</td><td>n. a tool for chopping<br>n. (informal) a helicopter</td></tr>
@@ -2121,70 +2120,67 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>chopstick</td><td>chopstick</td><td>chop-stick</td><td>chop-stick</td><td>n. a thin stick used in pairs for eating food</td></tr>
 <tr><td>choppy</td><td>choppẏ</td><td>chopp-y</td><td>chopp-ẏ</td><td>a. rough with small waves<br>a. marked by abrupt transitions</td></tr>
 <tr><td>chopsticks</td><td>chopsticks</td><td>chop-stick-s</td><td>chop-stick-s</td><td>n. one of a pair of slender sticks used as eating utensils</td></tr>
-<tr><td>chorale</td><td>c𝕙orāle</td><td>chorale</td><td>c𝕙orāle</td><td>n. a stately Protestant (especially Lutheran) hymn tune</td></tr>
 <tr><td>choral</td><td>c𝕙orål</td><td>chor-al</td><td>c𝕙or-ål</td><td>a. related to or performed by a chorus or choir</td></tr>
-<tr><td>chorister</td><td>c𝕙oriste̊r</td><td>chorist-er</td><td>c𝕙orist-e̊r</td><td>n. a singer in a choir</td></tr>
+<tr><td>chorale</td><td>c𝕙orāle</td><td>chor-ale</td><td>c𝕙or-āle</td><td>n. a stately Protestant (especially Lutheran) hymn tune</td></tr>
+<tr><td>chorea</td><td>c𝕙orėå</td><td>chor-ea</td><td>c𝕙or-ėå</td><td>n. any of several degenerative nervous disorders with spasmodic body and limb movements</td></tr>
 <tr><td>chorus</td><td>chorůs</td><td>chor-us</td><td>chor-ůs</td><td>n. a group of people singing together<br>n. a simultaneous utterance by many people</td></tr>
+<tr><td>chorister</td><td>c𝕙oriste̊r</td><td>chor-ist-er</td><td>c𝕙or-ist-e̊r</td><td>n. a singer in a choir</td></tr>
 <tr><td>chord</td><td>chord</td><td>chord</td><td>chord</td><td>n. a combination of three or more musical notes sounded together<br>n. a straight line connecting two points on a curve</td></tr>
 <tr><td>chordal</td><td>c𝕙ordål</td><td>chord-al</td><td>c𝕙ord-ål</td><td>a. relating to or consisting of or emphasizing chords</td></tr>
 <tr><td>chordate</td><td>c𝕙ordāte</td><td>chord-ate</td><td>c𝕙ord-āte</td><td>n. any animal of the phylum Chordata having a notochord or spinal column<br>a. of or relating to or characteristic of the Chordata</td></tr>
 <tr><td>chore</td><td>chore</td><td>chore</td><td>chore</td><td>n. a routine task, especially a household one</td></tr>
 <tr><td>chores</td><td>chor𝕖ṡ</td><td>chore-s</td><td>chor𝕖-ṡ</td><td></td></tr>
-<tr><td>chorea</td><td>c𝕙orėå</td><td>chorea</td><td>c𝕙orėå</td><td>n. any of several degenerative nervous disorders with spasmodic body and limb movements</td></tr>
 <tr><td>chorionic</td><td>c𝕙ōrionic</td><td>chorion-ic</td><td>c𝕙ōrion-ic</td><td>a. of or relating to a chorion</td></tr>
 <tr><td>chorizo</td><td>chorĩzō</td><td>chorizo</td><td>chorĩzō</td><td>n. a spicy Spanish pork sausage</td></tr>
-<tr><td>chortle</td><td>chortle</td><td>chortle</td><td>chortle</td><td>n. a soft partly suppressed laugh<br>v. laugh quietly or with restraint</td></tr>
-<tr><td>dichotomous</td><td>dīc𝕙oto̊mo̊us</td><td>di-chotom-ous</td><td>dī-c𝕙oto̊m-o̊us</td><td>a. divided into two sharply distinguished parts</td></tr>
-<tr><td>dichotomy</td><td>dīc𝕙oto̊mẏ</td><td>di-chotom-y</td><td>dī-c𝕙oto̊m-ẏ</td><td>n. a division into two mutually exclusive groups</td></tr>
-<tr><td>dichotomously</td><td>dīc𝕙oto̊mo̊uslẏ</td><td>di-chotom-ous-ly</td><td>dī-c𝕙oto̊m-o̊us-lẏ</td><td>adv. in a dichotomous manner</td></tr>
+<tr><td>chortle</td><td>chortle</td><td>ch-ort-le</td><td>ch-ort-le</td><td>n. a soft partly suppressed laugh<br>v. laugh quietly or with restraint</td></tr>
 <tr><td>chow</td><td>chòw</td><td>chow</td><td>chòw</td><td>n. informal terms for a meal</td></tr>
 <tr><td>chowder</td><td>chòwde̊r</td><td>chowder</td><td>chòwde̊r</td><td>n. a thick soup made with milk and potatoes</td></tr>
-<tr><td>Christchurch</td><td>C𝕙ristchůrch</td><td>Christ-church</td><td>C𝕙rist-chůrch</td><td>n. a city on the east coast of New Zealand&#x27;s South Island</td></tr>
-<tr><td>christen</td><td>c𝕙ris𝕥e̊n</td><td>christ-en</td><td>c𝕙ris𝕥-e̊n</td><td>v administer baptism to</td></tr>
 <tr><td>Christ</td><td>C𝕙rīst</td><td>Chr-ist</td><td>C𝕙r-īst</td><td>n. the title of Jesus; the Messiah<br>int. an exclamation of surprise</td></tr>
-<tr><td>christening</td><td>c𝕙ris𝕥e̊ning</td><td>christ-en-ing</td><td>c𝕙ris𝕥-e̊n-ing</td><td>n. giving a Christian name at baptism</td></tr>
+<tr><td>Christchurch</td><td>C𝕙ristchůrch</td><td>Chr-ist-church</td><td>C𝕙r-ist-chůrch</td><td>n. a city on the east coast of New Zealand&#x27;s South Island</td></tr>
+<tr><td>christen</td><td>c𝕙ris𝕥e̊n</td><td>chr-ist-en</td><td>c𝕙r-is𝕥-e̊n</td><td>v administer baptism to</td></tr>
 <tr><td>Christian</td><td>C𝕙ristiån</td><td>Chr-ist-ian</td><td>C𝕙r-ist-iån</td><td>n. a person who believes in Christianity<br>a. relating to Christianity</td></tr>
 <tr><td>Christmas</td><td>C𝕙ris𝕥mås</td><td>Chr-ist-mas</td><td>C𝕙r-is𝕥-mås</td><td>n. the annual festival commemorating the birth of Jesus Christ</td></tr>
+<tr><td>christening</td><td>c𝕙ris𝕥e̊ning</td><td>chr-ist-en-ing</td><td>c𝕙r-is𝕥-e̊n-ing</td><td>n. giving a Christian name at baptism</td></tr>
 <tr><td>christianity</td><td>c𝕙ristianitẏ</td><td>chr-ist-ian-ity</td><td>c𝕙r-ist-ian-itẏ</td><td>n. the religion based on the life and teachings of Jesus Christ</td></tr>
 <tr><td>Christians</td><td>C𝕙ristiånṡ</td><td>Chr-ist-ian-s</td><td>C𝕙r-ist-iån-ṡ</td><td></td></tr>
-<tr><td>christological</td><td>c𝕙risto̊logicål</td><td>christ-o-log-ic-al</td><td>c𝕙rist-o̊-log-ic-ål</td><td>a. of or relating to Christology</td></tr>
 <tr><td>christianized</td><td>c𝕙ristiånīz𝕖d</td><td>chr-ist-ian-iz-ed</td><td>c𝕙r-ist-iån-īz-𝕖d</td><td>v. convert to Christianity</td></tr>
+<tr><td>christological</td><td>c𝕙risto̊logicål</td><td>chr-ist-o-log-ic-al</td><td>c𝕙r-ist-o̊-log-ic-ål</td><td>a. of or relating to Christology</td></tr>
 <tr><td>christianization</td><td>c𝕙ristiånīzātio̊n</td><td>chr-ist-ian-iz-at-ion</td><td>c𝕙r-ist-iån-īz-āt-io̊n</td><td>n. the act of converting someone to Christianity</td></tr>
-<tr><td>antichrist</td><td>antic𝕙rīst</td><td>anti-christ</td><td>anti-c𝕙rīst</td><td>n. the adversary of Christ mentioned in the New Testament</td></tr>
-<tr><td>rechristen</td><td>rėc𝕙ris𝕥e̊n</td><td>re-christen</td><td>rė-c𝕙ris𝕥e̊n</td><td>v. give a new name to</td></tr>
+<tr><td>antichrist</td><td>antic𝕙rīst</td><td>anti-chr-ist</td><td>anti-c𝕙r-īst</td><td>n. the adversary of Christ mentioned in the New Testament</td></tr>
+<tr><td>rechristen</td><td>rėc𝕙ris𝕥e̊n</td><td>re-chr-ist-en</td><td>rė-c𝕙r-is𝕥-e̊n</td><td>v. give a new name to</td></tr>
 <tr><td>christ</td><td>c𝕙rīst</td><td></td><td></td><td>n. the title of Jesus; the Messiah<br>int. an exclamation of surprise</td></tr>
 <tr><td>christian</td><td>c𝕙ristiån</td><td></td><td></td><td>n. a person who believes in Christianity<br>a. relating to Christianity</td></tr>
 <tr><td>christmas</td><td>c𝕙ris𝕥mås</td><td></td><td></td><td>n. the annual festival commemorating the birth of Jesus Christ</td></tr>
-<tr><td>synchro</td><td>sẏnc𝕙rō</td><td>sy-n-chro</td><td>sẏ-n-c𝕙rō</td><td>n. a system of generator and motor where the motor matches the generator&#x27;s position</td></tr>
-<tr><td>chroma</td><td>c𝕙rōmå</td><td>chroma</td><td>c𝕙rōmå</td><td>n. chromatic purity: freedom from dilution with white and hence vivid in hue</td></tr>
 <tr><td>chrome</td><td>c𝕙rōme</td><td>chrome</td><td>c𝕙rōme</td><td>n. chromium used for plating</td></tr>
-<tr><td>chromium</td><td>c𝕙rōmiům</td><td>chromium</td><td>c𝕙rōmiům</td><td>n. a hard brittle multivalent metallic element; resistant to corrosion and tarnishing</td></tr>
+<tr><td>chroma</td><td>c𝕙rōmå</td><td>chrom-a</td><td>c𝕙rōm-å</td><td>n. chromatic purity: freedom from dilution with white and hence vivid in hue</td></tr>
 <tr><td>chromed</td><td>c𝕙rōm𝕖d</td><td>chrom-ed</td><td>c𝕙rōm-𝕖d</td><td>v. plate with chromium<br>v. treat with a chromium compound</td></tr>
+<tr><td>chromium</td><td>c𝕙rōmiům</td><td>chrom-ium</td><td>c𝕙rōm-iům</td><td>n. a hard brittle multivalent metallic element; resistant to corrosion and tarnishing</td></tr>
+<tr><td>chromoly</td><td>c𝕙rōmolẏ</td><td>chro-moly</td><td>c𝕙rō-molẏ</td><td>n. a strong steel alloy of chromium and molybdenum</td></tr>
 <tr><td>chromatic</td><td>c𝕙rōmatic</td><td>chrom-at-ic</td><td>c𝕙rōm-at-ic</td><td>a. relating to color<br>a. based on a scale consisting of 12 semitones</td></tr>
 <tr><td>chromatin</td><td>c𝕙rōmåtin</td><td>chrom-at-in</td><td>c𝕙rōm-åt-in</td><td>n. the readily stainable substance of a cell nucleus</td></tr>
 <tr><td>chromosome</td><td>c𝕙rōmo̊sōme</td><td>chrom-o-some</td><td>c𝕙rōm-o̊-sōme</td><td>n. a threadlike strand of DNA in the cell nucleus that carries the genes in a linear order</td></tr>
-<tr><td>chromatography</td><td>c𝕙rōmåtogråphẏ</td><td>chromat-o-graph-y</td><td>c𝕙rōmåt-o-gråph-ẏ</td><td>n. a process used for separating mixtures by virtue of differences in absorbency</td></tr>
+<tr><td>chromatography</td><td>c𝕙rōmåtogråphẏ</td><td>chrom-at-o-graph-y</td><td>c𝕙rōm-åt-o-gråph-ẏ</td><td>n. a process used for separating mixtures by virtue of differences in absorbency</td></tr>
 <tr><td>achromat</td><td>ac𝕙rōmat</td><td>a-chrom-at</td><td>a-c𝕙rōm-at</td><td>n. a lens designed to correct for chromatic aberration</td></tr>
 <tr><td>achromatic</td><td>ac𝕙rōmatic</td><td>a-chrom-at-ic</td><td>a-c𝕙rōm-at-ic</td><td>a. having no hue</td></tr>
 <tr><td>monochrome</td><td>monōc𝕙rōme</td><td>mono-chrome</td><td>monō-c𝕙rōme</td><td>n. a painting in a single color<br>a. having only one color</td></tr>
 <tr><td>monochromatic</td><td>monōc𝕙rōmatic</td><td>mono-chrom-at-ic</td><td>monō-c𝕙rōm-at-ic</td><td>a. having or appearing to have only one color; having only one wavelength</td></tr>
+<tr><td>polychrome</td><td>polẏc𝕙rōme</td><td>poly-chrome</td><td>polẏ-c𝕙rōme</td><td>n. a piece of work composed of or decorated in many colors<br>v. color with many colors; make polychrome</td></tr>
 <tr><td>polychromatic</td><td>polẏc𝕙rōmatic</td><td>poly-chrom-at-ic</td><td>polẏ-c𝕙rōm-at-ic</td><td>a. having or exhibiting many colors</td></tr>
-<tr><td>X-chromosome</td><td></td><td>X-chromo-some</td><td></td><td>n. a sex chromosome</td></tr>
+<tr><td>X-chromosome</td><td></td><td>X-chrom-o-some</td><td></td><td>n. a sex chromosome</td></tr>
 <tr><td>apochromatic</td><td>åpoc𝕙rōmatic</td><td>ap-o-chrom-at-ic</td><td>åp-o-c𝕙rōm-at-ic</td><td>a. corrected for both chromatic and spherical aberration</td></tr>
-<tr><td>electrochromic</td><td>ėlectrōc𝕙rōmic</td><td>electr-o-chrom-ic</td><td>ėlectr-ō-c𝕙rōm-ic</td><td>a. relating to or exhibiting a reversible color change when an electric charge is applied</td></tr>
-<tr><td>chromoly</td><td>c𝕙rōmolẏ</td><td>chromoly</td><td>c𝕙rōmolẏ</td><td>n. a strong steel alloy of chromium and molybdenum</td></tr>
-<tr><td>chronometer</td><td>c𝕙ro̊nomėte̊r</td><td>chronomet-er</td><td>c𝕙ro̊nomėt-e̊r</td><td>n. an accurate clock (especially used in navigation)</td></tr>
+<tr><td>electrochromic</td><td>ėlectrōc𝕙rōmic</td><td>e-lectr-o-chrom-ic</td><td>ė-lectr-ō-c𝕙rōm-ic</td><td>a. relating to or exhibiting a reversible color change when an electric charge is applied</td></tr>
 <tr><td>chronic</td><td>c𝕙ronic</td><td>chron-ic</td><td>c𝕙ron-ic</td><td>a. lasting for a long time or constantly recurring</td></tr>
-<tr><td>chronometric</td><td>c𝕙ronōmetric</td><td>chronometr-ic</td><td>c𝕙ronōmetr-ic</td><td>a. of or relating to a chronometer or chronometry</td></tr>
-<tr><td>chronotope</td><td>c𝕙rono̊tōpe</td><td>chrono-tope</td><td>c𝕙rono̊-tōpe</td><td>n. the intrinsic connectedness of temporal and spatial relationships (coined by Bakhtin)</td></tr>
 <tr><td>chronical</td><td>c𝕙ronicål</td><td>chron-ic-al</td><td>c𝕙ron-ic-ål</td><td>a. lasting for a long time; persistent</td></tr>
-<tr><td>chronicler</td><td>c𝕙ronicle̊r</td><td>chron-icl-er</td><td>c𝕙ron-icl-e̊r</td><td>n. someone who writes chronicles</td></tr>
 <tr><td>chronicity</td><td>c𝕙ro̊nicitẏ</td><td>chron-ic-ity</td><td>c𝕙ro̊n-ic-itẏ</td><td>n. the state of being chronic; long duration</td></tr>
 <tr><td>chronicle</td><td>c𝕙ronicle</td><td>chron-ic-le</td><td>c𝕙ron-ic-le</td><td>n. a record of historical events in order of time<br>vt. to record events in chronological order</td></tr>
+<tr><td>chronotope</td><td>c𝕙rono̊tōpe</td><td>chron-o-tope</td><td>c𝕙ron-o̊-tōpe</td><td>n. the intrinsic connectedness of temporal and spatial relationships (coined by Bakhtin)</td></tr>
+<tr><td>chronicler</td><td>c𝕙ronicle̊r</td><td>chron-ic-l-er</td><td>c𝕙ron-ic-l-e̊r</td><td>n. someone who writes chronicles</td></tr>
+<tr><td>chronometer</td><td>c𝕙ro̊nomėte̊r</td><td>chron-o-met-er</td><td>c𝕙ro̊n-o-mėt-e̊r</td><td>n. an accurate clock (especially used in navigation)</td></tr>
+<tr><td>chronometric</td><td>c𝕙ronōmetric</td><td>chron-o-metr-ic</td><td>c𝕙ron-ō-metr-ic</td><td>a. of or relating to a chronometer or chronometry</td></tr>
 <tr><td>chronically</td><td>c𝕙ronicållẏ</td><td>chron-ic-al-ly</td><td>c𝕙ron-ic-ål-lẏ</td><td>adv. in a habitual and long-lasting manner</td></tr>
 <tr><td>chronology</td><td>c𝕙ro̊nolo̊gẏ</td><td>chron-o-log-y</td><td>c𝕙ro̊n-o-lo̊g-ẏ</td><td>n. an arrangement of events in time; determining the temporal sequence of past events</td></tr>
 <tr><td>chronological</td><td>c𝕙rono̊logicål</td><td>chron-o-log-ic-al</td><td>c𝕙ron-o̊-log-ic-ål</td><td>a. relating to or arranged according to temporal order</td></tr>
-<tr><td>chronobiology</td><td>c𝕙ronōbīolo̊gẏ</td><td>chrono-bi-o-log-y</td><td>c𝕙ronō-bī-o-lo̊g-ẏ</td><td>n. the study of biological rhythms in living organisms</td></tr>
+<tr><td>chronobiology</td><td>c𝕙ronōbīolo̊gẏ</td><td>chron-o-bio-log-y</td><td>c𝕙ron-ō-bīo-lo̊g-ẏ</td><td>n. the study of biological rhythms in living organisms</td></tr>
 <tr><td>chronologically</td><td>c𝕙rono̊logicållẏ</td><td>chron-o-log-ic-al-ly</td><td>c𝕙ron-o̊-log-ic-ål-lẏ</td><td>adv. with respect to chronology</td></tr>
 <tr><td>anachronism</td><td>anac𝕙ro̊niṡm</td><td>ana-chron-ism</td><td>ana-c𝕙ro̊n-iṡm</td><td>n. something out of its proper time</td></tr>
 <tr><td>anachronistic</td><td>anåc𝕙ro̊nistic</td><td>ana-chron-ist-ic</td><td>anå-c𝕙ro̊n-ist-ic</td><td>a. chronologically misplaced</td></tr>
@@ -2192,10 +2188,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>diachronic</td><td>dīåc𝕙ronic</td><td>dia-chron-ic</td><td>dīå-c𝕙ron-ic</td><td>a. used of the study of a phenomenon (especially language) as it changes through time</td></tr>
 <tr><td>isochronous</td><td>īsoc𝕙ro̊no̊us</td><td>iso-chron-ous</td><td>īso-c𝕙ro̊n-o̊us</td><td>a. occurring at equal intervals of time</td></tr>
 <tr><td>polychronic</td><td>polẏc𝕙ronic</td><td>poly-chron-ic</td><td>polẏ-c𝕙ron-ic</td><td>a. involving multiple time periods</td></tr>
+<tr><td>synchro</td><td>sẏnc𝕙rō</td><td>syn-chro</td><td>sẏn-c𝕙rō</td><td>n. a system of generator and motor where the motor matches the generator&#x27;s position</td></tr>
 <tr><td>synchronic</td><td>sẏnc𝕙ronic</td><td>syn-chron-ic</td><td>sẏn-c𝕙ron-ic</td><td>a. concerned with phenomena at a particular period, ignoring historical antecedents</td></tr>
 <tr><td>synchronise</td><td>sẏnc𝕙ro̊nīṡe</td><td>syn-chron-ise</td><td>sẏn-c𝕙ro̊n-īṡe</td><td>v. to cause to happen at the same time</td></tr>
 <tr><td>synchronize</td><td>sẏnc𝕙ro̊nīze</td><td>syn-chron-ize</td><td>sẏn-c𝕙ro̊n-īze</td><td>v. to cause to occur at the same time</td></tr>
 <tr><td>synchronous</td><td>sẏnc𝕙ro̊no̊us</td><td>syn-chron-ous</td><td>sẏn-c𝕙ro̊n-o̊us</td><td>a. occurring or existing at the same time or having the same period or phase</td></tr>
+<tr><td>synchrotron</td><td>sẏnc𝕙ro̊tron</td><td>syn-chro-tron</td><td>sẏn-c𝕙ro̊-tron</td><td>n. cyclotron in which the electric field is maintained at a constant frequency</td></tr>
 <tr><td>synchrony</td><td>sẏnc𝕙ro̊nẏ</td><td>syn-chron-y</td><td>sẏn-c𝕙ro̊n-ẏ</td><td>n. the relation that exists when things occur at the same time</td></tr>
 <tr><td>synchronized</td><td>sẏnc𝕙ro̊nīz𝕖d</td><td>syn-chron-iz-ed</td><td>sẏn-c𝕙ro̊n-īz-𝕖d</td><td>a. operating in unison</td></tr>
 <tr><td>synchronizer</td><td>sẏnc𝕙ro̊nīze̊r</td><td>syn-chron-iz-er</td><td>sẏn-c𝕙ro̊n-īz-e̊r</td><td>n. an instrument that indicates whether two periodic motions are synchronous</td></tr>
@@ -2207,8 +2205,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>asynchrony</td><td>åsẏnc𝕙ro̊nẏ</td><td>a-syn-chron-y</td><td>å-sẏn-c𝕙ro̊n-ẏ</td><td>n. the relation that exists when things occur at unrelated times</td></tr>
 <tr><td>asynchronously</td><td>åsẏnc𝕙ro̊no̊uslẏ</td><td>a-syn-chron-ous-ly</td><td>å-sẏn-c𝕙ro̊n-o̊us-lẏ</td><td>adv. in an asynchronous manner; not at the same time</td></tr>
 <tr><td>geosynchronous</td><td>gēōsẏnc𝕙ro̊no̊us</td><td>ge-o-syn-chron-ous</td><td>gē-ō-sẏn-c𝕙ro̊n-o̊us</td><td>a. of or having an orbit with a fixed period of 24 hours</td></tr>
-<tr><td>chrysalis</td><td>c𝕙rẏsålis</td><td>chrysalis</td><td>c𝕙rẏsålis</td><td>n. pupa of a moth or butterfly enclosed in a cocoon</td></tr>
-<tr><td>chrysanthemum</td><td>c𝕙rẏsanthe̊mům</td><td>chrysanthemum</td><td>c𝕙rẏsanthe̊mům</td><td>n. the flower of a chrysanthemum plant</td></tr>
+<tr><td>chrysalis</td><td>c𝕙rẏsålis</td><td>chrys-alis</td><td>c𝕙rẏs-ålis</td><td>n. pupa of a moth or butterfly enclosed in a cocoon</td></tr>
+<tr><td>chrysanthemum</td><td>c𝕙rẏsanthe̊mům</td><td>chrys-anthem-um</td><td>c𝕙rẏs-anthe̊m-ům</td><td>n. the flower of a chrysanthemum plant</td></tr>
 <tr><td>chthonic</td><td>𝕔𝕙thonic</td><td>chthon-ic</td><td>𝕔𝕙thon-ic</td><td>a. dwelling beneath the surface of the earth</td></tr>
 <tr><td>autochthonous</td><td>ãutoc𝕙tho̊no̊us</td><td>auto-chthon-ous</td><td>ãuto-c𝕙tho̊n-o̊us</td><td>a. indigenous; originating where it is found</td></tr>
 <tr><td>chub</td><td>chûb</td><td>chub</td><td>chûb</td><td>n. European freshwater game fish with a thick spindle-shaped body</td></tr>
@@ -2217,7 +2215,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>chubbiest</td><td>chûbbiėst</td><td>chubb-i-est</td><td>chûbb-i-ėst</td><td></td></tr>
 <tr><td>chuck</td><td>chûck</td><td>chuck</td><td>chûck</td><td>n. a holding device consisting of adjustable jaws<br>v. throw carelessly</td></tr>
 <tr><td>chuckle</td><td>chûckle</td><td>chuck-le</td><td>chûck-le</td><td>v. to laugh quietly<br>n. a quiet laugh</td></tr>
-<tr><td>chuckling</td><td>chûckling</td><td>chuck-ling</td><td>chûck-ling</td><td>v. laugh quietly or with restraint</td></tr>
+<tr><td>chuckling</td><td>chûckling</td><td>chuck-l-ing</td><td>chûck-l-ing</td><td>v. laugh quietly or with restraint</td></tr>
 <tr><td>chuff</td><td>chûff</td><td>chuff</td><td>chûff</td><td>v. blow hard and loudly<br>n. a coarse or rough person</td></tr>
 <tr><td>chug</td><td>chûg</td><td>chug</td><td>chûg</td><td>n. the dull explosive noise made by an engine<br>v. make a dull, explosive sound</td></tr>
 <tr><td>chugging</td><td>chûgging</td><td>chugg-ing</td><td>chûgg-ing</td><td>v make a dull, explosive sound</td></tr>
@@ -2229,12 +2227,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>chunky</td><td>chûnkẏ</td><td>chunk-y</td><td>chûnk-ẏ</td><td>a. short and thick; stocky</td></tr>
 <tr><td>church</td><td>chůrch</td><td>church</td><td>chůrch</td><td>n. a building used for public Christian worship<br>n. a particular Christian organization with its own beliefs</td></tr>
 <tr><td>churches</td><td>chůrchėṡ</td><td>church-es</td><td>chůrch-ėṡ</td><td></td></tr>
-<tr><td>churchgoer</td><td>chůrchgōe̊r</td><td>church-goer</td><td>chůrch-gōe̊r</td><td>n. a religious person who goes to church regularly</td></tr>
 <tr><td>churchly</td><td>chůrchlẏ</td><td>church-ly</td><td>chůrch-lẏ</td><td>a. resembling or suggesting or appropriate to a church</td></tr>
 <tr><td>churchman</td><td>chůrchmån</td><td>church-man</td><td>chůrch-mån</td><td>n. a clergyman or other person in religious orders</td></tr>
 <tr><td>churchwide</td><td>chůrchwīde</td><td>church-wide</td><td>chůrch-wīde</td><td>a. extending throughout a church or denomination</td></tr>
 <tr><td>churchy</td><td>chůrchẏ</td><td>church-y</td><td>chůrch-ẏ</td><td>a. Relating to a church; unduly fond of church forms.</td></tr>
 <tr><td>churchyard</td><td>chůrchyàrd</td><td>church-yard</td><td>chůrch-yàrd</td><td>n. the yard associated with a church</td></tr>
+<tr><td>churchgoer</td><td>chůrchgōe̊r</td><td>church-go-er</td><td>chůrch-gō-e̊r</td><td>n. a religious person who goes to church regularly</td></tr>
 <tr><td>churchwoman</td><td>chůrchwõmån</td><td>church-wo-man</td><td>chůrch-wõ-mån</td><td>n. a woman who is a devoted member of a church</td></tr>
 <tr><td>megachurch</td><td>megåchůrch</td><td>mega-church</td><td>megå-chůrch</td><td>n. a very large church with a large congregation</td></tr>
 <tr><td>churchillian</td><td>chůrchilliån</td><td>churchill-ian</td><td>chůrchill-iån</td><td>a. of or relating to Winston Churchill or his style</td></tr>
@@ -2244,24 +2242,24 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>churned</td><td>chůrn𝕖d</td><td>churn-ed</td><td>chůrn-𝕖d</td><td>v stir (cream) vigorously in order to make butter<br>v be agitated</td></tr>
 <tr><td>churning</td><td>chůrning</td><td>churn-ing</td><td>chůrn-ing</td><td>a. moving with or producing vigorous agitation</td></tr>
 <tr><td>churro</td><td>chûrrō</td><td>churro</td><td>chûrrō</td><td>n. a deep-fried Spanish doughnut, often served with sugar or chocolate</td></tr>
-<tr><td>parachutist</td><td>paråċhūtist</td><td>para-chut-ist</td><td>parå-ċhūt-ist</td><td>n. a person who jumps from aircraft using a parachute</td></tr>
 <tr><td>chute</td><td>ċhūte</td><td>chute</td><td>ċhūte</td><td>n. a sloping channel through which things can descend</td></tr>
 <tr><td>chutney</td><td>chûtnėy</td><td>chutney</td><td>chûtnėy</td><td>n. a spicy condiment made of chopped fruits or vegetables</td></tr>
-<tr><td>chutzpa</td><td>𝕔hùtzpå</td><td>chutzpa</td><td>𝕔hùtzpå</td><td>n. unbelievable gall; insolence; audacity</td></tr>
-<tr><td>chutzpah</td><td>𝕔hùtzpå𝕙</td><td>chutzpah</td><td>𝕔hùtzpå𝕙</td><td>n. audacity; unbelievable gall or insolence</td></tr>
+<tr><td>chutzpa</td><td>𝕔hùtzpå</td><td>chutzp-a</td><td>𝕔hùtzp-å</td><td>n. unbelievable gall; insolence; audacity</td></tr>
+<tr><td>chutzpah</td><td>𝕔hùtzpå𝕙</td><td>chutzp-ah</td><td>𝕔hùtzp-å𝕙</td><td>n. audacity; unbelievable gall or insolence</td></tr>
+<tr><td>mesenchymal</td><td>meṡe̊nc𝕙ȳmål</td><td>mes-en-chym-al</td><td>meṡ-e̊n-c𝕙ȳm-ål</td><td>a. of or relating to mesenchyme</td></tr>
+<tr><td>parenchyma</td><td>pårenc𝕙ẏmå</td><td>par-en-chym-a</td><td>pår-en-c𝕙ẏm-å</td><td>n. the essential tissue of an organ or structure</td></tr>
 <tr><td>CIA</td><td>CIA</td><td>CIA</td><td>CIA</td><td>n. Central Intelligence Agency</td></tr>
-<tr><td>ciabatta</td><td>ciåbattå</td><td>ciabatta</td><td>ciåbattå</td><td>n. a type of Italian white bread made from wheat flour and yeast</td></tr>
+<tr><td>ciabatta</td><td>ciåbattå</td><td>ciabatt-a</td><td>ciåbatt-å</td><td>n. a type of Italian white bread made from wheat flour and yeast</td></tr>
 <tr><td>ciao</td><td>ciao</td><td>ciao</td><td>ciao</td><td>int. an acknowledgment that can be used to say hello or goodbye</td></tr>
-<tr><td>cicada</td><td>cicàdå</td><td>cicada</td><td>cicàdå</td><td>n. a stout-bodied insect with large wings; males produce a high-pitched drone</td></tr>
+<tr><td>cicada</td><td>cicàdå</td><td>cicad-a</td><td>cicàd-å</td><td>n. a stout-bodied insect with large wings; males produce a high-pitched drone</td></tr>
 <tr><td>cicerone</td><td>cice̊rōnė</td><td>cicerone</td><td>cice̊rōnė</td><td>n. a guide who shows visitors around places of interest</td></tr>
 <tr><td>ciceronian</td><td>cice̊rōniån</td><td>ciceron-ian</td><td>cice̊rōn-iån</td><td>a. of or relating to Cicero or his oratory; eloquent</td></tr>
-<tr><td>cichlid</td><td>cic𝕙lid</td><td>cichlid</td><td>cic𝕙lid</td><td>n. a freshwater fish of tropical America, Africa, and Asia, often kept in aquariums</td></tr>
+<tr><td>cichlid</td><td>cic𝕙lid</td><td>cichl-id</td><td>cic𝕙l-id</td><td>n. a freshwater fish of tropical America, Africa, and Asia, often kept in aquariums</td></tr>
 <tr><td>accident</td><td>accide̊nt</td><td>ac-cid-ent</td><td>ac-cid-e̊nt</td><td>n. an unfortunate incident that happens unexpectedly and unintentionally</td></tr>
 <tr><td>accidental</td><td>accidentål</td><td>ac-cid-ent-al</td><td>ac-cid-ent-ål</td><td>a. happening by chance or unintentionally</td></tr>
 <tr><td>accidents</td><td>accide̊nts</td><td>ac-cid-ent-s</td><td>ac-cid-e̊nt-s</td><td></td></tr>
 <tr><td>accidentally</td><td>accidentållẏ</td><td>ac-cid-ent-al-ly</td><td>ac-cid-ent-ål-lẏ</td><td>adv. without intention; by chance</td></tr>
 <tr><td>biocide</td><td>bīōcīde</td><td>bio-cide</td><td>bīō-cīde</td><td>n. a chemical substance capable of killing living organisms</td></tr>
-<tr><td>bactericidal</td><td>bacte̊ricīdål</td><td>bacteri-cid-al</td><td>bacte̊ri-cīd-ål</td><td>a. preventing infection by inhibiting the growth of microorganisms</td></tr>
 <tr><td>decide</td><td>dėcīde</td><td>de-cide</td><td>dė-cīde</td><td>v. to come to a resolution in the mind about something<br>v. to reach a conclusion</td></tr>
 <tr><td>decided</td><td>dėcīdėd</td><td>de-cid-ed</td><td>dė-cīd-ėd</td><td>v. past tense and past participle of decide<br>a. recognizable; marked</td></tr>
 <tr><td>decider</td><td>dėcīde̊r</td><td>de-cid-er</td><td>dė-cīd-e̊r</td><td>n. one who decides<br>n. a deciding factor or event</td></tr>
@@ -2272,27 +2270,24 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>decisional</td><td>dėcisio̊nål</td><td>de-cis-ion-al</td><td>dė-cis-io̊n-ål</td><td>a. relating to or having the power to make decisions</td></tr>
 <tr><td>decidedly</td><td>dėcīdėdlẏ</td><td>de-cid-ed-ly</td><td>dė-cīd-ėd-lẏ</td><td>adv. without question and beyond doubt</td></tr>
 <tr><td>decisively</td><td>dėcīsiv𝕖lẏ</td><td>de-cis-ive-ly</td><td>dė-cīs-iv𝕖-lẏ</td><td>adv. with firmness and finality; conclusively</td></tr>
-<tr><td>decision-making</td><td></td><td>de-cis-ion-making</td><td></td><td>n. the process of making choices or decisions</td></tr>
 <tr><td>decisiveness</td><td>dėcīsiv𝕖nėss</td><td>de-cis-ive-ness</td><td>dė-cīs-iv𝕖-nėss</td><td>n. the trait of resoluteness as evidenced by firmness of character or purpose</td></tr>
 <tr><td>deciduous</td><td>dėcidūo̊us</td><td>de-cid-u-ous</td><td>dė-cid-ū-o̊us</td><td>a. shedding foliage at the end of the growing season</td></tr>
 <tr><td>decisions</td><td>dėcisio̊nṡ</td><td>de-cis-ion-s</td><td>dė-cis-io̊n-ṡ</td><td></td></tr>
-<tr><td>genocide</td><td>geno̊cīde</td><td>geno-cide</td><td>geno̊-cīde</td><td>n. systematic killing of a racial or cultural group</td></tr>
-<tr><td>homicide</td><td>homicīde</td><td>homi-cide</td><td>homi-cīde</td><td>n. the deliberate and unlawful killing of one person by another<br>n. a person who kills another</td></tr>
+<tr><td>decision-making</td><td></td><td>de-cis-ion-mak-ing</td><td></td><td>n. the process of making choices or decisions</td></tr>
 <tr><td>incidence</td><td>incide̊nce</td><td>in-cid-ence</td><td>in-cid-e̊nce</td><td>n. the rate at which something happens<br>n. the way in which a ray of light strikes a surface</td></tr>
 <tr><td>incident</td><td>incide̊nt</td><td>in-cid-ent</td><td>in-cid-e̊nt</td><td>n. an event or occurrence</td></tr>
 <tr><td>incidental</td><td>incidentål</td><td>in-cid-ent-al</td><td>in-cid-ent-ål</td><td>a. occurring as a minor or chance consequence; not of central importance</td></tr>
-<tr><td>incidentals</td><td>incidentålṡ</td><td>in-cid-ent-als</td><td>in-cid-ent-ålṡ</td><td>n. an expense not budgeted or not specified</td></tr>
 <tr><td>incidents</td><td>incide̊nts</td><td>in-cid-ent-s</td><td>in-cid-e̊nt-s</td><td></td></tr>
 <tr><td>incidentally</td><td>incidentallẏ</td><td>in-cid-ent-al-ly</td><td>in-cid-ent-al-lẏ</td><td>adv. of a minor or subordinate nature<br>adv. by the way</td></tr>
-<tr><td>matricide</td><td>matricīde</td><td>matri-cide</td><td>matri-cīde</td><td>n. the murder of one&#x27;s mother</td></tr>
+<tr><td>incidentals</td><td>incidentålṡ</td><td>in-cid-ent-al-s</td><td>in-cid-ent-ål-ṡ</td><td>n. an expense not budgeted or not specified</td></tr>
+<tr><td>occidental</td><td>occidentål</td><td>oc-cid-ent-al</td><td>oc-cid-ent-ål</td><td>a. relating to countries of Europe and the Western hemisphere<br>n. a native of the Occident</td></tr>
 <tr><td>precis</td><td>prècĩ𝕤</td><td>pre-cis</td><td>prè-cĩ𝕤</td><td>n. a summary or abstract<br>v. make a summary of</td></tr>
 <tr><td>precise</td><td>prėcīse</td><td>pre-cise</td><td>prė-cīse</td><td>a. exact, accurate, and careful about details</td></tr>
+<tr><td>précis</td><td>précĩ𝕤</td><td>pré-cis</td><td>pré-cĩ𝕤</td><td>n. a brief summary</td></tr>
 <tr><td>precision</td><td>prėcisio̊n</td><td>pre-cis-ion</td><td>prė-cis-io̊n</td><td>n. the quality of being exact and accurate</td></tr>
 <tr><td>precisely</td><td>prėcīs𝕖lẏ</td><td>pre-cise-ly</td><td>prė-cīs𝕖-lẏ</td><td>adv. indicating exactness or preciseness<br>adv. just as it should be</td></tr>
-<tr><td>regicide</td><td>regicīde</td><td>regi-cide</td><td>regi-cīde</td><td>n. the killing of a king<br>n. one who kills a king</td></tr>
 <tr><td>recidivism</td><td>rėcidiviṡm</td><td>re-cid-iv-ism</td><td>rė-cid-iv-iṡm</td><td>n. habitual relapse into crime</td></tr>
 <tr><td>recidivist</td><td>rėcidivist</td><td>re-cid-iv-ist</td><td>rė-cid-iv-ist</td><td>n. someone who is repeatedly arrested for criminal behavior</td></tr>
-<tr><td>suicidal</td><td>sūicīdål</td><td>sui-cid-al</td><td>sūi-cīd-ål</td><td>a. dangerous to yourself or your interests</td></tr>
 <tr><td>coincide</td><td>cōincīde</td><td>co-in-cide</td><td>cō-in-cīde</td><td>v. to happen at the same time or place<br>v. to be in agreement</td></tr>
 <tr><td>coincidence</td><td>cōincide̊nce</td><td>co-in-cid-ence</td><td>cō-in-cid-e̊nce</td><td>n. a chance occurrence of events at the same time<br>n. the fact of two things happening at the same time by chance</td></tr>
 <tr><td>coincident</td><td>cōincide̊nt</td><td>co-in-cid-ent</td><td>cō-in-cid-e̊nt</td><td>a. occurring or operating at the same time<br>a. matching point for point</td></tr>
@@ -2301,64 +2296,75 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>coincidences</td><td>cōincide̊ncėṡ</td><td>co-in-cid-ence-s</td><td>cō-in-cid-e̊ncė-ṡ</td><td></td></tr>
 <tr><td>coincidentally</td><td>cōincidentållẏ</td><td>co-in-cid-ent-al-ly</td><td>cō-in-cid-ent-ål-lẏ</td><td>adv. happening at the same time</td></tr>
 <tr><td>fratricidal</td><td>fratricīdål</td><td>fratr-i-cid-al</td><td>fratr-i-cīd-ål</td><td>a. of or pertaining to fratricide</td></tr>
+<tr><td>genocide</td><td>geno̊cīde</td><td>gen-o-cide</td><td>gen-o̊-cīde</td><td>n. systematic killing of a racial or cultural group</td></tr>
+<tr><td>genocidal</td><td>geno̊cīdål</td><td>gen-o-cid-al</td><td>gen-o̊-cīd-ål</td><td>a. relating to the deliberate killing of a large group of people</td></tr>
 <tr><td>herbicide</td><td>he̊rbicīde</td><td>herb-i-cide</td><td>he̊rb-i-cīde</td><td>n. a chemical agent used to destroy unwanted plants</td></tr>
+<tr><td>homicide</td><td>homicīde</td><td>hom-i-cide</td><td>hom-i-cīde</td><td>n. the deliberate and unlawful killing of one person by another<br>n. a person who kills another</td></tr>
+<tr><td>homicidal</td><td>homicīdål</td><td>hom-i-cid-al</td><td>hom-i-cīd-ål</td><td>a. characteristic of or having a tendency toward killing another human being</td></tr>
 <tr><td>indecision</td><td>indėcisio̊n</td><td>in-de-cis-ion</td><td>in-dė-cis-io̊n</td><td>n. the inability to make a choice</td></tr>
 <tr><td>indecisive</td><td>indėcīsive</td><td>in-de-cis-ive</td><td>in-dė-cīs-ive</td><td>a. characterized by lack of decision and firmness<br>a. not clearly defined</td></tr>
+<tr><td>indecisively</td><td>indėcīsiv𝕖lẏ</td><td>in-de-cis-ive-ly</td><td>in-dė-cīs-iv𝕖-lẏ</td><td>adv. lacking firmness or resoluteness</td></tr>
+<tr><td>indecisiveness</td><td>indėcīsiv𝕖nėss</td><td>in-de-cis-ive-ness</td><td>in-dė-cīs-iv𝕖-nėss</td><td>n. the trait of irresolution; a lack of firmness of character or purpose</td></tr>
 <tr><td>imprecise</td><td>imprėcīse</td><td>im-pre-cise</td><td>im-prė-cīse</td><td>a. not precise</td></tr>
 <tr><td>imprecision</td><td>imprėcisio̊n</td><td>im-pre-cis-ion</td><td>im-prė-cis-io̊n</td><td>n. the quality of lacking precision</td></tr>
 <tr><td>imprecisely</td><td>imprėcīs𝕖lẏ</td><td>im-pre-cise-ly</td><td>im-prė-cīs𝕖-lẏ</td><td>adv. in an imprecise manner</td></tr>
+<tr><td>matricide</td><td>matricīde</td><td>matr-i-cide</td><td>matr-i-cīde</td><td>n. the murder of one&#x27;s mother</td></tr>
 <tr><td>pesticide</td><td>pesticīde</td><td>pest-i-cide</td><td>pest-i-cīde</td><td>n. a substance used for destroying insects or other organisms harmful to plants or animals</td></tr>
+<tr><td>regicide</td><td>regicīde</td><td>reg-i-cide</td><td>reg-i-cīde</td><td>n. the killing of a king<br>n. one who kills a king</td></tr>
 <tr><td>spermicide</td><td>spe̊rmicīde</td><td>sperm-i-cide</td><td>spe̊rm-i-cīde</td><td>n. a contraceptive agent that kills spermatozoa</td></tr>
 <tr><td>suicide</td><td>sūicīde</td><td>su-i-cide</td><td>sū-i-cīde</td><td>n. the act of intentionally killing oneself<br>n. a person who does this</td></tr>
+<tr><td>suicidal</td><td>sūicīdål</td><td>su-i-cid-al</td><td>sū-i-cīd-ål</td><td>a. dangerous to yourself or your interests</td></tr>
 <tr><td>suicides</td><td>sūicīd𝕖ṡ</td><td>su-i-cide-s</td><td>sū-i-cīd𝕖-ṡ</td><td></td></tr>
+<tr><td>undecidable</td><td>ûndėcīdåble</td><td>un-de-cid-able</td><td>ûn-dė-cīd-åble</td><td>a. not capable of being decided</td></tr>
 <tr><td>undecided</td><td>ûndėcīdėd</td><td>un-de-cid-ed</td><td>ûn-dė-cīd-ėd</td><td>a. not having made a decision</td></tr>
+<tr><td>bactericidal</td><td>bacte̊ricīdål</td><td>bact-er-i-cid-al</td><td>bact-e̊r-i-cīd-ål</td><td>a. preventing infection by inhibiting the growth of microorganisms</td></tr>
 <tr><td>insecticidal</td><td>insecticīdål</td><td>in-sect-i-cid-al</td><td>in-sect-i-cīd-ål</td><td>a. of or relating to insecticide</td></tr>
-<tr><td>précis</td><td>précĩ𝕤</td><td>précis</td><td>précĩ𝕤</td><td>n. a brief summary</td></tr>
 <tr><td>cider</td><td>cīde̊r</td><td>cider</td><td>cīde̊r</td><td>n. a beverage made from juice pressed from apples</td></tr>
 <tr><td>concierge</td><td>concierge</td><td>con-cierge</td><td>con-cierge</td><td>n. a caretaker of a building</td></tr>
 <tr><td>CIF</td><td></td><td>CIF</td><td></td><td>n. Cost, Insurance, and Freight; a trade term</td></tr>
 <tr><td>cig</td><td></td><td>cig</td><td></td><td>n. a cigarette</td></tr>
 <tr><td>cigar</td><td>cigàr</td><td>cig-ar</td><td>cig-àr</td><td>n. a roll of tobacco for smoking</td></tr>
+<tr><td>cigaret</td><td>cigåret</td><td>cig-ar-et</td><td>cig-år-et</td><td>n. finely ground tobacco wrapped in paper; for smoking</td></tr>
 <tr><td>cigarette</td><td>cigårette</td><td>cig-ar-ette</td><td>cig-år-ette</td><td>n. finely ground tobacco wrapped in paper; for smoking</td></tr>
 <tr><td>cigars</td><td>cigàrṡ</td><td>cig-ar-s</td><td>cig-àr-ṡ</td><td></td></tr>
+<tr><td>cigarillo</td><td>cigàrillō</td><td>cig-ar-ill-o</td><td>cig-àr-ill-ō</td><td>n. a small cigar wrapped in tobacco instead of paper</td></tr>
 <tr><td>cigarets</td><td>cigare̊ts</td><td>cig-ar-et-s</td><td>cig-ar-e̊t-s</td><td></td></tr>
 <tr><td>cigarettes</td><td>cigårett𝕖s</td><td>cig-ar-ette-s</td><td>cig-år-ett𝕖-s</td><td></td></tr>
-<tr><td>cigarillo</td><td>cigàrillō</td><td>cigar-illo</td><td>cigàr-illō</td><td>n. a small cigar wrapped in tobacco instead of paper</td></tr>
-<tr><td>cigaret</td><td>cigåret</td><td>cigaret</td><td>cigåret</td><td>n. finely ground tobacco wrapped in paper; for smoking</td></tr>
 <tr><td>supercilious</td><td>sūpe̊rcilio̊us</td><td>super-cil-i-ous</td><td>sūpe̊r-cil-i-o̊us</td><td>a. having or showing arrogant superiority and disdain</td></tr>
 <tr><td>cilantro</td><td>cilantrō</td><td>cilantro</td><td>cilantrō</td><td>n. an herb with aromatic leaves used as seasoning or garnish, resembling parsley</td></tr>
+<tr><td>conciliate</td><td>co̊nciliāte</td><td>con-cil-i-ate</td><td>co̊n-cil-i-āte</td><td>v. cause to be more favorably inclined; gain the good will of<br>v. come to terms</td></tr>
+<tr><td>conciliation</td><td>co̊nciliātio̊n</td><td>con-cil-i-at-ion</td><td>co̊n-cil-i-āt-io̊n</td><td>n. the act of making peace between conflicting parties</td></tr>
+<tr><td>conciliator</td><td>co̊nciliāto̊r</td><td>con-cil-i-at-or</td><td>co̊n-cil-i-āt-o̊r</td><td>n. someone who tries to bring peace</td></tr>
+<tr><td>conciliatory</td><td>co̊nciliåto̊rẏ</td><td>con-cil-i-at-ory</td><td>co̊n-cil-i-åt-o̊rẏ</td><td>a. intended to placate</td></tr>
 <tr><td>reconcile</td><td>reco̊ncīle</td><td>re-con-cile</td><td>re-co̊n-cīle</td><td>v. to restore friendly relations between people<br>v. to make compatible or consistent</td></tr>
 <tr><td>reconcilable</td><td>reco̊ncīlåble</td><td>re-con-cil-able</td><td>re-co̊n-cīl-åble</td><td>a. capable of being reconciled</td></tr>
 <tr><td>reconciled</td><td>reco̊ncīl𝕖d</td><td>re-con-cil-ed</td><td>re-co̊n-cīl-𝕖d</td><td>a. made compatible or consistent</td></tr>
-<tr><td>reconciliation</td><td>reco̊nciliātio̊n</td><td>re-con-cili-at-ion</td><td>re-co̊n-cili-āt-io̊n</td><td>n. the restoration of friendly relations<br>n. the process of making two things agree</td></tr>
+<tr><td>reconciliation</td><td>reco̊nciliātio̊n</td><td>re-con-cil-i-at-ion</td><td>re-co̊n-cil-i-āt-io̊n</td><td>n. the restoration of friendly relations<br>n. the process of making two things agree</td></tr>
 <tr><td>irreconcilable</td><td>irreco̊ncīlåble</td><td>ir-re-con-cil-able</td><td>ir-re-co̊n-cīl-åble</td><td>a. impossible to reconcile</td></tr>
 <tr><td>unreconciled</td><td>ûnreco̊ncīl𝕖d</td><td>un-re-con-cil-ed</td><td>ûn-re-co̊n-cīl-𝕖d</td><td>a. not made consistent or compatible; not reconciled</td></tr>
 <tr><td>cilia</td><td>ciliå</td><td>cili-a</td><td>cili-å</td><td>n. microscopic hair-like structures on cells</td></tr>
 <tr><td>ciliary</td><td>ciliårẏ</td><td>cili-ary</td><td>cili-årẏ</td><td>a. of or relating to cilia projecting from the surface of a cell<br>a. relating to the ciliary body and associated structures of the eye</td></tr>
 <tr><td>ciliate</td><td>ciliāte</td><td>cili-ate</td><td>cili-āte</td><td>n. a protozoan with a microscopic appendage extending from the surface of the cell<br>a. having a margin or fringe of hairlike projections</td></tr>
-<tr><td>conciliate</td><td>co̊nciliāte</td><td>con-cili-ate</td><td>co̊n-cili-āte</td><td>v. cause to be more favorably inclined; gain the good will of<br>v. come to terms</td></tr>
-<tr><td>conciliation</td><td>co̊nciliātio̊n</td><td>con-cili-at-ion</td><td>co̊n-cili-āt-io̊n</td><td>n. the act of making peace between conflicting parties</td></tr>
-<tr><td>conciliator</td><td>co̊nciliāto̊r</td><td>con-cili-at-or</td><td>co̊n-cili-āt-o̊r</td><td>n. someone who tries to bring peace</td></tr>
-<tr><td>conciliatory</td><td>co̊nciliåto̊rẏ</td><td>con-cili-at-ory</td><td>co̊n-cili-åt-o̊rẏ</td><td>a. intended to placate</td></tr>
 <tr><td>mucociliary</td><td>mūco̊ciliårẏ</td><td>muc-o-cili-ary</td><td>mūc-o̊-cili-årẏ</td><td>a. of or relating to the interaction between mucus and cilia</td></tr>
-<tr><td>deciliter</td><td>decilite̊r</td><td>de-cilit-er</td><td>de-cilit-e̊r</td><td>n. a metric unit of volume equal to one tenth of a liter</td></tr>
-<tr><td>methicillin</td><td>methicillin</td><td>methi-cillin</td><td>methi-cillin</td><td>n. an antibiotic of the penicillin family used to treat staphylococcal infections</td></tr>
-<tr><td>excimer</td><td>excime̊r</td><td>ex-cim-er</td><td>ex-cim-e̊r</td><td>n. a molecule that exists only in an excited state</td></tr>
+<tr><td>amoxicillin</td><td>amo̊xicillin</td><td>amox-i-cill-in</td><td>amo̊x-i-cill-in</td><td>n. an antibiotic; a semisynthetic oral penicillin used to treat bacterial infections</td></tr>
+<tr><td>ampicillin</td><td>ampicillin</td><td>amp-i-cill-in</td><td>amp-i-cill-in</td><td>n. a semisynthetic penicillin used to treat bacterial infections</td></tr>
+<tr><td>methicillin</td><td>methicillin</td><td>meth-i-cill-in</td><td>meth-i-cill-in</td><td>n. an antibiotic of the penicillin family used to treat staphylococcal infections</td></tr>
 <tr><td>cinch</td><td>cinch</td><td>cinch</td><td>cinch</td><td>n. something very easy to do<br>v. to fasten tightly</td></tr>
 <tr><td>cinched</td><td>cinch𝕖ḋ</td><td>cinch-ed</td><td>cinch-𝕖ḋ</td><td>v. tie a cinch around<br>v. make sure of</td></tr>
-<tr><td>Cincinnati</td><td>Cincinnati</td><td>Cincinnati</td><td>Cincinnati</td><td>n. a city in Ohio, USA</td></tr>
+<tr><td>Cincinnati</td><td>Cincinnati</td><td>Cincinn-at-i</td><td>Cincinn-at-i</td><td>n. a city in Ohio, USA</td></tr>
 <tr><td>precinct</td><td>prēcinct</td><td>pre-cinct</td><td>prē-cinct</td><td>n. a district of a city for administrative or police purposes</td></tr>
 <tr><td>succinct</td><td>sůccinct</td><td>suc-cinct</td><td>sůc-cinct</td><td>a. briefly giving the gist of something</td></tr>
 <tr><td>succinctly</td><td>sůccinctlẏ</td><td>suc-cinct-ly</td><td>sůc-cinct-lẏ</td><td>adv. with concise and precise brevity</td></tr>
+<tr><td>succinctness</td><td>sůccinctnėss</td><td>suc-cinct-ness</td><td>sůc-cinct-nėss</td><td>n. the quality of being concise</td></tr>
 <tr><td>cinder</td><td>cinde̊r</td><td>cinder</td><td>cinde̊r</td><td>n. a fragment of burnt material left after a fire</td></tr>
-<tr><td>cineaste</td><td>cinēaste</td><td>cineaste</td><td>cinēaste</td><td>n. a filmmaker or one who is interested in the cinema</td></tr>
+<tr><td>cineaste</td><td>cinēaste</td><td>cine-aste</td><td>cinē-aste</td><td>n. a filmmaker or one who is interested in the cinema</td></tr>
 <tr><td>cinema</td><td>cinėmå</td><td>cinem-a</td><td>cinėm-å</td><td>n. a theater where films are shown</td></tr>
-<tr><td>cinematographer</td><td>cinėmåtogråphe̊r</td><td>cinematograph-er</td><td>cinėmåtogråph-e̊r</td><td>n. a photographer who operates a movie camera</td></tr>
-<tr><td>cinematic</td><td>cinėmatic</td><td>cinemat-ic</td><td>cinėmat-ic</td><td>a. of or pertaining to or characteristic of the cinema</td></tr>
-<tr><td>cinematography</td><td>cinėmåtogråphẏ</td><td>cinematograph-y</td><td>cinėmåtogråph-ẏ</td><td>n. the act of making a film</td></tr>
-<tr><td>cinematically</td><td>cinėmaticållẏ</td><td>cinemat-ic-al-ly</td><td>cinėmat-ic-ål-lẏ</td><td>adv. in a cinematic manner</td></tr>
-<tr><td>cinematographic</td><td>cinėmato̊graphic</td><td>cinema-t-o-graph-ic</td><td>cinėma-t-o̊-graph-ic</td><td>a. relating to or characteristic of cinematography</td></tr>
-<tr><td>cineplex</td><td>cinėplex</td><td>cineplex</td><td>cinėplex</td><td>n. a multiplex cinema with many screens</td></tr>
+<tr><td>cineplex</td><td>cinėplex</td><td>cine-plex</td><td>cinė-plex</td><td>n. a multiplex cinema with many screens</td></tr>
+<tr><td>cinematic</td><td>cinėmatic</td><td>cinem-at-ic</td><td>cinėm-at-ic</td><td>a. of or pertaining to or characteristic of the cinema</td></tr>
+<tr><td>cinematographer</td><td>cinėmåtogråphe̊r</td><td>cinem-at-o-graph-er</td><td>cinėm-åt-o-gråph-e̊r</td><td>n. a photographer who operates a movie camera</td></tr>
+<tr><td>cinematographic</td><td>cinėmato̊graphic</td><td>cinem-at-o-graph-ic</td><td>cinėm-at-o̊-graph-ic</td><td>a. relating to or characteristic of cinematography</td></tr>
+<tr><td>cinematically</td><td>cinėmaticållẏ</td><td>cinem-at-ic-al-ly</td><td>cinėm-at-ic-ål-lẏ</td><td>adv. in a cinematic manner</td></tr>
+<tr><td>cinematography</td><td>cinėmåtogråphẏ</td><td>cinem-at-o-graph-y</td><td>cinėm-åt-o-gråph-ẏ</td><td>n. the act of making a film</td></tr>
 <tr><td>incinerate</td><td>incine̊rāte</td><td>in-ciner-ate</td><td>in-cine̊r-āte</td><td>v. to become reduced to ashes</td></tr>
 <tr><td>incinerated</td><td>incine̊rātėd</td><td>in-ciner-at-ed</td><td>in-cine̊r-āt-ėd</td><td>v. cause to undergo combustion</td></tr>
 <tr><td>incineration</td><td>incine̊rātio̊n</td><td>in-ciner-at-ion</td><td>in-cine̊r-āt-io̊n</td><td>n. the act of burning something completely</td></tr>
@@ -2367,23 +2373,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cinnabar</td><td>cinnåbàr</td><td>cinnabar</td><td>cinnåbàr</td><td>n. a heavy reddish mineral consisting of mercuric sulfide; the chief source of mercury<br>a. of a vivid red color</td></tr>
 <tr><td>cinnamon</td><td>cinnåmo̊n</td><td>cinnamon</td><td>cinnåmo̊n</td><td>n. a sweet-smelling spice from the bark of a tree</td></tr>
 <tr><td>cinnamons</td><td>cinnåmo̊nṡ</td><td>cinnamon-s</td><td>cinnåmo̊n-ṡ</td><td></td></tr>
-<tr><td>cinquain</td><td>cinquāin</td><td>cinquain</td><td>cinquāin</td><td>n. a five-line poem</td></tr>
-<tr><td>cinquefoil</td><td>cinquėfoil</td><td>cinquefoil</td><td>cinquėfoil</td><td>n. any of numerous plants grown for five-petaled flowers; abundant in temperate regions</td></tr>
+<tr><td>cinquain</td><td>cinquāin</td><td>cinqu-ain</td><td>cinqu-āin</td><td>n. a five-line poem</td></tr>
 <tr><td>cioppino</td><td>cio̊ppĩnō</td><td>cioppino</td><td>cio̊ppĩnō</td><td>n. a stew of fish and shellfish in a tomato-based sauce</td></tr>
 <tr><td>anticipate</td><td>anticipāte</td><td>anti-cip-ate</td><td>anti-cip-āte</td><td>v. to expect or predict something<br>v. to act before someone else does</td></tr>
 <tr><td>anticipated</td><td>anticipātėd</td><td>anti-cip-at-ed</td><td>anti-cip-āt-ėd</td><td>a. expected hopefully</td></tr>
 <tr><td>anticipation</td><td>anticipātio̊n</td><td>anti-cip-at-ion</td><td>anti-cip-āt-io̊n</td><td>n. the act of looking forward to something; expectation</td></tr>
 <tr><td>anticipatory</td><td>anticipåto̊rẏ</td><td>anti-cip-at-ory</td><td>anti-cip-åt-o̊rẏ</td><td>a. in anticipation</td></tr>
-<tr><td>disciplinarian</td><td>disciplināriån</td><td>dis-ciplin-arian</td><td>dis-ciplin-āriån</td><td>n. someone who demands exact conformity to rules and forms</td></tr>
-<tr><td>disciplinary</td><td>disciplinårẏ</td><td>dis-ciplin-ary</td><td>dis-ciplin-årẏ</td><td>a. relating to discipline in behavior</td></tr>
-<tr><td>disciplined</td><td>disciplin𝕖d</td><td>dis-ciplin-ed</td><td>dis-ciplin-𝕖d</td><td>a. showing self-control and obedience<br>a. trained to behave well</td></tr>
-<tr><td>disciplining</td><td>disciplining</td><td>dis-ciplin-ing</td><td>dis-ciplin-ing</td><td>v. develop behavior by instruction and practice</td></tr>
 <tr><td>disciple</td><td>discīple</td><td>dis-cip-le</td><td>dis-cīp-le</td><td>n. someone who believes and helps to spread the doctrine of another</td></tr>
 <tr><td>discipline</td><td>discipline</td><td>dis-cip-line</td><td>dis-cip-line</td><td>n. the practice of training people to obey rules<br>n. a branch of knowledge<br>v. train to obey rules</td></tr>
+<tr><td>disciplinary</td><td>disciplinårẏ</td><td>dis-cip-lin-ary</td><td>dis-cip-lin-årẏ</td><td>a. relating to discipline in behavior</td></tr>
+<tr><td>disciplined</td><td>disciplin𝕖d</td><td>dis-cip-lin-ed</td><td>dis-cip-lin-𝕖d</td><td>a. showing self-control and obedience<br>a. trained to behave well</td></tr>
+<tr><td>disciplining</td><td>disciplining</td><td>dis-cip-lin-ing</td><td>dis-cip-lin-ing</td><td>v. develop behavior by instruction and practice</td></tr>
 <tr><td>discipleship</td><td>discīpl𝕖ship</td><td>dis-cip-le-ship</td><td>dis-cīp-l𝕖-ship</td><td>n. the position or role of a disciple</td></tr>
 <tr><td>disciplines</td><td>disciplin𝕖ṡ</td><td>dis-cip-line-s</td><td>dis-cip-lin𝕖-ṡ</td><td></td></tr>
-<tr><td>incipience</td><td>incipie̊nce</td><td>in-cipi-ence</td><td>in-cipi-e̊nce</td><td>n. the beginning or early stage of something</td></tr>
-<tr><td>incipient</td><td>incipie̊nt</td><td>in-cipi-ent</td><td>in-cipi-e̊nt</td><td>a. only partly in existence; imperfectly formed</td></tr>
+<tr><td>disciplinarian</td><td>disciplināriån</td><td>dis-cip-lin-ar-ian</td><td>dis-cip-lin-ār-iån</td><td>n. someone who demands exact conformity to rules and forms</td></tr>
+<tr><td>incipience</td><td>incipie̊nce</td><td>in-cip-i-ence</td><td>in-cip-i-e̊nce</td><td>n. the beginning or early stage of something</td></tr>
+<tr><td>incipient</td><td>incipie̊nt</td><td>in-cip-i-ent</td><td>in-cip-i-e̊nt</td><td>a. only partly in existence; imperfectly formed</td></tr>
 <tr><td>principal</td><td>princi̊pål</td><td>prin-cip-al</td><td>prin-ci̊p-ål</td><td>n. the educator who has executive authority for a school<br>n. capital as contrasted with the income derived from it<br>a. most important element</td></tr>
 <tr><td>precipice</td><td>precipice</td><td>pre-cip-ice</td><td>pre-cip-ice</td><td>n. a very steep cliff</td></tr>
 <tr><td>percipient</td><td>pe̊rcipie̊nt</td><td>per-cip-i-ent</td><td>pe̊r-cip-i-e̊nt</td><td>a. having keen perception</td></tr>
@@ -2394,15 +2399,16 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>recipe</td><td>recipė</td><td>re-cipe</td><td>re-cipė</td><td>n. directions for making something<br>n. a set of instructions for preparing a dish</td></tr>
 <tr><td>recipes</td><td>recipėṡ</td><td>re-cipe-s</td><td>re-cipė-ṡ</td><td></td></tr>
 <tr><td>recipient</td><td>rėcipie̊nt</td><td>re-cip-i-ent</td><td>rė-cip-i-e̊nt</td><td>n. a person who receives something<br>a. functioning as a receiver</td></tr>
-<tr><td>emancipatory</td><td>ėmancipåto̊rẏ</td><td>e-man-cip-at-ory</td><td>ė-man-cip-åt-o̊rẏ</td><td>a. Pertaining to emancipation, or tending to effect<br>   emancipation.</td></tr>
-<tr><td>interdisciplinary</td><td>inte̊rdisciplinårẏ</td><td>inter-dis-ciplin-ary</td><td>inte̊r-dis-ciplin-årẏ</td><td>a. involving two or more academic disciplines</td></tr>
-<tr><td>principled</td><td>principl𝕖d</td><td>pr-in-cipl-ed</td><td>pr-in-cipl-𝕖d</td><td>a. based on or manifesting objectively defined standards of rightness or morality</td></tr>
+<tr><td>indiscipline</td><td>indiscipline</td><td>in-dis-cip-line</td><td>in-dis-cip-line</td><td>n. the trait of lacking discipline</td></tr>
+<tr><td>interdisciplinary</td><td>inte̊rdisciplinårẏ</td><td>inter-dis-cip-lin-ary</td><td>inte̊r-dis-cip-lin-årẏ</td><td>a. involving two or more academic disciplines</td></tr>
+<tr><td>multidisciplinary</td><td>mûltidisciplinårẏ</td><td>multi-dis-cip-lin-ary</td><td>mûlti-dis-cip-lin-årẏ</td><td>a. involving several different academic disciplines</td></tr>
 <tr><td>principle</td><td>princi̊ple</td><td>pr-in-cip-le</td><td>pr-in-ci̊p-le</td><td>n. a basic truth, law, or assumption<br>n. a rule or belief governing one&#x27;s behaviour</td></tr>
+<tr><td>principled</td><td>principl𝕖d</td><td>pr-in-cip-l-ed</td><td>pr-in-cip-l-𝕖d</td><td>a. based on or manifesting objectively defined standards of rightness or morality</td></tr>
 <tr><td>principles</td><td>princi̊pl𝕖ṡ</td><td>pr-in-cip-le-s</td><td>pr-in-ci̊p-l𝕖-ṡ</td><td></td></tr>
 <tr><td>transdisciplinary</td><td>transdisciplinårẏ</td><td>trans-dis-cip-lin-ary</td><td>trans-dis-cip-lin-årẏ</td><td>a. relating to more than one branch of knowledge</td></tr>
 <tr><td>unanticipated</td><td>ûnanticipātėd</td><td>un-anti-cip-at-ed</td><td>ûn-anti-cip-āt-ėd</td><td>a. not anticipated</td></tr>
 <tr><td>undisciplined</td><td>ûndisciplin𝕖d</td><td>un-dis-cip-lin-ed</td><td>ûn-dis-cip-lin-𝕖d</td><td>a. not subjected to discipline<br>a. lacking in discipline or control</td></tr>
-<tr><td>unprincipled</td><td>ûnprincipl𝕖d</td><td>un-pr-in-cipl-ed</td><td>ûn-pr-in-cipl-𝕖d</td><td>a. lacking moral principles or scruples</td></tr>
+<tr><td>unprincipled</td><td>ûnprincipl𝕖d</td><td>un-pr-in-cip-l-ed</td><td>ûn-pr-in-cip-l-𝕖d</td><td>a. lacking moral principles or scruples</td></tr>
 <tr><td>cipher</td><td>cīphe̊r</td><td>cipher</td><td>cīphe̊r</td><td>n. a message written in a secret code<br>n. a person of no influence<br>n. a secret method of writing</td></tr>
 <tr><td>decipher</td><td>dėcīphe̊r</td><td>de-cipher</td><td>dė-cīphe̊r</td><td>v. convert code into ordinary language; read with difficulty</td></tr>
 <tr><td>decipherable</td><td>dėcīphe̊råble</td><td>de-cipher-able</td><td>dė-cīphe̊r-åble</td><td>a. easily deciphered</td></tr>
@@ -2412,8 +2418,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>undecipherable</td><td>ûndėcīphe̊råble</td><td>un-de-cipher-able</td><td>ûn-dė-cīphe̊r-åble</td><td>a. not easily deciphered</td></tr>
 <tr><td>precipitant</td><td>prėcipitånt</td><td>pre-cipit-ant</td><td>prė-cipit-ånt</td><td>n. an agent that causes a precipitate to form<br>a. proceeding rapidly or without deliberation</td></tr>
 <tr><td>precipitate</td><td>prėcipitāte</td><td>pre-cipit-ate</td><td>prė-cipit-āte</td><td>v. cause to happen suddenly or prematurely<br>a. done suddenly and without careful thought</td></tr>
-<tr><td>precipitating</td><td>prėcipitāting</td><td>pre-cipitat-ing</td><td>prė-cipitāt-ing</td><td>a. bringing on suddenly or abruptly</td></tr>
 <tr><td>precipitous</td><td>prėcipito̊us</td><td>pre-cipit-ous</td><td>prė-cipit-o̊us</td><td>a. extremely steep<br>a. done with very great haste and without due deliberation</td></tr>
+<tr><td>precipitating</td><td>prėcipitāting</td><td>pre-cipit-at-ing</td><td>prė-cipit-āt-ing</td><td>a. bringing on suddenly or abruptly</td></tr>
 <tr><td>precipitation</td><td>prėcipitātio̊n</td><td>pre-cipit-at-ion</td><td>prė-cipit-āt-io̊n</td><td>n. rain, snow, or other forms of water falling from the sky</td></tr>
 <tr><td>precipitately</td><td>prėcipitāt𝕖lẏ</td><td>pre-cipit-ate-ly</td><td>prė-cipit-āt𝕖-lẏ</td><td>adv. at breakneck speed</td></tr>
 <tr><td>precipitously</td><td>prėcipito̊uslẏ</td><td>pre-cipit-ous-ly</td><td>prė-cipit-o̊us-lẏ</td><td>adv. very suddenly and steeply</td></tr>
@@ -2426,34 +2432,35 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>reciprocating</td><td>rėcipro̊cāting</td><td>re-ciproc-at-ing</td><td>rė-cipro̊c-āt-ing</td><td>v act, feel, or give mutually or in return<br>v alternate the direction of motion of</td></tr>
 <tr><td>reciprocation</td><td>rėcipro̊cātio̊n</td><td>re-ciproc-at-ion</td><td>rė-cipro̊c-āt-io̊n</td><td>n. the act of making or doing something in return</td></tr>
 <tr><td>reciprocally</td><td>rėcipro̊cållẏ</td><td>re-ciproc-al-ly</td><td>rė-cipro̊c-ål-lẏ</td><td>adv. in a mutual or shared manner<br>adv. in an inverse or contrary manner</td></tr>
-<tr><td>circled</td><td>ci̊rcl𝕖d</td><td>circl-ed</td><td>ci̊rcl-𝕖d</td><td>v. form a circle around<br>v. travel around something</td></tr>
 <tr><td>circle</td><td>ci̊rcle</td><td>circ-le</td><td>ci̊rc-le</td><td>n. a round shape formed by a curved line that is always the same distance from the centre<br>v. move in a circle around something</td></tr>
 <tr><td>circlet</td><td>ci̊rclėt</td><td>circ-let</td><td>ci̊rc-lėt</td><td>n. a small circle<br>n. decorated metal band worn around the head</td></tr>
-<tr><td>circling</td><td>ci̊rcling</td><td>circ-ling</td><td>ci̊rc-ling</td><td>v. present participle of circle</td></tr>
-<tr><td>circulatory</td><td>ci̊rcūlāto̊rẏ</td><td>circulat-ory</td><td>ci̊rcūlāt-o̊rẏ</td><td>a. relating to circulatory system or to circulation of the blood</td></tr>
 <tr><td>circus</td><td>ci̊rcůs</td><td>circ-us</td><td>ci̊rc-ůs</td><td>n. a travelling show with acrobats, clowns, and trained animals</td></tr>
 <tr><td>circular</td><td>ci̊rcūlår</td><td>circ-ul-ar</td><td>ci̊rc-ūl-år</td><td>a. having the form of a circle; round<br>n. a printed advertisement intended for wide distribution</td></tr>
 <tr><td>circulate</td><td>ci̊rcūlāte</td><td>circ-ul-ate</td><td>ci̊rc-ūl-āte</td><td>v. to move around continuously through a closed system<br>v. to spread information widely</td></tr>
+<tr><td>circled</td><td>ci̊rcl𝕖d</td><td>circ-l-ed</td><td>ci̊rc-l-𝕖d</td><td>v. form a circle around<br>v. travel around something</td></tr>
 <tr><td>circuses</td><td>ci̊rcůsėṡ</td><td>circ-us-es</td><td>ci̊rc-ůs-ėṡ</td><td></td></tr>
-<tr><td>circulating</td><td>ci̊rcūlāting</td><td>circul-at-ing</td><td>ci̊rcūl-āt-ing</td><td>a. passing from one to another</td></tr>
+<tr><td>circling</td><td>ci̊rcling</td><td>circ-l-ing</td><td>ci̊rc-l-ing</td><td>v. present participle of circle</td></tr>
 <tr><td>circuit</td><td>ci̊rcuit</td><td>circ-u-it</td><td>ci̊rc-u-it</td><td>n. a closed path through which electric current flows<br>n. a journey around a place</td></tr>
 <tr><td>circles</td><td>ci̊rcl𝕖ṡ</td><td>circ-le-s</td><td>ci̊rc-l𝕖-ṡ</td><td></td></tr>
 <tr><td>circadian</td><td>ci̊rcādiån</td><td>circ-a-di-an</td><td>ci̊rc-ā-di-ån</td><td>a. of or relating to biological processes occurring at 24-hour intervals</td></tr>
-<tr><td>circumstantial</td><td>ci̊rcůmstantiål</td><td>circum-stant-i-al</td><td>ci̊rcům-stant-i-ål</td><td>a. relating to or dependent on circumstances</td></tr>
 <tr><td>circumstance</td><td>ci̊rcůmstånce</td><td>circ-um-st-ance</td><td>ci̊rc-ům-st-ånce</td><td>n. a fact or event that makes a situation the way it is<br>n. the conditions that affect a situation</td></tr>
 <tr><td>circumference</td><td>ci̊rcûmfe̊re̊nce</td><td>circ-um-fer-ence</td><td>ci̊rc-ûm-fe̊r-e̊nce</td><td>n. the size of something as given by the distance around it<br>n. the boundary line encompassing an area or object<br>n. the length of the closed curve of a circle</td></tr>
 <tr><td>circularity</td><td>ci̊rcūlaritẏ</td><td>circ-ul-ar-ity</td><td>ci̊rc-ūl-ar-itẏ</td><td>n. the roundness of a 2-dimensional figure</td></tr>
+<tr><td>circulating</td><td>ci̊rcūlāting</td><td>circ-ul-at-ing</td><td>ci̊rc-ūl-āt-ing</td><td>a. passing from one to another</td></tr>
 <tr><td>circulation</td><td>ci̊rcūlātio̊n</td><td>circ-ul-at-ion</td><td>ci̊rc-ūl-āt-io̊n</td><td>n. movement in a circle or circuit<br>n. the distribution of newspapers or magazines to readers</td></tr>
 <tr><td>circularly</td><td>ci̊rcūlårlẏ</td><td>circ-ul-ar-ly</td><td>ci̊rc-ūl-år-lẏ</td><td>adv. in a circular manner</td></tr>
 <tr><td>circulator</td><td>ci̊rcūlāto̊r</td><td>circ-ul-at-or</td><td>ci̊rc-ūl-āt-o̊r</td><td>n. one who or that which circulates</td></tr>
+<tr><td>circulatory</td><td>ci̊rcūlāto̊rẏ</td><td>circ-ul-at-ory</td><td>ci̊rc-ūl-āt-o̊rẏ</td><td>a. relating to circulatory system or to circulation of the blood</td></tr>
 <tr><td>circuitous</td><td>ci̊rcūito̊us</td><td>circ-u-it-ous</td><td>ci̊rc-ū-it-o̊us</td><td>a. marked by obliqueness or indirection in speech or conduct</td></tr>
 <tr><td>circuitry</td><td>ci̊rcuitrẏ</td><td>circ-u-it-ry</td><td>ci̊rc-u-it-rẏ</td><td>n. electronic equipment consisting of a system of circuits</td></tr>
-<tr><td>circumstantially</td><td>ci̊rcůmstantiållẏ</td><td>circum-stant-i-al-ly</td><td>ci̊rcům-stant-i-ål-lẏ</td><td>adv. according to circumstances</td></tr>
+<tr><td>circumferential</td><td>ci̊rcůmfe̊rentiål</td><td>circ-um-fer-ent-ial</td><td>ci̊rc-ům-fe̊r-ent-iål</td><td>a. lying around or just outside the edges or outskirts</td></tr>
 <tr><td>circuitously</td><td>ci̊rcūito̊uslẏ</td><td>circ-u-it-ous-ly</td><td>ci̊rc-ū-it-o̊us-lẏ</td><td>adv. in a circuitous or indirect manner</td></tr>
 <tr><td>circumstances</td><td>ci̊rcůmstancėṡ</td><td>circ-um-st-ance-s</td><td>ci̊rc-ům-st-ancė-ṡ</td><td></td></tr>
-<tr><td>encircled</td><td>enci̊rcl𝕖d</td><td>en-circl-ed</td><td>en-ci̊rcl-𝕖d</td><td>v. form a circle around</td></tr>
+<tr><td>circumstantial</td><td>ci̊rcůmstantiål</td><td>circ-um-st-ant-i-al</td><td>ci̊rc-ům-st-ant-i-ål</td><td>a. relating to or dependent on circumstances</td></tr>
+<tr><td>circumstantially</td><td>ci̊rcůmstantiållẏ</td><td>circ-um-st-ant-i-al-ly</td><td>ci̊rc-ům-st-ant-i-ål-lẏ</td><td>adv. according to circumstances</td></tr>
 <tr><td>encircle</td><td>enci̊rcle</td><td>en-circ-le</td><td>en-ci̊rc-le</td><td>v. to form a circle around; surround</td></tr>
-<tr><td>encircling</td><td>enci̊rcling</td><td>en-circ-ling</td><td>en-ci̊rc-ling</td><td>a. being all around the edges; enclosing</td></tr>
+<tr><td>encircled</td><td>enci̊rcl𝕖d</td><td>en-circ-l-ed</td><td>en-ci̊rc-l-𝕖d</td><td>v. form a circle around</td></tr>
+<tr><td>encircling</td><td>enci̊rcling</td><td>en-circ-l-ing</td><td>en-ci̊rc-l-ing</td><td>a. being all around the edges; enclosing</td></tr>
 <tr><td>encirclement</td><td>enci̊rcl𝕖me̊nt</td><td>en-circ-le-ment</td><td>en-ci̊rc-l𝕖-me̊nt</td><td>n a war measure that isolates some area of importance to the enemy</td></tr>
 <tr><td>noncircular</td><td>nonci̊rcūlår</td><td>non-circ-ul-ar</td><td>non-ci̊rc-ūl-år</td><td>a. not circular; not having the shape of a circle</td></tr>
 <tr><td>recirculate</td><td>rėci̊rcūlāte</td><td>re-circ-ul-ate</td><td>rė-ci̊rc-ūl-āte</td><td>v. circulate anew or cause to circulate anew</td></tr>
@@ -2465,14 +2472,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>short-circuit</td><td>short-ci̊rcuit</td><td>short-circ-u-it</td><td>short-ci̊rc-u-it</td><td>v. to cause a short circuit</td></tr>
 <tr><td>Circe</td><td>Ci̊rcė</td><td>Circe</td><td>Ci̊rcė</td><td>n. a sorceress in Greek mythology who turned men into animals</td></tr>
 <tr><td>cirque</td><td>ci̊rque</td><td>cirque</td><td>ci̊rque</td><td>n. a steep-walled semicircular basin in a mountain; may contain a lake</td></tr>
-<tr><td>cirrhosis</td><td>ci̊rr𝕙ōsis</td><td>cirrhos-is</td><td>ci̊rr𝕙ōs-is</td><td>n. a chronic disease of the liver</td></tr>
-<tr><td>cirrus</td><td>cirrůs</td><td>cirrus</td><td>cirrůs</td><td>n. a wispy white cloud at a high altitude<br>n. a slender flexible animal appendage</td></tr>
-<tr><td>cismontane</td><td>cismontāne</td><td>cis-montane</td><td>cis-montāne</td><td>a. on this side of the mountains</td></tr>
-<tr><td>circumcise</td><td>ci̊rcůmcīṡe</td><td>circum-cise</td><td>ci̊rcům-cīṡe</td><td>v. cut the foreskin off male babies or teenage boys</td></tr>
+<tr><td>cirrus</td><td>cirrůs</td><td>cirr-us</td><td>cirr-ůs</td><td>n. a wispy white cloud at a high altitude<br>n. a slender flexible animal appendage</td></tr>
+<tr><td>cirrhosis</td><td>ci̊rr𝕙ōsis</td><td>cirrh-o-sis</td><td>ci̊rr𝕙-ō-sis</td><td>n. a chronic disease of the liver</td></tr>
 <tr><td>concise</td><td>co̊ncīse</td><td>con-cise</td><td>co̊n-cīse</td><td>a. expressing much in few words</td></tr>
-<tr><td>circumcised</td><td>ci̊rcůmcīṡ𝕖d</td><td>circum-cis-ed</td><td>ci̊rcům-cīṡ-𝕖d</td><td>v. cut the foreskin off male babies or teenage boys</td></tr>
-<tr><td>circumciser</td><td>ci̊rcůmcīṡe̊r</td><td>circum-cis-er</td><td>ci̊rcům-cīṡ-e̊r</td><td>n. one who performs circumcision</td></tr>
-<tr><td>circumcision</td><td>ci̊rcůmcisio̊n</td><td>circum-cis-ion</td><td>ci̊rcům-cis-io̊n</td><td>n. surgical removal of the foreskin</td></tr>
 <tr><td>concision</td><td>co̊ncisio̊n</td><td>con-cis-ion</td><td>co̊n-cis-io̊n</td><td>n. terseness achieved by expressing a great deal in just a few words</td></tr>
 <tr><td>concisely</td><td>co̊ncīs𝕖lẏ</td><td>con-cise-ly</td><td>co̊n-cīs𝕖-lẏ</td><td>adv. in a concise manner; in a few words</td></tr>
 <tr><td>excise</td><td>excīṡe</td><td>ex-cise</td><td>ex-cīṡe</td><td>n. a tax on certain goods such as alcohol and tobacco<br>v. to remove by cutting</td></tr>
@@ -2487,10 +2489,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>incisional</td><td>incisio̊nål</td><td>in-cis-ion-al</td><td>in-cis-io̊n-ål</td><td>a. of or relating to a surgical incision</td></tr>
 <tr><td>incisively</td><td>incīsiv𝕖lẏ</td><td>in-cis-ive-ly</td><td>in-cīs-iv𝕖-lẏ</td><td>adv. in an incisive manner</td></tr>
 <tr><td>recision</td><td>rėcisio̊n</td><td>re-cis-ion</td><td>rė-cis-io̊n</td><td>n. the act of canceling or annulling</td></tr>
-<tr><td>exerciser</td><td>exe̊rcīṡe̊r</td><td>ex-er-cis-er</td><td>ex-e̊r-cīṡ-e̊r</td><td>n. sports equipment used in gymnastic exercises</td></tr>
-<tr><td>indecisively</td><td>indėcīsiv𝕖lẏ</td><td>in-de-cis-ive-ly</td><td>in-dė-cīs-iv𝕖-lẏ</td><td>adv. lacking firmness or resoluteness</td></tr>
-<tr><td>indecisiveness</td><td>indėcīsiv𝕖nėss</td><td>in-de-cis-ive-ness</td><td>in-dė-cīs-iv𝕖-nėss</td><td>n. the trait of irresolution; a lack of firmness of character or purpose</td></tr>
-<tr><td>uncircumcised</td><td>ûnci̊rcůmcīṡ𝕖d</td><td>un-circum-cis-ed</td><td>ûn-ci̊rcům-cīṡ-𝕖d</td><td>a. not circumcised</td></tr>
+<tr><td>circumcise</td><td>ci̊rcůmcīṡe</td><td>circ-um-cise</td><td>ci̊rc-ům-cīṡe</td><td>v. cut the foreskin off male babies or teenage boys</td></tr>
+<tr><td>circumcised</td><td>ci̊rcůmcīṡ𝕖d</td><td>circ-um-cis-ed</td><td>ci̊rc-ům-cīṡ-𝕖d</td><td>v. cut the foreskin off male babies or teenage boys</td></tr>
+<tr><td>circumciser</td><td>ci̊rcůmcīṡe̊r</td><td>circ-um-cis-er</td><td>ci̊rc-ům-cīṡ-e̊r</td><td>n. one who performs circumcision</td></tr>
+<tr><td>circumcision</td><td>ci̊rcůmcisio̊n</td><td>circ-um-cis-ion</td><td>ci̊rc-ům-cis-io̊n</td><td>n. surgical removal of the foreskin</td></tr>
+<tr><td>uncircumcised</td><td>ûnci̊rcůmcīṡ𝕖d</td><td>un-circ-um-cis-ed</td><td>ûn-ci̊rc-ům-cīṡ-𝕖d</td><td>a. not circumcised</td></tr>
 <tr><td>cisco</td><td>ciscō</td><td>cisco</td><td>ciscō</td><td>n. important food fish of cold deep lakes of North America</td></tr>
 <tr><td>cistercian</td><td>ciste̊rciån</td><td>cisterc-ian</td><td>ciste̊rc-iån</td><td>n. a member of a monastic order founded in 1098</td></tr>
 <tr><td>cistern</td><td>ciste̊rn</td><td>cistern</td><td>ciste̊rn</td><td>n. a tank that holds water used to flush a toilet<br>n. an artificial reservoir for storing liquids, especially rainwater</td></tr>
@@ -2500,6 +2503,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cities</td><td>citi𝕖ṡ</td><td>cit-ies</td><td>cit-i𝕖ṡ</td><td></td></tr>
 <tr><td>cityscape</td><td>citẏscāpe</td><td>city-scape</td><td>citẏ-scāpe</td><td>n. a viewpoint toward a city or other heavily populated area<br>n. painting depicting a city or urban area</td></tr>
 <tr><td>citywide</td><td>citẏwīde</td><td>city-wide</td><td>citẏ-wīde</td><td>a. occurring or extending throughout a city</td></tr>
+<tr><td>citadel</td><td>citådel</td><td>cit-ad-el</td><td>cit-åd-el</td><td>n. a stronghold into which people could go for shelter during a battle</td></tr>
 <tr><td>citizen</td><td>citize̊n</td><td>cit-iz-en</td><td>cit-iz-e̊n</td><td>n. a legally recognized member of a country</td></tr>
 <tr><td>citation</td><td>cītātio̊n</td><td>cit-at-ion</td><td>cīt-āt-io̊n</td><td>n. a short note recognizing a source of information or of a quoted passage<br>n. (law) the act of citing</td></tr>
 <tr><td>citified</td><td>citifī𝕖d</td><td>cit-i-fi-ed</td><td>cit-i-fī-𝕖d</td><td>a. being or having the customs or manners or dress of a city person</td></tr>
@@ -2528,40 +2532,37 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>recitation</td><td>rėcitātio̊n</td><td>re-cit-at-ion</td><td>rė-cit-āt-io̊n</td><td>n. the act of reciting from memory</td></tr>
 <tr><td>recitative</td><td>rėcitåtive</td><td>re-cit-at-ive</td><td>rė-cit-åt-ive</td><td>n. a vocal passage of narrative text that a singer delivers with natural rhythms of speech</td></tr>
 <tr><td>recitals</td><td>rėcītålṡ</td><td>re-cit-al-s</td><td>rė-cīt-ål-ṡ</td><td></td></tr>
-<tr><td>elicit</td><td>ėlicit</td><td>e-li-cit</td><td>ė-li-cit</td><td>v. to draw out a response or reaction from someone</td></tr>
 <tr><td>overexcited</td><td>ōve̊rexcītėd</td><td>over-ex-cit-ed</td><td>ōve̊r-ex-cīt-ėd</td><td>a. unduly excited</td></tr>
 <tr><td>resuscitate</td><td>rėsûscitāte</td><td>re-sus-cit-ate</td><td>rė-sûs-cit-āte</td><td>v. cause to regain consciousness</td></tr>
 <tr><td>resuscitation</td><td>rėsûscitātio̊n</td><td>re-sus-cit-at-ion</td><td>rė-sûs-cit-āt-io̊n</td><td>n. the act of reviving a person and returning them to consciousness</td></tr>
 <tr><td>unexciting</td><td>ûnexcīting</td><td>un-ex-cit-ing</td><td>ûn-ex-cīt-ing</td><td>a. not exciting</td></tr>
-<tr><td>citadel</td><td>citådel</td><td>citadel</td><td>citådel</td><td>n. a stronghold into which people could go for shelter during a battle</td></tr>
-<tr><td>cither</td><td>ciṫhe̊r</td><td>cither</td><td>ciṫhe̊r</td><td>n. an ancient stringed musical instrument</td></tr>
 <tr><td>citrate</td><td>citrāte</td><td>citr-ate</td><td>citr-āte</td><td>n. a salt or ester of citric acid<br>v. cause to form a salt or ester of citric acid</td></tr>
 <tr><td>citric</td><td>citric</td><td>citr-ic</td><td>citr-ic</td><td>a. of or related to citric acid</td></tr>
-<tr><td>citron</td><td>citron</td><td>citron</td><td>citron</td><td>n. large lemonlike fruit with thick aromatic rind; usually preserved</td></tr>
-<tr><td>citronella</td><td>citrōnellå</td><td>citron-ell-a</td><td>citrōn-ell-å</td><td>n. a fragrant grass used in insect repellents and perfumery</td></tr>
-<tr><td>citrus</td><td>citrůs</td><td>citrus</td><td>citrůs</td><td>n. a group of tropical or subtropical trees producing juicy fruits with thick rinds</td></tr>
-<tr><td>citrusy</td><td>citrûsẏ</td><td>citrus-y</td><td>citrûs-ẏ</td><td>a. having the taste or smell of citrus fruit</td></tr>
+<tr><td>citron</td><td>citron</td><td>citr-on</td><td>citr-on</td><td>n. large lemonlike fruit with thick aromatic rind; usually preserved</td></tr>
+<tr><td>citrus</td><td>citrůs</td><td>citr-us</td><td>citr-ůs</td><td>n. a group of tropical or subtropical trees producing juicy fruits with thick rinds</td></tr>
+<tr><td>citrusy</td><td>citrûsẏ</td><td>citr-us-y</td><td>citr-ûs-ẏ</td><td>a. having the taste or smell of citrus fruit</td></tr>
+<tr><td>citronella</td><td>citrōnellå</td><td>citr-on-ell-a</td><td>citr-ōn-ell-å</td><td>n. a fragrant grass used in insect repellents and perfumery</td></tr>
 <tr><td>civic</td><td>civic</td><td>civ-ic</td><td>civ-ic</td><td>a. relating to the citizens or affairs of a city or town</td></tr>
 <tr><td>civvy</td><td>civvẏ</td><td>civv-y</td><td>civv-ẏ</td><td></td></tr>
-<tr><td>civilise</td><td>civilīṡe</td><td>civ-il-ise</td><td>civ-il-īṡe</td><td>vt. to bring out of a savage or uneducated state</td></tr>
 <tr><td>civics</td><td>civics</td><td>civ-ic-s</td><td>civ-ic-s</td><td>n. the study of the rights and duties of citizens</td></tr>
-<tr><td>civilisation</td><td>civilīṡātio̊n</td><td>civ-il-is-at-ion</td><td>civ-il-īṡ-āt-io̊n</td><td>n. an advanced state of human society and culture</td></tr>
 <tr><td>civet</td><td>cive̊t</td><td>civet</td><td>cive̊t</td><td>n. cat-like mammal typically secreting musk used in perfumes</td></tr>
 <tr><td>civil</td><td>civil</td><td>civil</td><td>civil</td><td>a. relating to ordinary citizens<br>a. polite and respectful</td></tr>
 <tr><td>civilian</td><td>civiliån</td><td>civil-ian</td><td>civil-iån</td><td>n. a person who is not a member of the military<br>a. relating to ordinary citizens rather than the military</td></tr>
+<tr><td>civilise</td><td>civilīṡe</td><td>civil-ise</td><td>civil-īṡe</td><td>vt. to bring out of a savage or uneducated state</td></tr>
 <tr><td>civility</td><td>civilitẏ</td><td>civil-ity</td><td>civil-itẏ</td><td>n. formal or perfunctory politeness</td></tr>
 <tr><td>civilize</td><td>civilīze</td><td>civil-ize</td><td>civil-īze</td><td>v. raise from a barbaric to a civilized state</td></tr>
-<tr><td>civilizing</td><td>civi̊līzing</td><td>civiliz-ing</td><td>civi̊līz-ing</td><td>v. present participle of civilize</td></tr>
 <tr><td>civilly</td><td>civi̊llẏ</td><td>civil-ly</td><td>civi̊l-lẏ</td><td>adv. in a civil manner; politely</td></tr>
 <tr><td>civilised</td><td>civilīṡ𝕖d</td><td>civil-is-ed</td><td>civil-īṡ-𝕖d</td><td>a. having a high state of culture and development<br>v. raise from a barbaric to a civilized state</td></tr>
 <tr><td>civilized</td><td>civi̊līz𝕖d</td><td>civil-iz-ed</td><td>civi̊l-īz-𝕖d</td><td>a. having a high state of culture and development<br>a. polite and well-mannered</td></tr>
+<tr><td>civilizing</td><td>civi̊līzing</td><td>civil-iz-ing</td><td>civi̊l-īz-ing</td><td>v. present participle of civilize</td></tr>
+<tr><td>civilisation</td><td>civilīṡātio̊n</td><td>civil-is-at-ion</td><td>civil-īṡ-āt-io̊n</td><td>n. an advanced state of human society and culture</td></tr>
 <tr><td>civilization</td><td>civilīzātio̊n</td><td>civil-iz-at-ion</td><td>civil-īz-āt-io̊n</td><td>n. a human society with an advanced level of development and organization</td></tr>
 <tr><td>civilizational</td><td>civilīzātio̊nål</td><td>civil-iz-at-ion-al</td><td>civil-īz-āt-io̊n-ål</td><td>a. of or relating to civilization</td></tr>
 <tr><td>civilianization</td><td>civiliånīzātio̊n</td><td>civil-ian-iz-at-ion</td><td>civil-iån-īz-āt-io̊n</td><td>n. the process of converting from military to civilian control</td></tr>
 <tr><td>civilizations</td><td>civilīzātio̊nṡ</td><td>civil-iz-at-ion-s</td><td>civil-īz-āt-io̊n-ṡ</td><td></td></tr>
 <tr><td>incivility</td><td>incivilitẏ</td><td>in-civil-ity</td><td>in-civil-itẏ</td><td>n. deliberate discourtesy</td></tr>
 <tr><td>uncivil</td><td>ûncivi̊l</td><td>un-civil</td><td>ûn-civi̊l</td><td>a. lacking civility or good manners</td></tr>
-<tr><td>uncivilized</td><td>ûncivi̊līz𝕖d</td><td>un-civiliz-ed</td><td>ûn-civi̊līz-𝕖d</td><td>a. without civilizing influences</td></tr>
+<tr><td>uncivilized</td><td>ûncivi̊līz𝕖d</td><td>un-civil-iz-ed</td><td>ûn-civi̊l-īz-𝕖d</td><td>a. without civilizing influences</td></tr>
 <tr><td>clack</td><td>clack</td><td>clack</td><td>clack</td><td>n. a sharp abrupt noise as if two objects hit together<br>v. make a clucking sound</td></tr>
 <tr><td>clacking</td><td>clacking</td><td>clack-ing</td><td>clack-ing</td><td>v. make a sharp rattling or snapping sound</td></tr>
 <tr><td>clad</td><td>clad</td><td>clad</td><td>clad</td><td>a. dressed or covered in a particular way</td></tr>
@@ -2594,24 +2595,25 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>reclaiming</td><td>rėclāiming</td><td>re-claim-ing</td><td>rė-clāim-ing</td><td>v. claim back<br>v. make useful again; transform from a useless state</td></tr>
 <tr><td>reclamation</td><td>rėclåmātio̊n</td><td>re-clam-at-ion</td><td>rė-clåm-āt-io̊n</td><td>n. the conversion of wasteland into land suitable for use</td></tr>
 <tr><td>unclaimed</td><td>ûnclāim𝕖d</td><td>un-claim-ed</td><td>ûn-clāim-𝕖d</td><td>a. not claimed or called for by an owner</td></tr>
+<tr><td>eclair</td><td>ėclāir</td><td>e-clair</td><td>ė-clāir</td><td>n. oblong cream puff</td></tr>
 <tr><td>Claire</td><td>Clāire</td><td>Claire</td><td>Clāire</td><td>n. a female given name</td></tr>
-<tr><td>clairvoyance</td><td>clāirvoẏånce</td><td>clairvoy-ance</td><td>clāirvoẏ-ånce</td><td>n. the supposed power to perceive things beyond the natural range of the senses</td></tr>
-<tr><td>clairvoyant</td><td>clāirvoẏånt</td><td>clairvoy-ant</td><td>clāirvoẏ-ånt</td><td>n. a person who claims to perceive things beyond the natural range of the senses<br>a. having the power of clairvoyance</td></tr>
+<tr><td>clairvoyance</td><td>clāirvoẏånce</td><td>clair-voy-ance</td><td>clāir-voẏ-ånce</td><td>n. the supposed power to perceive things beyond the natural range of the senses</td></tr>
+<tr><td>clairvoyant</td><td>clāirvoẏånt</td><td>clair-voy-ant</td><td>clāir-voẏ-ånt</td><td>n. a person who claims to perceive things beyond the natural range of the senses<br>a. having the power of clairvoyance</td></tr>
 <tr><td>clam</td><td>clam</td><td>clam</td><td>clam</td><td>n. a marine mollusk with two shells</td></tr>
 <tr><td>clambake</td><td>clambāke</td><td>clam-bake</td><td>clam-bāke</td><td>n. a seashore cookout where seafood is cooked on heated stones covered with seaweed</td></tr>
+<tr><td>clamor</td><td>clamo̊r</td><td>clam-or</td><td>clam-o̊r</td><td>n. a loud and persistent outcry<br>v. to make loud demands</td></tr>
 <tr><td>clamour</td><td>clamo̊ur</td><td>clam-our</td><td>clam-o̊ur</td><td>v. to make a loud demand<br>n. a loud and confused noise</td></tr>
 <tr><td>clamshell</td><td>clamshell</td><td>clam-shell</td><td>clam-shell</td><td>n. the shell of a clam<br>n. a dredging bucket with hinges like the shell of a clam</td></tr>
 <tr><td>clammy</td><td>clammẏ</td><td>clamm-y</td><td>clamm-ẏ</td><td>a. unpleasantly cool and humid</td></tr>
+<tr><td>clamoring</td><td>clamo̊ring</td><td>clam-or-ing</td><td>clam-o̊r-ing</td><td>n. loud and persistent outcry from many people<br>v. make loud demands</td></tr>
+<tr><td>clamorous</td><td>clamo̊ro̊us</td><td>clam-or-ous</td><td>clam-o̊r-o̊us</td><td>a. conspicuously and offensively loud; given to vehement outcry</td></tr>
 <tr><td>clamber</td><td>clambe̊r</td><td>clamber</td><td>clambe̊r</td><td>v. climb awkwardly, as if by scrambling</td></tr>
-<tr><td>clamor</td><td>clamo̊r</td><td>clamor</td><td>clamo̊r</td><td>n. a loud and persistent outcry<br>v. to make loud demands</td></tr>
-<tr><td>clamoring</td><td>clamo̊ring</td><td>clamor-ing</td><td>clamo̊r-ing</td><td>n. loud and persistent outcry from many people<br>v. make loud demands</td></tr>
-<tr><td>clamorous</td><td>clamo̊ro̊us</td><td>clamor-ous</td><td>clamo̊r-o̊us</td><td>a. conspicuously and offensively loud; given to vehement outcry</td></tr>
 <tr><td>clamp</td><td>clamp</td><td>clamp</td><td>clamp</td><td>n. a device that holds things firmly together<br>v. fasten or fix with a clamp</td></tr>
 <tr><td>clampdown</td><td>clampdòwn</td><td>clamp-down</td><td>clamp-dòwn</td><td>n. sudden restriction on an activity</td></tr>
 <tr><td>clamping</td><td>clamping</td><td>clamp-ing</td><td>clamp-ing</td><td>v. fasten or fix with a clamp<br>v. impose or inflict forcefully</td></tr>
 <tr><td>clan</td><td>clan</td><td>clan</td><td>clan</td><td>n. a group of close-knit families</td></tr>
 <tr><td>clannish</td><td>clannish</td><td>clann-ish</td><td>clann-ish</td><td>a. characteristic of a clan especially in being unified<br>a. inclined to social exclusiveness</td></tr>
-<tr><td>clansman</td><td>clanṡmån</td><td>clans-man</td><td>clanṡ-mån</td><td>n. a member of a clan</td></tr>
+<tr><td>clansman</td><td>clanṡmån</td><td>clan-s-man</td><td>clan-ṡ-mån</td><td>n. a member of a clan</td></tr>
 <tr><td>Clancy</td><td>Clancẏ</td><td>Clancy</td><td>Clancẏ</td><td>n. a male given name</td></tr>
 <tr><td>clandestine</td><td>clandestine</td><td>clandestine</td><td>clandestine</td><td>a. kept secret or done secretively</td></tr>
 <tr><td>clandestinely</td><td>clandestin𝕖lẏ</td><td>clandestine-ly</td><td>clandestin𝕖-lẏ</td><td>adv. in a clandestine manner</td></tr>
@@ -2628,15 +2630,19 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>claps</td><td>claps</td><td>clap-s</td><td>clap-s</td><td></td></tr>
 <tr><td>claptrap</td><td>claptrap</td><td>clap-trap</td><td>clap-trap</td><td>n. pompous or pretentious talk or writing</td></tr>
 <tr><td>claque</td><td>claq𝕦e</td><td>claque</td><td>claq𝕦e</td><td>n. a group of followers hired to applaud at a performance</td></tr>
-<tr><td>claqueur</td><td>claque̊ur</td><td>claqueur</td><td>claque̊ur</td><td>n. a person hired to applaud at a performance</td></tr>
+<tr><td>claqueur</td><td>claque̊ur</td><td>claqu-eur</td><td>claqu-e̊ur</td><td>n. a person hired to applaud at a performance</td></tr>
+<tr><td>Clara</td><td>Clàrå</td><td>Clar-a</td><td>Clàr-å</td><td>n. a female given name</td></tr>
 <tr><td>claret</td><td>clare̊t</td><td>clar-et</td><td>clar-e̊t</td><td>n. a dark purplish-red color<br>n. dry red Bordeaux or Bordeaux-like wine</td></tr>
 <tr><td>clarify</td><td>clarifȳ</td><td>clar-ify</td><td>clar-ifȳ</td><td>v. to make a statement or situation less confused and more comprehensible</td></tr>
 <tr><td>clarion</td><td>clario̊n</td><td>clar-ion</td><td>clar-io̊n</td><td>n. a medieval brass instrument with a clear shrill tone</td></tr>
 <tr><td>clarity</td><td>claritẏ</td><td>clar-ity</td><td>clar-itẏ</td><td>n. the quality of being clear and easy to understand</td></tr>
+<tr><td>claro</td><td>clarō</td><td>clar-o</td><td>clar-ō</td><td>n. a cigar made with light-colored tobacco</td></tr>
+<tr><td>clarinet</td><td>clari̊net</td><td>clar-in-et</td><td>clar-i̊n-et</td><td>n. a single-reed instrument with a straight tube</td></tr>
 <tr><td>clarifying</td><td>clarifȳing</td><td>clar-ify-ing</td><td>clar-ifȳ-ing</td><td>a. that makes clear</td></tr>
-<tr><td>clarified</td><td>clarifī𝕖d</td><td>clar-i-fi-ed</td><td>clar-i-fī-𝕖d</td><td>v. make clear and comprehensible<br>v. make clear by removing impurities</td></tr>
-<tr><td>clarifier</td><td>clarifīe̊r</td><td>clar-i-fi-er</td><td>clar-i-fī-e̊r</td><td>n. a substance used to clarify liquids<br>n. a vessel in which the process of clarification is conducted</td></tr>
-<tr><td>clarification</td><td>clarificātio̊n</td><td>clar-i-fic-at-ion</td><td>clar-i-fic-āt-io̊n</td><td>n. an explanation that makes something clearer</td></tr>
+<tr><td>clarified</td><td>clarifī𝕖d</td><td>clar-if-i-ed</td><td>clar-if-ī-𝕖d</td><td>v. make clear and comprehensible<br>v. make clear by removing impurities</td></tr>
+<tr><td>clarifier</td><td>clarifīe̊r</td><td>clar-if-i-er</td><td>clar-if-ī-e̊r</td><td>n. a substance used to clarify liquids<br>n. a vessel in which the process of clarification is conducted</td></tr>
+<tr><td>clarinetist</td><td>clari̊netist</td><td>clar-in-et-ist</td><td>clar-i̊n-et-ist</td><td>n. a musician who plays the clarinet</td></tr>
+<tr><td>clarification</td><td>clarificātio̊n</td><td>clar-if-ic-at-ion</td><td>clar-if-ic-āt-io̊n</td><td>n. an explanation that makes something clearer</td></tr>
 <tr><td>declare</td><td>dėclāre</td><td>de-clare</td><td>dė-clāre</td><td>v. say something in a solemn and emphatic manner</td></tr>
 <tr><td>declared</td><td>dėclār𝕖d</td><td>de-clar-ed</td><td>dė-clār-𝕖d</td><td>a. made known openly; explicitly stated</td></tr>
 <tr><td>declaring</td><td>dėclaring</td><td>de-clar-ing</td><td>dė-clar-ing</td><td></td></tr>
@@ -2645,10 +2651,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>declarative</td><td>dėclaråtive</td><td>de-clar-at-ive</td><td>dė-clar-åt-ive</td><td>a. relating to the nature of a declaration</td></tr>
 <tr><td>declaratory</td><td>dėclaråto̊rẏ</td><td>de-clar-at-ory</td><td>dė-clar-åt-o̊rẏ</td><td>a. relating to the use of or having the nature of a declaration</td></tr>
 <tr><td>undeclared</td><td>ûndėclār𝕖d</td><td>un-de-clar-ed</td><td>ûn-dė-clār-𝕖d</td><td>a. not announced or openly acknowledged</td></tr>
-<tr><td>Clara</td><td>Clàrå</td><td>Clara</td><td>Clàrå</td><td>n. a female given name</td></tr>
-<tr><td>clarinet</td><td>clari̊net</td><td>clarinet</td><td>clari̊net</td><td>n. a single-reed instrument with a straight tube</td></tr>
-<tr><td>clarinetist</td><td>clari̊netist</td><td>clarinet-ist</td><td>clari̊net-ist</td><td>n. a musician who plays the clarinet</td></tr>
-<tr><td>claro</td><td>clarō</td><td>claro</td><td>clarō</td><td>n. a cigar made with light-colored tobacco</td></tr>
 <tr><td>clash</td><td>clash</td><td>clash</td><td>clash</td><td>n. a conflict or disagreement<br>v. to be in conflict; to make a loud metallic sound</td></tr>
 <tr><td>clashing</td><td>clashing</td><td>clash-ing</td><td>clash-ing</td><td>a. sharply and harshly discordant</td></tr>
 <tr><td>iconoclasm</td><td>īcono̊claṡm</td><td>icon-o-clasm</td><td>īcon-o̊-claṡm</td><td>n. the action of attacking cherished beliefs or institutions</td></tr>
@@ -2659,7 +2661,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>class</td><td>clàss</td><td>class</td><td>clàss</td><td>n. a group of students taught together<br>n. a set or category of things having a common attribute</td></tr>
 <tr><td>classes</td><td>classėṡ</td><td>class-es</td><td>class-ėṡ</td><td></td></tr>
 <tr><td>classic</td><td>classic</td><td>class-ic</td><td>class-ic</td><td>n. a creation of the highest excellence<br>n. an artist who has created classic works<br>a. of recognized value or reliable interest</td></tr>
-<tr><td>classicist</td><td>classicist</td><td>classic-ist</td><td>classic-ist</td><td>n. an artistic person who adheres to classicism<br>n. a student of ancient Greek and Latin</td></tr>
 <tr><td>classify</td><td>classifȳ</td><td>class-ify</td><td>class-ifȳ</td><td>vt. arrange in classes or categories</td></tr>
 <tr><td>classism</td><td>clàssiṡm</td><td>class-ism</td><td>clàss-iṡm</td><td>n. discrimination based on social or economic class</td></tr>
 <tr><td>classless</td><td>clàsslėss</td><td>class-less</td><td>clàss-lėss</td><td>a. favoring social equality</td></tr>
@@ -2671,51 +2672,53 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>classical</td><td>classicål</td><td>class-ic-al</td><td>class-ic-ål</td><td>a. relating to ancient Greek or Roman art, literature, or culture<br>a. traditional in style or form</td></tr>
 <tr><td>classier</td><td>classie̊r</td><td>class-i-er</td><td>class-i-e̊r</td><td></td></tr>
 <tr><td>classiest</td><td>classiėst</td><td>class-i-est</td><td>class-i-ėst</td><td></td></tr>
-<tr><td>classifier</td><td>classifīe̊r</td><td>classif-i-er</td><td>classif-ī-e̊r</td><td>n. a person who creates classifications<br>n. a word or morpheme used to indicate the semantic class of a counted item</td></tr>
 <tr><td>classicism</td><td>classiciṡm</td><td>class-ic-ism</td><td>class-ic-iṡm</td><td>n. a movement in art and literature that favors rationality, restraint, and strict forms</td></tr>
+<tr><td>classicist</td><td>classicist</td><td>class-ic-ist</td><td>class-ic-ist</td><td>n. an artistic person who adheres to classicism<br>n. a student of ancient Greek and Latin</td></tr>
 <tr><td>classmates</td><td>classmāt𝕖s</td><td>class-mate-s</td><td>class-māt𝕖-s</td><td></td></tr>
 <tr><td>classrooms</td><td>classroomṡ</td><td>class-room-s</td><td>class-room-ṡ</td><td></td></tr>
 <tr><td>classifiable</td><td>classifīåble</td><td>class-if-i-able</td><td>class-if-ī-åble</td><td>a. capable of being classified</td></tr>
-<tr><td>classified</td><td>classifī𝕖d</td><td>class-i-fi-ed</td><td>class-i-fī-𝕖d</td><td>a. arranged into classes<br>a. official classification of information or documents; withheld from general circulation</td></tr>
+<tr><td>classified</td><td>classifī𝕖d</td><td>class-if-i-ed</td><td>class-if-ī-𝕖d</td><td>a. arranged into classes<br>a. official classification of information or documents; withheld from general circulation</td></tr>
+<tr><td>classifier</td><td>classifīe̊r</td><td>class-if-i-er</td><td>class-if-ī-e̊r</td><td>n. a person who creates classifications<br>n. a word or morpheme used to indicate the semantic class of a counted item</td></tr>
 <tr><td>classicizing</td><td>classicīzing</td><td>class-ic-iz-ing</td><td>class-ic-īz-ing</td><td>v. make classic or classical</td></tr>
 <tr><td>classically</td><td>classicållẏ</td><td>class-ic-al-ly</td><td>class-ic-ål-lẏ</td><td>adv. in the manner of Greek and Roman culture</td></tr>
-<tr><td>classifieds</td><td>classifī𝕖dṡ</td><td>classif-i-ed-s</td><td>classif-ī-𝕖d-ṡ</td><td>n. classified advertisements in a newspaper or magazine</td></tr>
-<tr><td>classification</td><td>classificātio̊n</td><td>class-i-fic-at-ion</td><td>class-i-fic-āt-io̊n</td><td>n. the act or process of arranging things into groups</td></tr>
+<tr><td>classification</td><td>classificātio̊n</td><td>class-if-ic-at-ion</td><td>class-if-ic-āt-io̊n</td><td>n. the act or process of arranging things into groups</td></tr>
 <tr><td>classificatory</td><td>classificåto̊rẏ</td><td>class-if-ic-at-ory</td><td>class-if-ic-åt-o̊rẏ</td><td>a. relating to or involving classification</td></tr>
+<tr><td>classifieds</td><td>classifī𝕖dṡ</td><td>class-if-i-ed-s</td><td>class-if-ī-𝕖d-ṡ</td><td>n. classified advertisements in a newspaper or magazine</td></tr>
 <tr><td>declassify</td><td>dėclassifȳ</td><td>de-class-ify</td><td>dė-class-ifȳ</td><td>v. lift the restriction on and make available again</td></tr>
-<tr><td>declassified</td><td>dėclassifī𝕖d</td><td>de-class-i-fi-ed</td><td>dė-class-i-fī-𝕖d</td><td>a. having had security classification removed</td></tr>
-<tr><td>declassification</td><td>dėclassificātio̊n</td><td>de-class-i-fic-at-ion</td><td>dė-class-i-fic-āt-io̊n</td><td>n. reduction or removal of government restrictions on a classified document or weapon</td></tr>
-<tr><td>misclassification</td><td>misclassificātio̊n</td><td>mis-class-i-fic-at-ion</td><td>mis-class-i-fic-āt-io̊n</td><td>n. the act of assigning something to the wrong class or category</td></tr>
+<tr><td>declassified</td><td>dėclassifī𝕖d</td><td>de-class-if-i-ed</td><td>dė-class-if-ī-𝕖d</td><td>a. having had security classification removed</td></tr>
+<tr><td>declassification</td><td>dėclassificātio̊n</td><td>de-class-if-ic-at-ion</td><td>dė-class-if-ic-āt-io̊n</td><td>n. reduction or removal of government restrictions on a classified document or weapon</td></tr>
+<tr><td>misclassification</td><td>misclassificātio̊n</td><td>mis-class-if-ic-at-ion</td><td>mis-class-if-ic-āt-io̊n</td><td>n. the act of assigning something to the wrong class or category</td></tr>
 <tr><td>neoclassic</td><td>nēōclassic</td><td>neo-class-ic</td><td>nēō-class-ic</td><td>a. characteristic of a revival of an earlier classical style</td></tr>
 <tr><td>neoclassical</td><td>nēōclassicål</td><td>neo-class-ic-al</td><td>nēō-class-ic-ål</td><td>a. characteristic of a revival of classical style</td></tr>
 <tr><td>neoclassicism</td><td>nēōclassiciṡm</td><td>neo-class-ic-ism</td><td>nēō-class-ic-iṡm</td><td>n. revival of a classical style in art, literature or architecture from a new perspective</td></tr>
+<tr><td>postclassic</td><td>pōstclassic</td><td>post-class-ic</td><td>pōst-class-ic</td><td>a. of or relating to a period following a classical period</td></tr>
 <tr><td>reclassify</td><td>rėclàssifȳ</td><td>re-class-ify</td><td>rė-clàss-ifȳ</td><td>v. to classify anew, change the previous classification</td></tr>
-<tr><td>reclassification</td><td>rėclàssificātio̊n</td><td>re-class-i-fic-at-ion</td><td>rė-clàss-i-fic-āt-io̊n</td><td>n. classifying something again in a new category</td></tr>
+<tr><td>reclassification</td><td>rėclàssificātio̊n</td><td>re-class-if-ic-at-ion</td><td>rė-clàss-if-ic-āt-io̊n</td><td>n. classifying something again in a new category</td></tr>
 <tr><td>subclass</td><td>sûbclàss</td><td>sub-class</td><td>sûb-clàss</td><td>n. a taxonomic category below a class and above an order</td></tr>
 <tr><td>semiclassical</td><td>semiclassicål</td><td>semi-class-ic-al</td><td>semi-class-ic-ål</td><td>a. partly classical in style</td></tr>
 <tr><td>underclass</td><td>ûnde̊rclàss</td><td>under-class</td><td>ûnde̊r-clàss</td><td>n. the lowest social class</td></tr>
+<tr><td>underclassman</td><td>ûnde̊rclàssmån</td><td>under-class-man</td><td>ûnde̊r-clàss-mån</td><td>n. an undergraduate who is not yet a senior</td></tr>
 <tr><td>unclassifiable</td><td>ûnclassifīåble</td><td>un-class-if-i-able</td><td>ûn-class-if-ī-åble</td><td>a. not possible to classify</td></tr>
-<tr><td>unclassified</td><td>ûnclassifī𝕖d</td><td>un-class-i-fi-ed</td><td>ûn-class-i-fī-𝕖d</td><td>a. not subject to a security classification<br>a. not arranged in any specific grouping</td></tr>
+<tr><td>unclassified</td><td>ûnclassifī𝕖d</td><td>un-class-if-i-ed</td><td>ûn-class-if-ī-𝕖d</td><td>a. not subject to a security classification<br>a. not arranged in any specific grouping</td></tr>
 <tr><td>upperclassman</td><td>ûppe̊rclàssmån</td><td>upp-er-class-man</td><td>ûpp-e̊r-clàss-mån</td><td>n. a junior or senior in a college or high school</td></tr>
-<tr><td>pyroclastic</td><td>pȳrōclastic</td><td>pyro-clast-ic</td><td>pȳrō-clast-ic</td><td>a. composed of fragments of volcanic rock</td></tr>
 <tr><td>iconoclast</td><td>īcono̊clast</td><td>icon-o-clast</td><td>īcon-o̊-clast</td><td>n. a destroyer of images used in religious worship<br>n. someone who attacks cherished ideas or traditional institutions</td></tr>
 <tr><td>iconoclastic</td><td>īco̊no̊clastic</td><td>icon-o-clast-ic</td><td>īco̊n-o̊-clast-ic</td><td>a. characterized by attack on established beliefs or institutions</td></tr>
 <tr><td>osteoclastic</td><td>ostėo̊clastic</td><td>oste-o-clast-ic</td><td>ostė-o̊-clast-ic</td><td>a. of or relating to osteoclasts (cells that break down bone)</td></tr>
-<tr><td>clathrate</td><td>clathrāte</td><td>clathrate</td><td>clathrāte</td><td>a. relating to a compound with one component enclosed in another&#x27;s crystal structure</td></tr>
+<tr><td>pyroclastic</td><td>pȳrōclastic</td><td>pyr-o-clast-ic</td><td>pȳr-ō-clast-ic</td><td>a. composed of fragments of volcanic rock</td></tr>
+<tr><td>clathrate</td><td>clathrāte</td><td>clathr-ate</td><td>clathr-āte</td><td>a. relating to a compound with one component enclosed in another&#x27;s crystal structure</td></tr>
 <tr><td>clatter</td><td>clatte̊r</td><td>clatt-er</td><td>clatt-e̊r</td><td>n. a rattling noise<br>v. make a rattling sound</td></tr>
 <tr><td>clattering</td><td>clatte̊ring</td><td>clatt-er-ing</td><td>clatt-e̊r-ing</td><td>v. make a rattling sound</td></tr>
 <tr><td>claudication</td><td>clãudicātio̊n</td><td>claudic-at-ion</td><td>clãudic-āt-io̊n</td><td>n. disability of walking due to crippling of the legs or feet</td></tr>
 <tr><td>clause</td><td>clãuṡe</td><td>clause</td><td>clãuṡe</td><td>n. a part of a sentence with its own subject and verb<br>n. a particular article or provision in a legal document</td></tr>
-<tr><td>claustrophobic</td><td>clãustro̊phōbic</td><td>claustrophob-ic</td><td>clãustro̊phōb-ic</td><td>a. suffering from or causing claustrophobia</td></tr>
-<tr><td>claustrophobia</td><td>clãustro̊phōbiå</td><td>claustro-phobia</td><td>clãustro̊-phōbiå</td><td>n. a morbid fear of being closed in a confined space</td></tr>
-<tr><td>clavichord</td><td>clavic𝕙ord</td><td>clavi-chord</td><td>clavi-c𝕙ord</td><td>n. an early stringed instrument like a piano but with more delicate sound</td></tr>
+<tr><td>clavichord</td><td>clavic𝕙ord</td><td>clav-i-chord</td><td>clav-i-c𝕙ord</td><td>n. an early stringed instrument like a piano but with more delicate sound</td></tr>
 <tr><td>clavier</td><td>clāvie̊r</td><td>clav-i-er</td><td>clāv-i-e̊r</td><td>n. a stringed instrument that has a keyboard</td></tr>
 <tr><td>clavicle</td><td>clavicle</td><td>clav-ic-le</td><td>clav-ic-le</td><td>n. bone linking the scapula and sternum</td></tr>
+<tr><td>autoclave</td><td>ãutōclāve</td><td>auto-clave</td><td>ãutō-clāve</td><td>n. a device for heating above boiling point; used to sterilize surgical instruments</td></tr>
 <tr><td>conclave</td><td>conclāve</td><td>con-clave</td><td>con-clāve</td><td>n. a confidential or secret meeting</td></tr>
+<tr><td>enclave</td><td>enclāve</td><td>en-clave</td><td>en-clāve</td><td>n. a portion of territory surrounded by a larger territory</td></tr>
 <tr><td>subclavian</td><td>sûbclāviån</td><td>sub-clav-ian</td><td>sûb-clāv-iån</td><td>a. situated beneath the clavicle</td></tr>
 <tr><td>supraclavicular</td><td>sūpråclåvicūlår</td><td>supra-clav-ic-ul-ar</td><td>sūprå-clåv-ic-ūl-år</td><td>a. situated above the clavicle</td></tr>
 <tr><td>clave</td><td>clāve</td><td>clave</td><td>clāve</td><td>v. past tense of cleave (to adhere or stick firmly)</td></tr>
-<tr><td>enclave</td><td>enclāve</td><td>en-clave</td><td>en-clāve</td><td>n. a portion of territory surrounded by a larger territory</td></tr>
 <tr><td>claw</td><td>clãw</td><td>claw</td><td>clãw</td><td>n. a sharp curved nail on the foot of an animal<br>v. to scratch or tear with claws</td></tr>
 <tr><td>clawed</td><td>clãw𝕖d</td><td>claw-ed</td><td>clãw-𝕖d</td><td>a. having or resembling a claw or claws</td></tr>
 <tr><td>clawfoot</td><td>clãwfoot</td><td>claw-foot</td><td>clãw-foot</td><td>n. a deformity of the foot with an abnormally high arch</td></tr>
@@ -2735,19 +2738,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cleanout</td><td>clēanòut</td><td>clean-out</td><td>clēan-òut</td><td>n. the act of cleaning out</td></tr>
 <tr><td>cleans</td><td>clēanṡ</td><td>clean-s</td><td>clēan-ṡ</td><td></td></tr>
 <tr><td>cleanse</td><td>clèanṡe</td><td>clean-se</td><td>clèan-ṡe</td><td>v. to clean or purify something</td></tr>
-<tr><td>cleansing</td><td>clèanṡing</td><td>clean-sing</td><td>clèan-ṡing</td><td>a. making clean or pure<br>n. the act of making something clean</td></tr>
 <tr><td>cleanup</td><td>clēanûp</td><td>clean-up</td><td>clēan-ûp</td><td>n. the act of cleaning and tidying something</td></tr>
 <tr><td>cleansed</td><td>clèanṡ𝕖d</td><td>clean-s-ed</td><td>clèan-ṡ-𝕖d</td><td></td></tr>
 <tr><td>cleanser</td><td>clèanṡe̊r</td><td>clean-s-er</td><td>clèan-ṡ-e̊r</td><td>n. a substance used for cleaning</td></tr>
+<tr><td>cleansing</td><td>clèanṡing</td><td>clean-s-ing</td><td>clèan-ṡ-ing</td><td>a. making clean or pure<br>n. the act of making something clean</td></tr>
 <tr><td>cleanliness</td><td>clēanlinėss</td><td>clean-li-ness</td><td>clēan-li-nėss</td><td>n. the habit of keeping free of superficial imperfections<br>n. diligence in keeping clean</td></tr>
 <tr><td>cleaners</td><td>clēane̊rṡ</td><td>clean-er-s</td><td>clēan-e̊r-ṡ</td><td></td></tr>
 <tr><td>cleanings</td><td>clēaningṡ</td><td>clean-ing-s</td><td>clēan-ing-ṡ</td><td></td></tr>
 <tr><td>cleanses</td><td>clèanṡėṡ</td><td>clean-se-s</td><td>clèan-ṡė-ṡ</td><td></td></tr>
-<tr><td>dry-cleaner</td><td>drȳ-clēane̊r</td><td>dry-clean-er</td><td>drȳ-clēan-e̊r</td><td>n. a shop where clothes are dry-cleaned</td></tr>
-<tr><td>dry-cleaning</td><td>drȳ-clēaning</td><td>dry-clean-ing</td><td>drȳ-clēan-ing</td><td></td></tr>
 <tr><td>ultraclean</td><td>ûltråclēan</td><td>ultra-clean</td><td>ûltrå-clēan</td><td>a. extremely clean</td></tr>
 <tr><td>unclean</td><td>ûnclēan</td><td>un-clean</td><td>ûn-clēan</td><td>a. having a physical or moral blemish; soiled or dirty</td></tr>
-<tr><td>uncleanliness</td><td>ûnclèanlinėss</td><td>un-cleanli-ness</td><td>ûn-clèanli-nėss</td><td>n. lack of cleanly habits</td></tr>
+<tr><td>uncleanliness</td><td>ûnclèanlinėss</td><td>un-clean-li-ness</td><td>ûn-clèan-li-nėss</td><td>n. lack of cleanly habits</td></tr>
 <tr><td>clear</td><td>clēar</td><td>clear</td><td>clēar</td><td>a. easy to perceive or understand; obvious<br>v. to remove something to make an area clear or unobstructed</td></tr>
 <tr><td>clearance</td><td>clēarånce</td><td>clear-ance</td><td>clēar-ånce</td><td>n. the space between two things; official permission</td></tr>
 <tr><td>cleared</td><td>clēar𝕖d</td><td>clear-ed</td><td>clēar-𝕖d</td><td>a. rid of objects or obstructions</td></tr>
@@ -2763,23 +2764,23 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>uncleared</td><td>ûnclēar𝕖d</td><td>un-clear-ed</td><td>ûn-clēar-𝕖d</td><td>a. not cleared; not rid of objects or obstructions</td></tr>
 <tr><td>cleat</td><td>clēat</td><td>cleat</td><td>clēat</td><td>n. a piece of metal or wood used for fastening ropes</td></tr>
 <tr><td>cleave</td><td>clēave</td><td>cleave</td><td>clēave</td><td>v. separate or cut with a tool, such as a sharp instrument<br>v. make by cutting into</td></tr>
+<tr><td>cleft</td><td>cleft</td><td>cleft</td><td>cleft</td><td>n. a split or indentation<br>a. having one or more incisions reaching nearly to the midrib</td></tr>
 <tr><td>cleavage</td><td>clēavȧge</td><td>cleav-age</td><td>clēav-ȧge</td><td>n. the state of being split or cleft</td></tr>
 <tr><td>cleaver</td><td>clēave̊r</td><td>cleav-er</td><td>clēav-e̊r</td><td>n. a butcher&#x27;s knife having a large square blade</td></tr>
+<tr><td>cloven</td><td>clōve̊n</td><td>clov-en</td><td>clōv-e̊n</td><td>a. split or divided (especially of hooves)</td></tr>
 <tr><td>clef</td><td>clef</td><td>clef</td><td>clef</td><td>n. a musical notation written on a staff indicating the pitch of the notes following it</td></tr>
-<tr><td>cleft</td><td>cleft</td><td>cleft</td><td>cleft</td><td>n. a split or indentation<br>a. having one or more incisions reaching nearly to the midrib</td></tr>
 <tr><td>clemency</td><td>cleme̊ncẏ</td><td>clem-ency</td><td>clem-e̊ncẏ</td><td>n. leniency and compassion shown toward offenders</td></tr>
+<tr><td>clement</td><td>cleme̊nt</td><td>clem-ent</td><td>clem-e̊nt</td><td>a. mild and merciful; lenient</td></tr>
 <tr><td>inclement</td><td>incleme̊nt</td><td>in-clem-ent</td><td>in-clem-e̊nt</td><td>a. severe; harsh; stormy</td></tr>
 <tr><td>clematis</td><td>clemåtis</td><td>clematis</td><td>clemåtis</td><td>n. ornamental climbing plants of the genus Clematis with showy flowers</td></tr>
-<tr><td>clement</td><td>cleme̊nt</td><td>clement</td><td>cleme̊nt</td><td>a. mild and merciful; lenient</td></tr>
-<tr><td>declension</td><td>dėclensio̊n</td><td>de-clen-s-ion</td><td>dė-clen-s-io̊n</td><td>n. the inflection of nouns and pronouns and adjectives in Indo-European languages<br>n. a class of nouns, pronouns or adjectives having similar inflectional forms</td></tr>
 <tr><td>clench</td><td>clench</td><td>clench</td><td>clench</td><td>v. hold in a tight grasp<br>v. squeeze together tightly</td></tr>
 <tr><td>clenched</td><td>clench𝕖ḋ</td><td>clench-ed</td><td>clench-𝕖ḋ</td><td>a. closed or squeezed together tightly</td></tr>
 <tr><td>unclench</td><td>ûnclench</td><td>un-clench</td><td>ûn-clench</td><td>v. release from a clenched position; open</td></tr>
 <tr><td>cleric</td><td>cleric</td><td>cler-ic</td><td>cler-ic</td><td>n. a clergyman or other person in religious orders<br>a. of or relating to the clergy</td></tr>
 <tr><td>clerical</td><td>clericål</td><td>cler-ic-al</td><td>cler-ic-ål</td><td>a. relating to office work<br>a. relating to the clergy</td></tr>
 <tr><td>clericalism</td><td>clericåliṡm</td><td>cler-ic-al-ism</td><td>cler-ic-ål-iṡm</td><td>n. support for the influence and power of clergy in secular or political matters</td></tr>
-<tr><td>clergyman</td><td>cle̊rgẏmån</td><td>clergy-man</td><td>cle̊rgẏ-mån</td><td>n. a member of the clergy and a spiritual leader of the Christian Church</td></tr>
 <tr><td>clergy</td><td>cle̊rgẏ</td><td>clerg-y</td><td>cle̊rg-ẏ</td><td>n. the body of people ordained for religious service</td></tr>
+<tr><td>clergyman</td><td>cle̊rgẏmån</td><td>clerg-y-man</td><td>cle̊rg-ẏ-mån</td><td>n. a member of the clergy and a spiritual leader of the Christian Church</td></tr>
 <tr><td>clerk</td><td>cle̊rk</td><td>clerk</td><td>cle̊rk</td><td>n. a person who works in an office, keeping records or accounts</td></tr>
 <tr><td>clerkship</td><td>cle̊rkship</td><td>clerk-ship</td><td>cle̊rk-ship</td><td>n. the job of clerk</td></tr>
 <tr><td>clever</td><td>cleve̊r</td><td>clev-er</td><td>clev-e̊r</td><td>a. quick to understand, learn, and devise or apply ideas<br>a. skillful in doing something</td></tr>
@@ -2789,25 +2790,28 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cleverness</td><td>cleve̊rnėss</td><td>clev-er-ness</td><td>clev-e̊r-nėss</td><td>n. the power of creative imagination<br>n. intelligence as manifested in being quick and witty</td></tr>
 <tr><td>clevis</td><td>clevis</td><td>clevis</td><td>clevis</td><td>n. a U-shaped coupler with holes for a bolt or pin</td></tr>
 <tr><td>client</td><td>clīe̊nt</td><td>cli-ent</td><td>clī-e̊nt</td><td>n. a person who uses the services of a professional or business</td></tr>
+<tr><td>clientele</td><td>clīe̊ntele</td><td>cli-ent-ele</td><td>clī-e̊nt-ele</td><td>n. customers collectively</td></tr>
 <tr><td>clients</td><td>clīe̊nts</td><td>cli-ent-s</td><td>clī-e̊nt-s</td><td></td></tr>
-<tr><td>cliché</td><td>cliċhé</td><td>cliché</td><td>cliċhé</td><td>n. a trite or obvious remark</td></tr>
+<tr><td>clientelistic</td><td>clīe̊ntėlistic</td><td>cli-ent-el-ist-ic</td><td>clī-e̊nt-ėl-ist-ic</td><td>a. relating to or characterized by clientelism</td></tr>
 <tr><td>cliche</td><td>clĩċhè</td><td>cliche</td><td>clĩċhè</td><td>n. a trite or obvious remark</td></tr>
+<tr><td>cliché</td><td>cliċhé</td><td>cliché</td><td>cliċhé</td><td>n. a trite or obvious remark</td></tr>
 <tr><td>cliched</td><td>clĩċhèd</td><td>clich-ed</td><td>clĩċh-èd</td><td>a. repeated regularly without thought or originality</td></tr>
 <tr><td>click</td><td>click</td><td>click</td><td>click</td><td>n. a short, sharp sound made by a mechanism<br>v. to make a clicking sound; to select by pressing a button</td></tr>
 <tr><td>clicked</td><td>click𝕖ḋ</td><td>click-ed</td><td>click-𝕖ḋ</td><td></td></tr>
 <tr><td>clicker</td><td>clicke̊r</td><td>click-er</td><td>click-e̊r</td><td>n. a person or device that clicks<br>n. a remote control device for operating electronic equipment</td></tr>
 <tr><td>clicking</td><td>clicking</td><td>click-ing</td><td>click-ing</td><td>v. make a clicking or ticking sound</td></tr>
 <tr><td>clicks</td><td>clicks</td><td>click-s</td><td>click-s</td><td></td></tr>
-<tr><td>clientelistic</td><td>clīe̊ntėlistic</td><td>client-el-ist-ic</td><td>clīe̊nt-ėl-ist-ic</td><td>a. relating to or characterized by clientelism</td></tr>
-<tr><td>clientele</td><td>clīe̊ntele</td><td>clientele</td><td>clīe̊ntele</td><td>n. customers collectively</td></tr>
 <tr><td>cliff</td><td>cliff</td><td>cliff</td><td>cliff</td><td>n. a steep rock face</td></tr>
-<tr><td>cliffhanger</td><td>cliffhange̊r</td><td>cliff-hanger</td><td>cliff-hange̊r</td><td>n. a contest whose outcome is uncertain up to the very end<br>n. an episode that ends in suspense</td></tr>
 <tr><td>cliffs</td><td>cliffs</td><td>cliff-s</td><td>cliff-s</td><td></td></tr>
 <tr><td>cliffside</td><td>cliffsīde</td><td>cliff-side</td><td>cliff-sīde</td><td>n. the side of a cliff</td></tr>
+<tr><td>cliffhanger</td><td>cliffhange̊r</td><td>cliff-hang-er</td><td>cliff-hang-e̊r</td><td>n. a contest whose outcome is uncertain up to the very end<br>n. an episode that ends in suspense</td></tr>
+<tr><td>clime</td><td>clīme</td><td>clime</td><td>clīme</td><td>n. a region with a particular climate</td></tr>
 <tr><td>climate</td><td>clīmȧte</td><td>clim-ate</td><td>clīm-ȧte</td><td>n. the weather conditions in an area over a long period<br>n. the prevailing trend of opinion</td></tr>
-<tr><td>climatic</td><td>clīmatic</td><td>climat-ic</td><td>clīmat-ic</td><td>a. of or relating to a climate</td></tr>
-<tr><td>climatologist</td><td>clīmåtolo̊gist</td><td>climat-o-log-ist</td><td>clīmåt-o-lo̊g-ist</td><td>n. someone who is expert in climatology</td></tr>
-<tr><td>climatically</td><td>clīmaticållẏ</td><td>climat-ic-al-ly</td><td>clīmat-ic-ål-lẏ</td><td>adv. with respect to climate</td></tr>
+<tr><td>climatic</td><td>clīmatic</td><td>clim-at-ic</td><td>clīm-at-ic</td><td>a. of or relating to a climate</td></tr>
+<tr><td>climatologist</td><td>clīmåtolo̊gist</td><td>clim-at-o-log-ist</td><td>clīm-åt-o-lo̊g-ist</td><td>n. someone who is expert in climatology</td></tr>
+<tr><td>climatically</td><td>clīmaticållẏ</td><td>clim-at-ic-al-ly</td><td>clīm-at-ic-ål-lẏ</td><td>adv. with respect to climate</td></tr>
+<tr><td>climatology</td><td>clīmåtolo̊gẏ</td><td>clim-at-o-log-y</td><td>clīm-åt-o-lo̊g-ẏ</td><td>n. meteorology of climates and their phenomena</td></tr>
+<tr><td>climatological</td><td>clīmåto̊logicål</td><td>clim-at-o-log-ic-al</td><td>clīm-åt-o̊-log-ic-ål</td><td>a. of or pertaining to climatology</td></tr>
 <tr><td>acclimate</td><td>accli̊māte</td><td>ac-clim-ate</td><td>ac-cli̊m-āte</td><td>v. get used to a certain climate</td></tr>
 <tr><td>acclimation</td><td>åcclīmātio̊n</td><td>ac-clim-at-ion</td><td>åc-clīm-āt-io̊n</td><td>n. adaptation to a new climate or environment</td></tr>
 <tr><td>acclimatise</td><td>åcclīmåtīṡe</td><td>ac-clim-at-ise</td><td>åc-clīm-åt-īṡe</td><td>vi. to adapt to a new climate or environment</td></tr>
@@ -2815,20 +2819,20 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>acclimatized</td><td>åcclīmåtīz𝕖d</td><td>ac-clim-at-iz-ed</td><td>åc-clīm-åt-īz-𝕖d</td><td>v. get used to a certain climate</td></tr>
 <tr><td>acclimatization</td><td>åcclīmåtīzātio̊n</td><td>ac-clim-at-iz-at-ion</td><td>åc-clīm-åt-īz-āt-io̊n</td><td>n. adaptation to a new climate (a new temperature or altitude or environment)</td></tr>
 <tr><td>microclimate</td><td>mīcrōclīmåte</td><td>micro-clim-ate</td><td>mīcrō-clīm-åte</td><td>n. a local atmospheric zone where the climate differs from the surrounding area</td></tr>
-<tr><td>paleoclimatologist</td><td>pālēōclīmåtolo̊gist</td><td>paleo-climat-o-log-ist</td><td>pālēō-clīmåt-o-lo̊g-ist</td><td>n. a scientist who studies past climates</td></tr>
-<tr><td>climactic</td><td>clīmactic</td><td>climact-ic</td><td>clīmact-ic</td><td>a. consisting of or causing a climax</td></tr>
+<tr><td>paleoclimatologist</td><td>pālēōclīmåtolo̊gist</td><td>paleo-clim-at-o-log-ist</td><td>pālēō-clīm-åt-o-lo̊g-ist</td><td>n. a scientist who studies past climates</td></tr>
 <tr><td>climacteric</td><td>clīmåcteric</td><td>climact-er-ic</td><td>clīmåct-er-ic</td><td>n. a critical period or transition; the menopause</td></tr>
-<tr><td>anticlimactic</td><td>anticlīmactic</td><td>anti-climact-ic</td><td>anti-clīmact-ic</td><td>a. of or relating to a sudden change from an impressive to a ludicrous style</td></tr>
 <tr><td>climax</td><td>clīmax</td><td>cli-max</td><td>clī-max</td><td>n. the most intense point of something<br>n. the decisive moment in a story</td></tr>
-<tr><td>anticlimax</td><td>anticlīmax</td><td>anti-climax</td><td>anti-clīmax</td><td>n. a disappointing decline after a previous rise<br>n. a change from a serious subject to a disappointing one</td></tr>
+<tr><td>climactic</td><td>clīmactic</td><td>cli-mact-ic</td><td>clī-mact-ic</td><td>a. consisting of or causing a climax</td></tr>
+<tr><td>anticlimax</td><td>anticlīmax</td><td>anti-cli-max</td><td>anti-clī-max</td><td>n. a disappointing decline after a previous rise<br>n. a change from a serious subject to a disappointing one</td></tr>
+<tr><td>anticlimactic</td><td>anticlīmactic</td><td>anti-cli-mact-ic</td><td>anti-clī-mact-ic</td><td>a. of or relating to a sudden change from an impressive to a ludicrous style</td></tr>
 <tr><td>climb</td><td>clīm𝕓</td><td>climb</td><td>clīm𝕓</td><td>v. go or come up a slope, hill, or tree by using the feet and sometimes the hands<br>n. an ascent, especially of a mountain</td></tr>
 <tr><td>climbed</td><td>clīm𝕓𝕖d</td><td>climb-ed</td><td>clīm𝕓-𝕖d</td><td></td></tr>
 <tr><td>climber</td><td>clīm𝕓e̊r</td><td>climb-er</td><td>clīm𝕓-e̊r</td><td>n. someone who climbs as a sport; especially someone who climbs mountains</td></tr>
 <tr><td>climbing</td><td>clīm𝕓ing</td><td>climb-ing</td><td>clīm𝕓-ing</td><td>n. the act of ascending<br>a. used in or adapted for climbing</td></tr>
 <tr><td>climbs</td><td>clīm𝕓ṡ</td><td>climb-s</td><td>clīm𝕓-ṡ</td><td></td></tr>
-<tr><td>clime</td><td>clīme</td><td>clime</td><td>clīme</td><td>n. a region with a particular climate</td></tr>
-<tr><td>clinique</td><td>clinĩque</td><td>clinique</td><td>clinĩque</td><td>n. a variant spelling of clinic; a medical facility</td></tr>
+<tr><td>cline</td><td>clīne</td><td>cline</td><td>clīne</td><td>n. a gradual change in a character or feature across the geographical range of a species</td></tr>
 <tr><td>clinic</td><td>clinic</td><td>clin-ic</td><td>clin-ic</td><td>n. a medical establishment run by a group of medical specialists<br>n. a healthcare facility for outpatient care</td></tr>
+<tr><td>clinique</td><td>clinĩque</td><td>clin-ique</td><td>clin-ĩque</td><td>n. a variant spelling of clinic; a medical facility</td></tr>
 <tr><td>clinical</td><td>clinicål</td><td>clin-ic-al</td><td>clin-ic-ål</td><td>a. relating to a clinic or depending on direct observation of patients<br>a. scientifically detached; unemotional</td></tr>
 <tr><td>clinician</td><td>cliniciån</td><td>clin-ic-ian</td><td>clin-ic-iån</td><td>n. a practitioner who does clinical work</td></tr>
 <tr><td>clinics</td><td>clinics</td><td>clin-ic-s</td><td>clin-ic-s</td><td></td></tr>
@@ -2837,10 +2841,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>decline</td><td>dėclīne</td><td>de-cline</td><td>dė-clīne</td><td>v. become smaller or lower<br>v. politely refuse<br>n. a gradual decrease</td></tr>
 <tr><td>declining</td><td>dėclīning</td><td>de-clin-ing</td><td>dė-clīn-ing</td><td>a. becoming smaller or fewer; decreasing</td></tr>
 <tr><td>declination</td><td>dėclinātio̊n</td><td>de-clin-at-ion</td><td>dė-clin-āt-io̊n</td><td>n. a polite refusal of an invitation</td></tr>
+<tr><td>declension</td><td>dėclensio̊n</td><td>de-clen-s-ion</td><td>dė-clen-s-io̊n</td><td>n. the inflection of nouns and pronouns and adjectives in Indo-European languages<br>n. a class of nouns, pronouns or adjectives having similar inflectional forms</td></tr>
 <tr><td>incline</td><td>inclīne</td><td>in-cline</td><td>in-clīne</td><td>n. an inclined surface; a slope<br>v. feel favorably disposed; lean</td></tr>
 <tr><td>inclined</td><td>inclīn𝕖d</td><td>in-clin-ed</td><td>in-clīn-𝕖d</td><td>a. feeling willing or favorable toward something<br>a. leaning or slanting</td></tr>
 <tr><td>inclination</td><td>inclinātio̊n</td><td>in-clin-at-ion</td><td>in-clin-āt-io̊n</td><td>n. an attitude of mind especially one that favors one alternative over others<br>n. that toward which you are inclined to feel a liking</td></tr>
-<tr><td>inclinometer</td><td>inclinomėte̊r</td><td>in-clin-o-meter</td><td>in-clin-o-mėte̊r</td><td>n. an instrument for measuring the angle of inclination</td></tr>
+<tr><td>inclinometer</td><td>inclinomėte̊r</td><td>in-clin-o-met-er</td><td>in-clin-o-mėt-e̊r</td><td>n. an instrument for measuring the angle of inclination</td></tr>
 <tr><td>preclinical</td><td>prėclinicål</td><td>pre-clin-ic-al</td><td>prė-clin-ic-ål</td><td>a. of or relating to the early phases of a disease before symptoms appear<br>a. occurring before clinical testing</td></tr>
 <tr><td>recline</td><td>rėclīne</td><td>re-cline</td><td>rė-clīne</td><td>v. cause to recline</td></tr>
 <tr><td>recliner</td><td>rėclīne̊r</td><td>re-clin-er</td><td>rė-clīn-e̊r</td><td>n. an armchair that can be lowered for reclining</td></tr>
@@ -2850,11 +2855,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>disinclination</td><td>disinclinātio̊n</td><td>dis-in-clin-at-ion</td><td>dis-in-clin-āt-io̊n</td><td>n. that toward which you are inclined to feel dislike</td></tr>
 <tr><td>clinch</td><td>clinch</td><td>clinch</td><td>clinch</td><td>v. secure or fasten by flattening the ends<br>n. the act of one boxer holding onto the other</td></tr>
 <tr><td>clincher</td><td>clinche̊r</td><td>clinch-er</td><td>clinch-e̊r</td><td>n. a point or fact that settles something conclusively</td></tr>
-<tr><td>clindamycin</td><td>clindåmȳcin</td><td>clindamycin</td><td>clindåmȳcin</td><td>n. an antibiotic used to treat bacterial infections</td></tr>
-<tr><td>cline</td><td>clīne</td><td>cline</td><td>clīne</td><td>n. a gradual change in a character or feature across the geographical range of a species</td></tr>
 <tr><td>cling</td><td>cling</td><td>cl-ing</td><td>cl-ing</td><td>vi. hold on tightly to something<br>vi. remain attached</td></tr>
-<tr><td>clingy</td><td>clingẏ</td><td>cling-y</td><td>cling-ẏ</td><td>a. apt to cling; adhesive</td></tr>
 <tr><td>clinging</td><td>clinging</td><td>cl-ing-ing</td><td>cl-ing-ing</td><td>a. tending to stay close; emotionally attached</td></tr>
+<tr><td>clingy</td><td>clingẏ</td><td>cl-ing-y</td><td>cl-ing-ẏ</td><td>a. apt to cling; adhesive</td></tr>
 <tr><td>clink</td><td>clink</td><td>clink</td><td>clink</td><td>n. a sharp ringing sound<br>v. to make a sharp ringing sound</td></tr>
 <tr><td>clinker</td><td>clinke̊r</td><td>clink-er</td><td>clink-e̊r</td><td>n. a hard brick used as a paving stone<br>v. turn to clinker under excessive heat</td></tr>
 <tr><td>clinking</td><td>clinking</td><td>clink-ing</td><td>clink-ing</td><td>a. like the light sharp ringing sound of glasses being tapped</td></tr>
@@ -2872,16 +2875,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unclipped</td><td>ûnclipp𝕖ḋ</td><td>un-clipp-ed</td><td>ûn-clipp-𝕖ḋ</td><td>a. not clipped</td></tr>
 <tr><td>eclipse</td><td>ėclipse</td><td>e-clipse</td><td>ė-clipse</td><td>n. an occasion when the sun or moon is darkened<br>v. obscure or block out</td></tr>
 <tr><td>eclipsing</td><td>ėclipsing</td><td>e-clips-ing</td><td>ė-clips-ing</td><td>v. cause an eclipse of (a celestial body) by intervention<br>v. be greater in significance than</td></tr>
-<tr><td>cliquism</td><td>clĩq𝕦iṡm</td><td>cliqu-ism</td><td>clĩq𝕦-iṡm</td><td>n. the practice of forming exclusive groups</td></tr>
+<tr><td>ecliptic</td><td>ėcliptic</td><td>e-clipt-ic</td><td>ė-clipt-ic</td><td>n. the great circle representing the apparent annual path of the sun</td></tr>
 <tr><td>clique</td><td>clĩque</td><td>clique</td><td>clĩque</td><td>n. an exclusive circle of people with a common purpose</td></tr>
+<tr><td>cliquism</td><td>clĩq𝕦iṡm</td><td>cliqu-ism</td><td>clĩq𝕦-iṡm</td><td>n. the practice of forming exclusive groups</td></tr>
 <tr><td>clit</td><td>clit</td><td>clit</td><td>clit</td><td>n a female sexual organ homologous to the penis</td></tr>
-<tr><td>clitoris</td><td>clito̊ris</td><td>clit-ori-s</td><td>clit-o̊ri-s</td><td>n. a female sexual organ homologous to the penis</td></tr>
+<tr><td>clitoris</td><td>clito̊ris</td><td>clitor-is</td><td>clito̊r-is</td><td>n. a female sexual organ homologous to the penis</td></tr>
 <tr><td>anaclitic</td><td>anåclitic</td><td>ana-clit-ic</td><td>anå-clit-ic</td><td>a. of or related to relationships with strong dependence of one person on another</td></tr>
 <tr><td>clitoral</td><td>clito̊rål</td><td>clitor-al</td><td>clito̊r-ål</td><td>a. of or relating to the clitoris</td></tr>
 <tr><td>acclivity</td><td>åcclivitẏ</td><td>ac-cliv-ity</td><td>åc-cliv-itẏ</td><td>n. an upward slope or incline</td></tr>
 <tr><td>declivity</td><td>dėclivitẏ</td><td>de-cliv-ity</td><td>dė-cliv-itẏ</td><td>n. a downward slope or bend</td></tr>
 <tr><td>proclivity</td><td>pro̊clivitẏ</td><td>pro-cliv-ity</td><td>pro̊-cliv-itẏ</td><td>n. a natural inclination</td></tr>
-<tr><td>cloaca</td><td>clōācå</td><td>cloaca</td><td>clōācå</td><td>n. the cavity at the end of the digestive tract in birds, reptiles, and amphibians</td></tr>
+<tr><td>cloaca</td><td>clōācå</td><td>cloac-a</td><td>clōāc-å</td><td>n. the cavity at the end of the digestive tract in birds, reptiles, and amphibians</td></tr>
 <tr><td>cloak</td><td>clōak</td><td>cloak</td><td>clōak</td><td>n. a loose outer garment<br>v. cover with or as if with a cloak</td></tr>
 <tr><td>cloaked</td><td>clōak𝕖ḋ</td><td>cloak-ed</td><td>clōak-𝕖ḋ</td><td>a. having its true character concealed with the intent of misleading<br>v. covered with or as if with a cloak</td></tr>
 <tr><td>cloaking</td><td>clōaking</td><td>cloak-ing</td><td>clōak-ing</td><td>v. hide under a false appearance</td></tr>
@@ -2890,10 +2894,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cloche</td><td>cloċhe</td><td>cloche</td><td>cloċhe</td><td>n. a low transparent cover put over young plants to protect them from cold<br>n. a woman&#x27;s close-fitting hat that resembles a helmet</td></tr>
 <tr><td>clock</td><td>clock</td><td>clock</td><td>clock</td><td>n. a timepiece that shows the time of day<br>v. measure the time or duration of an event or action</td></tr>
 <tr><td>clocking</td><td>clocking</td><td>clock-ing</td><td>clock-ing</td><td>n. the time taken to traverse a measured course</td></tr>
-<tr><td>clockmaker</td><td>clockmāke̊r</td><td>clock-maker</td><td>clock-māke̊r</td><td>n. someone whose occupation is making or repairing clocks and watches</td></tr>
 <tr><td>clocks</td><td>clocks</td><td>clock-s</td><td>clock-s</td><td></td></tr>
 <tr><td>clockwise</td><td>clockwīse</td><td>clock-wise</td><td>clock-wīse</td><td>adv. in the direction that the hands of a clock move<br>a. in the same direction as the rotating hands of a clock</td></tr>
 <tr><td>clockwork</td><td>clockwo̊rk</td><td>clock-work</td><td>clock-wo̊rk</td><td>n. any mechanism of geared wheels driven by a coiled spring</td></tr>
+<tr><td>clockmaker</td><td>clockmāke̊r</td><td>clock-mak-er</td><td>clock-māk-e̊r</td><td>n. someone whose occupation is making or repairing clocks and watches</td></tr>
+<tr><td>counterclockwise</td><td>còunte̊rclockwīṡe</td><td>counter-clock-wise</td><td>còunte̊r-clock-wīṡe</td><td>a. in the direction opposite to the rotation of the hands of a clock<br>adv. in a direction opposite to the hands of a clock</td></tr>
 <tr><td>o&#x27;clock</td><td>o̊&#x27;clock</td><td>o&#x27;-clock</td><td>o̊&#x27;-clock</td><td>adv. used to indicate the time of day</td></tr>
 <tr><td>clod</td><td>clod</td><td>clod</td><td>clod</td><td>n. a compact mass<br>n. an awkward stupid person</td></tr>
 <tr><td>cloddish</td><td>cloddish</td><td>clodd-ish</td><td>clodd-ish</td><td>a. boorish; clumsy and heavy</td></tr>
@@ -2905,35 +2910,36 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unclog</td><td>ûnclog</td><td>un-clog</td><td>ûn-clog</td><td>v. become or cause to become unobstructed</td></tr>
 <tr><td>unclogged</td><td>ûnclogg𝕖d</td><td>un-clogg-ed</td><td>ûn-clogg-𝕖d</td><td>a. freed of obstructions</td></tr>
 <tr><td>cloisonne</td><td>cloiṡonnè</td><td>cloisonne</td><td>cloiṡonnè</td><td>n. enamelware in which colored areas are separated by thin metal strips</td></tr>
-<tr><td>cloister</td><td>cloiste̊r</td><td>clo-ist-er</td><td>clo-ist-e̊r</td><td>n. a courtyard with covered walks<br>v. to seclude from the world</td></tr>
-<tr><td>cloistered</td><td>cloiste̊r𝕖d</td><td>clo-ist-er-ed</td><td>clo-ist-e̊r-𝕖d</td><td>a. of communal life sequestered from the world under religious vows<br>a. providing privacy or seclusion</td></tr>
+<tr><td>cloister</td><td>cloiste̊r</td><td>cloist-er</td><td>cloist-e̊r</td><td>n. a courtyard with covered walks<br>v. to seclude from the world</td></tr>
+<tr><td>cloistered</td><td>cloiste̊r𝕖d</td><td>cloist-er-ed</td><td>cloist-e̊r-𝕖d</td><td>a. of communal life sequestered from the world under religious vows<br>a. providing privacy or seclusion</td></tr>
 <tr><td>clomp</td><td>clomp</td><td>clomp</td><td>clomp</td><td>v. walk clumsily</td></tr>
+<tr><td>myoclonus</td><td>mȳo̊clōnůs</td><td>my-o-clon-us</td><td>mȳ-o̊-clōn-ůs</td><td>n. a clonic spasm of a muscle or muscle group</td></tr>
 <tr><td>clone</td><td>clōne</td><td>clone</td><td>clōne</td><td>n. an exact copy; an organism produced asexually from one ancestor<br>vt. to make an identical copy of</td></tr>
 <tr><td>clonal</td><td>clōnål</td><td>clon-al</td><td>clōn-ål</td><td>a. of or relating to a clone</td></tr>
 <tr><td>cloned</td><td>clōn𝕖d</td><td>clon-ed</td><td>clōn-𝕖d</td><td>v. make multiple identical copies of<br>a. produced by cloning</td></tr>
 <tr><td>cloning</td><td>clōning</td><td>clon-ing</td><td>clōn-ing</td><td>n. the process of producing a clone</td></tr>
 <tr><td>clones</td><td>clōn𝕖ṡ</td><td>clone-s</td><td>clōn𝕖-ṡ</td><td></td></tr>
-<tr><td>clonidine</td><td>clonidĩne</td><td>clon-id-ine</td><td>clon-id-ĩne</td><td>n. an antihypertensive (trade name Catapres) given orally or via transdermal patches</td></tr>
 <tr><td>monoclonal</td><td>mono̊clōnål</td><td>mono-clon-al</td><td>mono̊-clōn-ål</td><td>a. forming or derived from a single clone</td></tr>
-<tr><td>myoclonus</td><td>mȳo̊clōnůs</td><td>my-o-clonus</td><td>mȳ-o̊-clōnůs</td><td>n. a clonic spasm of a muscle or muscle group</td></tr>
+<tr><td>clonidine</td><td>clonidĩne</td><td>clon-id-ine</td><td>clon-id-ĩne</td><td>n. an antihypertensive (trade name Catapres) given orally or via transdermal patches</td></tr>
 <tr><td>clop</td><td>clop</td><td>clop</td><td>clop</td><td>v. make or move along with a sound as of a horse&#x27;s hooves striking the ground</td></tr>
-<tr><td>closed-minded</td><td>clōṡ𝕖d-mīndėd</td><td>clos-ed-mind-ed</td><td>clōṡ-𝕖d-mīnd-ėd</td><td>a. not willing to consider new ideas; stubborn</td></tr>
 <tr><td>close</td><td>clōse</td><td>close</td><td>clōse</td><td>v. to move so as to cover an opening; to shut<br>a. near in space or time; intimate</td></tr>
 <tr><td>closed</td><td>clōṡ𝕖d</td><td>clos-ed</td><td>clōṡ-𝕖d</td><td>a. not open; not allowing access</td></tr>
 <tr><td>closer</td><td>clōse̊r</td><td>clos-er</td><td>clōs-e̊r</td><td>n. a person who closes something<br>a. coming after all others in time or space or degree or being the last one</td></tr>
+<tr><td>closest</td><td>clōsėst</td><td>clos-est</td><td>clōs-ėst</td><td>a. nearest in space or relationship</td></tr>
 <tr><td>closet</td><td>cloṡėt</td><td>clos-et</td><td>cloṡ-ėt</td><td>n. a cupboard or small room used for storage</td></tr>
 <tr><td>closing</td><td>clōṡing</td><td>clos-ing</td><td>clōṡ-ing</td><td>n. the end or conclusion of something<br>a. coming at the end</td></tr>
 <tr><td>closely</td><td>clōs𝕖lẏ</td><td>close-ly</td><td>clōs𝕖-lẏ</td><td>adv. in a close manner; carefully</td></tr>
 <tr><td>closeness</td><td>clōs𝕖nėss</td><td>close-ness</td><td>clōs𝕖-nėss</td><td>n. the quality of being near or intimate<br>n. the quality of being closed or secret</td></tr>
 <tr><td>closeout</td><td>clōs𝕖òut</td><td>close-out</td><td>clōs𝕖-òut</td><td>n. a sale intended to dispose of all remaining stock</td></tr>
 <tr><td>closes</td><td>clōṡėṡ</td><td>close-s</td><td>clōṡė-ṡ</td><td></td></tr>
-<tr><td>closest</td><td>clōsėst</td><td>close-st</td><td>clōsė-st</td><td>a. nearest in space or relationship</td></tr>
 <tr><td>closure</td><td>clōs̃ůre</td><td>clos-ure</td><td>clōs̃-ůre</td><td>n. the act of closing something<br>n. the feeling that a difficult situation has ended</td></tr>
+<tr><td>cloture</td><td>clōtůre</td><td>clot-ure</td><td>clōt-ůre</td><td>n. a rule for limiting or ending debate in a deliberative body<br>v. terminate debate by calling for a vote</td></tr>
 <tr><td>closeted</td><td>cloṡėtėd</td><td>clos-et-ed</td><td>cloṡ-ėt-ėd</td><td>v confine to a small space, as for intensive work</td></tr>
 <tr><td>closelier</td><td>clōs𝕖lie̊r</td><td>close-li-er</td><td>clōs𝕖-li-e̊r</td><td></td></tr>
 <tr><td>closeliest</td><td>clōs𝕖liėst</td><td>close-li-est</td><td>clōs𝕖-li-ėst</td><td></td></tr>
 <tr><td>closets</td><td>cloṡėts</td><td>clos-et-s</td><td>cloṡ-ėt-s</td><td></td></tr>
 <tr><td>closures</td><td>clōs̃ůr𝕖ṡ</td><td>clos-ure-s</td><td>clōs̃-ůr𝕖-ṡ</td><td></td></tr>
+<tr><td>closed-minded</td><td>clōṡ𝕖d-mīndėd</td><td>clos-ed-mind-ed</td><td>clōṡ-𝕖d-mīnd-ėd</td><td>a. not willing to consider new ideas; stubborn</td></tr>
 <tr><td>disclose</td><td>disclōse</td><td>dis-close</td><td>dis-clōse</td><td>vt. make known; reveal</td></tr>
 <tr><td>disclosed</td><td>disclōṡ𝕖d</td><td>dis-clos-ed</td><td>dis-clōṡ-𝕖d</td><td>v. make known (especially something secret or concealed)<br>a. made known; revealed</td></tr>
 <tr><td>disclosure</td><td>disclōs̃ůre</td><td>dis-clos-ure</td><td>dis-clōs̃-ůre</td><td>n. the action of making new or secret information known</td></tr>
@@ -2949,23 +2955,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>clot</td><td>clot</td><td>clot</td><td>clot</td><td>n. a lump of material formed from the content of a liquid<br>v. to change from a liquid to a solid state</td></tr>
 <tr><td>clotted</td><td>clottėd</td><td>clott-ed</td><td>clott-ėd</td><td>v. change from a liquid to a thickened or solid state<br>a. thickened or coalesced in soft thick lumps</td></tr>
 <tr><td>clotting</td><td>clotting</td><td>clott-ing</td><td>clott-ing</td><td>n. the process of forming semisolid lumps in a liquid<br>v. change from a liquid to a thickened or solid state</td></tr>
-<tr><td>cloture</td><td>clōtůre</td><td>clot-ure</td><td>clōt-ůre</td><td>n. a rule for limiting or ending debate in a deliberative body<br>v. terminate debate by calling for a vote</td></tr>
 <tr><td>cloth</td><td>cloth</td><td>cloth</td><td>cloth</td><td>n. woven or felted fabric made from wool, cotton, or similar fibers</td></tr>
 <tr><td>clothe</td><td>clōṫhe</td><td>clothe</td><td>clōṫhe</td><td>v. to put clothes on someone<br>v. to cover something as if with clothing</td></tr>
 <tr><td>clothed</td><td>clōṫh𝕖d</td><td>cloth-ed</td><td>clōṫh-𝕖d</td><td>a. wearing or provided with clothing</td></tr>
 <tr><td>clothing</td><td>clōṫhing</td><td>cloth-ing</td><td>clōṫh-ing</td><td>n. a covering designed to be worn on a person&#x27;s body</td></tr>
 <tr><td>clothes</td><td>clōṫh𝕖ṡ</td><td>clothe-s</td><td>clōṫh𝕖-ṡ</td><td>n. garments worn on the body</td></tr>
-<tr><td>clothespin</td><td>clōṫh𝕖ṡpin</td><td>clothe-spin</td><td>clōṫh𝕖-ṡpin</td><td>n. wood or plastic fastener; for holding clothes on a clothesline</td></tr>
 <tr><td>clothier</td><td>clōṫhie̊r</td><td>cloth-i-er</td><td>clōṫh-i-e̊r</td><td>n. a merchant who sells men&#x27;s clothing</td></tr>
 <tr><td>clotheshorse</td><td>clōṫh𝕖ṡhorse</td><td>clothe-s-horse</td><td>clōṫh𝕖-ṡ-horse</td><td>n. a framework on which to hang clothes (as for drying)</td></tr>
 <tr><td>clothesline</td><td>clōṫh𝕖ṡlīne</td><td>clothe-s-line</td><td>clōṫh𝕖-ṡ-līne</td><td>n. a cord on which clothes are hung to dry</td></tr>
+<tr><td>clothespin</td><td>clōṫh𝕖ṡpin</td><td>clothe-s-pin</td><td>clōṫh𝕖-ṡ-pin</td><td>n. wood or plastic fastener; for holding clothes on a clothesline</td></tr>
 <tr><td>clothings</td><td>clōṫhingṡ</td><td>cloth-ing-s</td><td>clōṫh-ing-ṡ</td><td></td></tr>
-<tr><td>bedclothes</td><td>bedclōṫh𝕖ṡ</td><td>bed-clothes</td><td>bed-clōṫh𝕖ṡ</td><td>n. sheets and blankets used on a bed</td></tr>
 <tr><td>breechcloth</td><td>brēechcloth</td><td>breech-cloth</td><td>brēech-cloth</td><td>n. a garment that provides covering for the loins</td></tr>
+<tr><td>bedclothes</td><td>bedclōṫh𝕖ṡ</td><td>bed-clothe-s</td><td>bed-clōṫh𝕖-ṡ</td><td>n. sheets and blankets used on a bed</td></tr>
 <tr><td>dishcloth</td><td>dishcloth</td><td>dish-cloth</td><td>dish-cloth</td><td>n. a cloth for washing dishes</td></tr>
 <tr><td>dropcloth</td><td>dropcloth</td><td>drop-cloth</td><td>drop-cloth</td><td>n. a large sheet used to cover furniture or floors while painting</td></tr>
 <tr><td>loincloth</td><td>loincloth</td><td>loin-cloth</td><td>loin-cloth</td><td>n. a garment that provides covering for the loins</td></tr>
-<tr><td>nightclothes</td><td>nī𝕘𝕙tclōṫh𝕖ṡ</td><td>night-cloth-es</td><td>nī𝕘𝕙t-clōṫh-𝕖ṡ</td><td>n garments designed to be worn in bed</td></tr>
+<tr><td>nightclothes</td><td>nī𝕘𝕙tclōṫh𝕖ṡ</td><td>night-clothe-s</td><td>nī𝕘𝕙t-clōṫh𝕖-ṡ</td><td>n garments designed to be worn in bed</td></tr>
 <tr><td>unclothed</td><td>ûnclōṫh𝕖d</td><td>un-cloth-ed</td><td>ûn-clōṫh-𝕖d</td><td>a. not wearing clothing</td></tr>
 <tr><td>underclothing</td><td>ûnde̊rclōṫhing</td><td>under-cloth-ing</td><td>ûnde̊r-clōṫh-ing</td><td>n. undergarment worn next to the skin and under the outer garments</td></tr>
 <tr><td>underclothes</td><td>ûnde̊rclōṫh𝕖ṡ</td><td>under-clothe-s</td><td>ûnde̊r-clōṫh𝕖-ṡ</td><td>n. undergarment worn next to the skin and under the outer garments</td></tr>
@@ -2981,9 +2986,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cloudiness</td><td>clòudinėss</td><td>cloud-i-ness</td><td>clòud-i-nėss</td><td>n. the state of the sky when it is covered by clouds<br>n. the quality of being cloudy</td></tr>
 <tr><td>unclouded</td><td>ûnclòudėd</td><td>un-cloud-ed</td><td>ûn-clòud-ėd</td><td>a. not clouded; clear</td></tr>
 <tr><td>clout</td><td>clòut</td><td>clout</td><td>clòut</td><td>n. a target used in archery<br>v. strike hard, especially with the fist</td></tr>
-<tr><td>cloven</td><td>clōve̊n</td><td>clov-en</td><td>clōv-e̊n</td><td>a. split or divided (especially of hooves)</td></tr>
 <tr><td>clover</td><td>clōve̊r</td><td>clov-er</td><td>clōv-e̊r</td><td>n. a plant of the genus Trifolium</td></tr>
-<tr><td>cloverleaf</td><td>clōve̊rlēaf</td><td>clover-leaf</td><td>clōve̊r-lēaf</td><td>n. an interchange that does not require left-hand turns</td></tr>
+<tr><td>cloverleaf</td><td>clōve̊rlēaf</td><td>clov-er-leaf</td><td>clōv-e̊r-lēaf</td><td>n. an interchange that does not require left-hand turns</td></tr>
 <tr><td>clove</td><td>clōve</td><td>clove</td><td>clōve</td><td>n. a dried flower bud used as a spice<br>n. a small section of a garlic bulb</td></tr>
 <tr><td>clown</td><td>clòwn</td><td>clown</td><td>clòwn</td><td>n. a person who amuses others by ridiculous behavior<br>v. to act in a comical way</td></tr>
 <tr><td>clowning</td><td>clòwning</td><td>clown-ing</td><td>clòwn-ing</td><td>n. acting like a clown or buffoon<br>v. act as or like a clown</td></tr>
@@ -3003,7 +3007,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>clubs</td><td>clûbṡ</td><td>club-s</td><td>clûb-ṡ</td><td></td></tr>
 <tr><td>clubby</td><td>clûbbẏ</td><td>clubb-y</td><td>clûbb-ẏ</td><td>a. effusively sociable<br>a. exclusive and cliquish</td></tr>
 <tr><td>clubhouses</td><td>clûbhòusėṡ</td><td>club-house-s</td><td>clûb-hòusė-ṡ</td><td></td></tr>
-<tr><td>strip-club</td><td>strip-clûb</td><td>strip-club</td><td>strip-clûb</td><td></td></tr>
 <tr><td>cluck</td><td>clûck</td><td>cluck</td><td>clûck</td><td>n. the sound made by a hen<br>v. make a clucking sound</td></tr>
 <tr><td>clucking</td><td>clûcking</td><td>cluck-ing</td><td>clûck-ing</td><td>n. the sound made by a hen<br>v. make a clucking sound</td></tr>
 <tr><td>conclude</td><td>co̊nclūde</td><td>con-clude</td><td>co̊n-clūde</td><td>v. bring to an end<br>v. arrive at a judgement or opinion by reasoning</td></tr>
@@ -3019,13 +3022,13 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>excluded</td><td>exclūdėd</td><td>ex-clud-ed</td><td>ex-clūd-ėd</td><td>v. prevent from being included or considered or accepted<br>v. prevent from entering; shut out</td></tr>
 <tr><td>excluder</td><td>exclūde̊r</td><td>ex-clud-er</td><td>ex-clūd-e̊r</td><td>n. a device or substance that excludes something</td></tr>
 <tr><td>excluding</td><td>exclūding</td><td>ex-clud-ing</td><td>ex-clūd-ing</td><td>prep. not including</td></tr>
+<tr><td>exclusion</td><td>exclūsio̊n</td><td>ex-clus-ion</td><td>ex-clūs-io̊n</td><td>n. the act of keeping someone or something out</td></tr>
 <tr><td>exclusive</td><td>ėxclūsive</td><td>ex-clus-ive</td><td>ėx-clūs-ive</td><td>a. not shared with others; limited to a particular group<br>n. an exclusive news story</td></tr>
-<tr><td>exclusivity</td><td>exclūsivitẏ</td><td>ex-clusiv-ity</td><td>ex-clūsiv-itẏ</td><td>n. the quality of being exclusive</td></tr>
+<tr><td>exclusionary</td><td>exclūsio̊nårẏ</td><td>ex-clus-ion-ary</td><td>ex-clūs-io̊n-årẏ</td><td>a. Tending to exclude; causing exclusion; exclusive.</td></tr>
 <tr><td>exclusivism</td><td>exclūsiviṡm</td><td>ex-clus-iv-ism</td><td>ex-clūs-iv-iṡm</td><td>n. the practice of being exclusive; exclusiveness</td></tr>
-<tr><td>exclusion</td><td>exclūsio̊n</td><td>ex-clu-s-ion</td><td>ex-clū-s-io̊n</td><td>n. the act of keeping someone or something out</td></tr>
+<tr><td>exclusivity</td><td>exclūsivitẏ</td><td>ex-clus-iv-ity</td><td>ex-clūs-iv-itẏ</td><td>n. the quality of being exclusive</td></tr>
 <tr><td>exclusively</td><td>ėxclūsiv𝕖lẏ</td><td>ex-clus-ive-ly</td><td>ėx-clūs-iv𝕖-lẏ</td><td>adv. only; and no one or nothing else</td></tr>
 <tr><td>exclusiveness</td><td>exclūsiv𝕖nėss</td><td>ex-clus-ive-ness</td><td>ex-clūs-iv𝕖-nėss</td><td>n. tendency to associate with only a select group</td></tr>
-<tr><td>exclusionary</td><td>exclūsio̊nårẏ</td><td>ex-clu-s-ion-ary</td><td>ex-clū-s-io̊n-årẏ</td><td>a. Tending to exclude; causing exclusion; exclusive.</td></tr>
 <tr><td>include</td><td>inclūde</td><td>in-clude</td><td>in-clūde</td><td>vt. to contain; to comprise; to add as part</td></tr>
 <tr><td>included</td><td>inclūdėd</td><td>in-clud-ed</td><td>in-clūd-ėd</td><td>a. enclosed in the same envelope or package</td></tr>
 <tr><td>including</td><td>inclūding</td><td>in-clud-ing</td><td>in-clūd-ing</td><td>prep. containing as part of a whole; taking into account</td></tr>
@@ -3070,11 +3073,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>clutch</td><td>clûtch</td><td>clutch</td><td>clûtch</td><td>v. to grasp something tightly<br>n. a tight grasp<br>n. a device for connecting and disconnecting a driving mechanism</td></tr>
 <tr><td>clutter</td><td>clûtte̊r</td><td>clutt-er</td><td>clûtt-e̊r</td><td>n. a confused multitude of things<br>v. fill a space in a disorderly way</td></tr>
 <tr><td>cluttered</td><td>clûtte̊r𝕖d</td><td>clutt-er-ed</td><td>clûtt-e̊r-𝕖d</td><td>a. filled with a disorderly accumulation of objects</td></tr>
-<tr><td>uncluttered</td><td>ûnclûtte̊r𝕖d</td><td>un-clutter-ed</td><td>ûn-clûtte̊r-𝕖d</td><td>a. having nothing extraneous; neat and tidy</td></tr>
+<tr><td>uncluttered</td><td>ûnclûtte̊r𝕖d</td><td>un-clutt-er-ed</td><td>ûn-clûtt-e̊r-𝕖d</td><td>a. having nothing extraneous; neat and tidy</td></tr>
 <tr><td>cataclysm</td><td>catåclẏṡm</td><td>cata-clysm</td><td>catå-clẏṡm</td><td>n. a sudden violent event causing great damage</td></tr>
 <tr><td>cataclysmic</td><td>catåclẏsmic</td><td>cata-clysm-ic</td><td>catå-clẏsm-ic</td><td>a. severely destructive</td></tr>
 <tr><td>cm</td><td></td><td>cm</td><td></td><td>n. centimeter</td></tr>
-<tr><td>co-ed</td><td></td><td>co-ed</td><td></td><td>n. a female student at a coeducational institution<br>a. coeducational</td></tr>
 <tr><td>coach</td><td>cōach</td><td>coach</td><td>cōach</td><td>n. a person who trains athletes or teaches skills<br>n. a bus used for long-distance travel<br>vt. to train or teach</td></tr>
 <tr><td>coached</td><td>cōach𝕖ḋ</td><td>coach-ed</td><td>cōach-𝕖ḋ</td><td></td></tr>
 <tr><td>coaches</td><td>cōachėṡ</td><td>coach-es</td><td>cōach-ėṡ</td><td></td></tr>
@@ -3083,18 +3085,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>motorcoach</td><td>mōto̊rcōach</td><td>mot-or-coach</td><td>mōt-o̊r-cōach</td><td>n. a vehicle carrying many passengers; used for public transport</td></tr>
 <tr><td>coal</td><td>cōal</td><td>coal</td><td>cōal</td><td>n. a hard black mineral that is burned as fuel</td></tr>
 <tr><td>coalfield</td><td>cōalfiēld</td><td>coal-field</td><td>cōal-fiēld</td><td>n. a region where there is coal underground</td></tr>
-<tr><td>coalition</td><td>cōålitio̊n</td><td>coal-it-ion</td><td>cōål-it-io̊n</td><td>n. an alliance for combined action</td></tr>
-<tr><td>coalesce</td><td>cōålesce</td><td>coal-e-sce</td><td>cōål-e-sce</td><td>v. fuse or cause to grow together</td></tr>
-<tr><td>coalitional</td><td>cōålitio̊nål</td><td>coal-it-ion-al</td><td>cōål-it-io̊n-ål</td><td>a. relating to or formed as a coalition</td></tr>
+<tr><td>collier</td><td>collie̊r</td><td>coll-ier</td><td>coll-ie̊r</td><td>n. someone who works in a coal mine</td></tr>
+<tr><td>colliery</td><td>collie̊rẏ</td><td>coll-ier-y</td><td>coll-ie̊r-ẏ</td><td>n. a coal mine with all the buildings and equipment connected with it</td></tr>
 <tr><td>charcoal</td><td>chàrcōal</td><td>char-coal</td><td>chàr-cōal</td><td>n. a black carbon material made by heating wood without air</td></tr>
-<tr><td>coalescence</td><td>cōålesce̊nce</td><td>coalesc-ence</td><td>cōålesc-e̊nce</td><td>n. the union of diverse things into one body or form or group</td></tr>
-<tr><td>coalescing</td><td>cōålescing</td><td>coalesc-ing</td><td>cōålesc-ing</td><td>v. mix together different elements<br>v. fuse or cause to grow together</td></tr>
 <tr><td>coaming</td><td>cōaming</td><td>coam-ing</td><td>cōam-ing</td><td>n. a raised border around a ship&#x27;s hatch</td></tr>
 <tr><td>coarse</td><td>cōarse</td><td>coarse</td><td>cōarse</td><td>a. rough in texture<br>a. lacking refinement</td></tr>
 <tr><td>coarsen</td><td>cōarse̊n</td><td>coars-en</td><td>cōars-e̊n</td><td>v. make or become coarse or coarser<br>v. make less subtle or refined</td></tr>
-<tr><td>coarsening</td><td>cōarse̊ning</td><td>coarsen-ing</td><td>cōarse̊n-ing</td><td>v make or become coarse or coarser<br>v make less subtle or refined</td></tr>
 <tr><td>coarsely</td><td>cōars𝕖lẏ</td><td>coarse-ly</td><td>cōars𝕖-lẏ</td><td>adv. in a coarse manner</td></tr>
 <tr><td>coarseness</td><td>cōars𝕖nėss</td><td>coarse-ness</td><td>cōars𝕖-nėss</td><td>n. the quality of lacking taste and refinement</td></tr>
+<tr><td>coarsening</td><td>cōarse̊ning</td><td>coars-en-ing</td><td>cōars-e̊n-ing</td><td>v make or become coarse or coarser<br>v make less subtle or refined</td></tr>
 <tr><td>coast</td><td>cōast</td><td>coast</td><td>cōast</td><td>n. the shore of a sea or ocean<br>v. move effortlessly; by force of gravity</td></tr>
 <tr><td>coastal</td><td>cōastål</td><td>coast-al</td><td>cōast-ål</td><td>a. located on or near a coast</td></tr>
 <tr><td>coaster</td><td>cōaste̊r</td><td>coast-er</td><td>cōast-e̊r</td><td>n. a small mat placed under a glass or cup to protect a table</td></tr>
@@ -3123,14 +3122,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>uncoated</td><td>ûncōatėd</td><td>un-coat-ed</td><td>ûn-cōat-ėd</td><td>a. not having a coating</td></tr>
 <tr><td>coax</td><td>cōax</td><td>coax</td><td>cōax</td><td>v. influence or urge by gentle urging, caressing, or flattering<br>n. a transmission line for high-frequency signals</td></tr>
 <tr><td>coaxing</td><td>cōaxing</td><td>coax-ing</td><td>cōax-ing</td><td>a. pleasingly persuasive or intended to persuade</td></tr>
-<tr><td>coaxial</td><td>cōaxiål</td><td>coax-i-al</td><td>cōax-i-ål</td><td>a. having a common axis</td></tr>
 <tr><td>cob</td><td>cob</td><td>cob</td><td>cob</td><td>n. the central woody part of an ear of corn</td></tr>
-<tr><td>cobalamin</td><td>cōbålamin</td><td>cobalamin</td><td>cōbålamin</td><td>n. a B vitamin that is used to treat pernicious anemia</td></tr>
 <tr><td>cobalt</td><td>cōbãlt</td><td>cobalt</td><td>cōbãlt</td><td>n. a hard silvery-white metallic element used in alloys</td></tr>
-<tr><td>cobble</td><td>cobble</td><td>cobble</td><td>cobble</td><td>n. a rectangular paving stone<br>v. to pave with cobblestones<br>v. repair or mend</td></tr>
-<tr><td>cobbled</td><td>cobbl𝕖d</td><td>cobbl-ed</td><td>cobbl-𝕖d</td><td>a. paved with cobblestones</td></tr>
-<tr><td>cobbler</td><td>cobble̊r</td><td>cobbl-er</td><td>cobbl-e̊r</td><td>n. a person who makes or repairs shoes</td></tr>
-<tr><td>cobblestone</td><td>cobbl𝕖stōne</td><td>cobble-stone</td><td>cobbl𝕖-stōne</td><td>n. a rounded stone used for paving</td></tr>
+<tr><td>cobalamin</td><td>cōbålamin</td><td>cobal-amin</td><td>cōbål-amin</td><td>n. a B vitamin that is used to treat pernicious anemia</td></tr>
+<tr><td>cobble</td><td>cobble</td><td>cobb-le</td><td>cobb-le</td><td>n. a rectangular paving stone<br>v. to pave with cobblestones<br>v. repair or mend</td></tr>
+<tr><td>cobbled</td><td>cobbl𝕖d</td><td>cobb-l-ed</td><td>cobb-l-𝕖d</td><td>a. paved with cobblestones</td></tr>
+<tr><td>cobbler</td><td>cobble̊r</td><td>cobb-l-er</td><td>cobb-l-e̊r</td><td>n. a person who makes or repairs shoes</td></tr>
+<tr><td>cobblestone</td><td>cobbl𝕖stōne</td><td>cobb-le-stone</td><td>cobb-l𝕖-stōne</td><td>n. a rounded stone used for paving</td></tr>
+<tr><td>cobblestoned</td><td>cobbl𝕖stōn𝕖d</td><td>cobb-le-ston-ed</td><td>cobb-l𝕖-stōn-𝕖d</td><td>v pave with cobblestones</td></tr>
 <tr><td>cobia</td><td>cōbiå</td><td>cobia</td><td>cōbiå</td><td>n. a large dark-striped tropical food and game fish</td></tr>
 <tr><td>coble</td><td>coble</td><td>coble</td><td>coble</td><td>n. a small flat-bottomed fishing boat</td></tr>
 <tr><td>cobra</td><td>cōbrå</td><td>cobra</td><td>cōbrå</td><td>n. venomous Asiatic and African snakes that can expand the skin of the neck into a hood</td></tr>
@@ -3151,28 +3150,28 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>streptococcus</td><td>strepto̊coccůs</td><td>strept-o-cocc-us</td><td>strept-o̊-cocc-ůs</td><td>n. spherical Gram-positive bacteria occurring in pairs or chains</td></tr>
 <tr><td>coccyx</td><td>coccẏx</td><td>coccyx</td><td>coccẏx</td><td>n. the end of the vertebral column in humans and tailless apes</td></tr>
 <tr><td>cochineal</td><td>cochinēal</td><td>cochineal</td><td>cochinēal</td><td>n. a red dyestuff consisting of dried bodies of female cochineal insects</td></tr>
-<tr><td>cochlea</td><td>coc𝕙lēå</td><td>cochlea</td><td>coc𝕙lēå</td><td>n. the spiral cavity of the inner ear that converts sound vibrations into nerve impulses</td></tr>
-<tr><td>cochlear</td><td>coc𝕙lēar</td><td>cochlear</td><td>coc𝕙lēar</td><td>a. of or relating to the cochlea of the ear</td></tr>
+<tr><td>cochlea</td><td>coc𝕙lēå</td><td>cochle-a</td><td>coc𝕙lē-å</td><td>n. the spiral cavity of the inner ear that converts sound vibrations into nerve impulses</td></tr>
+<tr><td>cochlear</td><td>coc𝕙lēar</td><td>cochle-ar</td><td>coc𝕙lē-ar</td><td>a. of or relating to the cochlea of the ear</td></tr>
 <tr><td>cock</td><td>cock</td><td>cock</td><td>cock</td><td>n. adult male chicken<br>v. tilt or slant to one side</td></tr>
 <tr><td>cocked</td><td>cock𝕖ḋ</td><td>cock-ed</td><td>cock-𝕖ḋ</td><td>v. tilt or slant to one side<br>v. set the trigger of a firearm back for firing</td></tr>
 <tr><td>cocker</td><td>cocke̊r</td><td>cock-er</td><td>cock-e̊r</td><td>n. a small breed with wavy silky hair<br>v. treat with excessive indulgence</td></tr>
-<tr><td>cockeyed</td><td>cockeȳ𝕖d</td><td>cock-eyed</td><td>cock-eȳ𝕖d</td><td>a. turned or twisted toward one side<br>a. very drunk</td></tr>
 <tr><td>cocking</td><td>cocking</td><td>cock-ing</td><td>cock-ing</td><td>v. tilt or slant to one side<br>v. set the trigger of a firearm back for firing</td></tr>
 <tr><td>cockpit</td><td>cockpit</td><td>cock-pit</td><td>cock-pit</td><td>n. the compartment where the pilot sits in an aircraft<br>n. the driver&#x27;s seat in a racing car</td></tr>
 <tr><td>cockroach</td><td>cockrōach</td><td>cock-roach</td><td>cock-rōach</td><td>n. a large dark beetle-like insect that is a household pest</td></tr>
 <tr><td>cocks</td><td>cocks</td><td>cock-s</td><td>cock-s</td><td></td></tr>
-<tr><td>cocksucker</td><td>cocksûcke̊r</td><td>cock-sucker</td><td>cock-sûcke̊r</td><td>n. (vulgar slang) a person who performs fellatio<br>n. (vulgar slang) a despicable person</td></tr>
 <tr><td>cocksure</td><td>cocksūre</td><td>cock-sure</td><td>cock-sūre</td><td>a. marked by excessive confidence</td></tr>
 <tr><td>cocktail</td><td>cocktāil</td><td>cock-tail</td><td>cock-tāil</td><td>n. an alcoholic drink made by mixing different drinks together</td></tr>
 <tr><td>cocky</td><td>cockẏ</td><td>cock-y</td><td>cock-ẏ</td><td>a. overly self-confident or conceited</td></tr>
+<tr><td>cockeyed</td><td>cockeȳ𝕖d</td><td>cock-eye-d</td><td>cock-eȳ𝕖-d</td><td>a. turned or twisted toward one side<br>a. very drunk</td></tr>
 <tr><td>cockerel</td><td>cocke̊re̊l</td><td>cock-er-el</td><td>cock-e̊r-e̊l</td><td>n. a young domestic cock; not older than one year</td></tr>
 <tr><td>cockier</td><td>cockie̊r</td><td>cock-i-er</td><td>cock-i-e̊r</td><td></td></tr>
 <tr><td>cockiest</td><td>cockiėst</td><td>cock-i-est</td><td>cock-i-ėst</td><td></td></tr>
+<tr><td>cocksucker</td><td>cocksûcke̊r</td><td>cock-suck-er</td><td>cock-sûck-e̊r</td><td>n. (vulgar slang) a person who performs fellatio<br>n. (vulgar slang) a despicable person</td></tr>
 <tr><td>cockiness</td><td>cockinėss</td><td>cock-i-ness</td><td>cock-i-nėss</td><td>n offensive boldness and assertiveness</td></tr>
+<tr><td>cockapoo</td><td>cockåpoo</td><td>cock-a-poo</td><td>cock-å-poo</td><td>n. a dog that is a cross between a cocker spaniel and a poodle</td></tr>
 <tr><td>cocktails</td><td>cocktāilṡ</td><td>cock-tail-s</td><td>cock-tāil-ṡ</td><td></td></tr>
 <tr><td>peacock</td><td>pēacock</td><td>pea-cock</td><td>pēa-cock</td><td>n. a large bird with colorful tail feathers</td></tr>
-<tr><td>cockapoo</td><td>cockåpoo</td><td>cockapoo</td><td>cockåpoo</td><td>n. a dog that is a cross between a cocker spaniel and a poodle</td></tr>
-<tr><td>cockatiel</td><td>cockåtiēl</td><td>cockatiel</td><td>cockåtiēl</td><td>n small grey Australian parrot with a yellow crested head</td></tr>
+<tr><td>cockatiel</td><td>cockåtiēl</td><td>cockat-iel</td><td>cockåt-iēl</td><td>n small grey Australian parrot with a yellow crested head</td></tr>
 <tr><td>cockatoo</td><td>cockåtoo</td><td>cockatoo</td><td>cockåtoo</td><td>n. a crested parrot of the Australian region, often kept as a pet</td></tr>
 <tr><td>cockle</td><td>cockle</td><td>cockle</td><td>cockle</td><td>n. common edible European bivalve mollusk that has a strong rounded shell</td></tr>
 <tr><td>cockney</td><td>cocknėy</td><td>cockney</td><td>cocknėy</td><td>n. a native of the east end of London</td></tr>
@@ -3187,52 +3186,46 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>decoction</td><td>dėcoctio̊n</td><td>de-coct-ion</td><td>dė-coct-io̊n</td><td>n. the extraction of a substance by boiling<br>n. a concentrated liquor obtained by boiling</td></tr>
 <tr><td>cod</td><td>cod</td><td>cod</td><td>cod</td><td>n. a large food fish of northern seas</td></tr>
 <tr><td>codling</td><td>codling</td><td>cod-ling</td><td>cod-ling</td><td>n. young codfish</td></tr>
-<tr><td>codon</td><td>cōdon</td><td>cod-on</td><td>cōd-on</td><td>n. a sequence of three adjacent nucleotides on DNA or RNA that specifies a genetic code</td></tr>
 <tr><td>codpiece</td><td>codpiēce</td><td>cod-piece</td><td>cod-piēce</td><td>n. (15th-16th century) a flap for the crotch of men&#x27;s tight-fitting breeches</td></tr>
-<tr><td>barcode</td><td>bàrcōde</td><td>bar-cod-e</td><td>bàr-cōd-e</td><td>n. a machine-readable code printed on products</td></tr>
-<tr><td>encoder</td><td>encōde̊r</td><td>en-cod-er</td><td>en-cōd-e̊r</td><td>n. a device that converts information into a coded form</td></tr>
 <tr><td>lingcod</td><td>lingcod</td><td>ling-cod</td><td>ling-cod</td><td>n. a large food fish of the northern Pacific related to greenlings</td></tr>
 <tr><td>oxycodone</td><td>oxẏcodōne</td><td>oxy-cod-one</td><td>oxẏ-cod-ōne</td><td>n. a semisynthetic opioid painkiller</td></tr>
 <tr><td>coda</td><td>cōdå</td><td>coda</td><td>cōdå</td><td>n. the closing section of a musical composition</td></tr>
-<tr><td>coddle</td><td>coddle</td><td>coddle</td><td>coddle</td><td>v. to cook in nearly boiling water<br>v. to treat with excessive care</td></tr>
-<tr><td>coddled</td><td>coddl𝕖d</td><td>coddl-ed</td><td>coddl-𝕖d</td><td>v treat with excessive indulgence<br>v cook in nearly boiling water</td></tr>
-<tr><td>coddling</td><td>coddling</td><td>coddl-ing</td><td>coddl-ing</td><td>v treat with excessive indulgence<br>v cook in nearly boiling water</td></tr>
-<tr><td>mollycoddle</td><td>mollẏcoddle</td><td>molly-coddle</td><td>mollẏ-coddle</td><td>n. a person who is too carefully treated; a coward</td></tr>
+<tr><td>coddle</td><td>coddle</td><td>codd-le</td><td>codd-le</td><td>v. to cook in nearly boiling water<br>v. to treat with excessive care</td></tr>
+<tr><td>coddled</td><td>coddl𝕖d</td><td>codd-l-ed</td><td>codd-l-𝕖d</td><td>v treat with excessive indulgence<br>v cook in nearly boiling water</td></tr>
+<tr><td>coddling</td><td>coddling</td><td>codd-l-ing</td><td>codd-l-ing</td><td>v treat with excessive indulgence<br>v cook in nearly boiling water</td></tr>
+<tr><td>mollycoddle</td><td>mollẏcoddle</td><td>molly-codd-le</td><td>mollẏ-codd-le</td><td>n. a person who is too carefully treated; a coward</td></tr>
 <tr><td>code</td><td>cōde</td><td>code</td><td>cōde</td><td>n. a system of words or signs used for a special purpose<br>n. a set of rules or laws<br>v. write computer code</td></tr>
 <tr><td>codebook</td><td>cōd𝕖book</td><td>code-book</td><td>cōd𝕖-book</td><td>n. a book containing a code or cipher</td></tr>
+<tr><td>codec</td><td>cōde̊c</td><td>co-dec</td><td>cō-de̊c</td><td>n. a device or program that compresses and decompresses digital data</td></tr>
 <tr><td>coded</td><td>cōdėd</td><td>cod-ed</td><td>cōd-ėd</td><td>a. expressed in a code or cipher</td></tr>
 <tr><td>coder</td><td>cōde̊r</td><td>cod-er</td><td>cōd-e̊r</td><td>n. a person who writes computer programs</td></tr>
 <tr><td>codeine</td><td>cōdēine</td><td>code-ine</td><td>cōdē-ine</td><td>n. a derivative of opium; used to relieve coughing and pain</td></tr>
 <tr><td>codify</td><td>cōdifȳ</td><td>cod-ify</td><td>cōd-ifȳ</td><td>vt. to arrange into a systematic code</td></tr>
 <tr><td>coding</td><td>cōding</td><td>cod-ing</td><td>cōd-ing</td><td>n. the act of writing in code</td></tr>
+<tr><td>codon</td><td>cōdon</td><td>cod-on</td><td>cōd-on</td><td>n. a sequence of three adjacent nucleotides on DNA or RNA that specifies a genetic code</td></tr>
 <tr><td>codes</td><td>cōd𝕖ṡ</td><td>code-s</td><td>cōd𝕖-ṡ</td><td></td></tr>
-<tr><td>codified</td><td>cōdifī𝕖d</td><td>cod-i-fi-ed</td><td>cōd-i-fī-𝕖d</td><td>a. enacted by a legislative body</td></tr>
-<tr><td>codification</td><td>cōdificātio̊n</td><td>cod-i-fic-at-ion</td><td>cōd-i-fic-āt-io̊n</td><td>n. the act of codifying; arranging in a systematic order</td></tr>
+<tr><td>codified</td><td>cōdifī𝕖d</td><td>cod-if-i-ed</td><td>cōd-if-ī-𝕖d</td><td>a. enacted by a legislative body</td></tr>
+<tr><td>codification</td><td>cōdificātio̊n</td><td>cod-if-ic-at-ion</td><td>cōd-if-ic-āt-io̊n</td><td>n. the act of codifying; arranging in a systematic order</td></tr>
+<tr><td>barcode</td><td>bàrcōde</td><td>bar-code</td><td>bàr-cōde</td><td>n. a machine-readable code printed on products</td></tr>
 <tr><td>decode</td><td>dėcōde</td><td>de-code</td><td>dė-cōde</td><td>vt. to convert a coded message into ordinary language</td></tr>
 <tr><td>decoded</td><td>dėcōdėd</td><td>de-cod-ed</td><td>dė-cōd-ėd</td><td>v. convert code into ordinary language</td></tr>
 <tr><td>decoder</td><td>dėcōde̊r</td><td>de-cod-er</td><td>dė-cōd-e̊r</td><td>n. a device that converts a coded signal into plain text</td></tr>
 <tr><td>decoding</td><td>dėcōding</td><td>de-cod-ing</td><td>dė-cōd-ing</td><td>n. the activity of making clear or converting from code into plain text</td></tr>
 <tr><td>encode</td><td>encōde</td><td>en-code</td><td>en-cōde</td><td>v. to convert information into a coded form</td></tr>
 <tr><td>encoded</td><td>encōdėd</td><td>en-cod-ed</td><td>en-cōd-ėd</td><td>v. convert information into code</td></tr>
+<tr><td>encoder</td><td>encōde̊r</td><td>en-cod-er</td><td>en-cōd-e̊r</td><td>n. a device that converts information into a coded form</td></tr>
 <tr><td>encoding</td><td>encōding</td><td>en-cod-ing</td><td>en-cōd-ing</td><td>n. the activity of converting data or information into code</td></tr>
 <tr><td>microcode</td><td>mīcrōcōde</td><td>micro-code</td><td>mīcrō-cōde</td><td>n. coded instructions that are stored permanently in read-only memory</td></tr>
 <tr><td>postcode</td><td>pōstcōde</td><td>post-code</td><td>pōst-cōde</td><td>n. a code used for mail delivery</td></tr>
 <tr><td>recode</td><td>rėcōde</td><td>re-code</td><td>rė-cōde</td><td>v. put into a different code; rearrange mentally</td></tr>
-<tr><td>codec</td><td>cōde̊c</td><td>codec</td><td>cōde̊c</td><td>n. a device or program that compresses and decompresses digital data</td></tr>
 <tr><td>codex</td><td>cōdex</td><td>codex</td><td>cōdex</td><td>n. an ancient manuscript in book form<br>n. an official list of chemicals or medicines</td></tr>
-<tr><td>codger</td><td>codge̊r</td><td>codger</td><td>codge̊r</td><td>n. used affectionately to refer to an eccentric but amusing old man</td></tr>
-<tr><td>codicil</td><td>cōdicil</td><td>codicil</td><td>cōdicil</td><td>n. a supplement to a will intended to alter an already executed will</td></tr>
-<tr><td>coed</td><td>cōed</td><td>coed</td><td>cōed</td><td>n. a female student at a coeducational institution<br>a. coeducational</td></tr>
-<tr><td>coelacanth</td><td>coēlåcanth</td><td>coelacanth</td><td>coēlåcanth</td><td>n. a fish thought extinct since the Cretaceous but found in 1938 off the coast of Africa</td></tr>
-<tr><td>coenzyme</td><td>cōenzȳme</td><td>coenzyme</td><td>cōenzȳme</td><td>n. a small molecule essential for the activity of some enzymes</td></tr>
+<tr><td>codger</td><td>codge̊r</td><td>codg-er</td><td>codg-e̊r</td><td>n. used affectionately to refer to an eccentric but amusing old man</td></tr>
+<tr><td>codicil</td><td>cōdicil</td><td>codic-il</td><td>cōdic-il</td><td>n. a supplement to a will intended to alter an already executed will</td></tr>
 <tr><td>coerce</td><td>cōe̊rce</td><td>co-erce</td><td>cō-e̊rce</td><td>v. to persuade someone by force or threats</td></tr>
 <tr><td>coerced</td><td>cōe̊rc𝕖ḋ</td><td>co-erc-ed</td><td>cō-e̊rc-𝕖ḋ</td><td>v. to cause to do through pressure or necessity, by physical, moral or intellectual means</td></tr>
 <tr><td>coercion</td><td>cōe̊rcio̊n</td><td>co-erc-ion</td><td>cō-e̊rc-io̊n</td><td>n. the act of compelling by force of authority</td></tr>
 <tr><td>coercive</td><td>cōe̊rcive</td><td>co-erc-ive</td><td>cō-e̊rc-ive</td><td>a. serving or intended to coerce</td></tr>
-<tr><td>uncoerced</td><td>ûncōe̊rc𝕖ḋ</td><td>un-coerc-ed</td><td>ûn-cōe̊rc-𝕖ḋ</td><td>a. not brought under control by coercion</td></tr>
-<tr><td>coevolution</td><td>cōėvo̊lūtio̊n</td><td>coevolu-tion</td><td>cōėvo̊lū-tio̊n</td><td>n. the process by which two or more interacting species evolve together</td></tr>
-<tr><td>coextensive</td><td>cōextensive</td><td>coextens-ive</td><td>cōextens-ive</td><td>a. being of equal extent or scope or duration</td></tr>
-<tr><td>cofactor</td><td>cofacto̊r</td><td>cofact-or</td><td>cofact-o̊r</td><td>n. a substance (as a coenzyme) that must join with another to produce a given result</td></tr>
+<tr><td>uncoerced</td><td>ûncōe̊rc𝕖ḋ</td><td>un-co-erc-ed</td><td>ûn-cō-e̊rc-𝕖ḋ</td><td>a. not brought under control by coercion</td></tr>
 <tr><td>coffee</td><td>coffēe</td><td>coff-ee</td><td>coff-ēe</td><td>n. a hot drink made from roasted coffee beans<br>n. the beans from which coffee is made</td></tr>
 <tr><td>coffin</td><td>coffin</td><td>cof-fin</td><td>cof-fin</td><td>n. a box in which a dead body is buried</td></tr>
 <tr><td>coffees</td><td>coffēeṡ</td><td>coff-ee-s</td><td>coff-ēe-ṡ</td><td></td></tr>
@@ -3243,30 +3236,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cogency</td><td>cōge̊ncẏ</td><td>cog-ency</td><td>cōg-e̊ncẏ</td><td>n. the quality of being valid and rigorous</td></tr>
 <tr><td>cogent</td><td>cōge̊nt</td><td>cog-ent</td><td>cōg-e̊nt</td><td>a. powerfully persuasive</td></tr>
 <tr><td>cogently</td><td>cōge̊ntlẏ</td><td>cog-ent-ly</td><td>cōg-e̊nt-lẏ</td><td>adv. in a cogent manner; convincingly</td></tr>
+<tr><td>cogitate</td><td>cogitāte</td><td>cog-it-ate</td><td>cog-it-āte</td><td>v. consider carefully and deeply; reflect upon; turn over in one&#x27;s mind</td></tr>
+<tr><td>cogitation</td><td>cogitātio̊n</td><td>cog-it-at-ion</td><td>cog-it-āt-io̊n</td><td>n. attentive consideration and meditation<br>n. a carefully considered thought</td></tr>
 <tr><td>excogitate</td><td>excogitāte</td><td>ex-cog-it-ate</td><td>ex-cog-it-āte</td><td>vt. to think out carefully; to devise</td></tr>
-<tr><td>cogitate</td><td>cogitāte</td><td>cogit-ate</td><td>cogit-āte</td><td>v. consider carefully and deeply; reflect upon; turn over in one&#x27;s mind</td></tr>
-<tr><td>cogitation</td><td>cogitātio̊n</td><td>cogit-at-ion</td><td>cogit-āt-io̊n</td><td>n. attentive consideration and meditation<br>n. a carefully considered thought</td></tr>
-<tr><td>incogitant</td><td>incogitånt</td><td>in-cogit-ant</td><td>in-cogit-ånt</td><td>a. thoughtless; inconsiderate</td></tr>
-<tr><td>cognitive</td><td>cognitive</td><td>cogn-itive</td><td>cogn-itive</td><td>a. relating to the mental process of knowing, understanding, and learning</td></tr>
-<tr><td>cognomen</td><td>cogno̊men</td><td>cogn-omen</td><td>cogn-o̊men</td><td>n. a surname or nickname, especially in ancient Rome</td></tr>
+<tr><td>incogitant</td><td>incogitånt</td><td>in-cog-it-ant</td><td>in-cog-it-ånt</td><td>a. thoughtless; inconsiderate</td></tr>
 <tr><td>cognition</td><td>cognitio̊n</td><td>cogn-it-ion</td><td>cogn-it-io̊n</td><td>n. the mental process of knowing and understanding</td></tr>
-<tr><td>cognitively</td><td>cognitiv𝕖lẏ</td><td>cogn-itive-ly</td><td>cogn-itiv𝕖-lẏ</td><td>adv. with regard to cognition</td></tr>
+<tr><td>cognitive</td><td>cognitive</td><td>cogn-it-ive</td><td>cogn-it-ive</td><td>a. relating to the mental process of knowing, understanding, and learning</td></tr>
 <tr><td>cognitional</td><td>cognitio̊nål</td><td>cogn-it-ion-al</td><td>cogn-it-io̊n-ål</td><td>a. of or relating to cognition</td></tr>
+<tr><td>cognitivist</td><td>cognitivist</td><td>cogn-it-iv-ist</td><td>cogn-it-iv-ist</td><td>n. an advocate of cognitive psychology</td></tr>
+<tr><td>cognitively</td><td>cognitiv𝕖lẏ</td><td>cogn-it-ive-ly</td><td>cogn-it-iv𝕖-lẏ</td><td>adv. with regard to cognition</td></tr>
+<tr><td>incognito</td><td>incognĩtō</td><td>in-cogn-it-o</td><td>in-cogn-ĩt-ō</td><td>a. with your identity concealed<br>adv. without revealing one&#x27;s identity</td></tr>
 <tr><td>metacognition</td><td>metåco̊gnitio̊n</td><td>meta-cogn-it-ion</td><td>metå-co̊gn-it-io̊n</td><td>n. awareness and understanding of one&#x27;s own thought processes</td></tr>
 <tr><td>metacognitive</td><td>metåcognitive</td><td>meta-cogn-it-ive</td><td>metå-cogn-it-ive</td><td>a. relating to metacognition; awareness of one&#x27;s own thought processes</td></tr>
-<tr><td>precognitive</td><td>prēcognitive</td><td>pre-cogn-itive</td><td>prē-cogn-itive</td><td>a. foreseeing the future</td></tr>
 <tr><td>precognition</td><td>prēcognitio̊n</td><td>pre-cogn-it-ion</td><td>prē-cogn-it-io̊n</td><td>n. knowledge of an event before it occurs</td></tr>
-<tr><td>recognisable</td><td>reco̊gnīṡåble</td><td>re-cognis-able</td><td>re-co̊gnīṡ-åble</td><td>a. capable of being recognized</td></tr>
-<tr><td>recognise</td><td>reco̊gnīṡe</td><td>re-cogn-ise</td><td>re-co̊gn-īṡe</td><td>vt. to identify as already known</td></tr>
-<tr><td>misrecognition</td><td>misreco̊gnitio̊n</td><td>mis-re-cogn-it-ion</td><td>mis-re-co̊gn-it-io̊n</td><td>n. the failure to recognize something correctly</td></tr>
-<tr><td>nonrecognition</td><td>nonreco̊gnitio̊n</td><td>non-re-cogn-it-ion</td><td>non-re-co̊gn-it-io̊n</td><td>n. the failure or refusal to recognize something</td></tr>
-<tr><td>unrecognizable</td><td>ûnreco̊gnīzåble</td><td>un-re-cogn-iz-able</td><td>ûn-re-co̊gn-īz-åble</td><td>a. impossible to recognize</td></tr>
-<tr><td>unrecognized</td><td>ûnreco̊gnīz𝕖d</td><td>un-re-cogn-iz-ed</td><td>ûn-re-co̊gn-īz-𝕖d</td><td>a. not recognized<br>a. not having a secure reputation</td></tr>
+<tr><td>precognitive</td><td>prēcognitive</td><td>pre-cogn-it-ive</td><td>prē-cogn-it-ive</td><td>a. foreseeing the future</td></tr>
 <tr><td>cognac</td><td>cōgnac</td><td>cognac</td><td>cōgnac</td><td>n. high quality grape brandy distilled in the Cognac district of France</td></tr>
-<tr><td>cognitivist</td><td>cognitivist</td><td>cognit-iv-ist</td><td>cognit-iv-ist</td><td>n. an advocate of cognitive psychology</td></tr>
-<tr><td>incognito</td><td>incognĩtō</td><td>in-cognito</td><td>in-cognĩtō</td><td>a. with your identity concealed<br>adv. without revealing one&#x27;s identity</td></tr>
-<tr><td>cognoscenti</td><td>cogno̊scenti</td><td>cognoscenti</td><td>cogno̊scenti</td><td>n. people who are especially well-informed about a particular subject</td></tr>
-<tr><td>incoherent</td><td>incōhēre̊nt</td><td>in-co-her-ent</td><td>in-cō-hēr-e̊nt</td><td>a. without logical connection; unable to express clearly</td></tr>
+<tr><td>cognoscenti</td><td>cogno̊scenti</td><td>cognosc-ent-i</td><td>cogno̊sc-ent-i</td><td>n. people who are especially well-informed about a particular subject</td></tr>
 <tr><td>coho</td><td>cōhō</td><td>coho</td><td>cōhō</td><td>n. small salmon of northern Pacific coasts and the Great Lakes</td></tr>
 <tr><td>cohort</td><td>cōhort</td><td>cohort</td><td>cōhort</td><td>n. a group of people with a shared characteristic</td></tr>
 <tr><td>cohosh</td><td>cōhosh</td><td>cohosh</td><td>cōhosh</td><td>n. a plant of the genus Actaea having acrid poisonous berries</td></tr>
@@ -3286,26 +3271,18 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>coining</td><td>coining</td><td>coin-ing</td><td>coin-ing</td><td></td></tr>
 <tr><td>coins</td><td>coinṡ</td><td>coin-s</td><td>coin-ṡ</td><td></td></tr>
 <tr><td>coital</td><td>coitål</td><td>coit-al</td><td>coit-ål</td><td>a. of or relating to coitus</td></tr>
-<tr><td>coitus</td><td>coitůs</td><td>coitus</td><td>coitůs</td><td>n. sexual intercourse</td></tr>
-<tr><td>cojones</td><td>cōjōnès</td><td>cojones</td><td>cōjōnès</td><td>n. (vulgar slang) courage, boldness; testicles</td></tr>
+<tr><td>coitus</td><td>coitůs</td><td>coit-us</td><td>coit-ůs</td><td>n. sexual intercourse</td></tr>
+<tr><td>cojones</td><td>cōjōnès</td><td>cojon-es</td><td>cōjōn-ès</td><td>n. (vulgar slang) courage, boldness; testicles</td></tr>
 <tr><td>coke</td><td>cōke</td><td>coke</td><td>cōke</td><td>n. a solid fuel made from coal<br>n. a popular carbonated drink</td></tr>
 <tr><td>col</td><td>col</td><td>col</td><td>col</td><td>n. a pass between mountain peaks</td></tr>
 <tr><td>colic</td><td>colic</td><td>col-ic</td><td>col-ic</td><td>n. acute abdominal pain (especially in infants)</td></tr>
-<tr><td>colicky</td><td>colickẏ</td><td>col-icky</td><td>col-ickẏ</td><td>a. suffering from colic or abdominal pain</td></tr>
-<tr><td>colitis</td><td>co̊lītis</td><td>col-itis</td><td>co̊l-ītis</td><td>n. inflammation of the colon</td></tr>
-<tr><td>colour</td><td>côlo̊ur</td><td>col-our</td><td>côl-o̊ur</td><td>n. the property possessed by objects of producing different sensations on the eye<br>v. to apply color to</td></tr>
-<tr><td>colour-blind</td><td></td><td>col-our-blind</td><td></td><td>a. unable to distinguish certain colors</td></tr>
-<tr><td>colourless</td><td>côlo̊urlėss</td><td>col-our-less</td><td>côl-o̊ur-lėss</td><td>a. having no color; dull and uninteresting</td></tr>
-<tr><td>discolor</td><td>discôlo̊r</td><td>dis-color</td><td>dis-côlo̊r</td><td>v. to change the color of; to fade</td></tr>
-<tr><td>decolonized</td><td>dėcolo̊nīz𝕖d</td><td>de-col-on-iz-ed</td><td>dė-col-o̊n-īz-𝕖d</td><td>v grant independence to (a former colony)</td></tr>
+<tr><td>colicky</td><td>colickẏ</td><td>col-ick-y</td><td>col-ick-ẏ</td><td>a. suffering from colic or abdominal pain</td></tr>
+<tr><td>bucolic</td><td>būcolic</td><td>bu-col-ic</td><td>bū-col-ic</td><td>a. relating to shepherds or rural life</td></tr>
 <tr><td>percolate</td><td>pe̊rco̊lāte</td><td>per-col-ate</td><td>pe̊r-co̊l-āte</td><td>v. to cause to pass through a filter<br>v. to spread gradually</td></tr>
 <tr><td>percolation</td><td>pe̊rco̊lātio̊n</td><td>per-col-at-ion</td><td>pe̊r-co̊l-āt-io̊n</td><td>n. the slow passage of a liquid through a filtering medium</td></tr>
 <tr><td>percolator</td><td>pe̊rco̊lāto̊r</td><td>per-col-at-or</td><td>pe̊r-co̊l-āt-o̊r</td><td>n. a coffeepot where boiling water rises through a tube and filters through coffee</td></tr>
-<tr><td>recolonize</td><td>rėcolo̊nīze</td><td>re-col-on-ize</td><td>rė-col-o̊n-īze</td><td>v. to colonize again</td></tr>
-<tr><td>recolonization</td><td>rėcolo̊nīzātio̊n</td><td>re-col-on-iz-at-ion</td><td>rė-col-o̊n-īz-āt-io̊n</td><td>n. the act of colonizing again</td></tr>
 <tr><td>cola</td><td>cōlå</td><td>cola</td><td>cōlå</td><td>n. a carbonated soft drink</td></tr>
 <tr><td>colas</td><td>cōlåṡ</td><td>cola-s</td><td>cōlå-ṡ</td><td></td></tr>
-<tr><td>accolade</td><td>acco̊lāde</td><td>ac-colade</td><td>ac-co̊lāde</td><td>n a tangible symbol signifying approval or distinction</td></tr>
 <tr><td>colander</td><td>colånde̊r</td><td>coland-er</td><td>colånd-e̊r</td><td>n. bowl-shaped strainer; used to wash or drain foods</td></tr>
 <tr><td>cold</td><td>cōld</td><td>cold</td><td>cōld</td><td>n. a common viral infection of the nose and throat<br>n. a low temperature<br>a. of or at a low temperature<br>a. lacking affection or warmth</td></tr>
 <tr><td>colder</td><td>cōlde̊r</td><td>cold-er</td><td>cōld-e̊r</td><td></td></tr>
@@ -3316,42 +3293,25 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>coldwater</td><td>cōldwãte̊r</td><td>cold-water</td><td>cōld-wãte̊r</td><td>a. relating to or supplied with cold water</td></tr>
 <tr><td>cold-blooded</td><td>cōld-blôodėd</td><td>cold-blood-ed</td><td>cōld-blôod-ėd</td><td>a. having cold blood; without human feeling or sympathy</td></tr>
 <tr><td>cole</td><td>cōle</td><td>cole</td><td>cōle</td><td>n. a type of cabbage or plant of the brassica family</td></tr>
-<tr><td>coleslaw</td><td>cōl𝕖slãw</td><td>coleslaw</td><td>cōl𝕖slãw</td><td>n. shredded cabbage served with a dressing</td></tr>
-<tr><td>coleus</td><td>cōlēůs</td><td>coleus</td><td>cōlēůs</td><td>n. any of various Old World tropical plants having multicolored decorative leaves</td></tr>
-<tr><td>coliseum</td><td>coli̊sēům</td><td>coliseum</td><td>coli̊sēům</td><td>n. a large oval stadium with tiers of seats; an arena for contests and spectacles</td></tr>
+<tr><td>coleus</td><td>cōlēůs</td><td>cole-us</td><td>cōlē-ůs</td><td>n. any of various Old World tropical plants having multicolored decorative leaves</td></tr>
 <tr><td>collage</td><td>collàge</td><td>coll-age</td><td>coll-àge</td><td>n. a picture made by sticking pieces of paper or photographs together</td></tr>
 <tr><td>collar</td><td>collår</td><td>coll-ar</td><td>coll-år</td><td>n. the part of a shirt that goes around the neck<br>vt. seize by the collar</td></tr>
-<tr><td>collaged</td><td>co̊llàg𝕖d</td><td>collag-ed</td><td>co̊llàg-𝕖d</td><td>v. make a collage of</td></tr>
+<tr><td>collet</td><td>collėt</td><td>coll-et</td><td>coll-ėt</td><td>n. a band or collar that holds an individual stone in a jewelry setting</td></tr>
 <tr><td>colloid</td><td>colloid</td><td>coll-oid</td><td>coll-oid</td><td>n. a mixture with properties between those of a solution and fine suspension</td></tr>
 <tr><td>colloidal</td><td>colloidål</td><td>coll-oid-al</td><td>coll-oid-ål</td><td>a. of or relating to or having the properties of a colloid</td></tr>
-<tr><td>collagen</td><td>collåge̊n</td><td>coll-ag-en</td><td>coll-åg-e̊n</td><td>n. the main structural protein found in skin and connective tissue</td></tr>
+<tr><td>collaged</td><td>co̊llàg𝕖d</td><td>coll-ag-ed</td><td>co̊ll-àg-𝕖d</td><td>v. make a collage of</td></tr>
 <tr><td>collared</td><td>collår𝕖d</td><td>coll-ar-ed</td><td>coll-år-𝕖d</td><td>v. take into custody<br>v. furnish with a collar</td></tr>
+<tr><td>collagen</td><td>collåge̊n</td><td>coll-a-gen</td><td>coll-å-ge̊n</td><td>n. the main structural protein found in skin and connective tissue</td></tr>
+<tr><td>collodion</td><td>co̊llōdio̊n</td><td>coll-od-ion</td><td>co̊ll-ōd-io̊n</td><td>n. a syrupy solution used as a coating for wounds or films</td></tr>
 <tr><td>collarless</td><td>collårlėss</td><td>coll-ar-less</td><td>coll-år-lėss</td><td>a. without a collar</td></tr>
 <tr><td>collars</td><td>collårṡ</td><td>coll-ar-s</td><td>coll-år-ṡ</td><td></td></tr>
+<tr><td>accolade</td><td>acco̊lāde</td><td>ac-col-ade</td><td>ac-co̊l-āde</td><td>n a tangible symbol signifying approval or distinction</td></tr>
 <tr><td>decollate</td><td>dėco̊llāte</td><td>de-coll-ate</td><td>dė-co̊ll-āte</td><td>vt. to behead</td></tr>
+<tr><td>decolletage</td><td>dècoll𝕖tàge</td><td>de-coll-et-age</td><td>dè-coll-𝕖t-àge</td><td>n. a low-cut neckline on a woman&#x27;s dress</td></tr>
 <tr><td>collard</td><td>collàrd</td><td>collard</td><td>collàrd</td><td>n. a variety of kale having smooth leaves</td></tr>
 <tr><td>collards</td><td>collàrdṡ</td><td>collard-s</td><td>collàrd-ṡ</td><td>n. kale that has smooth leaves</td></tr>
-<tr><td>collateral</td><td>co̊llate̊rål</td><td>collat-er-al</td><td>co̊llat-e̊r-ål</td><td>n. property pledged as security for a loan<br>a. additional but secondary</td></tr>
-<tr><td>collateralized</td><td>co̊llate̊rålīz𝕖d</td><td>collat-er-al-iz-ed</td><td>co̊llat-e̊r-ål-īz-𝕖d</td><td>v pledge as a collateral</td></tr>
-<tr><td>collegian</td><td>co̊llēgiån</td><td>colleg-ian</td><td>co̊llēg-iån</td><td>n. a student at a college or university</td></tr>
-<tr><td>collegium</td><td>co̊llēgiům</td><td>colleg-ium</td><td>co̊llēg-iům</td><td>n. a group of people acting together for a common purpose</td></tr>
-<tr><td>collegial</td><td>co̊llēgiål</td><td>colleg-i-al</td><td>co̊llēg-i-ål</td><td>a. characterized by authority vested equally among colleagues</td></tr>
-<tr><td>collegiate</td><td>co̊llēgiåte</td><td>colleg-i-ate</td><td>co̊llēg-i-åte</td><td>a. of or resembling or typical of a college or college students</td></tr>
-<tr><td>intercollegiate</td><td>inte̊rco̊llēgiåte</td><td>inter-colleg-i-ate</td><td>inte̊r-co̊llēg-i-åte</td><td>a. used of competition between colleges or universities</td></tr>
-<tr><td>collet</td><td>collėt</td><td>collet</td><td>collėt</td><td>n. a band or collar that holds an individual stone in a jewelry setting</td></tr>
-<tr><td>collier</td><td>collie̊r</td><td>colli-er</td><td>colli-e̊r</td><td>n. someone who works in a coal mine</td></tr>
-<tr><td>colliery</td><td>collie̊rẏ</td><td>colli-er-y</td><td>colli-e̊r-ẏ</td><td>n. a coal mine with all the buildings and equipment connected with it</td></tr>
-<tr><td>supercollider</td><td>sūpe̊rco̊llīde̊r</td><td>super-col-lid-er</td><td>sūpe̊r-co̊l-līd-e̊r</td><td>n. a large particle accelerator used in high-energy physics research</td></tr>
 <tr><td>collie</td><td>collie</td><td>collie</td><td>collie</td><td>n. a sheepdog with a long ruff and narrow head</td></tr>
-<tr><td>collimate</td><td>collimāte</td><td>collim-ate</td><td>collim-āte</td><td>v. adjust the line of sight of (an optical instrument)</td></tr>
-<tr><td>collimation</td><td>collimātio̊n</td><td>collim-at-ion</td><td>collim-āt-io̊n</td><td>n. the accurate adjustment of the line of sight of a telescope</td></tr>
-<tr><td>collimator</td><td>collimāto̊r</td><td>collim-at-or</td><td>collim-āt-o̊r</td><td>n. an optical device that produces a parallel beam of light</td></tr>
-<tr><td>collodion</td><td>co̊llōdio̊n</td><td>collod-ion</td><td>co̊llōd-io̊n</td><td>n. a syrupy solution used as a coating for wounds or films</td></tr>
-<tr><td>colloquy</td><td>collo̊quẏ</td><td>colloqu-y</td><td>collo̊qu-ẏ</td><td>n. a formal conversation or discussion</td></tr>
-<tr><td>colloquial</td><td>co̊llōquiål</td><td>colloqu-i-al</td><td>co̊llōqu-i-ål</td><td>a. characteristic of informal spoken language or conversation</td></tr>
-<tr><td>colloquialism</td><td>co̊llōquiåliṡm</td><td>colloqu-i-al-ism</td><td>co̊llōqu-i-ål-iṡm</td><td>n. a colloquial expression; characteristic of informal speech</td></tr>
-<tr><td>colloquially</td><td>co̊llōquiållẏ</td><td>colloqu-i-al-ly</td><td>co̊llōqu-i-ål-lẏ</td><td>adv. with the use of colloquial expressions</td></tr>
-<tr><td>colobus</td><td>colobůs</td><td>colobus</td><td>colobůs</td><td>n. arboreal monkey of western and central Africa with long silky fur and reduced thumbs</td></tr>
+<tr><td>colobus</td><td>colobůs</td><td>colob-us</td><td>colob-ůs</td><td>n. arboreal monkey of western and central Africa with long silky fur and reduced thumbs</td></tr>
 <tr><td>cologne</td><td>co̊lō𝕘ne</td><td>cologne</td><td>co̊lō𝕘ne</td><td>n. a perfumed liquid; a city in Germany</td></tr>
 <tr><td>colognes</td><td>co̊lō𝕘n𝕖ṡ</td><td>cologne-s</td><td>co̊lō𝕘n𝕖-ṡ</td><td></td></tr>
 <tr><td>Colombia</td><td>Co̊lômbiå</td><td>Colomb-ia</td><td>Co̊lômb-iå</td><td>n. a country in South America</td></tr>
@@ -3359,11 +3319,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>colon</td><td>cōlo̊n</td><td>colon</td><td>cōlo̊n</td><td>n. the part of the large intestine between the cecum and the rectum<br>n. a punctuation mark (:) used to introduce a list or explanation</td></tr>
 <tr><td>colonnade</td><td>colo̊nnāde</td><td>colonn-ade</td><td>colo̊nn-āde</td><td>n. structure consisting of a row of evenly spaced columns</td></tr>
 <tr><td>colonel</td><td>co̊lo̊ne̊l</td><td>colon-el</td><td>co̊lo̊n-e̊l</td><td>n. a senior military officer rank</td></tr>
-<tr><td>colonnaded</td><td>colo̊nnādėd</td><td>colonnad-ed</td><td>colo̊nnād-ėd</td><td>a. having a series of columns arranged at regular intervals</td></tr>
+<tr><td>colitis</td><td>co̊lītis</td><td>col-itis</td><td>co̊l-ītis</td><td>n. inflammation of the colon</td></tr>
 <tr><td>colonia</td><td>co̊lōniå</td><td>colon-ia</td><td>co̊lōn-iå</td><td>n. a Mexican-American settlement or neighborhood</td></tr>
 <tr><td>colonic</td><td>co̊lonic</td><td>colon-ic</td><td>co̊lon-ic</td><td>a. of or relating to the colon</td></tr>
 <tr><td>colons</td><td>cōlo̊nṡ</td><td>colon-s</td><td>cōlo̊n-ṡ</td><td></td></tr>
 <tr><td>colony</td><td>colo̊nẏ</td><td>colon-y</td><td>colo̊n-ẏ</td><td>n. a country or area under the political control of another country<br>n. a group of organisms living together</td></tr>
+<tr><td>colonnaded</td><td>colo̊nnādėd</td><td>colonn-ad-ed</td><td>colo̊nn-ād-ėd</td><td>a. having a series of columns arranged at regular intervals</td></tr>
 <tr><td>colonial</td><td>co̊lōniål</td><td>col-on-ial</td><td>co̊l-ōn-iål</td><td>a. relating to a colony or colonies</td></tr>
 <tr><td>colonist</td><td>colo̊nist</td><td>col-on-ist</td><td>col-o̊n-ist</td><td>n. a person who settles in a new colony or moves into a new country</td></tr>
 <tr><td>colonize</td><td>colo̊nīze</td><td>col-on-ize</td><td>col-o̊n-īze</td><td>v. settle as a colony; establish a colony</td></tr>
@@ -3375,9 +3336,13 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>colonizing</td><td>colo̊nīzing</td><td>col-on-iz-ing</td><td>col-o̊n-īz-ing</td><td>v. establish a colony in; settle as colonists</td></tr>
 <tr><td>colonization</td><td>colo̊nīzātio̊n</td><td>col-on-iz-at-ion</td><td>col-o̊n-īz-āt-io̊n</td><td>n. the act of establishing control over a country or area</td></tr>
 <tr><td>decolonize</td><td>dėcolo̊nīze</td><td>de-col-on-ize</td><td>dė-col-o̊n-īze</td><td>v. grant independence to (a former colony)</td></tr>
+<tr><td>decolonized</td><td>dėcolo̊nīz𝕖d</td><td>de-col-on-iz-ed</td><td>dė-col-o̊n-īz-𝕖d</td><td>v grant independence to (a former colony)</td></tr>
 <tr><td>decolonizing</td><td>dėcolo̊nīzing</td><td>de-col-on-iz-ing</td><td>dė-col-o̊n-īz-ing</td><td>v. grant independence to (a former colony)</td></tr>
 <tr><td>decolonization</td><td>dėcolo̊nīzātio̊n</td><td>de-col-on-iz-at-ion</td><td>dė-col-o̊n-īz-āt-io̊n</td><td>n. the action of changing from colonial to independent status</td></tr>
-<tr><td>precolonial</td><td>prēco̊lōniål</td><td>pre-col-on-i-al</td><td>prē-co̊l-ōn-i-ål</td><td>a. of or relating to the period before colonization</td></tr>
+<tr><td>postcolonial</td><td>pōstco̊lōniål</td><td>post-col-on-ial</td><td>pōst-co̊l-ōn-iål</td><td>a. relating to the period after colonial rule</td></tr>
+<tr><td>precolonial</td><td>prēco̊lōniål</td><td>pre-col-on-ial</td><td>prē-co̊l-ōn-iål</td><td>a. of or relating to the period before colonization</td></tr>
+<tr><td>recolonize</td><td>rėcolo̊nīze</td><td>re-col-on-ize</td><td>rė-col-o̊n-īze</td><td>v. to colonize again</td></tr>
+<tr><td>recolonization</td><td>rėcolo̊nīzātio̊n</td><td>re-col-on-iz-at-ion</td><td>rė-col-o̊n-īz-āt-io̊n</td><td>n. the act of colonizing again</td></tr>
 <tr><td>semicolon</td><td>semicōlo̊n</td><td>semi-colon</td><td>semi-cōlo̊n</td><td>n. a punctuation mark (;)</td></tr>
 <tr><td>color</td><td>côlo̊r</td><td>color</td><td>côlo̊r</td><td>n. the property possessed by an object of producing different sensations on the eye<br>vt. to change the color of something</td></tr>
 <tr><td>colorant</td><td>côlo̊rånt</td><td>color-ant</td><td>côlo̊r-ånt</td><td>n. a substance used to impart color</td></tr>
@@ -3386,33 +3351,39 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>coloring</td><td>côlo̊ring</td><td>color-ing</td><td>côlo̊r-ing</td><td>n. a digestible substance used to give color to food<br>n. the act or process of changing the color of something</td></tr>
 <tr><td>colorist</td><td>côlo̊rist</td><td>color-ist</td><td>côlo̊r-ist</td><td>n. a painter able to achieve special effects with color</td></tr>
 <tr><td>colorless</td><td>côlo̊rlėss</td><td>color-less</td><td>côlo̊r-lėss</td><td>a. lacking in variety and interest<br>a. weak in color; not colorful</td></tr>
+<tr><td>colour</td><td>côlo̊ur</td><td>col-our</td><td>côl-o̊ur</td><td>n. the property possessed by objects of producing different sensations on the eye<br>v. to apply color to</td></tr>
 <tr><td>colors</td><td>côlo̊rṡ</td><td>color-s</td><td>côlo̊r-ṡ</td><td></td></tr>
+<tr><td>colour-blind</td><td></td><td>col-our-blind</td><td></td><td>a. unable to distinguish certain colors</td></tr>
 <tr><td>colorized</td><td>côlo̊rīz𝕖d</td><td>color-iz-ed</td><td>côlo̊r-īz-𝕖d</td><td>v. add color to</td></tr>
+<tr><td>coloured</td><td>côlo̊ur𝕖d</td><td>col-our-ed</td><td>côl-o̊ur-𝕖d</td><td>a. having color<br>v. to add color to</td></tr>
+<tr><td>colourful</td><td>côlo̊urfůl</td><td>col-our-ful</td><td>côl-o̊ur-fůl</td><td>a striking in variety and interest<br>a having striking color</td></tr>
 <tr><td>coloration</td><td>côlo̊rātio̊n</td><td>color-at-ion</td><td>côlo̊r-āt-io̊n</td><td>n. appearance with regard to color</td></tr>
 <tr><td>coloristic</td><td>côlo̊ristic</td><td>color-ist-ic</td><td>côlo̊r-ist-ic</td><td>a. of or relating to color or the use of color</td></tr>
+<tr><td>colouring</td><td>côlo̊uring</td><td>col-our-ing</td><td>côl-o̊ur-ing</td><td>n. a visual attribute resulting from the light objects emit, transmit or reflect</td></tr>
 <tr><td>colorfully</td><td>côlo̊rfůllẏ</td><td>color-ful-ly</td><td>côlo̊r-fůl-lẏ</td><td>adv. in a colorful manner</td></tr>
+<tr><td>colourless</td><td>côlo̊urlėss</td><td>col-our-less</td><td>côl-o̊ur-lėss</td><td>a. having no color; dull and uninteresting</td></tr>
 <tr><td>coloratura</td><td>côlo̊ratůrå</td><td>color-at-ura</td><td>côlo̊r-at-ůrå</td><td>n. a lyric soprano who specializes in coloratura vocal music<br>n. singing with florid ornamentation</td></tr>
+<tr><td>discolor</td><td>discôlo̊r</td><td>dis-color</td><td>dis-côlo̊r</td><td>v. to change the color of; to fade</td></tr>
 <tr><td>discolored</td><td>discôlo̊r𝕖d</td><td>dis-color-ed</td><td>dis-côlo̊r-𝕖d</td><td>v. lose color or become colorless<br>v. cause to lose or change color</td></tr>
 <tr><td>discoloration</td><td>discôlo̊rātio̊n</td><td>dis-color-at-ion</td><td>dis-côlo̊r-āt-io̊n</td><td>n. the act of changing the natural color of something, making it duller or faded</td></tr>
 <tr><td>multicolored</td><td>mûlticôlo̊r𝕖d</td><td>multi-color-ed</td><td>mûlti-côlo̊r-𝕖d</td><td>a. having many colors</td></tr>
+<tr><td>tricolor</td><td>trīcôlo̊r</td><td>tri-color</td><td>trī-côlo̊r</td><td>n. a flag having three colored stripes (especially the French flag)<br>a. having three colors</td></tr>
 <tr><td>uncolored</td><td>ûncôlo̊r𝕖d</td><td>un-color-ed</td><td>ûn-côlo̊r-𝕖d</td><td>a. without color</td></tr>
 <tr><td>technicolor</td><td>tec𝕙nicôlo̊r</td><td>techn-i-color</td><td>tec𝕙n-i-côlo̊r</td><td>n. a trademarked method of making color motion pictures<br>a. brilliantly or excessively colorful</td></tr>
 <tr><td>versicolor</td><td>ve̊rsicôlo̊r</td><td>vers-i-color</td><td>ve̊rs-i-côlo̊r</td><td>a. changing in color; having various colors</td></tr>
 <tr><td>colossal</td><td>co̊lossål</td><td>coloss-al</td><td>co̊loss-ål</td><td>a. so great in size or force or extent as to elicit awe</td></tr>
-<tr><td>colosseum</td><td>colo̊ssēům</td><td>colosse-um</td><td>colo̊ssē-ům</td><td>n. a large amphitheater in Rome</td></tr>
 <tr><td>colossus</td><td>co̊lossůs</td><td>coloss-us</td><td>co̊loss-ůs</td><td>n. a person of exceptional importance and reputation</td></tr>
 <tr><td>colossally</td><td>co̊lossållẏ</td><td>coloss-al-ly</td><td>co̊loss-ål-lẏ</td><td>adv. to a massive degree</td></tr>
+<tr><td>coliseum</td><td>coli̊sēům</td><td>colis-e-um</td><td>coli̊s-ē-ům</td><td>n. a large oval stadium with tiers of seats; an arena for contests and spectacles</td></tr>
+<tr><td>colosseum</td><td>colo̊ssēům</td><td>coloss-e-um</td><td>colo̊ss-ē-ům</td><td>n. a large amphitheater in Rome</td></tr>
 <tr><td>colostrum</td><td>colostrům</td><td>colostr-um</td><td>colostr-ům</td><td>n. milky fluid secreted for the first day or two after parturition</td></tr>
-<tr><td>coloured</td><td>côlo̊ur𝕖d</td><td>colour-ed</td><td>côlo̊ur-𝕖d</td><td>a. having color<br>v. to add color to</td></tr>
-<tr><td>colourful</td><td>côlo̊urfůl</td><td>colour-ful</td><td>côlo̊ur-fůl</td><td>a striking in variety and interest<br>a having striking color</td></tr>
-<tr><td>colouring</td><td>côlo̊uring</td><td>colour-ing</td><td>côlo̊ur-ing</td><td>n. a visual attribute resulting from the light objects emit, transmit or reflect</td></tr>
 <tr><td>colt</td><td>cōlt</td><td>colt</td><td>cōlt</td><td>n. a young male horse under the age of four</td></tr>
 <tr><td>coltish</td><td>cōltish</td><td>colt-ish</td><td>cōlt-ish</td><td>a. given to merry frolicking</td></tr>
 <tr><td>colubrine</td><td>colūbrĩne</td><td>colubr-ine</td><td>colūbr-ĩne</td><td>a. like a snake; serpentine</td></tr>
-<tr><td>columbarium</td><td>colůmbāriům</td><td>columb-arium</td><td>colůmb-āriům</td><td>n. a niche for a funeral urn containing the ashes of the cremated dead</td></tr>
 <tr><td>Columbia</td><td>Co̊lûmbiå</td><td>Columb-ia</td><td>Co̊lûmb-iå</td><td>n. a country in South America; a city in Missouri, USA</td></tr>
+<tr><td>columbian</td><td>co̊lûmbiån</td><td>columb-ian</td><td>co̊lûmb-iån</td><td>a. relating to the United States or to Christopher Columbus</td></tr>
 <tr><td>columbine</td><td>colůmbīne</td><td>columb-ine</td><td>colůmb-īne</td><td>n. a plant of the genus Aquilegia with showy spurred flowers; temperate regions</td></tr>
-<tr><td>columbian</td><td>co̊lûmbiån</td><td>col-umb-ian</td><td>co̊l-ûmb-iån</td><td>a. relating to the United States or to Christopher Columbus</td></tr>
+<tr><td>columbarium</td><td>colůmbāriům</td><td>columb-ar-ium</td><td>colůmb-ār-iům</td><td>n. a niche for a funeral urn containing the ashes of the cremated dead</td></tr>
 <tr><td>column</td><td>colůmn</td><td>column</td><td>colůmn</td><td>n. a vertical pillar used to support a building<br>n. a regular article in a newspaper or magazine<br>n. a vertical list of numbers or data</td></tr>
 <tr><td>columnar</td><td>colůmnàr</td><td>column-ar</td><td>colůmn-àr</td><td>a. characterized by columns</td></tr>
 <tr><td>columned</td><td>colům𝕟𝕖d</td><td>column-ed</td><td>colům𝕟-𝕖d</td><td>a. having or resembling columns of a specified kind</td></tr>
@@ -3422,22 +3393,18 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>comical</td><td>comicål</td><td>com-ic-al</td><td>com-ic-ål</td><td>a. funny or amusing in a ridiculous way</td></tr>
 <tr><td>comics</td><td>comics</td><td>com-ic-s</td><td>com-ic-s</td><td></td></tr>
 <tr><td>comically</td><td>comicållẏ</td><td>com-ic-al-ly</td><td>com-ic-ål-lẏ</td><td>adv. in a comical manner</td></tr>
+<tr><td>encomium</td><td>encōmiům</td><td>en-com-ium</td><td>en-cōm-iům</td><td>n. a formal expression of praise</td></tr>
 <tr><td>encomiast</td><td>encōmiast</td><td>en-com-i-ast</td><td>en-cōm-i-ast</td><td>n. a person who praises or extols</td></tr>
 <tr><td>encomiastic</td><td>encōmiastic</td><td>en-com-i-ast-ic</td><td>en-cōm-i-ast-ic</td><td>a. expressing high praise; eulogistic</td></tr>
-<tr><td>intercom</td><td>inte̊rcom</td><td>inter-com</td><td>inte̊r-com</td><td>n. a communication system linking different rooms</td></tr>
-<tr><td>telecom</td><td>telėcom</td><td>tele-com</td><td>telė-com</td><td>n. telecommunications</td></tr>
 <tr><td>nosocomial</td><td>noso̊cōmiål</td><td>nos-o-com-i-al</td><td>nos-o̊-cōm-i-ål</td><td>a. taking place or originating in a hospital</td></tr>
-<tr><td>tragicomedy</td><td>tragicome̊dẏ</td><td>trag-i-com-ed-y</td><td>trag-i-com-e̊d-ẏ</td><td>n. a dramatic work combining elements of both tragedy and comedy</td></tr>
 <tr><td>coma</td><td>cōmå</td><td>coma</td><td>cōmå</td><td>n. a state of deep unconsciousness</td></tr>
 <tr><td>comal</td><td>cōmål</td><td>com-al</td><td>cōm-ål</td><td>a. having a tuft or tufts of hair (of certain seeds)<br>n. a flat griddle used in Latin American cooking</td></tr>
+<tr><td>comatose</td><td>cōmåtōse</td><td>comat-ose</td><td>cōmåt-ōse</td><td>a. in a state of deep and usually prolonged unconsciousness</td></tr>
 <tr><td>comas</td><td>cōmåṡ</td><td>coma-s</td><td>cōmå-ṡ</td><td></td></tr>
-<tr><td>comatose</td><td>cōmåtōse</td><td>coma-tose</td><td>cōmå-tōse</td><td>a. in a state of deep and usually prolonged unconsciousness</td></tr>
-<tr><td>comandante</td><td>cōmandàntè</td><td>comandante</td><td>cōmandàntè</td><td>n. a commanding officer or commander</td></tr>
 <tr><td>comb</td><td>cōm𝕓</td><td>comb</td><td>cōm𝕓</td><td>n. a device with narrow teeth for arranging hair<br>v. to arrange with a comb</td></tr>
 <tr><td>combed</td><td>cōm𝕓𝕖d</td><td>comb-ed</td><td>cōm𝕓-𝕖d</td><td>a. (of hair) made tidy with a comb</td></tr>
 <tr><td>comber</td><td>cōm𝕓e̊r</td><td>comb-er</td><td>cōm𝕓-e̊r</td><td>n. a person who separates and straightens the fibers of cotton or wool<br>n. a long curling sea wave<br>n. a machine that separates and straightens the fibers of cotton or wool</td></tr>
 <tr><td>combing</td><td>cōm𝕓ing</td><td>comb-ing</td><td>cōm𝕓-ing</td><td>n. the act of drawing a comb through hair<br>v. straighten with a comb</td></tr>
-<tr><td>combo</td><td>combō</td><td>comb-o</td><td>comb-ō</td><td>n. a small band of musicians; a combination of different things</td></tr>
 <tr><td>combs</td><td>cōm𝕓ṡ</td><td>comb-s</td><td>cōm𝕓-ṡ</td><td></td></tr>
 <tr><td>catacomb</td><td>catåcōm𝕓</td><td>cata-comb</td><td>catå-cōm𝕓</td><td>n. an underground tunnel with recesses where bodies were buried</td></tr>
 <tr><td>uncombed</td><td>ûncōm𝕓𝕖d</td><td>un-comb-ed</td><td>ûn-cōm𝕓-𝕖d</td><td>a. (of hair) not combed; untidy</td></tr>
@@ -3453,10 +3420,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>becoming</td><td>bėcôming</td><td>be-com-ing</td><td>bė-côm-ing</td><td>a. according with custom or propriety<br>a. displaying or setting off to best advantage</td></tr>
 <tr><td>becomes</td><td>bėcôm𝕖ṡ</td><td>be-come-s</td><td>bė-côm𝕖-ṡ</td><td></td></tr>
 <tr><td>income</td><td>incôme</td><td>in-come</td><td>in-côme</td><td>n. money received from work or investments</td></tr>
-<tr><td>incomer</td><td>incôme̊r</td><td>in-comer</td><td>in-côme̊r</td><td>n. someone who arrives, especially as a new resident</td></tr>
-<tr><td>incoming</td><td>incôming</td><td>in-coming</td><td>in-côming</td><td>a. coming in; arriving<br>a. about to begin a term of office</td></tr>
+<tr><td>incomer</td><td>incôme̊r</td><td>in-com-er</td><td>in-côm-e̊r</td><td>n. someone who arrives, especially as a new resident</td></tr>
+<tr><td>incoming</td><td>incôming</td><td>in-com-ing</td><td>in-côm-ing</td><td>a. coming in; arriving<br>a. about to begin a term of office</td></tr>
 <tr><td>incomes</td><td>incôm𝕖ṡ</td><td>in-come-s</td><td>in-côm𝕖-ṡ</td><td></td></tr>
-<tr><td>oncoming</td><td>oncôming</td><td>on-coming</td><td>on-côming</td><td>a. moving toward one<br>n. the approach of something</td></tr>
+<tr><td>oncoming</td><td>oncôming</td><td>on-com-ing</td><td>on-côm-ing</td><td>a. moving toward one<br>n. the approach of something</td></tr>
 <tr><td>upcoming</td><td>ûpcôming</td><td>up-com-ing</td><td>ûp-côm-ing</td><td>a. happening or appearing soon</td></tr>
 <tr><td>welcome</td><td>welco̊me</td><td>wel-come</td><td>wel-co̊me</td><td>v. greet someone in a polite or friendly way<br>a. gladly received<br>n. a friendly greeting</td></tr>
 <tr><td>welcomed</td><td>welcôm𝕖d</td><td>wel-com-ed</td><td>wel-côm-𝕖d</td><td></td></tr>
@@ -3464,105 +3431,69 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>welcomes</td><td>welcôm𝕖ṡ</td><td>wel-come-s</td><td>wel-côm𝕖-ṡ</td><td></td></tr>
 <tr><td>unbecoming</td><td>ûnbėcôming</td><td>un-be-com-ing</td><td>ûn-bė-côm-ing</td><td>a. not in keeping with accepted standards of what is right or proper</td></tr>
 <tr><td>unwelcome</td><td>ûnwelcôme</td><td>un-wel-come</td><td>ûn-wel-côme</td><td>a. not welcome; not giving pleasure or received with pleasure</td></tr>
-<tr><td>became</td><td>bėcāme</td><td>became</td><td>bėcāme</td><td></td></tr>
+<tr><td>became</td><td>bėcāme</td><td>be-came</td><td>bė-cāme</td><td></td></tr>
 <tr><td>came</td><td>cāme</td><td>came</td><td>cāme</td><td></td></tr>
 <tr><td>comedic</td><td>co̊mēdic</td><td>com-ed-ic</td><td>co̊m-ēd-ic</td><td>a. relating to or characteristic of comedy</td></tr>
 <tr><td>comedienne</td><td>co̊mēdie̊nne</td><td>com-ed-ienne</td><td>co̊m-ēd-ie̊nne</td><td>n. a female actor in a comedy<br>n. a female comedian</td></tr>
 <tr><td>comedies</td><td>come̊di𝕖ṡ</td><td>com-ed-ies</td><td>com-e̊d-i𝕖ṡ</td><td></td></tr>
 <tr><td>comedy</td><td>comėdẏ</td><td>com-ed-y</td><td>com-ėd-ẏ</td><td>n. a play, movie, or other work that is intended to be humorous</td></tr>
 <tr><td>comedian</td><td>co̊mēdiån</td><td>com-ed-i-an</td><td>co̊m-ēd-i-ån</td><td>n. a professional performer who tells jokes and performs comical acts</td></tr>
-<tr><td>comedians</td><td>co̊mēdiånṡ</td><td>comed-i-an-s</td><td>co̊mēd-i-ån-ṡ</td><td></td></tr>
-<tr><td>comediennes</td><td>co̊mēdiēnn𝕖ṡ</td><td>comed-i-enne-s</td><td>co̊mēd-i-ēnn𝕖-ṡ</td><td></td></tr>
+<tr><td>comedians</td><td>co̊mēdiånṡ</td><td>com-ed-i-an-s</td><td>co̊m-ēd-i-ån-ṡ</td><td></td></tr>
+<tr><td>comediennes</td><td>co̊mēdiēnn𝕖ṡ</td><td>com-ed-i-enne-s</td><td>co̊m-ēd-i-ēnn𝕖-ṡ</td><td></td></tr>
+<tr><td>tragicomedy</td><td>tragicome̊dẏ</td><td>trag-i-com-ed-y</td><td>trag-i-com-e̊d-ẏ</td><td>n. a dramatic work combining elements of both tragedy and comedy</td></tr>
 <tr><td>comet</td><td>comėt</td><td>comet</td><td>comėt</td><td>n. a celestial object of ice and dust traveling around the sun in an elliptical orbit</td></tr>
 <tr><td>cometary</td><td>comėtårẏ</td><td>comet-ary</td><td>comėt-årẏ</td><td>a. of or relating to or resembling a comet</td></tr>
-<tr><td>comfy</td><td>cômfẏ</td><td>comf-y</td><td>cômf-ẏ</td><td>a providing or experiencing physical well-being or relief (`comfy&#x27; is informal)</td></tr>
 <tr><td>comity</td><td>comitẏ</td><td>com-ity</td><td>com-itẏ</td><td>n. a state or atmosphere of harmony or mutual civility and respect</td></tr>
 <tr><td>concomitant</td><td>co̊ncomitånt</td><td>con-comit-ant</td><td>co̊n-comit-ånt</td><td>a. occurring or existing at the same time<br>n. an event that accompanies another</td></tr>
 <tr><td>concomitantly</td><td>co̊ncomitåntlẏ</td><td>con-comit-ant-ly</td><td>co̊n-comit-ånt-lẏ</td><td>adv. at the same time; concurrently</td></tr>
-<tr><td>encomium</td><td>encōmiům</td><td>en-comium</td><td>en-cōmiům</td><td>n. a formal expression of praise</td></tr>
-<tr><td>commie</td><td>commie</td><td>comm-ie</td><td>comm-ie</td><td>n. a socialist who advocates communism</td></tr>
 <tr><td>comma</td><td>commå</td><td>comma</td><td>commå</td><td>n. a punctuation mark (,) used to separate elements</td></tr>
-<tr><td>commo</td><td>co̊mmō</td><td>commo</td><td>co̊mmō</td><td>n. short for communications</td></tr>
 <tr><td>comp</td><td>comp</td><td>comp</td><td>comp</td><td>n. short for competition</td></tr>
 <tr><td>compo</td><td>co̊mpō</td><td>comp-o</td><td>co̊mp-ō</td><td>n. a mixture of materials</td></tr>
 <tr><td>con</td><td>con</td><td>con</td><td>con</td><td>n. an argument against something<br>adv. against; in opposition<br>vt. to trick or deceive</td></tr>
-<tr><td>conic</td><td>conic</td><td>con-ic</td><td>con-ic</td><td>a. relating to or resembling a cone</td></tr>
+<tr><td>conning</td><td>conning</td><td>conn-ing</td><td>conn-ing</td><td>v. deprive of by deceit<br>v. commit to memory; learn by heart</td></tr>
 <tr><td>cons</td><td>conṡ</td><td>con-s</td><td>con-ṡ</td><td></td></tr>
-<tr><td>conical</td><td>conicål</td><td>con-ic-al</td><td>con-ic-ål</td><td>a. relating to or resembling a cone</td></tr>
-<tr><td>neocon</td><td>nēōcon</td><td>neo-con</td><td>nēō-con</td><td>n. a conservative who subscribes to neoconservatism</td></tr>
-<tr><td>recon</td><td>rēcon</td><td>re-con</td><td>rē-con</td><td>n. reconnaissance (informal)</td></tr>
+<tr><td>fluconazole</td><td>flūco̊nazōle</td><td>flu-con-azole</td><td>flū-co̊n-azōle</td><td>n. an antifungal drug used to treat fungal infections</td></tr>
 <tr><td>conch</td><td>conch</td><td>conch</td><td>conch</td><td>n. a tropical marine gastropod with a spiral shell</td></tr>
+<tr><td>concha</td><td>conchå</td><td>conch-a</td><td>conch-å</td><td>n. (anatomy) a structure that resembles a shell in shape</td></tr>
 <tr><td>conchology</td><td>co̊nc𝕙olo̊gẏ</td><td>conch-o-log-y</td><td>co̊nc𝕙-o-lo̊g-ẏ</td><td>n. the study or collection of shells</td></tr>
-<tr><td>concha</td><td>conchå</td><td>concha</td><td>conchå</td><td>n. (anatomy) a structure that resembles a shell in shape</td></tr>
-<tr><td>preconditioning</td><td>prēco̊nditio̊ning</td><td>pre-cond-it-ion-ing</td><td>prē-co̊nd-it-io̊n-ing</td><td>n. the process of putting into the required condition beforehand</td></tr>
-<tr><td>condiment</td><td>condime̊nt</td><td>condi-ment</td><td>condi-me̊nt</td><td>n. a preparation to enhance flavor or enjoyment</td></tr>
-<tr><td>recondite</td><td>reco̊ndīte</td><td>re-condit-e</td><td>re-co̊ndīt-e</td><td>a. difficult to penetrate; incomprehensible to one of ordinary understanding</td></tr>
+<tr><td>abscond</td><td>åbscond</td><td>abs-cond</td><td>åbs-cond</td><td>v. run away; usually includes taking something or somebody along</td></tr>
 <tr><td>condo</td><td>condō</td><td>condo</td><td>condō</td><td>n. an apartment in a condominium</td></tr>
 <tr><td>condoes</td><td>condo𝕖ṡ</td><td>condo-es</td><td>condo-𝕖ṡ</td><td></td></tr>
 <tr><td>condos</td><td>condōṡ</td><td>condo-s</td><td>condō-ṡ</td><td></td></tr>
 <tr><td>condom</td><td>condo̊m</td><td>condom</td><td>condo̊m</td><td>n. a thin rubber covering worn over the penis during sex to prevent pregnancy or disease</td></tr>
 <tr><td>condoms</td><td>condo̊mṡ</td><td>condom-s</td><td>condo̊m-ṡ</td><td></td></tr>
-<tr><td>condone</td><td>co̊ndōne</td><td>condone</td><td>co̊ndōne</td><td>v. to accept or allow behavior that is wrong</td></tr>
-<tr><td>condor</td><td>condor</td><td>condor</td><td>condor</td><td>n. the largest flying birds in the western hemisphere</td></tr>
 <tr><td>supracondylar</td><td>sūpråco̊ndẏlår</td><td>supra-condyl-ar</td><td>sūprå-co̊ndẏl-år</td><td>a. situated above a condyle</td></tr>
 <tr><td>condyle</td><td>co̊ndȳle</td><td>condyle</td><td>co̊ndȳle</td><td>n. a round bump on a bone where it forms a joint with another bone</td></tr>
 <tr><td>cone</td><td>cōne</td><td>cone</td><td>cōne</td><td>n. a solid shape with a round base that tapers to a point</td></tr>
+<tr><td>conic</td><td>conic</td><td>con-ic</td><td>con-ic</td><td>a. relating to or resembling a cone</td></tr>
 <tr><td>cones</td><td>cōn𝕖ṡ</td><td>cone-s</td><td>cōn𝕖-ṡ</td><td></td></tr>
-<tr><td>conestoga</td><td>conėstōgå</td><td>conestoga</td><td>conėstōgå</td><td>n. a large covered wagon used by pioneers</td></tr>
-<tr><td>confit</td><td>confi𝕥</td><td>confit</td><td>confi𝕥</td><td>n. a piece of meat cooked slowly in its own fat</td></tr>
-<tr><td>confrere</td><td>confrere</td><td>confrere</td><td>confrere</td><td>n. a person who is member of one&#x27;s class or profession</td></tr>
-<tr><td>confucian</td><td>co̊nfūciån</td><td>confucian</td><td>co̊nfūciån</td><td>n. a follower of Confucianism<br>a. of or relating to Confucius or his teachings</td></tr>
-<tr><td>conga</td><td>congå</td><td>conga</td><td>congå</td><td>n. a Latin American dance of 3 steps and a kick by people in single file<br>v. dance the conga</td></tr>
+<tr><td>conical</td><td>conicål</td><td>con-ic-al</td><td>con-ic-ål</td><td>a. relating to or resembling a cone</td></tr>
+<tr><td>conifer</td><td>co̊nife̊r</td><td>con-i-fer</td><td>co̊n-i-fe̊r</td><td>n. any gymnospermous tree or shrub bearing cones</td></tr>
+<tr><td>coniferous</td><td>co̊nife̊ro̊us</td><td>con-i-fer-ous</td><td>co̊n-i-fe̊r-o̊us</td><td>a. of or relating to or part of trees or shrubs bearing cones and evergreen leaves</td></tr>
+<tr><td>confucian</td><td>co̊nfūciån</td><td>confuc-ian</td><td>co̊nfūc-iån</td><td>n. a follower of Confucianism<br>a. of or relating to Confucius or his teachings</td></tr>
 <tr><td>conge</td><td>congè</td><td>conge</td><td>congè</td><td>n. permission to leave; a dismissal</td></tr>
 <tr><td>congee</td><td>co̊ngēe</td><td>congee</td><td>co̊ngēe</td><td>n. a Chinese rice porridge<br>v. take leave with a formal bow</td></tr>
-<tr><td>congeries</td><td>co̊nge̊ri𝕖ṡ</td><td>congeries</td><td>co̊nge̊ri𝕖ṡ</td><td>n. a sum total of many heterogenous things taken together</td></tr>
-<tr><td>decongestant</td><td>dēco̊ngestånt</td><td>de-congest-ant</td><td>dē-co̊ngest-ånt</td><td>n. a drug that decreases pulmonary congestion</td></tr>
+<tr><td>conga</td><td>congå</td><td>cong-a</td><td>cong-å</td><td>n. a Latin American dance of 3 steps and a kick by people in single file<br>v. dance the conga</td></tr>
 <tr><td>congolese</td><td>congōlēṡe</td><td>congol-ese</td><td>congōl-ēṡe</td><td>n. a native or inhabitant of Congo<br>a. of or relating to Congo</td></tr>
-<tr><td>conifer</td><td>co̊nife̊r</td><td>conifer</td><td>co̊nife̊r</td><td>n. any gymnospermous tree or shrub bearing cones</td></tr>
-<tr><td>coniferous</td><td>co̊nife̊ro̊us</td><td>conifer-ous</td><td>co̊nife̊r-o̊us</td><td>a. of or relating to or part of trees or shrubs bearing cones and evergreen leaves</td></tr>
 <tr><td>conk</td><td>conk</td><td>conk</td><td>conk</td><td>n. informal term for the nose<br>v. hit, especially on the head</td></tr>
-<tr><td>conning</td><td>conning</td><td>conn-ing</td><td>conn-ing</td><td>v. deprive of by deceit<br>v. commit to memory; learn by heart</td></tr>
-<tr><td>connecticut</td><td>co̊nne𝕔ticůt</td><td>connecticut</td><td>co̊nne𝕔ticůt</td><td>n. a state in the northeastern United States</td></tr>
-<tr><td>connoisseur</td><td>conno̊isse̊ur</td><td>connoisseur</td><td>conno̊isse̊ur</td><td>n. an expert judge in matters of taste</td></tr>
-<tr><td>connoisseurship</td><td>conno̊isse̊urship</td><td>connoisseur-ship</td><td>conno̊isse̊ur-ship</td><td>n. love of or taste for fine objects of art</td></tr>
-<tr><td>conquistador</td><td>conq𝕦ĩstådor</td><td>conquistador</td><td>conq𝕦ĩstådor</td><td>n. an adventurer who led the Spanish conquest of Mexico and Peru in the 16th century</td></tr>
-<tr><td>consigliere</td><td>consi𝕘lie̊re̊</td><td>consigliere</td><td>consi𝕘lie̊re̊</td><td>n. a person who serves as an adviser or counselor</td></tr>
-<tr><td>disconsolate</td><td>disconso̊låte</td><td>dis-consol-ate</td><td>dis-conso̊l-åte</td><td>a. very unhappy and unable to be comforted</td></tr>
-<tr><td>inconsolable</td><td>inco̊nsōlåble</td><td>in-consol-able</td><td>in-co̊nsōl-åble</td><td>a. sad beyond comforting; incapable of being consoled</td></tr>
-<tr><td>consomme</td><td>co̊nsommè</td><td>consomme</td><td>co̊nsommè</td><td>n. clear soup usually of beef or veal or chicken</td></tr>
-<tr><td>constable</td><td>conståble</td><td>constable</td><td>conståble</td><td>n. a police officer of the lowest rank</td></tr>
-<tr><td>constantinian</td><td>constantiniån</td><td>constantin-i-an</td><td>constantin-i-ån</td><td>a. of or relating to Constantine or his reign</td></tr>
-<tr><td>proconsul</td><td>prōconsůl</td><td>pro-con-sul</td><td>prō-con-sůl</td><td>n. an official in a modern colony who has considerable administrative power<br>n. a provincial governor of consular rank in the Roman Republic</td></tr>
-<tr><td>contador</td><td>co̊ntador</td><td>contador</td><td>co̊ntador</td><td>n. (Spanish) an accountant or auditor</td></tr>
-<tr><td>decontaminate</td><td>dēco̊ntamināte</td><td>de-contamin-ate</td><td>dē-co̊ntamin-āte</td><td>v. rid of contamination</td></tr>
-<tr><td>decontamination</td><td>dēco̊ntaminātio̊n</td><td>de-contamin-at-ion</td><td>dē-co̊ntamin-āt-io̊n</td><td>n. the removal of contaminants</td></tr>
 <tr><td>conte</td><td>conte</td><td>conte</td><td>conte</td><td>n. a short story or tale</td></tr>
-<tr><td>malcontent</td><td>malcontent</td><td>mal-content</td><td>mal-content</td><td>n. a person who is discontented or disgusted</td></tr>
-<tr><td>contessa</td><td>co̊ntesså</td><td>contessa</td><td>co̊ntesså</td><td>n. an Italian countess or the wife of a count</td></tr>
-<tr><td>continuo</td><td>co̊ntinūō</td><td>continuo</td><td>co̊ntinūō</td><td>n. a bass part with numbers indicating the chords to be played</td></tr>
 <tr><td>contrary</td><td>contrårẏ</td><td>con-tr-ary</td><td>con-tr-årẏ</td><td>a. opposite in nature or character<br>n. the opposite<br>adv. in an opposite way</td></tr>
 <tr><td>contrast</td><td>contràst</td><td>con-tr-ast</td><td>con-tr-àst</td><td>n. the state of being strikingly different from something else<br>v. compare in such a way as to emphasize differences</td></tr>
 <tr><td>contrasted</td><td>co̊ntrastėd</td><td>con-tr-ast-ed</td><td>co̊n-tr-ast-ėd</td><td>v. put in opposition to show or emphasize differences</td></tr>
 <tr><td>contrarian</td><td>co̊ntrāriån</td><td>con-tr-ar-ian</td><td>co̊n-tr-ār-iån</td><td>n. an investor who goes against prevailing market wisdom<br>a. opposing popular opinion</td></tr>
 <tr><td>contrasting</td><td>co̊ntrasting</td><td>con-tr-ast-ing</td><td>co̊n-tr-ast-ing</td><td>a. strikingly different; tending to contrast</td></tr>
 <tr><td>contrastive</td><td>contràstive</td><td>con-tr-ast-ive</td><td>con-tr-àst-ive</td><td>a. of or relating to contrast<br>a. syntactically establishing a relation of contrast</td></tr>
-<tr><td>contrarily</td><td>contrårilẏ</td><td>con-tr-ari-ly</td><td>con-tr-åri-lẏ</td><td>adv. in a contrary manner</td></tr>
-<tr><td>contrariwise</td><td>contrårīwīṡe</td><td>con-tr-ari-wise</td><td>con-tr-årī-wīṡe</td><td>adv. in the opposite way<br>adv. on the contrary</td></tr>
+<tr><td>contrasty</td><td>contràstẏ</td><td>con-tr-ast-y</td><td>con-tr-àst-ẏ</td><td>a. having sharp differences between black and white</td></tr>
+<tr><td>contrarily</td><td>contrårilẏ</td><td>con-tr-ar-i-ly</td><td>con-tr-år-i-lẏ</td><td>adv. in a contrary manner</td></tr>
 <tr><td>contrariness</td><td>contrårinėss</td><td>con-tr-ar-i-ness</td><td>con-tr-år-i-nėss</td><td>n. deliberate and stubborn unruliness and resistance to guidance or discipline</td></tr>
-<tr><td>contralto</td><td>co̊ntraltō</td><td>contralto</td><td>co̊ntraltō</td><td>n. a woman singer having a contralto voice<br>n. the lowest female singing voice</td></tr>
-<tr><td>contretemps</td><td>contre̊tem𝕡𝕤</td><td>contretemps</td><td>contre̊tem𝕡𝕤</td><td>n. an awkward clash</td></tr>
-<tr><td>uncontrollable</td><td>ûnco̊ntrōllåble</td><td>un-controll-able</td><td>ûn-co̊ntrōll-åble</td><td>a. incapable of being controlled</td></tr>
-<tr><td>uncontrolled</td><td>ûnco̊ntrōll𝕖d</td><td>un-controll-ed</td><td>ûn-co̊ntrōll-𝕖d</td><td>a. not being under control; out of control</td></tr>
-<tr><td>uncontrollably</td><td>ûnco̊ntrōllåblẏ</td><td>un-controll-ab-ly</td><td>ûn-co̊ntrōll-åb-lẏ</td><td>adv. in an uncontrolled manner</td></tr>
+<tr><td>contrariwise</td><td>contrårīwīṡe</td><td>con-tr-ar-i-wise</td><td>con-tr-år-ī-wīṡe</td><td>adv. in the opposite way<br>adv. on the contrary</td></tr>
 <tr><td>conundrum</td><td>co̊nûndrům</td><td>conundrum</td><td>co̊nûndrům</td><td>n. a confusing and difficult problem or question</td></tr>
-<tr><td>convoy</td><td>convoẏ</td><td>convoy</td><td>convoẏ</td><td>n. a procession of land vehicles traveling together<br>n. a collection of merchant ships with an escort of warships</td></tr>
 <tr><td>coo</td><td>coo</td><td>coo</td><td>coo</td><td>n. the sound made by a pigeon<br>v. to speak softly or lovingly</td></tr>
 <tr><td>cooing</td><td>cooing</td><td>coo-ing</td><td>coo-ing</td><td>v. speak softly or lovingly<br>v. cry softly, as of pigeons</td></tr>
 <tr><td>cook</td><td>cook</td><td>cook</td><td>cook</td><td>n. a person who prepares and cooks food<br>v. prepare food for eating by using heat</td></tr>
 <tr><td>cookbook</td><td>cookbook</td><td>cook-book</td><td>cook-book</td><td>n. a book of recipes and cooking directions</td></tr>
 <tr><td>cooked</td><td>cook𝕖ḋ</td><td>cook-ed</td><td>cook-𝕖ḋ</td><td>a. having been prepared for eating by the application of heat</td></tr>
 <tr><td>cooker</td><td>cooke̊r</td><td>cook-er</td><td>cook-e̊r</td><td>n. a utensil or appliance for cooking food</td></tr>
-<tr><td>cookery</td><td>cooke̊rẏ</td><td>cook-ery</td><td>cook-e̊rẏ</td><td>n. the act of preparing food by the application of heat</td></tr>
 <tr><td>cookhouse</td><td>cookhòuse</td><td>cook-house</td><td>cook-hòuse</td><td>n. a detached or outdoor shelter for cooking</td></tr>
 <tr><td>cookie</td><td>cookie</td><td>cook-ie</td><td>cook-ie</td><td>n. a small flat sweet cake</td></tr>
 <tr><td>cooking</td><td>cooking</td><td>cook-ing</td><td>cook-ing</td><td>n. the act or process of preparing food by heating</td></tr>
@@ -3572,6 +3503,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cooktop</td><td>cooktop</td><td>cook-top</td><td>cook-top</td><td>n. a flat cooking surface with burners on top of a stove</td></tr>
 <tr><td>cookware</td><td>cookwāre</td><td>cook-ware</td><td>cook-wāre</td><td>n. kitchen utensils used for cooking</td></tr>
 <tr><td>cookies</td><td>cooki𝕖ṡ</td><td>cook-ie-s</td><td>cook-i𝕖-ṡ</td><td></td></tr>
+<tr><td>cookery</td><td>cooke̊rẏ</td><td>cook-er-y</td><td>cook-e̊r-ẏ</td><td>n. the act of preparing food by the application of heat</td></tr>
 <tr><td>overcook</td><td>ōve̊rcook</td><td>over-cook</td><td>ōve̊r-cook</td><td>v. to cook too long</td></tr>
 <tr><td>overcooked</td><td>ōve̊rcook𝕖ḋ</td><td>over-cook-ed</td><td>ōve̊r-cook-𝕖ḋ</td><td>v. cook too long</td></tr>
 <tr><td>precook</td><td>prēcook</td><td>pre-cook</td><td>prē-cook</td><td>v. cook beforehand so that the actual preparation won&#x27;t take long</td></tr>
@@ -3592,10 +3524,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>coolie</td><td>coolie</td><td>coolie</td><td>coolie</td><td>n. (ethnic slur) an offensive name for an unskilled Asian laborer</td></tr>
 <tr><td>coon</td><td>coon</td><td>coon</td><td>coon</td><td>n. a raccoon; an eccentric person</td></tr>
 <tr><td>coop</td><td>coop</td><td>coop</td><td>coop</td><td>n. a cage or pen for poultry; a small confined space</td></tr>
-<tr><td>cooper</td><td>coope̊r</td><td>cooper</td><td>coope̊r</td><td>n. a person who makes or repairs barrels and casks</td></tr>
+<tr><td>cooper</td><td>coope̊r</td><td>coop-er</td><td>coop-e̊r</td><td>n. a person who makes or repairs barrels and casks</td></tr>
 <tr><td>coot</td><td>coot</td><td>coot</td><td>coot</td><td>n. slate-black slow-flying birds somewhat resembling ducks</td></tr>
-<tr><td>cooter</td><td>coote̊r</td><td>coot-er</td><td>coot-e̊r</td><td>n. large river turtle of the southern United States and northern Mexico</td></tr>
 <tr><td>cooty</td><td>cootẏ</td><td>coot-y</td><td>coot-ẏ</td><td>n. a parasitic louse that infests the human body</td></tr>
+<tr><td>cooter</td><td>coote̊r</td><td>cooter</td><td>coote̊r</td><td>n. large river turtle of the southern United States and northern Mexico</td></tr>
 <tr><td>cop</td><td>cop</td><td>cop</td><td>cop</td><td>n. a police officer<br>v. arrest or catch</td></tr>
 <tr><td>cope</td><td>cōpe</td><td>cope</td><td>cōpe</td><td>vi. to deal effectively with something difficult</td></tr>
 <tr><td>copies</td><td>copi𝕖ṡ</td><td>cop-ies</td><td>cop-i𝕖ṡ</td><td></td></tr>
@@ -3609,28 +3541,35 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>copyist</td><td>copẏist</td><td>cop-y-ist</td><td>cop-ẏ-ist</td><td>n. someone employed to make written copies of documents</td></tr>
 <tr><td>copious</td><td>cōpio̊us</td><td>cop-i-ous</td><td>cōp-i-o̊us</td><td>a. large in number or quantity</td></tr>
 <tr><td>copiously</td><td>cōpio̊uslẏ</td><td>cop-i-ous-ly</td><td>cōp-i-o̊us-lẏ</td><td>adv. in an abundant manner</td></tr>
-<tr><td>copulatory</td><td>copūlāto̊rẏ</td><td>cop-ul-at-ory</td><td>cop-ūl-āt-o̊rẏ</td><td>a. of or relating to coitus or copulation</td></tr>
 <tr><td>copiers</td><td>copie̊rṡ</td><td>cop-i-er-s</td><td>cop-i-e̊r-ṡ</td><td></td></tr>
+<tr><td>pericope</td><td>pe̊rico̊pė</td><td>peri-cope</td><td>pe̊ri-co̊pė</td><td>n. a selection from a book or text</td></tr>
 <tr><td>recopy</td><td>rėcopẏ</td><td>re-cop-y</td><td>rė-cop-ẏ</td><td>v. copy again</td></tr>
+<tr><td>syncope</td><td>sẏnco̊pė</td><td>syn-cope</td><td>sẏn-co̊pė</td><td>n. the loss of a sound from within a word<br>n. a temporary loss of consciousness (fainting)</td></tr>
+<tr><td>syncopate</td><td>sẏnco̊pāte</td><td>syn-cop-ate</td><td>sẏn-co̊p-āte</td><td>v. omit a sound or letter in a word<br>v. modify the rhythm by stressing or accenting a weak beat</td></tr>
+<tr><td>syncopated</td><td>sẏnco̊pātėd</td><td>syn-cop-at-ed</td><td>sẏn-co̊p-āt-ėd</td><td>v. modify the rhythm by stressing a normally weak beat</td></tr>
+<tr><td>syncopation</td><td>sẏnco̊pātio̊n</td><td>syn-cop-at-ion</td><td>sẏn-co̊p-āt-io̊n</td><td>n. a musical rhythm accenting a normally weak beat<br>n. music (especially dance music) that has a syncopated rhythm</td></tr>
 <tr><td>photocopy</td><td>phōto̊copẏ</td><td>phot-o-cop-y</td><td>phōt-o̊-cop-ẏ</td><td>n. a photographic copy<br>v. to reproduce by photocopying</td></tr>
-<tr><td>syncope</td><td>sẏnco̊pė</td><td>sy-n-cope</td><td>sẏ-n-co̊pė</td><td>n. the loss of a sound from within a word<br>n. a temporary loss of consciousness (fainting)</td></tr>
+<tr><td>photocopied</td><td>phōto̊copi𝕖d</td><td>phot-o-cop-i-ed</td><td>phōt-o̊-cop-i-𝕖d</td><td>v. past participle of photocopy</td></tr>
+<tr><td>photocopier</td><td>phōto̊copie̊r</td><td>phot-o-cop-i-er</td><td>phōt-o̊-cop-i-e̊r</td><td>n. a copier that uses photographic methods of making copies</td></tr>
+<tr><td>photocopying</td><td>phōto̊copẏing</td><td>phot-o-cop-y-ing</td><td>phōt-o̊-cop-ẏ-ing</td><td>v. reproduce by xerography</td></tr>
 <tr><td>copacetic</td><td>copåcetic</td><td>copacetic</td><td>copåcetic</td><td>a. completely satisfactory</td></tr>
 <tr><td>copal</td><td>cōpål</td><td>copal</td><td>cōpål</td><td>n. a brittle aromatic resin used in varnishes</td></tr>
-<tr><td>copernican</td><td>cōpe̊rnicån</td><td>copernican</td><td>cōpe̊rnicån</td><td>a. relating to Copernicus and his heliocentric theory</td></tr>
+<tr><td>copernican</td><td>cōpe̊rnicån</td><td>copernic-an</td><td>cōpe̊rnic-ån</td><td>a. relating to Copernicus and his heliocentric theory</td></tr>
 <tr><td>copper</td><td>coppe̊r</td><td>copp-er</td><td>copp-e̊r</td><td>n. a red-brown metal used for making wires and pipes<br>n. a police officer</td></tr>
 <tr><td>coppery</td><td>coppe̊rẏ</td><td>copp-er-y</td><td>copp-e̊r-ẏ</td><td>a. of something having the color of copper</td></tr>
 <tr><td>coprolite</td><td>copro̊līte</td><td>copr-o-lite</td><td>copr-o̊-līte</td><td>n. fossil excrement; petrified dung</td></tr>
 <tr><td>copra</td><td>coprå</td><td>copra</td><td>coprå</td><td>n. the dried meat of the coconut from which oil is extracted</td></tr>
 <tr><td>copse</td><td>copse</td><td>copse</td><td>copse</td><td>n. a dense growth of bushes</td></tr>
 <tr><td>copter</td><td>copte̊r</td><td>copt-er</td><td>copt-e̊r</td><td>n. an aircraft without wings that obtains its lift from the rotation of overhead blades</td></tr>
-<tr><td>coptic</td><td>coptic</td><td>coptic</td><td>coptic</td><td>a. of or relating to the Copts or the Coptic Church</td></tr>
-<tr><td>copulate</td><td>copūlāte</td><td>copul-ate</td><td>copūl-āte</td><td>v. engage in sexual intercourse</td></tr>
-<tr><td>copulation</td><td>copūlātio̊n</td><td>copul-at-ion</td><td>copūl-āt-io̊n</td><td>n. the act of sexual intercourse</td></tr>
+<tr><td>coptic</td><td>coptic</td><td>copt-ic</td><td>copt-ic</td><td>a. of or relating to the Copts or the Coptic Church</td></tr>
+<tr><td>copulate</td><td>copūlāte</td><td>cop-ul-ate</td><td>cop-ūl-āte</td><td>v. engage in sexual intercourse</td></tr>
+<tr><td>copulation</td><td>copūlātio̊n</td><td>cop-ul-at-ion</td><td>cop-ūl-āt-io̊n</td><td>n. the act of sexual intercourse</td></tr>
+<tr><td>copulatory</td><td>copūlāto̊rẏ</td><td>cop-ul-at-ory</td><td>cop-ūl-āt-o̊rẏ</td><td>a. of or relating to coitus or copulation</td></tr>
+<tr><td>coquette</td><td>co̊quette</td><td>coqu-ette</td><td>co̊qu-ette</td><td>n. a seductive woman who uses her sex appeal to exploit men</td></tr>
+<tr><td>coquettish</td><td>co̊q𝕦ettish</td><td>coqu-ett-ish</td><td>co̊q𝕦-ett-ish</td><td>a. like a coquette</td></tr>
 <tr><td>coquetry</td><td>coquėtrẏ</td><td>coqu-et-ry</td><td>coqu-ėt-rẏ</td><td>n playful behavior intended to arouse sexual interest</td></tr>
+<tr><td>coquettishly</td><td>co̊quettishlẏ</td><td>coqu-ett-ish-ly</td><td>co̊qu-ett-ish-lẏ</td><td>adv. in a flirtatious manner</td></tr>
 <tr><td>monocoque</td><td>monōcōque</td><td>mon-o-coque</td><td>mon-ō-cōque</td><td>n. a structural design in which the outer skin carries all or most of the stresses</td></tr>
-<tr><td>coquettish</td><td>co̊q𝕦ettish</td><td>coquett-ish</td><td>co̊q𝕦ett-ish</td><td>a. like a coquette</td></tr>
-<tr><td>coquettishly</td><td>co̊quettishlẏ</td><td>coquett-ish-ly</td><td>co̊quett-ish-lẏ</td><td>adv. in a flirtatious manner</td></tr>
-<tr><td>coquette</td><td>co̊quette</td><td>coquette</td><td>co̊quette</td><td>n. a seductive woman who uses her sex appeal to exploit men</td></tr>
 <tr><td>coquina</td><td>cōquĩnå</td><td>coquina</td><td>cōquĩnå</td><td>n. a soft limestone formed of broken shells and corals</td></tr>
 <tr><td>decor</td><td>dècor</td><td>de-cor</td><td>dè-cor</td><td>n. the decoration and furnishing of a room</td></tr>
 <tr><td>decorate</td><td>deco̊rāte</td><td>de-cor-ate</td><td>de-co̊r-āte</td><td>vt. make something look more attractive<br>vt. give a medal or honor to</td></tr>
@@ -3658,9 +3597,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cordless</td><td>cordlėss</td><td>cord-less</td><td>cord-lėss</td><td>a. not having a cord</td></tr>
 <tr><td>cordon</td><td>cordo̊n</td><td>cord-on</td><td>cord-o̊n</td><td>n. a line of people or posts enclosing or guarding a place; an ornamental cord or ribbon</td></tr>
 <tr><td>cords</td><td>cordṡ</td><td>cord-s</td><td>cord-ṡ</td><td></td></tr>
+<tr><td>corduroy</td><td>cordůroẏ</td><td>cord-uroy</td><td>cord-ůroẏ</td><td>n. a thick cotton fabric with vertical ridges</td></tr>
 <tr><td>cordwood</td><td>cordwood</td><td>cord-wood</td><td>cord-wood</td><td>n. firewood cut and stacked in cords; wood sold by the cord</td></tr>
 <tr><td>cordial</td><td>cordiål</td><td>cord-i-al</td><td>cord-i-ål</td><td>a. politely warm and friendly<br>n. a sweet fruit-flavored drink</td></tr>
-<tr><td>cordwainer</td><td>cordwāine̊r</td><td>cord-wain-er</td><td>cord-wāin-e̊r</td><td>n. a shoemaker</td></tr>
+<tr><td>cordillera</td><td>cordille̊rå</td><td>cord-ill-era</td><td>cord-ill-e̊rå</td><td>n. a mountain ridge or chain</td></tr>
 <tr><td>cordiality</td><td>cordialitẏ</td><td>cord-i-al-ity</td><td>cord-i-al-itẏ</td><td>n. a cordial disposition</td></tr>
 <tr><td>cordially</td><td>cordiållẏ</td><td>cord-i-al-ly</td><td>cord-i-ål-lẏ</td><td>adv. in a hearty manner</td></tr>
 <tr><td>accord</td><td>åccord</td><td>ac-cord</td><td>åc-cord</td><td>n. an agreement<br>v. to give or grant someone something</td></tr>
@@ -3685,22 +3625,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>recordist</td><td>rėcordist</td><td>re-cord-ist</td><td>rė-cord-ist</td><td>n. a person who makes sound recordings, especially for film or music production</td></tr>
 <tr><td>records</td><td>recordṡ</td><td>re-cord-s</td><td>re-cord-ṡ</td><td></td></tr>
 <tr><td>recorders</td><td>rėcorde̊rṡ</td><td>re-cord-er-s</td><td>rė-cord-e̊r-ṡ</td><td></td></tr>
+<tr><td>tricorder</td><td>trīcorde̊r</td><td>tri-cord-er</td><td>trī-cord-e̊r</td><td>n. a handheld device used for scanning and analyzing (from Star Trek)</td></tr>
 <tr><td>prerecord</td><td>prērėcord</td><td>pre-re-cord</td><td>prē-rė-cord</td><td>v. record before presentation, as of a broadcast</td></tr>
 <tr><td>prerecorded</td><td>prērėcordėd</td><td>pre-re-cord-ed</td><td>prē-rė-cord-ėd</td><td>a. recorded at one time for transmission later</td></tr>
 <tr><td>unrecorded</td><td>ûnrėcordėd</td><td>un-re-cord-ed</td><td>ûn-rė-cord-ėd</td><td>a. not recorded or documented</td></tr>
-<tr><td>Cordelia</td><td>Cordēliå</td><td>Cordelia</td><td>Cordēliå</td><td>n. a female given name</td></tr>
-<tr><td>cordillera</td><td>cordille̊rå</td><td>cordillera</td><td>cordille̊rå</td><td>n. a mountain ridge or chain</td></tr>
-<tr><td>cordoba</td><td>cordōbå</td><td>cordoba</td><td>cordōbå</td><td>n. the basic unit of money in Nicaragua</td></tr>
+<tr><td>Cordelia</td><td>Cordēliå</td><td>Cordel-ia</td><td>Cordēl-iå</td><td>n. a female given name</td></tr>
+<tr><td>cordoba</td><td>cordōbå</td><td>cordob-a</td><td>cordōb-å</td><td>n. the basic unit of money in Nicaragua</td></tr>
 <tr><td>cordovan</td><td>cordo̊van</td><td>cordov-an</td><td>cordo̊v-an</td><td>n. a fine leather originally made in Cordoba, Spain</td></tr>
-<tr><td>corduroy</td><td>cordůroẏ</td><td>corduroy</td><td>cordůroẏ</td><td>n. a thick cotton fabric with vertical ridges</td></tr>
+<tr><td>cordwainer</td><td>cordwāine̊r</td><td>cordwain-er</td><td>cordwāin-e̊r</td><td>n. a shoemaker</td></tr>
 <tr><td>core</td><td>core</td><td>core</td><td>core</td><td>n. the central or most important part of something<br>n. the hard center of certain fruits</td></tr>
 <tr><td>cores</td><td>cor𝕖ṡ</td><td>core-s</td><td>cor𝕖-ṡ</td><td></td></tr>
-<tr><td>coreopsis</td><td>corėopsis</td><td>coreopsis</td><td>corėopsis</td><td>n. a plant with profusion of showy usually yellow daisy-like flowers</td></tr>
-<tr><td>corgi</td><td>corgi</td><td>corgi</td><td>corgi</td><td>n. a small Welsh breed of dog with short legs and a fox-like head</td></tr>
+<tr><td>corgi</td><td>corgi</td><td>cor-gi</td><td>cor-gi</td><td>n. a small Welsh breed of dog with short legs and a fox-like head</td></tr>
 <tr><td>excoriate</td><td>excoriāte</td><td>ex-cori-ate</td><td>ex-cori-āte</td><td>v express strong disapproval of<br>v tear or wear off the skin or make sore by abrading</td></tr>
 <tr><td>excoriation</td><td>excoriātio̊n</td><td>ex-cori-at-ion</td><td>ex-cori-āt-io̊n</td><td>n. severe censure</td></tr>
-<tr><td>coriander</td><td>coriande̊r</td><td>coriander</td><td>coriande̊r</td><td>n. an herb with aromatic leaves and seeds used as seasoning</td></tr>
-<tr><td>corinthian</td><td>co̊rinthiån</td><td>corinthian</td><td>co̊rinthiån</td><td>a. of or relating to Corinth or its people<br>a. relating to the Corinthian architectural order</td></tr>
+<tr><td>coriander</td><td>coriande̊r</td><td>coriand-er</td><td>coriand-e̊r</td><td>n. an herb with aromatic leaves and seeds used as seasoning</td></tr>
+<tr><td>corinthian</td><td>co̊rinthiån</td><td>corinth-ian</td><td>co̊rinth-iån</td><td>a. of or relating to Corinth or its people<br>a. relating to the Corinthian architectural order</td></tr>
 <tr><td>cork</td><td>cork</td><td>cork</td><td>cork</td><td>n. outer bark of the cork oak<br>n. the plug in the mouth of a bottle<br>v. close a bottle with a cork</td></tr>
 <tr><td>corkage</td><td>corkȧge</td><td>cork-age</td><td>cork-ȧge</td><td>n. a charge at a restaurant for wine not bought on the premises</td></tr>
 <tr><td>corked</td><td>cork𝕖ḋ</td><td>cork-ed</td><td>cork-𝕖ḋ</td><td>a. (of wine) tainted in flavor by a faulty cork</td></tr>
@@ -3722,94 +3661,95 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cornmeal</td><td>cornmēal</td><td>corn-meal</td><td>corn-mēal</td><td>n. coarsely ground corn</td></tr>
 <tr><td>corns</td><td>cornṡ</td><td>corn-s</td><td>corn-ṡ</td><td></td></tr>
 <tr><td>cornstarch</td><td>cornstàrch</td><td>corn-starch</td><td>corn-stàrch</td><td>n. starch prepared from the grains of corn; used in cooking as a thickener</td></tr>
+<tr><td>Cornwall</td><td>Cornwãll</td><td>Corn-wall</td><td>Corn-wãll</td><td>n. a county in southwestern England</td></tr>
 <tr><td>corny</td><td>cornẏ</td><td>corn-y</td><td>corn-ẏ</td><td>a. dull and tiresome with pretensions of significance</td></tr>
+<tr><td>corneal</td><td>cornēål</td><td>corn-e-al</td><td>corn-ē-ål</td><td>a. of or related to the cornea</td></tr>
 <tr><td>cornerback</td><td>corne̊rback</td><td>corn-er-back</td><td>corn-e̊r-back</td><td>n. a defensive football player stationed outside the linebackers</td></tr>
 <tr><td>cornered</td><td>corne̊r𝕖d</td><td>corn-er-ed</td><td>corn-e̊r-𝕖d</td><td>a. forced to turn and face attackers</td></tr>
 <tr><td>cornflower</td><td>cornflòwe̊r</td><td>corn-flow-er</td><td>corn-flòw-e̊r</td><td>n. an annual Eurasian plant with showy heads of blue, purple, pink or white flowers</td></tr>
 <tr><td>cornering</td><td>corne̊ring</td><td>corn-er-ing</td><td>corn-e̊r-ing</td><td>v. force into a position from which escape is difficult<br>v. turn a corner</td></tr>
 <tr><td>corners</td><td>corne̊rṡ</td><td>corn-er-s</td><td>corn-e̊r-ṡ</td><td></td></tr>
+<tr><td>cornerstone</td><td>corne̊rstōne</td><td>corn-er-stone</td><td>corn-e̊r-stōne</td><td>n. a stone forming the base of a building<br>n. the fundamental part of something</td></tr>
+<tr><td>corneum</td><td>cornēům</td><td>corn-e-um</td><td>corn-ē-ům</td><td>n the outermost layer of the epidermis consisting of dead cells that slough off</td></tr>
 <tr><td>cornucopia</td><td>cornūcōpiå</td><td>corn-u-cop-ia</td><td>corn-ū-cōp-iå</td><td>n. a goat&#x27;s horn filled with grain and flowers and fruit symbolizing prosperity<br>n. the property of being extremely abundant</td></tr>
 <tr><td>acorn</td><td>ācorn</td><td>a-corn</td><td>ā-corn</td><td>n. fruit of the oak tree: a smooth thin-walled nut in a woody cup-shaped base</td></tr>
 <tr><td>unicorn</td><td>ūnicorn</td><td>uni-corn</td><td>ūni-corn</td><td>n. an imaginary creature depicted as a white horse with a horn on its forehead</td></tr>
 <tr><td>unicorns</td><td>ūnicornṡ</td><td>uni-corn-s</td><td>ūni-corn-ṡ</td><td></td></tr>
-<tr><td>corneal</td><td>cornēål</td><td>corne-al</td><td>cornē-ål</td><td>a. of or related to the cornea</td></tr>
-<tr><td>corneum</td><td>cornēům</td><td>corne-um</td><td>cornē-ům</td><td>n the outermost layer of the epidermis consisting of dead cells that slough off</td></tr>
 <tr><td>cornice</td><td>cornice</td><td>cornice</td><td>cornice</td><td>n. a decorative molding at the top of a wall or window</td></tr>
 <tr><td>corniche</td><td>corniċhe</td><td>corniche</td><td>corniċhe</td><td>n. a road cut into the edge of a cliff</td></tr>
-<tr><td>Cornwall</td><td>Cornwãll</td><td>Cornwall</td><td>Cornwãll</td><td>n. a county in southwestern England</td></tr>
 <tr><td>corollary</td><td>co̊rollårẏ</td><td>coroll-ary</td><td>co̊roll-årẏ</td><td>n. a natural consequence or result</td></tr>
 <tr><td>corona</td><td>co̊rōnå</td><td>coron-a</td><td>co̊rōn-å</td><td>n. one or more circles of light seen around a luminous object</td></tr>
 <tr><td>coronal</td><td>coronål</td><td>coron-al</td><td>coron-ål</td><td>n. a wreath or garland for the head<br>a. of or relating to a corona</td></tr>
 <tr><td>coronary</td><td>coro̊nårẏ</td><td>coron-ary</td><td>coro̊n-årẏ</td><td>a. surrounding like a crown (especially of the blood vessels surrounding the heart)</td></tr>
 <tr><td>coroner</td><td>coro̊ne̊r</td><td>coron-er</td><td>coro̊n-e̊r</td><td>n. an official who investigates deaths that are not due to natural causes</td></tr>
 <tr><td>coronet</td><td>coro̊net</td><td>coron-et</td><td>coro̊n-et</td><td>n. a small crown; usually indicates a high rank but below that of sovereign</td></tr>
-<tr><td>coronagraph</td><td>coro̊nagraph</td><td>corona-graph</td><td>coro̊na-graph</td><td>n. an instrument for observing the corona of the sun</td></tr>
+<tr><td>coronagraph</td><td>coro̊nagraph</td><td>coron-a-graph</td><td>coro̊n-a-graph</td><td>n. an instrument for observing the corona of the sun</td></tr>
 <tr><td>coronation</td><td>coro̊nātio̊n</td><td>coron-at-ion</td><td>coro̊n-āt-io̊n</td><td>n. the ceremony of installing a new monarch</td></tr>
 <tr><td>corp</td><td>corp</td><td>corp</td><td>corp</td><td>n. a company or corporation</td></tr>
 <tr><td>corps</td><td>cor𝕡𝕤</td><td>corp-s</td><td>cor𝕡-𝕤</td><td>n. a branch of the military<br>n. a group of people involved in a particular activity</td></tr>
 <tr><td>corpse</td><td>corpse</td><td>corp-se</td><td>corp-se</td><td>n. a dead body, especially of a human being</td></tr>
+<tr><td>corpus</td><td>corpůs</td><td>corp-us</td><td>corp-ůs</td><td>n. a collection of written texts<br>n. the main body of something</td></tr>
 <tr><td>corporal</td><td>corpo̊rål</td><td>corp-or-al</td><td>corp-o̊r-ål</td><td>n. a noncommissioned officer<br>a. of or relating to the body</td></tr>
 <tr><td>corporate</td><td>corpo̊råte</td><td>corp-or-ate</td><td>corp-o̊r-åte</td><td>a. relating to a business company or companies<br>a. shared by all members of a group</td></tr>
+<tr><td>corpuscle</td><td>corpûscle</td><td>corp-us-cle</td><td>corp-ûs-cle</td><td>n. (nontechnical usage) a tiny piece of anything<br>n. either of two types of cells (erythrocytes and leukocytes)</td></tr>
+<tr><td>corpulence</td><td>corpūle̊nce</td><td>corp-ul-ence</td><td>corp-ūl-e̊nce</td><td>n. the property of excessive fatness</td></tr>
+<tr><td>corpulent</td><td>corpūle̊nt</td><td>corp-ul-ent</td><td>corp-ūl-e̊nt</td><td>a. excessively fat</td></tr>
+<tr><td>corpsman</td><td>corpsmån</td><td>corp-s-man</td><td>corp-s-mån</td><td>n. a medical corpsman; a member of the hospital corps in the military</td></tr>
 <tr><td>corpses</td><td>corpsėṡ</td><td>corp-se-s</td><td>corp-sė-ṡ</td><td></td></tr>
 <tr><td>corporation</td><td>corpo̊rātio̊n</td><td>corp-or-at-ion</td><td>corp-o̊r-āt-io̊n</td><td>n. a business firm whose articles of incorporation have been approved in some state</td></tr>
 <tr><td>corporatism</td><td>corporåtiṡm</td><td>corp-or-at-ism</td><td>corp-or-åt-iṡm</td><td>n. control of a state or organization by large interest groups</td></tr>
 <tr><td>corporatist</td><td>corporåtist</td><td>corp-or-at-ist</td><td>corp-or-åt-ist</td><td>n. a supporter of corporatism<br>a. of or relating to corporatism</td></tr>
 <tr><td>corporative</td><td>corpo̊råtive</td><td>corp-or-at-ive</td><td>corp-o̊r-åt-ive</td><td>a. of or relating to a corporation</td></tr>
 <tr><td>corporations</td><td>corpo̊rātio̊nṡ</td><td>corp-or-at-ion-s</td><td>corp-o̊r-āt-io̊n-ṡ</td><td></td></tr>
+<tr><td>corporatization</td><td>corporatīzātio̊n</td><td>corp-or-at-iz-at-ion</td><td>corp-or-at-īz-āt-io̊n</td><td>n. the process of transforming state assets or government agencies into corporations</td></tr>
 <tr><td>incorporate</td><td>incorpo̊rāte</td><td>in-corp-or-ate</td><td>in-corp-o̊r-āte</td><td>v. include or contain; have as a component<br>v. form a corporation<br>v. unite or merge with something already in existence<br>a. formed or united into a whole</td></tr>
 <tr><td>incorporated</td><td>incorpo̊rātėd</td><td>in-corp-or-at-ed</td><td>in-corp-o̊r-āt-ėd</td><td>a. formed into a legal corporation; included as part of a whole</td></tr>
 <tr><td>incorporation</td><td>incorpo̊rātio̊n</td><td>in-corp-or-at-ion</td><td>in-corp-o̊r-āt-io̊n</td><td>n. the act of including something as part of a whole; the process of forming a corporation</td></tr>
 <tr><td>reincorporation</td><td>rēincorpo̊rātio̊n</td><td>re-in-corp-or-at-ion</td><td>rē-in-corp-o̊r-āt-io̊n</td><td>n. the act of incorporating again</td></tr>
 <tr><td>unincorporated</td><td>ûnincorpo̊rātėd</td><td>un-in-corp-or-at-ed</td><td>ûn-in-corp-o̊r-āt-ėd</td><td>a. not organized as a legal corporation; not included</td></tr>
-<tr><td>corporeal</td><td>corporēål</td><td>corpor-e-al</td><td>corpor-ē-ål</td><td>a. having material or physical form or substance</td></tr>
-<tr><td>corporeality</td><td>corporėalitẏ</td><td>corpor-e-al-ity</td><td>corpor-ė-al-itẏ</td><td>n. the quality of being physical; consisting of matter</td></tr>
-<tr><td>corporatization</td><td>corporatīzātio̊n</td><td>corpor-at-iz-at-ion</td><td>corpor-at-īz-āt-io̊n</td><td>n. the process of transforming state assets or government agencies into corporations</td></tr>
-<tr><td>incorporeal</td><td>incorporėål</td><td>in-corpor-e-al</td><td>in-corpor-ė-ål</td><td>a. without material form or substance</td></tr>
-<tr><td>corpulence</td><td>corpūle̊nce</td><td>corpul-ence</td><td>corpūl-e̊nce</td><td>n. the property of excessive fatness</td></tr>
-<tr><td>corpulent</td><td>corpūle̊nt</td><td>corpul-ent</td><td>corpūl-e̊nt</td><td>a. excessively fat</td></tr>
-<tr><td>corpus</td><td>corpůs</td><td>corpus</td><td>corpůs</td><td>n. a collection of written texts<br>n. the main body of something</td></tr>
-<tr><td>corpuscle</td><td>corpûscle</td><td>corpus-cle</td><td>corpûs-cle</td><td>n. (nontechnical usage) a tiny piece of anything<br>n. either of two types of cells (erythrocytes and leukocytes)</td></tr>
+<tr><td>corporeal</td><td>corporēål</td><td>corp-or-e-al</td><td>corp-or-ē-ål</td><td>a. having material or physical form or substance</td></tr>
+<tr><td>corporeality</td><td>corporėalitẏ</td><td>corp-or-e-al-ity</td><td>corp-or-ė-al-itẏ</td><td>n. the quality of being physical; consisting of matter</td></tr>
+<tr><td>incorporeal</td><td>incorporėål</td><td>in-corp-or-e-al</td><td>in-corp-or-ė-ål</td><td>a. without material form or substance</td></tr>
+<tr><td>corrida</td><td>corrĩdå</td><td>corr-id-a</td><td>corr-ĩd-å</td><td>n. a bullfighting spectacle in Spain or Latin America</td></tr>
 <tr><td>corral</td><td>co̊rral</td><td>corral</td><td>co̊rral</td><td>n. an enclosure for holding livestock<br>vt. to enclose or gather together</td></tr>
-<tr><td>corrida</td><td>corrĩdå</td><td>corrida</td><td>corrĩdå</td><td>n. a bullfighting spectacle in Spain or Latin America</td></tr>
-<tr><td>incorrigible</td><td>incorrigi̊ble</td><td>in-corrig-ible</td><td>in-corrig-i̊ble</td><td>a. impervious to correction by punishment</td></tr>
 <tr><td>corsage</td><td>corsàge</td><td>cors-age</td><td>cors-àge</td><td>n. an arrangement of flowers that is usually given as a present</td></tr>
-<tr><td>corsair</td><td>corsāir</td><td>corsair</td><td>corsāir</td><td>n. a pirate<br>n. a fast pirate ship</td></tr>
-<tr><td>corselet</td><td>corselėt</td><td>corsel-et</td><td>corsel-ėt</td><td>n. a piece of armor covering the torso</td></tr>
-<tr><td>corset</td><td>corset</td><td>corset</td><td>corset</td><td>n. a woman&#x27;s close-fitting foundation garment</td></tr>
-<tr><td>corseted</td><td>corsetėd</td><td>corset-ed</td><td>corset-ėd</td><td>v dress with a corset</td></tr>
+<tr><td>corsair</td><td>corsāir</td><td>cors-air</td><td>cors-āir</td><td>n. a pirate<br>n. a fast pirate ship</td></tr>
+<tr><td>corset</td><td>corset</td><td>cors-et</td><td>cors-et</td><td>n. a woman&#x27;s close-fitting foundation garment</td></tr>
+<tr><td>corselet</td><td>corselėt</td><td>cors-el-et</td><td>cors-el-ėt</td><td>n. a piece of armor covering the torso</td></tr>
+<tr><td>corseted</td><td>corsetėd</td><td>cors-et-ed</td><td>cors-et-ėd</td><td>v dress with a corset</td></tr>
 <tr><td>corsican</td><td>corsicån</td><td>corsic-an</td><td>corsic-ån</td><td>a. of or relating to Corsica or its people<br>n. a native or inhabitant of Corsica</td></tr>
+<tr><td>cortege</td><td>cortege</td><td>cort-ege</td><td>cort-ege</td><td>n. a funeral procession<br>n. the group attending an important person</td></tr>
+<tr><td>cortex</td><td>cortex</td><td>cort-ex</td><td>cort-ex</td><td>n. the outer layer of an organ or structure</td></tr>
 <tr><td>cortical</td><td>corticål</td><td>cort-ic-al</td><td>cort-ic-ål</td><td>a. of or relating to a cortex</td></tr>
 <tr><td>decorticate</td><td>decorticāte</td><td>de-cort-ic-ate</td><td>de-cort-ic-āte</td><td>vt. to remove the bark or outer covering from</td></tr>
-<tr><td>neocortex</td><td>nēōcortex</td><td>neo-cortex</td><td>nēō-cortex</td><td>n. the largest part of the cerebral cortex</td></tr>
+<tr><td>neocortex</td><td>nēōcortex</td><td>neo-cort-ex</td><td>nēō-cort-ex</td><td>n. the largest part of the cerebral cortex</td></tr>
 <tr><td>subcortical</td><td>sûbcorticål</td><td>sub-cort-ic-al</td><td>sûb-cort-ic-ål</td><td>a. of or relating to nerve centers below the cerebral cortex</td></tr>
 <tr><td>glucocorticoid</td><td>glūco̊corticoid</td><td>gluc-o-cort-ic-oid</td><td>glūc-o̊-cort-ic-oid</td><td>n. a steroid hormone produced by the adrenal cortex with anti-inflammatory activity</td></tr>
-<tr><td>cortege</td><td>cortege</td><td>cortege</td><td>cortege</td><td>n. a funeral procession<br>n. the group attending an important person</td></tr>
-<tr><td>cortex</td><td>cortex</td><td>cortex</td><td>cortex</td><td>n. the outer layer of an organ or structure</td></tr>
 <tr><td>cortisol</td><td>cortisol</td><td>cortis-ol</td><td>cortis-ol</td><td>n. an adrenal-cortex hormone active in metabolism</td></tr>
 <tr><td>cortisone</td><td>cortisōne</td><td>cortis-one</td><td>cortis-ōne</td><td>n. a corticosteroid hormone normally produced by the adrenal cortex</td></tr>
+<tr><td>hydrocortisone</td><td>hȳdro̊cortisōne</td><td>hy-dro-cortis-one</td><td>hȳ-dro̊-cortis-ōne</td><td>n. an adrenal-cortex hormone that is active in carbohydrate and protein metabolism</td></tr>
 <tr><td>corundum</td><td>co̊rûndům</td><td>corundum</td><td>co̊rûndům</td><td>n very hard mineral used as an abrasive</td></tr>
 <tr><td>coruscate</td><td>corůscāte</td><td>corusc-ate</td><td>corůsc-āte</td><td>v reflect brightly<br>v be lively or brilliant or exhibit virtuosity</td></tr>
-<tr><td>corvette</td><td>corvette</td><td>corvette</td><td>corvette</td><td>n. a highly maneuverable escort warship; smaller than a destroyer</td></tr>
+<tr><td>corvette</td><td>corvette</td><td>corv-ette</td><td>corv-ette</td><td>n. a highly maneuverable escort warship; smaller than a destroyer</td></tr>
 <tr><td>cos</td><td>cos</td><td>cos</td><td>cos</td><td>n. lettuce with long dark-green leaves in a loosely packed elongated head</td></tr>
-<tr><td>cosine</td><td>cōsīne</td><td>cosine</td><td>cōsīne</td><td>n. ratio of the adjacent side to the hypotenuse of a right-angled triangle</td></tr>
 <tr><td>cosmic</td><td>coṡmic</td><td>cosm-ic</td><td>coṡm-ic</td><td>a. relating to the universe or cosmos</td></tr>
 <tr><td>cosmos</td><td>coṡmos</td><td>cosm-os</td><td>coṡm-os</td><td>n. the universe as a well-ordered whole</td></tr>
 <tr><td>cosmonaut</td><td>coṡmo̊nãut</td><td>cosm-o-naut</td><td>coṡm-o̊-nãut</td><td>n. a person trained to travel in a spacecraft</td></tr>
-<tr><td>cosmopolitan</td><td>coṡmo̊politån</td><td>cosm-o-polit-an</td><td>coṡm-o̊-polit-ån</td><td>a. growing or occurring in many parts of the world; composed of diverse peoples<br>n. a sophisticated person who has traveled widely</td></tr>
 <tr><td>cosmologist</td><td>coṡmolo̊gist</td><td>cosm-o-log-ist</td><td>coṡm-o-lo̊g-ist</td><td>n. an astronomer who studies the evolution of the universe</td></tr>
 <tr><td>cosmically</td><td>coṡmicållẏ</td><td>cosm-ic-al-ly</td><td>coṡm-ic-ål-lẏ</td><td>adv. on a cosmic scale; universally</td></tr>
 <tr><td>cosmology</td><td>coṡmolo̊gẏ</td><td>cosm-o-log-y</td><td>coṡm-o-lo̊g-ẏ</td><td>n. the study of the origin and nature of the universe</td></tr>
 <tr><td>cosmological</td><td>coṡmo̊logicål</td><td>cosm-o-log-ic-al</td><td>coṡm-o̊-log-ic-ål</td><td>a. relating to cosmology, the study of the origin and structure of the universe</td></tr>
-<tr><td>cosmopolitanism</td><td>coṡmo̊politåniṡm</td><td>cosm-o-polit-an-ism</td><td>coṡm-o̊-polit-ån-iṡm</td><td>n. the idea that all people belong to a single community</td></tr>
+<tr><td>cosmopolitan</td><td>coṡmo̊politån</td><td>cosm-o-pol-it-an</td><td>coṡm-o̊-pol-it-ån</td><td>a. growing or occurring in many parts of the world; composed of diverse peoples<br>n. a sophisticated person who has traveled widely</td></tr>
+<tr><td>cosmopolitanism</td><td>coṡmo̊politåniṡm</td><td>cosm-o-pol-it-an-ism</td><td>coṡm-o̊-pol-it-ån-iṡm</td><td>n. the idea that all people belong to a single community</td></tr>
 <tr><td>macrocosm</td><td>macro̊coṡm</td><td>macro-cosm</td><td>macro̊-coṡm</td><td>n everything that exists anywhere</td></tr>
 <tr><td>microcosm</td><td>mīcrōcoṡm</td><td>micro-cosm</td><td>mīcrō-coṡm</td><td>n. a miniature representation of something</td></tr>
 <tr><td>macrocosmic</td><td>macro̊coṡmic</td><td>macro-cosm-ic</td><td>macro̊-coṡm-ic</td><td>a. relating to or constituting a macrocosm</td></tr>
 <tr><td>microcosmic</td><td>mīcrōcoṡmic</td><td>micro-cosm-ic</td><td>mīcrō-coṡm-ic</td><td>a. relating to or characteristic of a microcosm</td></tr>
 <tr><td>telecosm</td><td>telėcoṡm</td><td>tele-cosm</td><td>telė-coṡm</td><td>n. a world shaped by telecommunications technology</td></tr>
 <tr><td>cosmetic</td><td>coṡmetic</td><td>cosmet-ic</td><td>coṡmet-ic</td><td>n. a toiletry designed to beautify the body<br>a. serving an esthetic rather than a useful purpose</td></tr>
-<tr><td>cosmetically</td><td>coṡmeticållẏ</td><td>cosmetic-al-ly</td><td>coṡmetic-ål-lẏ</td><td>adv. for cosmetic purposes</td></tr>
 <tr><td>cosmetics</td><td>coṡmetics</td><td>cosmet-ic-s</td><td>coṡmet-ic-s</td><td>n. products applied to the body to improve appearance</td></tr>
 <tr><td>cosmetologist</td><td>coṡmėtolo̊gist</td><td>cosmet-o-log-ist</td><td>coṡmėt-o-lo̊g-ist</td><td>n. an expert in the use of cosmetics</td></tr>
+<tr><td>cosmetically</td><td>coṡmeticållẏ</td><td>cosmet-ic-al-ly</td><td>coṡmet-ic-ål-lẏ</td><td>adv. for cosmetic purposes</td></tr>
 <tr><td>cosmetology</td><td>coṡmėtolo̊gẏ</td><td>cosmet-o-log-y</td><td>coṡmėt-o-lo̊g-ẏ</td><td>n. the practice of beautifying the face and hair and skin</td></tr>
 <tr><td>cossack</td><td>cossack</td><td>cossack</td><td>cossack</td><td>n. a member of a Slavic people of southern Russia and Ukraine</td></tr>
 <tr><td>cosset</td><td>cossėt</td><td>cosset</td><td>cossėt</td><td>v treat with excessive indulgence</td></tr>
@@ -3820,8 +3760,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>costless</td><td>costlėss</td><td>cost-less</td><td>cost-lėss</td><td>a. costing nothing</td></tr>
 <tr><td>costly</td><td>costlẏ</td><td>cost-ly</td><td>cost-lẏ</td><td>a. expensive; involving high cost</td></tr>
 <tr><td>costs</td><td>costs</td><td>cost-s</td><td>cost-s</td><td></td></tr>
-<tr><td>cost-effective</td><td>cost-ėffective</td><td>cost-effect-ive</td><td>cost-ėffect-ive</td><td>a. providing good value for the money spent</td></tr>
-<tr><td>cost-effectiveness</td><td>cost-ėffectiv𝕖nėss</td><td>cost-effect-ive-ness</td><td>cost-ėffect-iv𝕖-nėss</td><td>n. the degree to which something is cost-effective</td></tr>
+<tr><td>cost-effective</td><td>cost-ėffective</td><td>cost-ef-fect-ive</td><td>cost-ėf-fect-ive</td><td>a. providing good value for the money spent</td></tr>
+<tr><td>cost-effectiveness</td><td>cost-ėffectiv𝕖nėss</td><td>cost-ef-fect-ive-ness</td><td>cost-ėf-fect-iv𝕖-nėss</td><td>n. the degree to which something is cost-effective</td></tr>
 <tr><td>accost</td><td>åccost</td><td>ac-cost</td><td>åc-cost</td><td>v. to speak to someone first; to approach</td></tr>
 <tr><td>intercostal</td><td>inte̊rcostål</td><td>inter-cost-al</td><td>inte̊r-cost-ål</td><td>n. muscles between the ribs; they contract during inspiration<br>a. located or occurring between the ribs</td></tr>
 <tr><td>costume</td><td>costūme</td><td>costume</td><td>costūme</td><td>n. a set of clothes worn for a particular occasion</td></tr>
@@ -3829,21 +3769,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>costumer</td><td>costūme̊r</td><td>costum-er</td><td>costūm-e̊r</td><td>n. someone who designs or supplies costumes (as for a play or masquerade)</td></tr>
 <tr><td>costuming</td><td>costūming</td><td>costum-ing</td><td>costūm-ing</td><td>v. dress in a costume<br>n. the activity of designing or providing costumes</td></tr>
 <tr><td>costumes</td><td>costūm𝕖ṡ</td><td>costume-s</td><td>costūm𝕖-ṡ</td><td></td></tr>
-<tr><td>cosycozy</td><td>cōṡẏcōzẏ</td><td>cosy-cozy</td><td>cōṡẏ-cōzẏ</td><td>a. comfortable and warm</td></tr>
-<tr><td>cosy</td><td>cōṡẏ</td><td>cos-y</td><td>cōṡ-ẏ</td><td>n. a padded cloth covering to keep a teapot warm</td></tr>
 <tr><td>cot</td><td>cot</td><td>cot</td><td>cot</td><td>n. a small portable bed</td></tr>
+<tr><td>coterie</td><td>cōte̊rie</td><td>cot-erie</td><td>cōt-e̊rie</td><td>n. an exclusive circle of people with a common purpose</td></tr>
+<tr><td>cotillion</td><td>cōtillio̊n</td><td>cot-illion</td><td>cōt-illio̊n</td><td>n. a ball at which young ladies are presented to society<br>n. a lively dance originating in France</td></tr>
 <tr><td>cote</td><td>cōte</td><td>cote</td><td>cōte</td><td>n. a small shelter for domestic animals (as sheep or pigeons)</td></tr>
-<tr><td>coterie</td><td>cōte̊rie</td><td>coterie</td><td>cōte̊rie</td><td>n. an exclusive circle of people with a common purpose</td></tr>
-<tr><td>cotillion</td><td>cōtillio̊n</td><td>cotillion</td><td>cōtillio̊n</td><td>n. a ball at which young ladies are presented to society<br>n. a lively dance originating in France</td></tr>
 <tr><td>cotoneaster</td><td>co̊tōnėaste̊r</td><td>cotone-aster</td><td>co̊tōnė-aste̊r</td><td>n. a shrub of the genus Cotoneaster with small white to pinkish flowers</td></tr>
+<tr><td>cotta</td><td>cottå</td><td>cott-a</td><td>cott-å</td><td>n. a short surplice</td></tr>
 <tr><td>cottage</td><td>cottȧge</td><td>cott-age</td><td>cott-ȧge</td><td>n a small house with a single story</td></tr>
 <tr><td>cotton</td><td>cotto̊n</td><td>cott-on</td><td>cott-o̊n</td><td>n. soft silky fibers from cotton plants in their raw state<br>n. fabric woven from cotton fibers<br>n. thread made of cotton fibers</td></tr>
 <tr><td>cottager</td><td>cottȧge̊r</td><td>cott-ag-er</td><td>cott-ȧg-e̊r</td><td>n. someone who lives in a cottage</td></tr>
 <tr><td>cottons</td><td>cotto̊nṡ</td><td>cott-on-s</td><td>cott-o̊n-ṡ</td><td></td></tr>
+<tr><td>cottonwood</td><td>cotto̊nwood</td><td>cott-on-wood</td><td>cott-o̊n-wood</td><td>n. a North American tree of the genus Populus with cottony-haired seeds</td></tr>
 <tr><td>cottony</td><td>cotto̊nẏ</td><td>cott-on-y</td><td>cott-o̊n-ẏ</td><td>a. resembling cotton; as soft as cotton</td></tr>
 <tr><td>boycott</td><td>boẏcott</td><td>boy-cott</td><td>boẏ-cott</td><td>n. a group&#x27;s refusal to have commercial dealings with some organization<br>v. refuse to sponsor; refuse to do business with</td></tr>
 <tr><td>boycotter</td><td>boẏcotte̊r</td><td>boy-cott-er</td><td>boẏ-cott-e̊r</td><td>n. a person who refuses to buy or use certain goods or services as a protest</td></tr>
-<tr><td>cotta</td><td>cottå</td><td>cotta</td><td>cottå</td><td>n. a short surplice</td></tr>
+<tr><td>ricotta</td><td>ricottå</td><td>ri-cott-a</td><td>ri-cott-å</td><td>n. soft Italian cheese like cottage cheese</td></tr>
 <tr><td>cotyledon</td><td>cotẏlēdo̊n</td><td>cotyledon</td><td>cotẏlēdo̊n</td><td>n. embryonic leaf in seed-bearing plants</td></tr>
 <tr><td>couch</td><td>còuch</td><td>couch</td><td>còuch</td><td>n. a long comfortable seat for more than one person</td></tr>
 <tr><td>couches</td><td>còuchėṡ</td><td>couch-es</td><td>còuch-ėṡ</td><td></td></tr>
@@ -3852,20 +3792,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>coughed</td><td>cōugh𝕖ḋ</td><td>cough-ed</td><td>cōugh-𝕖ḋ</td><td></td></tr>
 <tr><td>coughing</td><td>cōughing</td><td>cough-ing</td><td>cōugh-ing</td><td>n. a sudden noisy expulsion of air from the lungs clearing the air passages<br>v. exhale abruptly</td></tr>
 <tr><td>coughs</td><td>cōughs</td><td>cough-s</td><td>cōugh-s</td><td></td></tr>
-<tr><td>couloir</td><td>coūloir</td><td>couloir</td><td>coūloir</td><td>n. a deep gorge or gully on a mountainside</td></tr>
+<tr><td>coulee</td><td>coūlēe</td><td>coul-ee</td><td>coūl-ēe</td><td>n. a deep ravine or stream bed, especially one formed by running water</td></tr>
+<tr><td>coulis</td><td>coūliṡ</td><td>coul-is</td><td>coūl-iṡ</td><td>n. a thick sauce made from pureed fruit or vegetables</td></tr>
+<tr><td>couloir</td><td>coūloir</td><td>coul-oir</td><td>coūl-oir</td><td>n. a deep gorge or gully on a mountainside</td></tr>
 <tr><td>could</td><td>coū𝕝d</td><td>could</td><td>coū𝕝d</td><td>aux. past tense of can; used to express possibility or conditional ability</td></tr>
-<tr><td>coulee</td><td>coūlēe</td><td>coulee</td><td>coūlēe</td><td>n. a deep ravine or stream bed, especially one formed by running water</td></tr>
-<tr><td>coulis</td><td>coūliṡ</td><td>coulis</td><td>coūliṡ</td><td>n. a thick sauce made from pureed fruit or vegetables</td></tr>
 <tr><td>coulomb</td><td>coūlom𝕓</td><td>coulomb</td><td>coūlom𝕓</td><td>n. a unit of electrical charge equal to the amount transferred by 1 ampere in 1 second</td></tr>
-<tr><td>coumarin</td><td>còumårin</td><td>coumarin</td><td>còumårin</td><td>n. a fragrant crystalline compound found in tonka beans used in flavoring and perfumery</td></tr>
+<tr><td>coumarin</td><td>còumårin</td><td>coumar-in</td><td>còumår-in</td><td>n. a fragrant crystalline compound found in tonka beans used in flavoring and perfumery</td></tr>
 <tr><td>council</td><td>còunci̊l</td><td>counc-il</td><td>còunc-i̊l</td><td>n. a body serving in an administrative capacity<br>n. a meeting of people for consultation</td></tr>
-<tr><td>councillor</td><td>còuncillo̊r</td><td>counc-il-lor</td><td>còunc-il-lo̊r</td><td>n. a member of a council</td></tr>
+<tr><td>councilman</td><td>còuncilmån</td><td>counc-il-man</td><td>còunc-il-mån</td><td>n. a man who is a council member</td></tr>
+<tr><td>councillor</td><td>còuncillo̊r</td><td>counc-ill-or</td><td>còunc-ill-o̊r</td><td>n. a member of a council</td></tr>
 <tr><td>councilor</td><td>còuncilo̊r</td><td>counc-il-or</td><td>còunc-il-o̊r</td><td>n. a member of a council</td></tr>
 <tr><td>councils</td><td>còunci̊lṡ</td><td>counc-il-s</td><td>còunc-i̊l-ṡ</td><td></td></tr>
+<tr><td>councilwoman</td><td>còuncilwõmån</td><td>counc-il-wo-man</td><td>còunc-il-wõ-mån</td><td>n. a woman who is a council member</td></tr>
 <tr><td>counsel</td><td>còunse̊l</td><td>couns-el</td><td>còuns-e̊l</td><td>n. advice given to someone<br>n. a lawyer who represents someone in court<br>v. to give advice to someone</td></tr>
 <tr><td>counseling</td><td>còunse̊ling</td><td>couns-el-ing</td><td>còuns-e̊l-ing</td><td>n. advice given by a professional to help someone with personal or psychological problems</td></tr>
 <tr><td>counselling</td><td>còunse̊lling</td><td>couns-ell-ing</td><td>còuns-e̊ll-ing</td><td>n. advice given by a counselor<br>v. present participle of counsel</td></tr>
-<tr><td>counsellor</td><td>còunse̊llo̊r</td><td>couns-el-lor</td><td>còuns-e̊l-lo̊r</td><td>n. someone who gives advice about problems; a counselor</td></tr>
+<tr><td>counsellor</td><td>còunse̊llo̊r</td><td>couns-ell-or</td><td>còuns-e̊ll-o̊r</td><td>n. someone who gives advice about problems; a counselor</td></tr>
 <tr><td>counselor</td><td>còunse̊lo̊r</td><td>couns-el-or</td><td>còuns-e̊l-o̊r</td><td>n. someone who gives advice about problems<br>n. someone who has supervisory duties at a summer camp</td></tr>
 <tr><td>counselors</td><td>còunse̊lo̊rṡ</td><td>couns-el-or-s</td><td>còuns-e̊l-o̊r-ṡ</td><td></td></tr>
 <tr><td>count</td><td>còunt</td><td>count</td><td>còunt</td><td>n. the act of counting; the total number<br>v. say numbers in order or calculate the total number of</td></tr>
@@ -3879,55 +3821,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>countless</td><td>còuntlėss</td><td>count-less</td><td>còunt-lėss</td><td>a. too many to be counted</td></tr>
 <tr><td>counts</td><td>còunts</td><td>count-s</td><td>còunt-s</td><td></td></tr>
 <tr><td>county</td><td>còuntẏ</td><td>count-y</td><td>còunt-ẏ</td><td>n. a region created for the purpose of local government<br>n. the largest administrative district within a state</td></tr>
-<tr><td>counteract</td><td>còunte̊ract</td><td>count-er-act</td><td>còunt-e̊r-act</td><td>v. oppose and mitigate the effects of by contrary actions</td></tr>
-<tr><td>countercultural</td><td>còunte̊rcûltůrål</td><td>count-er-cultural</td><td>còunt-e̊r-cûltůrål</td><td>a. relating to or associated with a counterculture</td></tr>
-<tr><td>countercurrent</td><td>còunte̊rcûrre̊nt</td><td>count-er-current</td><td>còunt-e̊r-cûrre̊nt</td><td>n. a current flowing in the opposite direction</td></tr>
-<tr><td>counterdrug</td><td>còunte̊rdrûg</td><td>count-er-drug</td><td>còunt-e̊r-drûg</td><td>n. a drug that counteracts the effects of another drug</td></tr>
-<tr><td>counterfeit</td><td>còunte̊rfėit</td><td>count-er-feit</td><td>còunt-e̊r-fėit</td><td>n. a copy that is represented as the original<br>a. not genuine; imitating something superior</td></tr>
-<tr><td>counterfoil</td><td>còunte̊rfoil</td><td>count-er-foil</td><td>còunt-e̊r-foil</td><td>n. the part of a check kept by the payer</td></tr>
-<tr><td>counterforce</td><td>còunte̊rforce</td><td>count-er-force</td><td>còunt-e̊r-force</td><td>n. an opposing force</td></tr>
+<tr><td>contessa</td><td>co̊ntesså</td><td>cont-ess-a</td><td>co̊nt-ess-å</td><td>n. an Italian countess or the wife of a count</td></tr>
 <tr><td>counterman</td><td>còunte̊rman</td><td>count-er-man</td><td>còunt-e̊r-man</td><td>n someone who attends a counter (as in a diner)</td></tr>
-<tr><td>countermove</td><td>còunte̊rmõve</td><td>count-er-move</td><td>còunt-e̊r-mõve</td><td>n. an attack by a defending force against an attacking enemy force</td></tr>
-<tr><td>counterpane</td><td>còunte̊rpāne</td><td>count-er-pane</td><td>còunt-e̊r-pāne</td><td>n decorative cover for a bed</td></tr>
-<tr><td>counterpart</td><td>còunte̊rpàrt</td><td>count-er-part</td><td>còunt-e̊r-pàrt</td><td>n. a person or thing that has the same function or position as another</td></tr>
-<tr><td>counterpoint</td><td>còunte̊rpoint</td><td>count-er-point</td><td>còunt-e̊r-point</td><td>n. a musical technique of combining two or more melodies<br>n. a contrasting but parallel element</td></tr>
-<tr><td>counterpoise</td><td>còunte̊rpoiṡe</td><td>count-er-poise</td><td>còunt-e̊r-poiṡe</td><td>n. a weight that balances another weight<br>v. constitute a counterweight to</td></tr>
-<tr><td>counterpose</td><td>còunte̊rpōṡe</td><td>count-er-pose</td><td>còunt-e̊r-pōṡe</td><td>v constitute a counterweight or counterbalance to</td></tr>
-<tr><td>counterpunch</td><td>còunte̊rpûnch</td><td>count-er-punch</td><td>còunt-e̊r-pûnch</td><td>n. a return punch (especially by a boxer)</td></tr>
+<tr><td>contador</td><td>co̊ntador</td><td>cont-ad-or</td><td>co̊nt-ad-or</td><td>n. (Spanish) an accountant or auditor</td></tr>
 <tr><td>counters</td><td>còunte̊rṡ</td><td>count-er-s</td><td>còunt-e̊r-ṡ</td><td></td></tr>
-<tr><td>countersign</td><td>còunte̊rsī𝕘n</td><td>count-er-sign</td><td>còunt-e̊r-sī𝕘n</td><td>n. a password; a second signature<br>vt. to add a confirming signature</td></tr>
-<tr><td>countersink</td><td>còunte̊rsink</td><td>count-er-sink</td><td>còunt-e̊r-sink</td><td>n. a hole with the top enlarged so a screw or bolt lies below the surface</td></tr>
-<tr><td>countersuit</td><td>còunte̊rsūit</td><td>count-er-suit</td><td>còunt-e̊r-sūit</td><td>n. a lawsuit brought by the defendant against the plaintiff in a pending action</td></tr>
-<tr><td>countertenor</td><td>còunte̊rteno̊r</td><td>count-er-tenor</td><td>còunt-e̊r-teno̊r</td><td>n. the highest adult male singing voice</td></tr>
 <tr><td>countertop</td><td>còunte̊rtop</td><td>count-er-top</td><td>còunt-e̊r-top</td><td>n. the top side of a counter</td></tr>
-<tr><td>countervail</td><td>còunte̊rvāil</td><td>count-er-vail</td><td>còunt-e̊r-vāil</td><td>v compensate for or counterbalance<br>v oppose and mitigate the effects of by contrary actions</td></tr>
 <tr><td>countywide</td><td>còuntẏwīde</td><td>count-y-wide</td><td>còunt-ẏ-wīde</td><td>a. occurring or extending throughout a county</td></tr>
-<tr><td>counterbalance</td><td>còunte̊rbalånce</td><td>count-er-bal-ance</td><td>còunt-e̊r-bal-ånce</td><td>n. a compensating equivalent</td></tr>
-<tr><td>counterexample</td><td>còunte̊rėẋample</td><td>count-er-ex-ample</td><td>còunt-e̊r-ėẋ-ample</td><td>n. an example that contradicts a general statement</td></tr>
-<tr><td>counterevidence</td><td>còunte̊revide̊nce</td><td>count-er-evid-ence</td><td>còunt-e̊r-evid-e̊nce</td><td>n. evidence that contradicts other evidence</td></tr>
-<tr><td>counterfeiter</td><td>còunte̊rfėite̊r</td><td>count-er-feit-er</td><td>còunt-e̊r-fėit-e̊r</td><td>n. someone who makes copies illegally</td></tr>
-<tr><td>counteroffer</td><td>còunte̊roffe̊r</td><td>count-er-of-fer</td><td>còunt-e̊r-of-fe̊r</td><td>n. an offer made by someone who has rejected a prior offer</td></tr>
-<tr><td>counteraction</td><td>còunte̊ractio̊n</td><td>count-er-act-ion</td><td>còunt-e̊r-act-io̊n</td><td>n. action intended to nullify the effects of some previous action</td></tr>
-<tr><td>counterfeiting</td><td>còunte̊rfėiting</td><td>count-er-feit-ing</td><td>còunt-e̊r-fėit-ing</td><td>v. make a copy of with the intent to deceive</td></tr>
-<tr><td>counterterrorism</td><td>còunte̊rterro̊riṡm</td><td>count-er-terror-ism</td><td>còunt-e̊r-terro̊r-iṡm</td><td>n. a strategy intended to prevent or counter terrorism</td></tr>
-<tr><td>countervailing</td><td>còunte̊rvāiling</td><td>count-er-vail-ing</td><td>còunt-e̊r-vāil-ing</td><td>v. to compensate for or counterbalance</td></tr>
-<tr><td>counterargument</td><td>còunte̊ràrgūme̊nt</td><td>count-er-argu-ment</td><td>còunt-e̊r-àrgū-me̊nt</td><td>n. an argument offered in opposition to another argument</td></tr>
-<tr><td>counterfeits</td><td>còunte̊rfèits</td><td>count-er-feit-s</td><td>còunt-e̊r-fèit-s</td><td>n. fake items made to look like genuine articles</td></tr>
-<tr><td>counterattack</td><td>còunte̊råttack</td><td>count-er-at-tack</td><td>còunt-e̊r-åt-tack</td><td>n. an attack by a defending force to regain lost ground<br>n. (chess) an attack to counter the opponent&#x27;s advantage elsewhere<br>v. make a counterattack</td></tr>
-<tr><td>counterculture</td><td>còunte̊rcûltůre</td><td>count-er-cult-ure</td><td>còunt-e̊r-cûlt-ůre</td><td>n. a culture with lifestyles and values opposed to the established culture</td></tr>
-<tr><td>countermeasure</td><td>còunte̊rmèas̃ůre</td><td>count-er-meas-ure</td><td>còunt-e̊r-mèas̃-ůre</td><td>n. an action taken to offset another action</td></tr>
-<tr><td>counterclockwise</td><td>còunte̊rclockwīṡe</td><td>count-er-clock-wise</td><td>còunt-e̊r-clock-wīṡe</td><td>a. in the direction opposite to the rotation of the hands of a clock<br>adv. in a direction opposite to the hands of a clock</td></tr>
-<tr><td>counterparty</td><td>còunte̊rpàrtẏ</td><td>count-er-part-y</td><td>còunt-e̊r-pàrt-ẏ</td><td>n. the other party to a financial transaction or contract</td></tr>
-<tr><td>counterfactual</td><td>còunte̊rfactūål</td><td>count-er-fact-u-al</td><td>còunt-e̊r-fact-ū-ål</td><td>a. going counter to the facts (usually as a hypothesis)</td></tr>
-<tr><td>counterbalanced</td><td>còunte̊rbalånc𝕖ḋ</td><td>count-er-bal-anc-ed</td><td>còunt-e̊r-bal-ånc-𝕖ḋ</td><td>a. balanced by an opposing weight or force</td></tr>
-<tr><td>counterintelligence</td><td>còunte̊rintellige̊nce</td><td>count-er-intel-lig-ence</td><td>còunt-e̊r-intel-lig-e̊nce</td><td>n. intelligence activities aimed at countering espionage or sabotage</td></tr>
-<tr><td>counterbalancing</td><td>còunte̊rbalåncing</td><td>count-er-bal-anc-ing</td><td>còunt-e̊r-bal-ånc-ing</td><td>v. oppose and mitigate the effects of by contrary actions</td></tr>
-<tr><td>counternarrative</td><td>còunte̊rnarråtive</td><td>count-er-narr-at-ive</td><td>còunt-e̊r-narr-åt-ive</td><td>n. a narrative that goes against or challenges a dominant narrative</td></tr>
-<tr><td>counterproductive</td><td>còunte̊rpro̊dûctive</td><td>count-er-pro-duct-ive</td><td>còunt-e̊r-pro̊-dûct-ive</td><td>a. tending to hinder the achievement of a goal</td></tr>
-<tr><td>counterintuitive</td><td>còunte̊rintūitive</td><td>count-er-in-tuit-ive</td><td>còunt-e̊r-in-tūit-ive</td><td>a. contrary to what common sense would suggest</td></tr>
-<tr><td>counterrevolution</td><td>còunte̊rrevo̊lūtio̊n</td><td>count-er-re-vol-ut-ion</td><td>còunt-e̊r-re-vo̊l-ūt-io̊n</td><td>n. a revolution whose aim is to reverse the changes introduced by a previous revolution</td></tr>
-<tr><td>counterintuitively</td><td>còunte̊rintūitiv𝕖lẏ</td><td>count-er-in-tuit-ive-ly</td><td>còunt-e̊r-in-tūit-iv𝕖-lẏ</td><td>adv. counter to what intuition would lead one to expect</td></tr>
-<tr><td>counterinsurgency</td><td>còunte̊rinsůrge̊ncẏ</td><td>count-er-in-surg-enc-y</td><td>còunt-e̊r-in-sůrg-e̊nc-ẏ</td><td>n actions taken by a government to defeat insurgency</td></tr>
 <tr><td>account</td><td>åccòunt</td><td>ac-count</td><td>åc-còunt</td><td>n. a record of financial transactions<br>n. a description of an event<br>n. an arrangement with a bank<br>vi. to give an explanation</td></tr>
 <tr><td>accountable</td><td>åccòuntåble</td><td>ac-count-able</td><td>åc-còunt-åble</td><td>a. required to explain or justify one&#x27;s actions</td></tr>
 <tr><td>accountant</td><td>åccòuntånt</td><td>ac-count-ant</td><td>åc-còunt-ånt</td><td>n. a person whose job is to keep or examine financial records</td></tr>
@@ -3941,7 +3840,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>discounter</td><td>discòunte̊r</td><td>dis-count-er</td><td>dis-còunt-e̊r</td><td>n. a sales outlet offering goods at a discounted price</td></tr>
 <tr><td>discounting</td><td>discòunting</td><td>dis-count-ing</td><td>dis-còunt-ing</td><td>v. bar from attention or consideration<br>v. give a reduction in price on</td></tr>
 <tr><td>discounts</td><td>discòunts</td><td>dis-count-s</td><td>dis-còunt-s</td><td></td></tr>
-<tr><td>discountenance</td><td>discòunte̊nånce</td><td>dis-count-en-ance</td><td>dis-còunt-e̊n-ånce</td><td>vt. to disapprove of; to discourage</td></tr>
 <tr><td>encounter</td><td>ėncòunte̊r</td><td>en-count-er</td><td>ėn-còunt-e̊r</td><td>n. a casual meeting with a person or thing<br>v. come upon, as if by accident; meet with<br>v. experience as a reaction</td></tr>
 <tr><td>miscount</td><td>miscòunt</td><td>mis-count</td><td>mis-còunt</td><td>v. to count incorrectly</td></tr>
 <tr><td>recount</td><td>rėcòunt</td><td>re-count</td><td>rė-còunt</td><td>v. to tell or describe<br>n. a second count, especially of votes</td></tr>
@@ -3954,15 +3852,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unaccountable</td><td>ûnåccòuntåble</td><td>un-ac-count-able</td><td>ûn-åc-còunt-åble</td><td>a. not to be accounted for or explained<br>a. free from control or responsibility</td></tr>
 <tr><td>unaccountably</td><td>ûnåccòuntåblẏ</td><td>un-ac-count-ab-ly</td><td>ûn-åc-còunt-åb-lẏ</td><td>adv. in an unaccountable manner</td></tr>
 <tr><td>countenance</td><td>còunte̊nånce</td><td>counten-ance</td><td>còunte̊n-ånce</td><td>n. the appearance conveyed by a person&#x27;s face</td></tr>
+<tr><td>discountenance</td><td>discòunte̊nånce</td><td>dis-counten-ance</td><td>dis-còunte̊n-ånce</td><td>vt. to disapprove of; to discourage</td></tr>
 <tr><td>countries</td><td>côuntri𝕖ṡ</td><td>countr-ies</td><td>côuntr-i𝕖ṡ</td><td></td></tr>
 <tr><td>country</td><td>côuntrẏ</td><td>countr-y</td><td>côuntr-ẏ</td><td>n. a nation; the land of a person&#x27;s birth; rural areas</td></tr>
+<tr><td>countryman</td><td>côuntrẏmån</td><td>countr-y-man</td><td>côuntr-ẏ-mån</td><td>n. a man from your own country; a man who lives in the country</td></tr>
 <tr><td>countryside</td><td>côuntrẏsīde</td><td>countr-y-side</td><td>côuntr-ẏ-sīde</td><td>n. the land and scenery of rural areas</td></tr>
+<tr><td>countrywide</td><td>côuntrẏwīde</td><td>countr-y-wide</td><td>côuntr-ẏ-wīde</td><td>a. occurring or extending throughout a country or nation</td></tr>
 <tr><td>countrified</td><td>côuntrifī𝕖d</td><td>countr-i-fi-ed</td><td>côuntr-i-fī-𝕖d</td><td>a. characteristic of rural life</td></tr>
+<tr><td>countrywoman</td><td>côuntrẏwõmån</td><td>countr-y-wo-man</td><td>côuntr-ẏ-wõ-mån</td><td>n. a woman who lives in the country and has country ways<br>n. a woman from your own country</td></tr>
 <tr><td>upcountry</td><td>ûpcôuntrẏ</td><td>up-countr-y</td><td>ûp-côuntr-ẏ</td><td>a. of or coming from the middle of a region or country</td></tr>
 <tr><td>coup</td><td>coū𝕡</td><td>coup</td><td>coū𝕡</td><td>n. a sudden seizure of power from a government</td></tr>
+<tr><td>coupon</td><td>coūpon</td><td>coup-on</td><td>coūp-on</td><td>n. a voucher that entitles the holder to a discount</td></tr>
+<tr><td>coupons</td><td>coūponṡ</td><td>coup-on-s</td><td>coūp-on-ṡ</td><td></td></tr>
+<tr><td>decoupage</td><td>dècoūpàge</td><td>de-coup-age</td><td>dè-coūp-àge</td><td>n. the art of decorating a surface with cutouts and then coating it with varnish</td></tr>
 <tr><td>recoup</td><td>rėcoūp</td><td>re-coup</td><td>rė-coūp</td><td>vt. to recover or make up for a loss</td></tr>
 <tr><td>recoupment</td><td>rėcoūpme̊nt</td><td>re-coup-ment</td><td>rė-coūp-me̊nt</td><td>n. the act of recouping; reimbursement</td></tr>
-<tr><td>decoupage</td><td>dècoūpàge</td><td>de-coupage</td><td>dè-coūpàge</td><td>n. the art of decorating a surface with cutouts and then coating it with varnish</td></tr>
 <tr><td>coupe</td><td>coūpe</td><td>coupe</td><td>coūpe</td><td>n. a car with two doors and front seats and a luggage compartment</td></tr>
 <tr><td>couple</td><td>côuple</td><td>couple</td><td>côuple</td><td>n. two people who are married or in a relationship<br>n. a small number of something</td></tr>
 <tr><td>coupled</td><td>côupl𝕖d</td><td>coupl-ed</td><td>côupl-𝕖d</td><td>a. connected by a link, as railway cars or trailer trucks</td></tr>
@@ -3970,13 +3874,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>couplet</td><td>côuplėt</td><td>coupl-et</td><td>côupl-ėt</td><td>n. a stanza consisting of two successive lines of verse; usually rhymed</td></tr>
 <tr><td>coupling</td><td>côupling</td><td>coupl-ing</td><td>côupl-ing</td><td>n. a mechanical device for connecting things; the act of joining together</td></tr>
 <tr><td>couples</td><td>côuple̊ṡ</td><td>couple-s</td><td>côuple̊-ṡ</td><td></td></tr>
-<tr><td>decouple</td><td>dėcôuple</td><td>de-coupl-e</td><td>dė-côupl-e</td><td>v. separate or disconnect two things so that they no longer affect each other</td></tr>
+<tr><td>decouple</td><td>dėcôuple</td><td>de-couple</td><td>dė-côuple</td><td>v. separate or disconnect two things so that they no longer affect each other</td></tr>
 <tr><td>decoupling</td><td>dėcôupling</td><td>de-coupl-ing</td><td>dė-côupl-ing</td><td>v. disconnect or separate</td></tr>
-<tr><td>uncouple</td><td>ûncôuple</td><td>un-coupl-e</td><td>ûn-côupl-e</td><td>v. disconnect or separate</td></tr>
+<tr><td>uncouple</td><td>ûncôuple</td><td>un-couple</td><td>ûn-côuple</td><td>v. disconnect or separate</td></tr>
 <tr><td>uncoupled</td><td>ûncôupl𝕖d</td><td>un-coupl-ed</td><td>ûn-côupl-𝕖d</td><td>a. having the coupling undone</td></tr>
-<tr><td>coupon</td><td>coūpon</td><td>coupon</td><td>coūpon</td><td>n. a voucher that entitles the holder to a discount</td></tr>
-<tr><td>coupons</td><td>coūponṡ</td><td>coupon-s</td><td>coūpon-ṡ</td><td></td></tr>
 <tr><td>courage</td><td>côurȧge</td><td>cour-age</td><td>côur-ȧge</td><td>n. the ability to do something that frightens one; bravery</td></tr>
+<tr><td>courier</td><td>coūrie̊r</td><td>cour-ier</td><td>coūr-ie̊r</td><td>n. a person who carries a message or package</td></tr>
 <tr><td>courageous</td><td>co̊urāg𝕖o̊us</td><td>cour-age-ous</td><td>co̊ur-āg𝕖-o̊us</td><td>a. possessing or displaying courage; able to face danger without flinching</td></tr>
 <tr><td>courageously</td><td>côurāg𝕖o̊uslẏ</td><td>cour-age-ous-ly</td><td>côur-āg𝕖-o̊us-lẏ</td><td>adv. in a courageous manner</td></tr>
 <tr><td>discourage</td><td>discôurȧge</td><td>dis-cour-age</td><td>dis-côur-ȧge</td><td>vt. take away confidence from; persuade not to do</td></tr>
@@ -3991,7 +3894,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>encouragement</td><td>encôurȧg𝕖me̊nt</td><td>en-cour-age-ment</td><td>en-côur-ȧg𝕖-me̊nt</td><td>n. the action of giving someone support or hope</td></tr>
 <tr><td>encourages</td><td>ėncôurȧgėṡ</td><td>en-cour-age-s</td><td>ėn-côur-ȧgė-ṡ</td><td></td></tr>
 <tr><td>encouragingly</td><td>encôurȧginglẏ</td><td>en-cour-ag-ing-ly</td><td>en-côur-ȧg-ing-lẏ</td><td>adv. in an encouraging manner</td></tr>
-<tr><td>courier</td><td>coūrie̊r</td><td>courier</td><td>coūrie̊r</td><td>n. a person who carries a message or package</td></tr>
 <tr><td>concours</td><td>co̊nco̊urṡ</td><td>con-cours</td><td>co̊n-co̊urṡ</td><td>n. a competition or contest</td></tr>
 <tr><td>course</td><td>cōurse</td><td>course</td><td>cōurse</td><td>n. a series of lessons or lectures on a subject<br>n. the path or direction in which something moves</td></tr>
 <tr><td>coursing</td><td>cōursing</td><td>cours-ing</td><td>cōurs-ing</td><td>n. hunting with dogs that chase game by sight</td></tr>
@@ -4013,9 +3915,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>courtship</td><td>cōurtship</td><td>court-ship</td><td>cōurt-ship</td><td>n. the act of trying to attract someone for a romantic relationship</td></tr>
 <tr><td>courty</td><td>cōurtẏ</td><td>court-y</td><td>cōurt-ẏ</td><td>n. a surname</td></tr>
 <tr><td>courtyard</td><td>cōurtyàrd</td><td>court-yard</td><td>cōurt-yàrd</td><td>n. an area wholly or partly surrounded by walls or buildings</td></tr>
+<tr><td>courtesan</td><td>cōurtėṡån</td><td>court-es-an</td><td>cōurt-ėṡ-ån</td><td>n. a woman who cohabits with an important man</td></tr>
 <tr><td>courtier</td><td>cōurtie̊r</td><td>court-i-er</td><td>cōurt-i-e̊r</td><td>n. an attendant at the court of a sovereign</td></tr>
 <tr><td>courtesies</td><td>co̊urte̊si𝕖ṡ</td><td>court-es-ies</td><td>co̊urt-e̊s-i𝕖ṡ</td><td></td></tr>
-<tr><td>courtliness</td><td>cōurtlinėss</td><td>courtl-i-ness</td><td>cōurtl-i-nėss</td><td>n. elegance suggestive of a royal court</td></tr>
+<tr><td>courtliness</td><td>cōurtlinėss</td><td>court-li-ness</td><td>cōurt-li-nėss</td><td>n. elegance suggestive of a royal court</td></tr>
 <tr><td>courteous</td><td>co̊urtėo̊us</td><td>court-e-ous</td><td>co̊urt-ė-o̊us</td><td>a. polite, respectful, or considerate in manner</td></tr>
 <tr><td>courthouses</td><td>cōurthòusėṡ</td><td>court-house-s</td><td>cōurt-hòusė-ṡ</td><td></td></tr>
 <tr><td>courtrooms</td><td>cōurtroomṡ</td><td>court-room-s</td><td>cōurt-room-ṡ</td><td></td></tr>
@@ -4025,23 +3928,25 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>discourteous</td><td>disco̊urtėo̊us</td><td>dis-court-e-ous</td><td>dis-co̊urt-ė-o̊us</td><td>a. showing no courtesy; rude</td></tr>
 <tr><td>discourtesy</td><td>disco̊urte̊sẏ</td><td>dis-court-es-y</td><td>dis-co̊urt-e̊s-ẏ</td><td>n. a manner that is rude and insulting<br>n. a lack of politeness; a failure to show regard for others</td></tr>
 <tr><td>forecourt</td><td>for𝕖cōurt</td><td>fore-court</td><td>for𝕖-cōurt</td><td>n. the outer or front court of a building</td></tr>
-<tr><td>courtesan</td><td>cōurtėṡån</td><td>courtesan</td><td>cōurtėṡån</td><td>n. a woman who cohabits with an important man</td></tr>
+<tr><td>curtsey</td><td>cůrtsėy</td><td>curt-s-ey</td><td>cůrt-s-ėy</td><td>n. a gesture of respect made by women by bending the knees<br>v. bend the knees in a gesture of respectful greeting</td></tr>
+<tr><td>curtsy</td><td>cůrtsẏ</td><td>curt-s-y</td><td>cůrt-s-ẏ</td><td>n. a gesture of respect made by women by bending the knees<br>v. make a curtsy</td></tr>
 <tr><td>cousin</td><td>côuṡi̊n</td><td>cous-in</td><td>côuṡ-i̊n</td><td>n. the child of your aunt or uncle</td></tr>
 <tr><td>cousins</td><td>côuṡi̊nṡ</td><td>cous-in-s</td><td>côuṡ-i̊n-ṡ</td><td></td></tr>
-<tr><td>acoustic</td><td>åcoūstic</td><td>a-coust-ic</td><td>å-coūst-ic</td><td>a. of or relating to the science of acoustics</td></tr>
-<tr><td>acoustical</td><td>åcoūsticål</td><td>a-coust-ic-al</td><td>å-coūst-ic-ål</td><td>a. of or relating to the science of acoustics</td></tr>
-<tr><td>acoustically</td><td>åcoūsticållẏ</td><td>a-coust-ic-al-ly</td><td>å-coūst-ic-ål-lẏ</td><td>adv. with respect to acoustics</td></tr>
 <tr><td>accouter</td><td>åccoūte̊r</td><td>ac-cout-er</td><td>åc-coūt-e̊r</td><td>vt. to outfit or equip, especially with military gear</td></tr>
-<tr><td>accoutrement</td><td>åccoūtrėme̊nt</td><td>ac-cout-rement</td><td>åc-coūt-rėme̊nt</td><td>n. clothing that is worn or carried, but not part of your main clothing</td></tr>
-<tr><td>accouterments</td><td>åccoūte̊rme̊nts</td><td>ac-couterment-s</td><td>åc-coūte̊rme̊nt-s</td><td>n clothing that is worn or carried, but not part of your main clothing</td></tr>
-<tr><td>accoutrements</td><td>åccoūtrėme̊nts</td><td>ac-cout-rement-s</td><td>åc-coūt-rėme̊nt-s</td><td>n. military equipment and dress</td></tr>
+<tr><td>accoutrement</td><td>åccoūtrėme̊nt</td><td>ac-cout-re-ment</td><td>åc-coūt-rė-me̊nt</td><td>n. clothing that is worn or carried, but not part of your main clothing</td></tr>
+<tr><td>accouterments</td><td>åccoūte̊rme̊nts</td><td>ac-cout-er-ment-s</td><td>åc-coūt-e̊r-me̊nt-s</td><td>n clothing that is worn or carried, but not part of your main clothing</td></tr>
+<tr><td>accoutrements</td><td>åccoūtrėme̊nts</td><td>ac-cout-re-ment-s</td><td>åc-coūt-rė-me̊nt-s</td><td>n. military equipment and dress</td></tr>
 <tr><td>couth</td><td>coūth</td><td>couth</td><td>coūth</td><td>a. refined and polished in manner</td></tr>
 <tr><td>uncouth</td><td>ûncoūth</td><td>un-couth</td><td>ûn-coūth</td><td>a. lacking refinement or cultivation or taste</td></tr>
-<tr><td>couturier</td><td>coūtūrie̊r</td><td>couturi-er</td><td>coūtūri-e̊r</td><td>n. someone who designs clothing</td></tr>
 <tr><td>couture</td><td>coūtūre</td><td>couture</td><td>coūtūre</td><td>n. the design and making of high-quality fashionable clothes</td></tr>
+<tr><td>couturier</td><td>coūtūrie̊r</td><td>coutur-i-er</td><td>coūtūr-i-e̊r</td><td>n. someone who designs clothing</td></tr>
 <tr><td>cover</td><td>côve̊r</td><td>cov-er</td><td>côv-e̊r</td><td>v. to place something over or in front of something in order to protect or conceal it<br>n. something that conceals or protects</td></tr>
 <tr><td>covet</td><td>côvėt</td><td>cov-et</td><td>côv-ėt</td><td>v. wish, long, or crave for something, especially the property of another person</td></tr>
+<tr><td>coverage</td><td>côve̊rȧge</td><td>cov-er-age</td><td>côv-e̊r-ȧge</td><td>n. the extent to which something is covered<br>n. news reporting by newspapers or broadcasting</td></tr>
+<tr><td>covered</td><td>côve̊r𝕖d</td><td>cov-er-ed</td><td>côv-e̊r-𝕖d</td><td>a. overlaid or spread with something</td></tr>
 <tr><td>coveted</td><td>côvėtėd</td><td>cov-et-ed</td><td>côv-ėt-ėd</td><td>a. greatly desired</td></tr>
+<tr><td>covering</td><td>côve̊ring</td><td>cov-er-ing</td><td>côv-e̊r-ing</td><td>n. a layer that covers something</td></tr>
+<tr><td>coverlet</td><td>côve̊rlėt</td><td>cov-er-let</td><td>côv-e̊r-lėt</td><td>n. a decorative bedspread</td></tr>
 <tr><td>covetous</td><td>côve̊to̊us</td><td>cov-et-ous</td><td>côv-e̊t-o̊us</td><td>a. showing extreme cupidity; painfully desirous of another&#x27;s advantages</td></tr>
 <tr><td>covers</td><td>côve̊rṡ</td><td>cov-er-s</td><td>côv-e̊r-ṡ</td><td></td></tr>
 <tr><td>covert</td><td>cōve̊rt</td><td>cov-er-t</td><td>cōv-e̊r-t</td><td>a. secret or hidden; not openly practiced<br>n. a flock of coots</td></tr>
@@ -4074,15 +3979,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>undiscovered</td><td>ûndiscôve̊r𝕖d</td><td>un-dis-cov-er-ed</td><td>ûn-dis-côv-e̊r-𝕖d</td><td>a. not yet discovered</td></tr>
 <tr><td>unrecoverable</td><td>ûnrėcôve̊råble</td><td>un-re-cov-er-able</td><td>ûn-rė-côv-e̊r-åble</td><td>a. incapable of being recovered or regained</td></tr>
 <tr><td>cove</td><td>cōve</td><td>cove</td><td>cōve</td><td>n. a small bay or inlet<br>n. a small cave</td></tr>
-<tr><td>covey</td><td>cōvėy</td><td>cove-y</td><td>cōvė-y</td><td>n. a small collection of people<br>n. a small flock of grouse or partridge</td></tr>
+<tr><td>alcove</td><td>alcōve</td><td>al-cove</td><td>al-cōve</td><td>n. a small recess opening off a larger room</td></tr>
 <tr><td>coven</td><td>côve̊n</td><td>coven</td><td>côve̊n</td><td>n. an assembly of witches; usually 13 witches</td></tr>
 <tr><td>covenant</td><td>côvenånt</td><td>coven-ant</td><td>côven-ånt</td><td>n. a formal agreement or promise<br>v. to make a formal agreement</td></tr>
 <tr><td>covenantal</td><td>côve̊nantål</td><td>coven-ant-al</td><td>côve̊n-ant-ål</td><td>a. relating to a covenant</td></tr>
-<tr><td>coverage</td><td>côve̊rȧge</td><td>cover-age</td><td>côve̊r-ȧge</td><td>n. the extent to which something is covered<br>n. news reporting by newspapers or broadcasting</td></tr>
-<tr><td>covered</td><td>côve̊r𝕖d</td><td>cover-ed</td><td>côve̊r-𝕖d</td><td>a. overlaid or spread with something</td></tr>
-<tr><td>covering</td><td>côve̊ring</td><td>cover-ing</td><td>côve̊r-ing</td><td>n. a layer that covers something</td></tr>
-<tr><td>coverlet</td><td>côve̊rlėt</td><td>cover-let</td><td>côve̊r-lėt</td><td>n. a decorative bedspread</td></tr>
-<tr><td>coveralls</td><td>côve̊rãllṡ</td><td>cover-all-s</td><td>côve̊r-ãll-ṡ</td><td>n. a loose-fitting protective garment worn over other clothing</td></tr>
+<tr><td>coveralls</td><td>côve̊rãllṡ</td><td>cov-er-all-s</td><td>côv-e̊r-ãll-ṡ</td><td>n. a loose-fitting protective garment worn over other clothing</td></tr>
+<tr><td>covey</td><td>cōvėy</td><td>covey</td><td>cōvėy</td><td>n. a small collection of people<br>n. a small flock of grouse or partridge</td></tr>
 <tr><td>covin</td><td>covin</td><td>covin</td><td>covin</td><td>n. fraud or deception</td></tr>
 <tr><td>cow</td><td>còw</td><td>cow</td><td>còw</td><td>n. female of domestic cattle<br>n. mature female of mammals of which the male is called bull</td></tr>
 <tr><td>coward</td><td>còwård</td><td>cow-ard</td><td>còw-ård</td><td>n. a person who shows fear or timidity</td></tr>
@@ -4100,19 +4002,20 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cowl</td><td>còwl</td><td>cowl</td><td>còwl</td><td>n. a loose hood or hooded robe (as worn by a monk)<br>v. cover with or as with a cowl</td></tr>
 <tr><td>cowled</td><td>còwl𝕖d</td><td>cowl-ed</td><td>còwl-𝕖d</td><td>a. having the head enclosed in a cowl or hood</td></tr>
 <tr><td>cowling</td><td>còwling</td><td>cowl-ing</td><td>còwl-ing</td><td>n. a protective covering consisting of a metal part that covers the engine</td></tr>
-<tr><td>cowrie</td><td>còwrie</td><td>cowrie</td><td>còwrie</td><td>n. a small marine snail with a shiny shell</td></tr>
-<tr><td>cowry</td><td>còwrẏ</td><td>cowry</td><td>còwrẏ</td><td>n. any of numerous tropical marine gastropods with highly polished brightly marked shells</td></tr>
-<tr><td>coxswain</td><td>coxswāin</td><td>coxswain</td><td>coxswāin</td><td>n. the helmsman of a ship&#x27;s boat or a racing crew</td></tr>
+<tr><td>cowrie</td><td>còwrie</td><td>cowr-ie</td><td>còwr-ie</td><td>n. a small marine snail with a shiny shell</td></tr>
+<tr><td>cowry</td><td>còwrẏ</td><td>cowr-y</td><td>còwr-ẏ</td><td>n. any of numerous tropical marine gastropods with highly polished brightly marked shells</td></tr>
 <tr><td>coy</td><td>coẏ</td><td>coy</td><td>coẏ</td><td>a. affectedly modest or shy especially in a playful or provocative way</td></tr>
 <tr><td>coyly</td><td>coẏlẏ</td><td>coy-ly</td><td>coẏ-lẏ</td><td>adv. in a coy manner</td></tr>
 <tr><td>coyness</td><td>coẏnėss</td><td>coy-ness</td><td>coẏ-nėss</td><td>n. the affectation of being demure in a provocative way</td></tr>
 <tr><td>decoy</td><td>dēcoẏ</td><td>de-coy</td><td>dē-coẏ</td><td>n. something used to lure or deceive<br>v. to lure with a decoy</td></tr>
 <tr><td>coyote</td><td>co̊yōtė</td><td>coyote</td><td>co̊yōtė</td><td>n. a small wolf native to western North America</td></tr>
+<tr><td>cosy</td><td>cōṡẏ</td><td>cos-y</td><td>cōṡ-ẏ</td><td>n. a padded cloth covering to keep a teapot warm</td></tr>
 <tr><td>cozy</td><td>cōzẏ</td><td>coz-y</td><td>cōz-ẏ</td><td>a. giving a feeling of comfort and warmth<br>a. intimate and relaxed</td></tr>
 <tr><td>cozier</td><td>cōzie̊r</td><td>coz-i-er</td><td>cōz-i-e̊r</td><td></td></tr>
 <tr><td>coziest</td><td>cōziėst</td><td>coz-i-est</td><td>cōz-i-ėst</td><td></td></tr>
 <tr><td>cozily</td><td>cōzilẏ</td><td>coz-i-ly</td><td>cōz-i-lẏ</td><td>adv. in a cozy manner</td></tr>
 <tr><td>coziness</td><td>cōzinėss</td><td>coz-i-ness</td><td>cōz-i-nėss</td><td>n. a state of warm snug comfort</td></tr>
+<tr><td>cosycozy</td><td>cōṡẏcōzẏ</td><td>cos-y-coz-y</td><td>cōṡ-ẏ-cōz-ẏ</td><td>a. comfortable and warm</td></tr>
 <tr><td>cozen</td><td>cōze̊n</td><td>cozen</td><td>cōze̊n</td><td>vt. to trick or deceive someone</td></tr>
 <tr><td>cpu</td><td></td><td>cpu</td><td></td><td>n. central processing unit, the part of a computer that performs calculations</td></tr>
 <tr><td>crab</td><td>crab</td><td>crab</td><td>crab</td><td>n. a crustacean with a broad flattened body and five pairs of legs<br>n. the flesh of a crab used as food</td></tr>
@@ -4122,10 +4025,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>crabs</td><td>crabṡ</td><td>crab-s</td><td>crab-ṡ</td><td></td></tr>
 <tr><td>crabby</td><td>crabbẏ</td><td>crabb-y</td><td>crabb-ẏ</td><td>a. annoyed and irritable</td></tr>
 <tr><td>crabapple</td><td>crabapple</td><td>crab-app-le</td><td>crab-app-le</td><td>n. a small sour apple used for preserves</td></tr>
-<tr><td>autocratic</td><td>ãutōcratic</td><td>auto-crat-ic</td><td>ãutō-crat-ic</td><td>a. offensively self-assured; ruling with absolute power</td></tr>
-<tr><td>aristocracy</td><td>aristocråcẏ</td><td>aristo-crac-y</td><td>aristo-cråc-ẏ</td><td>n. a privileged class holding hereditary titles<br>n. the most powerful members of a society</td></tr>
 <tr><td>autocracy</td><td>ãutocråcẏ</td><td>auto-crac-y</td><td>ãuto-cråc-ẏ</td><td>n. a political system governed by a single individual<br>n. a political theory favoring unlimited authority by a single individual</td></tr>
 <tr><td>monocracy</td><td>monōcråcẏ</td><td>mono-crac-y</td><td>monō-cråc-ẏ</td><td>n. a system of government by one person</td></tr>
+<tr><td>aristocracy</td><td>aristocråcẏ</td><td>arist-o-crac-y</td><td>arist-o-cråc-ẏ</td><td>n. a privileged class holding hereditary titles<br>n. the most powerful members of a society</td></tr>
 <tr><td>gerontocracy</td><td>gerontocråcẏ</td><td>geront-o-crac-y</td><td>geront-o-cråc-ẏ</td><td>n. a political system governed by old men</td></tr>
 <tr><td>plutocracy</td><td>plūtocråcẏ</td><td>plut-o-crac-y</td><td>plūt-o-cråc-ẏ</td><td>n. a political system governed by the wealthy people</td></tr>
 <tr><td>technocracy</td><td>tec𝕙nocråcẏ</td><td>techn-o-crac-y</td><td>tec𝕙n-o-cråc-ẏ</td><td>n. a form of government in which scientists and technical experts are in control</td></tr>
@@ -4136,39 +4038,38 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>crackhead</td><td>crackhèad</td><td>crack-head</td><td>crack-hèad</td><td>n. (informal) a person who is addicted to crack cocaine</td></tr>
 <tr><td>cracking</td><td>cracking</td><td>crack-ing</td><td>crack-ing</td><td>n. the process of breaking down complex molecules</td></tr>
 <tr><td>crackle</td><td>crackle</td><td>crack-le</td><td>crack-le</td><td>n. a sharp cracking sound<br>v. to make a rapid succession of slight cracking noises</td></tr>
-<tr><td>crackling</td><td>crackling</td><td>crack-ling</td><td>crack-ling</td><td>n the residue that remains after animal fat has been rendered<br>n the sharp sound of snapping noises<br>v make a crackling sound<br>v make a crushing noise<br>v to become, or to cause to become, covered with a network of small cracks</td></tr>
 <tr><td>crackpot</td><td>crackpot</td><td>crack-pot</td><td>crack-pot</td><td>n. a whimsically eccentric person<br>a. eccentric and foolish</td></tr>
 <tr><td>cracks</td><td>cracks</td><td>crack-s</td><td>crack-s</td><td></td></tr>
+<tr><td>crackling</td><td>crackling</td><td>crack-l-ing</td><td>crack-l-ing</td><td>n the residue that remains after animal fat has been rendered<br>n the sharp sound of snapping noises<br>v make a crackling sound<br>v make a crushing noise<br>v to become, or to cause to become, covered with a network of small cracks</td></tr>
 <tr><td>crackers</td><td>cracke̊rṡ</td><td>crack-er-s</td><td>crack-e̊r-ṡ</td><td>n. a thin crisp biscuit or wafer<br>a. (informal) crazy or insane</td></tr>
-<tr><td>cracklings</td><td>cracklingṡ</td><td>crack-ling-s</td><td>crack-ling-ṡ</td><td>n. the crisp residue left after lard has been rendered</td></tr>
+<tr><td>cracklings</td><td>cracklingṡ</td><td>crack-l-ing-s</td><td>crack-l-ing-ṡ</td><td>n. the crisp residue left after lard has been rendered</td></tr>
 <tr><td>cradle</td><td>crādle</td><td>crad-le</td><td>crād-le</td><td>n. a baby bed with sides and rockers<br>v. hold gently and carefully</td></tr>
 <tr><td>craft</td><td>cràft</td><td>craft</td><td>cràft</td><td>n. a vehicle designed for navigation in or on water or air or through outer space<br>n. people who perform a particular kind of skilled work<br>n. skill in an occupation or trade</td></tr>
 <tr><td>crafter</td><td>cràfte̊r</td><td>craft-er</td><td>cràft-e̊r</td><td>n a creator of great skill in the manual arts</td></tr>
 <tr><td>crafting</td><td>cràfting</td><td>craft-ing</td><td>cràft-ing</td><td>n. the activity of making things by hand with skill</td></tr>
-<tr><td>craftsman</td><td>cràftsmån</td><td>crafts-man</td><td>cràfts-mån</td><td>n. a skilled worker who makes things by hand</td></tr>
-<tr><td>craftspeople</td><td>cràftspēople</td><td>crafts-people</td><td>cràfts-pēople</td><td>n. people who practice a craft; artisans</td></tr>
-<tr><td>craftsperson</td><td>cràftspe̊rso̊n</td><td>crafts-person</td><td>cràfts-pe̊rso̊n</td><td>n. a person who makes things by hand, especially as a profession</td></tr>
-<tr><td>craftsmanship</td><td>cràftsmånship</td><td>craftsman-ship</td><td>cràftsmån-ship</td><td>n skill in an occupation or trade</td></tr>
-<tr><td>craftswoman</td><td>cràftswõmån</td><td>crafts-woman</td><td>cràfts-wõmån</td><td>n. a woman who is skilled in a craft</td></tr>
 <tr><td>crafty</td><td>cràftẏ</td><td>craft-y</td><td>cràft-ẏ</td><td>a. marked by skill in deception</td></tr>
 <tr><td>craftily</td><td>cràftilẏ</td><td>craft-i-ly</td><td>cràft-i-lẏ</td><td>adv. in an artful manner</td></tr>
+<tr><td>craftsman</td><td>cràftsmån</td><td>craft-s-man</td><td>cràft-s-mån</td><td>n. a skilled worker who makes things by hand</td></tr>
 <tr><td>craftiness</td><td>cràftinėss</td><td>craft-i-ness</td><td>cràft-i-nėss</td><td>n. the quality of being crafty</td></tr>
+<tr><td>craftspeople</td><td>cràftspēople</td><td>craft-s-people</td><td>cràft-s-pēople</td><td>n. people who practice a craft; artisans</td></tr>
+<tr><td>craftswoman</td><td>cràftswõmån</td><td>craft-s-wo-man</td><td>cràft-s-wõ-mån</td><td>n. a woman who is skilled in a craft</td></tr>
+<tr><td>craftsmanship</td><td>cràftsmånship</td><td>craft-s-man-ship</td><td>cràft-s-mån-ship</td><td>n skill in an occupation or trade</td></tr>
+<tr><td>craftsperson</td><td>cràftspe̊rso̊n</td><td>craft-s-per-son</td><td>cràft-s-pe̊r-so̊n</td><td>n. a person who makes things by hand, especially as a profession</td></tr>
 <tr><td>witchcraft</td><td>witchcràft</td><td>witch-craft</td><td>witch-cràft</td><td>n. the use of magical powers or sorcery</td></tr>
 <tr><td>crag</td><td>crag</td><td>crag</td><td>crag</td><td>n. a steep rugged rock or cliff</td></tr>
 <tr><td>craggy</td><td>craggẏ</td><td>cragg-y</td><td>cragg-ẏ</td><td>a. having hills and crags</td></tr>
 <tr><td>cram</td><td>cram</td><td>cram</td><td>cram</td><td>v. force into a small space<br>v. study intensively before an exam</td></tr>
 <tr><td>crammed</td><td>cramm𝕖d</td><td>cramm-ed</td><td>cramm-𝕖d</td><td></td></tr>
 <tr><td>cramming</td><td>cramming</td><td>cramm-ing</td><td>cramm-ing</td><td>v. crowd or pack to capacity<br>v. study intensively, as before an exam</td></tr>
-<tr><td>cramping</td><td>cramping</td><td>cramp-ing</td><td>cramp-ing</td><td>v. suffer from sudden painful contraction of a muscle<br>v. prevent the progress or free movement of</td></tr>
 <tr><td>crams</td><td>cramṡ</td><td>cram-s</td><td>cram-ṡ</td><td></td></tr>
 <tr><td>cramp</td><td>cramp</td><td>cramp</td><td>cramp</td><td>n. a painful involuntary spasm; a clamp for holding pieces together<br>v. affect with a cramp</td></tr>
 <tr><td>cramped</td><td>cramp𝕖ḋ</td><td>cramp-ed</td><td>cramp-𝕖ḋ</td><td>a. painfully tight; restricted in space</td></tr>
+<tr><td>cramping</td><td>cramping</td><td>cramp-ing</td><td>cramp-ing</td><td>v. suffer from sudden painful contraction of a muscle<br>v. prevent the progress or free movement of</td></tr>
 <tr><td>crampon</td><td>crampon</td><td>cramp-on</td><td>cramp-on</td><td>n. a hinged pair of curved iron bars; used to raise heavy objects<br>n. an iron spike attached to the shoe to prevent slipping on ice when walking or climbing</td></tr>
 <tr><td>cranial</td><td>crāniål</td><td>cran-i-al</td><td>crān-i-ål</td><td>a. of or relating to the cranium which encloses the brain</td></tr>
+<tr><td>cranium</td><td>crāniům</td><td>cran-i-um</td><td>crān-i-ům</td><td>n. the part of the skull that encloses the brain</td></tr>
 <tr><td>intracranial</td><td>intråcrāniål</td><td>intra-cran-i-al</td><td>intrå-crān-i-ål</td><td>a. within the skull</td></tr>
-<tr><td>cranberry</td><td>cranbe̊rrẏ</td><td>cran-berr-y</td><td>cran-be̊rr-ẏ</td><td>n. a small, tart red berry used for sauce or juice</td></tr>
 <tr><td>crane</td><td>crāne</td><td>crane</td><td>crāne</td><td>n. lifts and moves heavy objects; lifting tackle is suspended from a pivoted boom<br>n. large long-necked wading bird of marshes and plains</td></tr>
-<tr><td>cranium</td><td>crāniům</td><td>cranium</td><td>crāniům</td><td>n. the part of the skull that encloses the brain</td></tr>
 <tr><td>crank</td><td>crank</td><td>crank</td><td>crank</td><td>n. a hand tool consisting of a rotating shaft with parallel handle<br>v. start by cranking</td></tr>
 <tr><td>crankbait</td><td>crankbāit</td><td>crank-bait</td><td>crank-bāit</td><td>n. a fishing lure designed to mimic a swimming baitfish</td></tr>
 <tr><td>crankcase</td><td>crankcāse</td><td>crank-case</td><td>crank-cāse</td><td>n. housing for a crankshaft</td></tr>
@@ -4183,30 +4084,30 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cranny</td><td>crannẏ</td><td>crann-y</td><td>crann-ẏ</td><td>n. a small opening or crevice</td></tr>
 <tr><td>crap</td><td>crap</td><td>crap</td><td>crap</td><td>n. something of poor quality; nonsense</td></tr>
 <tr><td>crapped</td><td>crapp𝕖ḋ</td><td>crapp-ed</td><td>crapp-𝕖ḋ</td><td></td></tr>
-<tr><td>crapulent</td><td>crapūle̊nt</td><td>crapul-ent</td><td>crapūl-e̊nt</td><td>a. sick from excessive eating or drinking</td></tr>
 <tr><td>crapping</td><td>crapping</td><td>crapp-ing</td><td>crapp-ing</td><td></td></tr>
 <tr><td>craps</td><td>craps</td><td>crap-s</td><td>crap-s</td><td></td></tr>
-<tr><td>crape</td><td>crāpe</td><td>crape</td><td>crāpe</td><td>n. small very thin pancake<br>v. cover or drape with crape</td></tr>
 <tr><td>crappy</td><td>crappẏ</td><td>crapp-y</td><td>crapp-ẏ</td><td>a. very bad</td></tr>
 <tr><td>crappier</td><td>crappie̊r</td><td>crapp-i-er</td><td>crapp-i-e̊r</td><td></td></tr>
 <tr><td>crappiest</td><td>crappiėst</td><td>crapp-i-est</td><td>crapp-i-ėst</td><td></td></tr>
 <tr><td>crappie</td><td>crappie</td><td>crappie</td><td>crappie</td><td>n. a small sunfish of central United States rivers</td></tr>
+<tr><td>crapulent</td><td>crapūle̊nt</td><td>crapul-ent</td><td>crapūl-e̊nt</td><td>a. sick from excessive eating or drinking</td></tr>
 <tr><td>crash</td><td>crash</td><td>crash</td><td>crash</td><td>n. a serious accident (usually involving one or more vehicles)<br>n. a sudden large decline of business or the prices of stocks<br>n. the act of colliding with something<br>v. undergo a sudden and severe downturn</td></tr>
 <tr><td>crashed</td><td>crash𝕖ḋ</td><td>crash-ed</td><td>crash-𝕖ḋ</td><td>v. fall or come down violently<br>v. undergo damage or destruction on impact</td></tr>
 <tr><td>crasher</td><td>crashe̊r</td><td>crash-er</td><td>crash-e̊r</td><td>n someone who gets in (to a party) without an invitation or without paying</td></tr>
 <tr><td>crashes</td><td>crashėṡ</td><td>crash-es</td><td>crash-ėṡ</td><td></td></tr>
 <tr><td>crashing</td><td>crashing</td><td>crash-ing</td><td>crash-ing</td><td>a. violent; complete and emphatic</td></tr>
-<tr><td>crashworthiness</td><td>crashwo̊rṫhinėss</td><td>crash-worthiness</td><td>crash-wo̊rṫhinėss</td><td>n. the ability of a vehicle to protect its occupants during a crash</td></tr>
 <tr><td>crashworthy</td><td>crashwo̊rṫhẏ</td><td>crash-worth-y</td><td>crash-wo̊rṫh-ẏ</td><td>a. designed to protect occupants in a crash</td></tr>
+<tr><td>crashworthiness</td><td>crashwo̊rṫhinėss</td><td>crash-worth-i-ness</td><td>crash-wo̊rṫh-i-nėss</td><td>n. the ability of a vehicle to protect its occupants during a crash</td></tr>
 <tr><td>crass</td><td>crass</td><td>crass</td><td>crass</td><td>a. showing no sensitivity or understanding</td></tr>
 <tr><td>crassly</td><td>crasslẏ</td><td>crass-ly</td><td>crass-lẏ</td><td>adv. in a crude and insensitive manner</td></tr>
 <tr><td>crassness</td><td>crassnėss</td><td>crass-ness</td><td>crass-nėss</td><td>n. the quality of being crass--devoid of refinement</td></tr>
 <tr><td>procrastinate</td><td>prōcrastināte</td><td>pro-crastin-ate</td><td>prō-crastin-āte</td><td>v. postpone or delay needlessly</td></tr>
 <tr><td>procrastination</td><td>prōcrastinātio̊n</td><td>pro-crastin-at-ion</td><td>prō-crastin-āt-io̊n</td><td>n. the act of putting off or delaying an action to a later time</td></tr>
 <tr><td>procrastinator</td><td>prōcrastināto̊r</td><td>pro-crastin-at-or</td><td>prō-crastin-āt-o̊r</td><td>n. someone who postpones work (especially out of laziness or habitual carelessness)</td></tr>
-<tr><td>aristocrat</td><td>aristocrat</td><td>aristo-crat</td><td>aristo-crat</td><td>n. a member of the aristocracy</td></tr>
-<tr><td>aristocratic</td><td>aristo̊cratic</td><td>aristo-crat-ic</td><td>aristo̊-crat-ic</td><td>a. belonging to or characteristic of the aristocracy</td></tr>
-<tr><td>bureaucratized</td><td>būre̊aùcratīz𝕖d</td><td>bureau-crat-iz-ed</td><td>būre̊aù-crat-īz-𝕖d</td><td>v. make bureaucratic</td></tr>
+<tr><td>autocrat</td><td>ãutōcrat</td><td>auto-crat</td><td>ãutō-crat</td><td>n. a cruel and oppressive dictator</td></tr>
+<tr><td>autocratic</td><td>ãutōcratic</td><td>auto-crat-ic</td><td>ãutō-crat-ic</td><td>a. offensively self-assured; ruling with absolute power</td></tr>
+<tr><td>aristocrat</td><td>aristocrat</td><td>arist-o-crat</td><td>arist-o-crat</td><td>n. a member of the aristocracy</td></tr>
+<tr><td>aristocratic</td><td>aristo̊cratic</td><td>arist-o-crat-ic</td><td>arist-o̊-crat-ic</td><td>a. belonging to or characteristic of the aristocracy</td></tr>
 <tr><td>kleptocratic</td><td>klepto̊cratic</td><td>klept-o-crat-ic</td><td>klept-o̊-crat-ic</td><td>a. of or relating to a government characterized by rampant corruption and theft</td></tr>
 <tr><td>crate</td><td>crāte</td><td>crate</td><td>crāte</td><td>n. a wooden container used for transporting goods<br>v. pack into a crate</td></tr>
 <tr><td>crated</td><td>crātėd</td><td>crat-ed</td><td>crāt-ėd</td><td>v. put into a crate; as for protection</td></tr>
@@ -4218,7 +4119,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>craven</td><td>crāve̊n</td><td>craven</td><td>crāve̊n</td><td>a. lacking even the rudiments of courage; abjectly fearful</td></tr>
 <tr><td>cravenly</td><td>crāve̊nlẏ</td><td>craven-ly</td><td>crāve̊n-lẏ</td><td>adv. in a cowardly manner</td></tr>
 <tr><td>craw</td><td>crãw</td><td>craw</td><td>crãw</td><td>n. a pouch in many birds for storage of food</td></tr>
-<tr><td>crawdad</td><td>crãwdad</td><td>crawdad</td><td>crãwdad</td><td>n tiny lobster-like crustaceans usually boiled briefly<br>n small freshwater decapod crustacean that resembles a lobster</td></tr>
+<tr><td>crawdad</td><td>crãwdad</td><td>craw-dad</td><td>crãw-dad</td><td>n tiny lobster-like crustaceans usually boiled briefly<br>n small freshwater decapod crustacean that resembles a lobster</td></tr>
 <tr><td>crawl</td><td>crãwl</td><td>crawl</td><td>crãwl</td><td>v. to move slowly with the body close to the ground<br>n. a very slow movement or pace</td></tr>
 <tr><td>crawled</td><td>crãwl𝕖d</td><td>crawl-ed</td><td>crãwl-𝕖d</td><td></td></tr>
 <tr><td>crawler</td><td>crãwle̊r</td><td>crawl-er</td><td>crãwl-e̊r</td><td>n. a person who crawls or creeps along the ground<br>n. a tractor that moves on crawler treads</td></tr>
@@ -4227,19 +4128,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>crawlspace</td><td>crãwlspāce</td><td>crawl-space</td><td>crãwl-spāce</td><td>n. low space beneath a floor of a building giving access to wiring or plumbing</td></tr>
 <tr><td>crawly</td><td>crãwlẏ</td><td>crawl-y</td><td>crãwl-ẏ</td><td>a. creepy</td></tr>
 <tr><td>nightcrawler</td><td>nī𝕘𝕙tcrãwle̊r</td><td>night-crawl-er</td><td>nī𝕘𝕙t-crãwl-e̊r</td><td>n. a large earthworm that comes to the surface at night</td></tr>
-<tr><td>crayfish</td><td>crāyfish</td><td>crayfish</td><td>crāyfish</td><td>n. a small freshwater crustacean resembling a lobster</td></tr>
-<tr><td>crayon</td><td>crāyon</td><td>crayon</td><td>crāyon</td><td>n. a colored stick of wax used for writing and drawing<br>v. write, draw, or trace with a crayon</td></tr>
+<tr><td>crayon</td><td>crāyon</td><td>cray-on</td><td>crāy-on</td><td>n. a colored stick of wax used for writing and drawing<br>v. write, draw, or trace with a crayon</td></tr>
+<tr><td>craze</td><td>crāze</td><td>craze</td><td>crāze</td><td>n. a widespread but short-lived enthusiasm<br>v. to become or make extremely popular</td></tr>
 <tr><td>crazed</td><td>crāz𝕖d</td><td>craz-ed</td><td>crāz-𝕖d</td><td>a. driven insane</td></tr>
 <tr><td>crazy</td><td>crāzẏ</td><td>craz-y</td><td>crāz-ẏ</td><td>a. mad, especially as manifested in wild or aggressive behaviour<br>a. extremely enthusiastic</td></tr>
 <tr><td>crazier</td><td>crāzie̊r</td><td>craz-i-er</td><td>crāz-i-e̊r</td><td></td></tr>
 <tr><td>craziest</td><td>crāziėst</td><td>craz-i-est</td><td>crāz-i-ėst</td><td></td></tr>
 <tr><td>crazily</td><td>crāzilẏ</td><td>craz-i-ly</td><td>crāz-i-lẏ</td><td>adv. in an insane manner</td></tr>
 <tr><td>craziness</td><td>crāzinėss</td><td>craz-i-ness</td><td>crāz-i-nėss</td><td>n. informal terms for insanity</td></tr>
-<tr><td>craze</td><td>crāze</td><td>craze</td><td>crāze</td><td>n. a widespread but short-lived enthusiasm<br>v. to become or make extremely popular</td></tr>
 <tr><td>create</td><td>crēāte</td><td>cre-ate</td><td>crē-āte</td><td>v. bring into existence<br>v. produce something by artistic means</td></tr>
 <tr><td>created</td><td>crēātėd</td><td>cre-at-ed</td><td>crē-āt-ėd</td><td>a. brought into existence</td></tr>
 <tr><td>creating</td><td>crēāting</td><td>cre-at-ing</td><td>crē-āt-ing</td><td></td></tr>
-<tr><td>creatinine</td><td>crėatinĩne</td><td>cre-at-inine</td><td>crė-at-inĩne</td><td>n. a waste product produced by muscles and filtered by the kidneys</td></tr>
 <tr><td>creation</td><td>crēātio̊n</td><td>cre-at-ion</td><td>crē-āt-io̊n</td><td>n. the action of bringing something into existence<br>n. something that has been created</td></tr>
 <tr><td>creative</td><td>crēātive</td><td>cre-at-ive</td><td>crē-āt-ive</td><td>a. having the ability to create or invent</td></tr>
 <tr><td>creator</td><td>crēāto̊r</td><td>cre-at-or</td><td>crē-āt-o̊r</td><td>n. a person or thing that brings something into existence</td></tr>
@@ -4252,9 +4151,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>creativeness</td><td>crēātiv𝕖nėss</td><td>cre-at-ive-ness</td><td>crē-āt-iv𝕖-nėss</td><td>n. the ability to create</td></tr>
 <tr><td>creators</td><td>crēāto̊rṡ</td><td>cre-at-or-s</td><td>crē-āt-o̊r-ṡ</td><td></td></tr>
 <tr><td>creatures</td><td>crēatůr𝕖ṡ</td><td>cre-at-ure-s</td><td>crē-at-ůr𝕖-ṡ</td><td></td></tr>
-<tr><td>accretion</td><td>åccrētio̊n</td><td>ac-cre-tion</td><td>åc-crē-tio̊n</td><td>n. a gradual increase by natural growth or addition</td></tr>
 <tr><td>decrement</td><td>decrėme̊nt</td><td>de-cre-ment</td><td>de-crė-me̊nt</td><td>n. the amount by which something decreases</td></tr>
-<tr><td>excrement</td><td>excrėme̊nt</td><td>ex-cre-ment</td><td>ex-crė-me̊nt</td><td>n. waste matter discharged from the body</td></tr>
 <tr><td>increment</td><td>incrėme̊nt</td><td>in-cre-ment</td><td>in-crė-me̊nt</td><td>n. an increase or addition</td></tr>
 <tr><td>incremental</td><td>incrėmentål</td><td>in-cre-ment-al</td><td>in-crė-ment-ål</td><td>a. increasing gradually by regular degrees</td></tr>
 <tr><td>incrementalism</td><td>incrėmentåliṡm</td><td>in-cre-ment-al-ism</td><td>in-crė-ment-ål-iṡm</td><td>n. a policy of making changes by degrees; gradualism</td></tr>
@@ -4276,12 +4173,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cream</td><td>crēam</td><td>cream</td><td>crēam</td><td>n. the thick white liquid that rises to the top of milk<br>n. a soft substance used on the skin</td></tr>
 <tr><td>creamed</td><td>crēam𝕖d</td><td>cream-ed</td><td>crēam-𝕖d</td><td>a. having cream added or beaten to a creamy consistency</td></tr>
 <tr><td>creamer</td><td>crēame̊r</td><td>cream-er</td><td>crēam-e̊r</td><td>n. a small pitcher for serving cream</td></tr>
-<tr><td>creamery</td><td>crēame̊rẏ</td><td>cream-ery</td><td>crēam-e̊rẏ</td><td>n. a workplace where dairy products are produced or sold</td></tr>
 <tr><td>creams</td><td>crēamṡ</td><td>cream-s</td><td>crēam-ṡ</td><td></td></tr>
 <tr><td>creamware</td><td>crēamwāre</td><td>cream-ware</td><td>crēam-wāre</td><td>n. a type of cream-colored earthenware</td></tr>
 <tr><td>creamy</td><td>crēamẏ</td><td>cream-y</td><td>crēam-ẏ</td><td>a. thick like cream<br>a. of the color of cream</td></tr>
 <tr><td>creaminess</td><td>crēaminėss</td><td>cream-i-ness</td><td>crēam-i-nėss</td><td>n. the property of having the thickness of heavy cream</td></tr>
-<tr><td>creased</td><td>crēas𝕖ḋ</td><td>creas-ed</td><td>crēas-𝕖ḋ</td><td>a. having a line or mark made by folding or pressing</td></tr>
+<tr><td>creamery</td><td>crēame̊rẏ</td><td>cream-er-y</td><td>crēam-e̊r-ẏ</td><td>n. a workplace where dairy products are produced or sold</td></tr>
 <tr><td>decrease</td><td>dėcrēase</td><td>de-crease</td><td>dė-crēase</td><td>v. to become or make smaller or fewer<br>n. a reduction in the size, amount, or number of something</td></tr>
 <tr><td>decreased</td><td>dēcrēas𝕖ḋ</td><td>de-creas-ed</td><td>dē-crēas-𝕖ḋ</td><td>a. made less in size or amount or degree</td></tr>
 <tr><td>decreasing</td><td>dēcrēasing</td><td>de-creas-ing</td><td>dē-crēas-ing</td><td>a. becoming less or smaller</td></tr>
@@ -4291,17 +4187,24 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>increases</td><td>incrēasėṡ</td><td>in-crease-s</td><td>in-crēasė-ṡ</td><td></td></tr>
 <tr><td>increasingly</td><td>incrēasinglẏ</td><td>in-creas-ing-ly</td><td>in-crēas-ing-lẏ</td><td>adv. more and more; to an increasing extent</td></tr>
 <tr><td>crease</td><td>crēase</td><td>crease</td><td>crēase</td><td>n. a line made by pressing or folding<br>v. make wrinkles or creases on a smooth surface</td></tr>
+<tr><td>creased</td><td>crēas𝕖ḋ</td><td>creas-ed</td><td>crēas-𝕖ḋ</td><td>a. having a line or mark made by folding or pressing</td></tr>
+<tr><td>creatinine</td><td>crėatinĩne</td><td>creat-in-ine</td><td>crėat-in-ĩne</td><td>n. a waste product produced by muscles and filtered by the kidneys</td></tr>
 <tr><td>pancreatic</td><td>pancrēatic</td><td>pan-creat-ic</td><td>pan-crēat-ic</td><td>a. of or involving the pancreas</td></tr>
 <tr><td>pancreatitis</td><td>pancrēātītis</td><td>pan-creat-itis</td><td>pan-crēāt-ītis</td><td>n. inflammation of the pancreas; usually marked by abdominal pain</td></tr>
 <tr><td>creche</td><td>creċhe</td><td>creche</td><td>creċhe</td><td>n. a hospital where foundlings (infant children of unknown parents) are cared for</td></tr>
 <tr><td>credence</td><td>crēde̊nce</td><td>cred-ence</td><td>crēd-e̊nce</td><td>n. belief in or acceptance of something as true</td></tr>
 <tr><td>credible</td><td>credible</td><td>cred-ible</td><td>cred-ible</td><td>a. able to be believed; trustworthy</td></tr>
 <tr><td>credit</td><td>credit</td><td>cred-it</td><td>cred-it</td><td>n. money that a bank lends to someone<br>n. praise or recognition for doing something well<br>n. a unit of study at a university<br>vt. to attribute something to someone</td></tr>
+<tr><td>credo</td><td>crēdō</td><td>cred-o</td><td>crēd-ō</td><td>n. a statement of beliefs or principles</td></tr>
+<tr><td>credenza</td><td>crėdenzå</td><td>cred-enz-a</td><td>crėd-enz-å</td><td>n. a kind of sideboard or buffet</td></tr>
 <tr><td>creditable</td><td>creditåble</td><td>cred-it-able</td><td>cred-it-åble</td><td>a. worthy of commendation</td></tr>
 <tr><td>credited</td><td>creditėd</td><td>cred-it-ed</td><td>cred-it-ėd</td><td>a. (usually followed by &#x27;to&#x27;) given credit for<br>v. give credit for</td></tr>
 <tr><td>credential</td><td>crėdentiål</td><td>cred-ent-ial</td><td>crėd-ent-iål</td><td>n. a document proving a person&#x27;s identity or qualifications</td></tr>
+<tr><td>credibility</td><td>credibilitẏ</td><td>cred-ib-ility</td><td>cred-ib-ilitẏ</td><td>n. the quality of being trusted and believed</td></tr>
+<tr><td>credulity</td><td>credūlitẏ</td><td>cred-ul-ity</td><td>cred-ūl-itẏ</td><td>n. tendency to believe readily</td></tr>
 <tr><td>credibly</td><td>crediblẏ</td><td>cred-ib-ly</td><td>cred-ib-lẏ</td><td>adv. easy to believe on the basis of available evidence</td></tr>
 <tr><td>creditor</td><td>credito̊r</td><td>cred-it-or</td><td>cred-it-o̊r</td><td>n. a person to whom money is owed by a debtor</td></tr>
+<tr><td>credulous</td><td>credūlo̊us</td><td>cred-ul-ous</td><td>cred-ūl-o̊us</td><td>a. disposed to believe on little evidence</td></tr>
 <tr><td>credits</td><td>credits</td><td>cred-it-s</td><td>cred-it-s</td><td></td></tr>
 <tr><td>credentialed</td><td>crėdentiål𝕖d</td><td>cred-ent-ial-ed</td><td>crėd-ent-iål-𝕖d</td><td>a. having credentials or qualifications</td></tr>
 <tr><td>creditability</td><td>creditåbilitẏ</td><td>cred-it-abil-ity</td><td>cred-it-åbil-itẏ</td><td>n. the quality of being credible or trustworthy</td></tr>
@@ -4309,8 +4212,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>credentialism</td><td>crėdentiåliṡm</td><td>cred-ent-ial-ism</td><td>crėd-ent-iål-iṡm</td><td>n. excessive reliance on qualifications</td></tr>
 <tr><td>creditably</td><td>creditåblẏ</td><td>cred-it-ab-ly</td><td>cred-it-åb-lẏ</td><td>adv. to a tolerably worthy extent</td></tr>
 <tr><td>credentials</td><td>crėdentiålṡ</td><td>cred-ent-ial-s</td><td>crėd-ent-iål-ṡ</td><td>n. documents proving identity or qualifications</td></tr>
-<tr><td>creditworthiness</td><td>creditwo̊rṫhinėss</td><td>cred-it-worth-i-ness</td><td>cred-it-wo̊rṫh-i-nėss</td><td>n. trustworthiness with money as based on a person&#x27;s credit history</td></tr>
-<tr><td>credibility</td><td>credibilitẏ</td><td>cred-ib-i-li-ty</td><td>cred-ib-i-li-tẏ</td><td>n. the quality of being trusted and believed</td></tr>
 <tr><td>accredit</td><td>åccredit</td><td>ac-cred-it</td><td>åc-cred-it</td><td>v. grant credentials to<br>v. ascribe an achievement to</td></tr>
 <tr><td>accredited</td><td>åccreditėd</td><td>ac-cred-it-ed</td><td>åc-cred-it-ėd</td><td>a. given official approval to act</td></tr>
 <tr><td>accrediting</td><td>åccrediting</td><td>ac-cred-it-ing</td><td>åc-cred-it-ing</td><td>v. grant credentials to<br>v. ascribe an achievement to</td></tr>
@@ -4326,10 +4227,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>incredulously</td><td>incredūlo̊uslẏ</td><td>in-cred-ul-ous-ly</td><td>in-cred-ūl-o̊us-lẏ</td><td>adv. in an incredulous manner</td></tr>
 <tr><td>uncredited</td><td>ûncreditėd</td><td>un-cred-it-ed</td><td>ûn-cred-it-ėd</td><td>a. not credited or acknowledged</td></tr>
 <tr><td>unaccredited</td><td>ûnåccreditėd</td><td>un-ac-cred-it-ed</td><td>ûn-åc-cred-it-ėd</td><td>a. lacking official approval</td></tr>
-<tr><td>credenza</td><td>crėdenzå</td><td>credenza</td><td>crėdenzå</td><td>n. a kind of sideboard or buffet</td></tr>
-<tr><td>credo</td><td>crēdō</td><td>credo</td><td>crēdō</td><td>n. a statement of beliefs or principles</td></tr>
-<tr><td>credulity</td><td>credūlitẏ</td><td>credul-ity</td><td>credūl-itẏ</td><td>n. tendency to believe readily</td></tr>
-<tr><td>credulous</td><td>credūlo̊us</td><td>credul-ous</td><td>credūl-o̊us</td><td>a. disposed to believe on little evidence</td></tr>
 <tr><td>decree</td><td>dėcrēe</td><td>de-cree</td><td>dė-crēe</td><td>n. a legally binding command or decision entered on the court record<br>v. issue a decree</td></tr>
 <tr><td>creed</td><td>crēed</td><td>creed</td><td>crēed</td><td>n. any system of principles or beliefs</td></tr>
 <tr><td>creedal</td><td>crēedål</td><td>creed-al</td><td>crēed-ål</td><td>a. of or relating to a creed</td></tr>
@@ -4338,38 +4235,40 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>creep</td><td>crēep</td><td>creep</td><td>crēep</td><td>v. to move slowly and quietly<br>n. a feeling of fear or disgust</td></tr>
 <tr><td>creeper</td><td>crēepe̊r</td><td>creep-er</td><td>crēep-e̊r</td><td>n. a plant growing by creeping along the ground; a small bird climbing tree trunks</td></tr>
 <tr><td>creeping</td><td>crēeping</td><td>creep-ing</td><td>crēep-ing</td><td>a. moving slowly and quietly<br>n. the act of crawling</td></tr>
+<tr><td>creeps</td><td>crēeps</td><td>creep-s</td><td>crēep-s</td><td></td></tr>
 <tr><td>creepy</td><td>crēepẏ</td><td>creep-y</td><td>crēep-ẏ</td><td>a. causing an uneasy feeling of fear or disgust</td></tr>
 <tr><td>creepier</td><td>crēepie̊r</td><td>creep-i-er</td><td>crēep-i-e̊r</td><td></td></tr>
 <tr><td>creepiest</td><td>crēepiėst</td><td>creep-i-est</td><td>crēep-i-ėst</td><td>a. causing a sensation as of things crawling on your skin</td></tr>
 <tr><td>creepiness</td><td>crēepinėss</td><td>creep-i-ness</td><td>crēep-i-nėss</td><td>n. an uneasy sensation as of insects creeping on your skin</td></tr>
-<tr><td>creeps</td><td>crēeps</td><td>creeps</td><td>crēeps</td><td></td></tr>
 <tr><td>cremate</td><td>crėmāte</td><td>crem-ate</td><td>crėm-āte</td><td>v. to reduce to ashes</td></tr>
 <tr><td>cremated</td><td>crėmātėd</td><td>crem-at-ed</td><td>crėm-āt-ėd</td><td>v. reduce to ashes</td></tr>
 <tr><td>cremation</td><td>crėmātio̊n</td><td>crem-at-ion</td><td>crėm-āt-io̊n</td><td>n. the incineration of a dead body</td></tr>
-<tr><td>crematorium</td><td>crėmåtoriům</td><td>crem-at-o-ri-um</td><td>crėm-åt-o-ri-ům</td><td>n. a place where corpses are cremated</td></tr>
-<tr><td>crematory</td><td>crėmato̊rẏ</td><td>cremat-ory</td><td>crėmat-o̊rẏ</td><td>n. a mortuary where corpses are cremated<br>n. a furnace where a corpse can be burned and reduced to ashes</td></tr>
+<tr><td>crematory</td><td>crėmato̊rẏ</td><td>crem-at-ory</td><td>crėm-at-o̊rẏ</td><td>n. a mortuary where corpses are cremated<br>n. a furnace where a corpse can be burned and reduced to ashes</td></tr>
+<tr><td>crematorium</td><td>crėmåtoriům</td><td>crem-at-or-ium</td><td>crėm-åt-or-iům</td><td>n. a place where corpses are cremated</td></tr>
 <tr><td>creme</td><td>crēme</td><td>creme</td><td>crēme</td><td>n. a sweet liqueur or a creamy filling</td></tr>
-<tr><td>crenellation</td><td>crenėllātio̊n</td><td>cren-el-lat-ion</td><td>cren-ėl-lāt-io̊n</td><td>n. a rampart built around the top of a castle with regular gaps</td></tr>
-<tr><td>crenellated</td><td>crenėllātėd</td><td>crenell-at-ed</td><td>crenėll-āt-ėd</td><td>a. having battlements</td></tr>
-<tr><td>creolization</td><td>crėolīzātio̊n</td><td>creol-iz-at-ion</td><td>crėol-īz-āt-io̊n</td><td>n. the process of a pidgin language developing into a creole language</td></tr>
+<tr><td>crenellated</td><td>crenėllātėd</td><td>cren-ell-at-ed</td><td>cren-ėll-āt-ėd</td><td>a. having battlements</td></tr>
+<tr><td>crenellation</td><td>crenėllātio̊n</td><td>cren-ell-at-ion</td><td>cren-ėll-āt-io̊n</td><td>n. a rampart built around the top of a castle with regular gaps</td></tr>
 <tr><td>creole</td><td>crėōle</td><td>creole</td><td>crėōle</td><td>n. a person of mixed European and African descent<br>a. relating to Creole language or culture</td></tr>
-<tr><td>creosote</td><td>crėosōte</td><td>creosote</td><td>crėosōte</td><td>n. a yellowish oily liquid from wood tar distillation, used as an antiseptic<br>v. treat with creosote</td></tr>
+<tr><td>creolization</td><td>crėolīzātio̊n</td><td>creol-iz-at-ion</td><td>crėol-īz-āt-io̊n</td><td>n. the process of a pidgin language developing into a creole language</td></tr>
 <tr><td>discrepant</td><td>discrepånt</td><td>dis-crep-ant</td><td>dis-crep-ånt</td><td>a. not in agreement; not compatible with other facts</td></tr>
-<tr><td>discrepancy</td><td>discrepåncẏ</td><td>dis-crepanc-y</td><td>dis-crepånc-ẏ</td><td>n. a difference between things that should be the same</td></tr>
+<tr><td>discrepancy</td><td>discrepåncẏ</td><td>dis-crep-anc-y</td><td>dis-crep-ånc-ẏ</td><td>n. a difference between things that should be the same</td></tr>
+<tr><td>crape</td><td>crāpe</td><td>crape</td><td>crāpe</td><td>n. small very thin pancake<br>v. cover or drape with crape</td></tr>
 <tr><td>crepe</td><td>crèpe</td><td>crepe</td><td>crèpe</td><td>n. a light thin fabric with a crinkled surface</td></tr>
 <tr><td>decrepit</td><td>dėcrepit</td><td>de-crepit</td><td>dė-crepit</td><td>a. lacking bodily or muscular strength or vitality</td></tr>
 <tr><td>decrepitude</td><td>dėcrepitūde</td><td>de-crepit-ude</td><td>dė-crepit-ūde</td><td>n. a state of deterioration due to old age or long use</td></tr>
 <tr><td>crepuscular</td><td>crepûscūlår</td><td>crepuscul-ar</td><td>crepûscūl-år</td><td>a. like twilight; dim</td></tr>
+<tr><td>crescendo</td><td>crėscendō</td><td>cresc-endo</td><td>crėsc-endō</td><td>n. a gradual increase in loudness<br>a. gradually increasing in volume</td></tr>
 <tr><td>crescent</td><td>cresce̊nt</td><td>cresc-ent</td><td>cresc-e̊nt</td><td>n. the curved shape of the moon in its first or last quarter<br>a. shaped like a crescent</td></tr>
+<tr><td>decrescendo</td><td>dėcrėscendō</td><td>de-cresc-endo</td><td>dė-crėsc-endō</td><td>n. (music) a gradual decrease in loudness<br>a. gradually decreasing in volume</td></tr>
 <tr><td>excrescence</td><td>excresce̊nce</td><td>ex-cresc-ence</td><td>ex-cresc-e̊nce</td><td>n. (pathology) an abnormal outgrowth or enlargement of some part of the body</td></tr>
-<tr><td>crescendo</td><td>crėscendō</td><td>crescendo</td><td>crėscendō</td><td>n. a gradual increase in loudness<br>a. gradually increasing in volume</td></tr>
-<tr><td>decrescendo</td><td>dėcrėscendō</td><td>de-crescendo</td><td>dė-crėscendō</td><td>n. (music) a gradual decrease in loudness<br>a. gradually decreasing in volume</td></tr>
 <tr><td>cress</td><td>cress</td><td>cress</td><td>cress</td><td>n. a plant of the family Cruciferae with edible pungent-tasting leaves</td></tr>
-<tr><td>pennycress</td><td>pennẏcress</td><td>penny-cress</td><td>pennẏ-cress</td><td>n. a plant of the mustard family</td></tr>
+<tr><td>pennycress</td><td>pennẏcress</td><td>penn-y-cress</td><td>penn-ẏ-cress</td><td>n. a plant of the mustard family</td></tr>
 <tr><td>crest</td><td>crest</td><td>crest</td><td>crest</td><td>n. the top of a hill or wave<br>n. a showy growth on the head of a bird</td></tr>
 <tr><td>crested</td><td>crestėd</td><td>crest-ed</td><td>crest-ėd</td><td>a. (of a bird or animal) having a usually ornamental tuft or process on the head</td></tr>
 <tr><td>cresting</td><td>cresting</td><td>crest-ing</td><td>crest-ing</td><td>n. an ornamental decoration at the top of a building or wall</td></tr>
-<tr><td>cretan</td><td>cretån</td><td>cret-an</td><td>cret-ån</td><td>n. a native or inhabitant of Crete</td></tr>
+<tr><td>cretaceous</td><td>crėtāceo̊us</td><td>cret-ace-ous</td><td>crėt-āce-o̊us</td><td>a. abounding in chalk<br>a. of or relating to the third period of the Mesozoic era</td></tr>
+<tr><td>accrete</td><td>åccrēte</td><td>ac-crete</td><td>åc-crēte</td><td>v. grow together (of plants and organs)<br>v. grow or become attached by accretion</td></tr>
+<tr><td>accretion</td><td>åccrētio̊n</td><td>ac-cret-ion</td><td>åc-crēt-io̊n</td><td>n. a gradual increase by natural growth or addition</td></tr>
 <tr><td>concrete</td><td>concrēte</td><td>con-crete</td><td>con-crēte</td><td>n. a hard strong building material made from sand, gravel, and cement<br>a. existing in a physical form; not abstract</td></tr>
 <tr><td>concretion</td><td>co̊ncrētio̊n</td><td>con-cret-ion</td><td>co̊n-crēt-io̊n</td><td>n. the process of hardening or solidifying</td></tr>
 <tr><td>concretize</td><td>concrėtīze</td><td>con-cret-ize</td><td>con-crėt-īze</td><td>v. make something concrete<br>v. become specific</td></tr>
@@ -4383,7 +4282,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>discretely</td><td>discrēt𝕖lẏ</td><td>dis-crete-ly</td><td>dis-crēt𝕖-lẏ</td><td>adv. separately; disjunctively</td></tr>
 <tr><td>discretionary</td><td>discretio̊nårẏ</td><td>dis-cret-ion-ary</td><td>dis-cret-io̊n-årẏ</td><td>a. available for use at one&#x27;s discretion</td></tr>
 <tr><td>excrete</td><td>excrēte</td><td>ex-crete</td><td>ex-crēte</td><td>v. to eliminate waste matter from the body</td></tr>
+<tr><td>excreta</td><td>excrētå</td><td>ex-cret-a</td><td>ex-crēt-å</td><td>n. waste matter discharged from the body</td></tr>
 <tr><td>excretion</td><td>ėxcrētio̊n</td><td>ex-cret-ion</td><td>ėx-crēt-io̊n</td><td>n. the bodily process of discharging waste matter<br>n. waste matter discharged from the body</td></tr>
+<tr><td>excrement</td><td>excrėme̊nt</td><td>ex-cre-ment</td><td>ex-crė-me̊nt</td><td>n. waste matter discharged from the body</td></tr>
 <tr><td>excretory</td><td>excreto̊rẏ</td><td>ex-cret-ory</td><td>ex-cret-o̊rẏ</td><td>a. of or relating to the process of excretion</td></tr>
 <tr><td>secret</td><td>sēcrėt</td><td>se-cret</td><td>sē-crėt</td><td>n. something kept hidden or unknown to others<br>a. not known or seen by others</td></tr>
 <tr><td>secrete</td><td>sėcrēte</td><td>se-crete</td><td>sė-crēte</td><td>vt. to produce and discharge a substance; to hide</td></tr>
@@ -4398,25 +4299,23 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>secretory</td><td>secrėto̊rẏ</td><td>se-cret-ory</td><td>se-crėt-o̊rẏ</td><td>a. of or relating to or producing a secretion</td></tr>
 <tr><td>secrets</td><td>sēcrėts</td><td>se-cret-s</td><td>sē-crėt-s</td><td></td></tr>
 <tr><td>secrecy</td><td>sēcrėcẏ</td><td>se-crec-y</td><td>sē-crėc-ẏ</td><td>n. the practice of keeping things secret</td></tr>
-<tr><td>secretarial</td><td>secrėtāriål</td><td>se-cret-ari-al</td><td>se-crėt-āri-ål</td><td>a. of or relating to a secretary or to a secretary&#x27;s work</td></tr>
 <tr><td>secretaries</td><td>secre̊tåri𝕖ṡ</td><td>se-cret-ar-ies</td><td>se-cre̊t-år-i𝕖ṡ</td><td></td></tr>
 <tr><td>syncretistic</td><td>sẏncrėtistic</td><td>syn-cret-ist-ic</td><td>sẏn-crėt-ist-ic</td><td>a. of or characterized by syncretism</td></tr>
 <tr><td>secretively</td><td>sēcre̊tiv𝕖lẏ</td><td>se-cret-ive-ly</td><td>sē-cre̊t-iv𝕖-lẏ</td><td>adv. in a secretive manner</td></tr>
 <tr><td>secretiveness</td><td>sēcre̊tiv𝕖nėss</td><td>se-cret-ive-ness</td><td>sē-cre̊t-iv𝕖-nėss</td><td>n. the trait of keeping things secret</td></tr>
+<tr><td>secretarial</td><td>secrėtāriål</td><td>se-cret-ar-i-al</td><td>se-crėt-ār-i-ål</td><td>a. of or relating to a secretary or to a secretary&#x27;s work</td></tr>
 <tr><td>secretariat</td><td>secrėtāriat</td><td>se-cret-ar-i-at</td><td>se-crėt-ār-i-at</td><td>n. an administrative unit responsible for maintaining records and secretarial duties</td></tr>
 <tr><td>indiscreet</td><td>indiscrēet</td><td>in-dis-creet</td><td>in-dis-crēet</td><td>a. lacking discretion; injudicious</td></tr>
 <tr><td>indiscretion</td><td>indiscretio̊n</td><td>in-dis-cret-ion</td><td>in-dis-cret-io̊n</td><td>n. the trait of being injudicious</td></tr>
 <tr><td>indiscreetly</td><td>indiscrēetlẏ</td><td>in-dis-creet-ly</td><td>in-dis-crēet-lẏ</td><td>adv. without discretion or wisdom or self-restraint</td></tr>
 <tr><td>nondiscretionary</td><td>nondiscretio̊nårẏ</td><td>non-dis-cret-ion-ary</td><td>non-dis-cret-io̊n-årẏ</td><td>a. not subject to discretion; mandatory</td></tr>
 <tr><td>undersecretary</td><td>ûnde̊rsecre̊tårẏ</td><td>under-se-cret-ary</td><td>ûnde̊r-se-cre̊t-årẏ</td><td>n. a secretary immediately subordinate to the head of a department</td></tr>
-<tr><td>excreta</td><td>excrētå</td><td>ex-creta</td><td>ex-crētå</td><td>n. waste matter discharged from the body</td></tr>
-<tr><td>cretaceous</td><td>crėtāceo̊us</td><td>cretac-e-ous</td><td>crėtāc-e-o̊us</td><td>a. abounding in chalk<br>a. of or relating to the third period of the Mesozoic era</td></tr>
 <tr><td>Crete</td><td>Crēte</td><td>Crete</td><td>Crēte</td><td>n. the largest Greek island in the Mediterranean</td></tr>
-<tr><td>accrete</td><td>åccrēte</td><td>ac-crete</td><td>åc-crēte</td><td>v. grow together (of plants and organs)<br>v. grow or become attached by accretion</td></tr>
+<tr><td>cretan</td><td>cretån</td><td>cret-an</td><td>cret-ån</td><td>n. a native or inhabitant of Crete</td></tr>
 <tr><td>cretin</td><td>cretin</td><td>cretin</td><td>cretin</td><td>n. a person of subnormal intelligence</td></tr>
 <tr><td>cretinism</td><td>cretiniṡm</td><td>cretin-ism</td><td>cretin-iṡm</td><td>n. severe hypothyroidism resulting in physical and mental stunting</td></tr>
-<tr><td>crevasse</td><td>cre̊vasse</td><td>crevasse</td><td>cre̊vasse</td><td>n. a deep fissure or crack</td></tr>
-<tr><td>crevice</td><td>crevice</td><td>crevice</td><td>crevice</td><td>n. a long narrow depression in a surface</td></tr>
+<tr><td>crevasse</td><td>cre̊vasse</td><td>crev-asse</td><td>cre̊v-asse</td><td>n. a deep fissure or crack</td></tr>
+<tr><td>crevice</td><td>crevice</td><td>crev-ice</td><td>crev-ice</td><td>n. a long narrow depression in a surface</td></tr>
 <tr><td>crew</td><td>crew̄</td><td>crew</td><td>crew̄</td><td>n. a group of people who work together, especially on a ship or aircraft</td></tr>
 <tr><td>crewed</td><td>crew̄𝕖d</td><td>crew-ed</td><td>crew̄-𝕖d</td><td>v. serve as a crew member on</td></tr>
 <tr><td>crewman</td><td>crew̄mån</td><td>crew-man</td><td>crew̄-mån</td><td>n. a member of a work crew or flight crew</td></tr>
@@ -4424,7 +4323,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>crews</td><td>crew̄ṡ</td><td>crew-s</td><td>crew̄-ṡ</td><td></td></tr>
 <tr><td>crewmember</td><td>crew̄membe̊r</td><td>crew-memb-er</td><td>crew̄-memb-e̊r</td><td>n. a member of a flight crew or ship crew</td></tr>
 <tr><td>crib</td><td>crib</td><td>crib</td><td>crib</td><td>n. a baby&#x27;s bed with high sides</td></tr>
-<tr><td>cribbage</td><td>cribbȧge</td><td>crib-bage</td><td>crib-bȧge</td><td>n. a card game for two players where each is dealt six cards and discards one or two</td></tr>
+<tr><td>cribbage</td><td>cribbȧge</td><td>cribb-age</td><td>cribb-ȧge</td><td>n. a card game for two players where each is dealt six cards and discards one or two</td></tr>
 <tr><td>cribber</td><td>cribbe̊r</td><td>cribb-er</td><td>cribb-e̊r</td><td>n. a person who copies work dishonestly</td></tr>
 <tr><td>cribs</td><td>cribṡ</td><td>crib-s</td><td>crib-ṡ</td><td></td></tr>
 <tr><td>cribriform</td><td>cribriform</td><td>cribr-i-form</td><td>cribr-i-form</td><td>a. resembling a sieve; pierced with holes</td></tr>
@@ -4435,21 +4334,26 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>crickets</td><td>crickėts</td><td>crick-et-s</td><td>crick-ėt-s</td><td></td></tr>
 <tr><td>crikey</td><td>crīkėy</td><td>crikey</td><td>crīkėy</td><td>int. an exclamation of surprise</td></tr>
 <tr><td>crime</td><td>crīme</td><td>crime</td><td>crīme</td><td>n. an action or activity that is punishable by law<br>n. an illegal act</td></tr>
-<tr><td>crimean</td><td>crīmēån</td><td>crime-an</td><td>crīmē-ån</td><td>a. of or relating to the Crimea</td></tr>
 <tr><td>crimes</td><td>crīm𝕖ṡ</td><td>crime-s</td><td>crīm𝕖-ṡ</td><td></td></tr>
 <tr><td>criminal</td><td>criminål</td><td>crim-in-al</td><td>crim-in-ål</td><td>n. a person who has committed a crime<br>a. relating to crime</td></tr>
 <tr><td>criminalist</td><td>criminålist</td><td>crim-in-al-ist</td><td>crim-in-ål-ist</td><td>n. a person skilled in criminal law or forensic science</td></tr>
 <tr><td>criminality</td><td>criminalitẏ</td><td>crim-in-al-ity</td><td>crim-in-al-itẏ</td><td>n. the state of being criminal</td></tr>
 <tr><td>criminalize</td><td>criminålīze</td><td>crim-in-al-ize</td><td>crim-in-ål-īze</td><td>v. to treat as a criminal</td></tr>
-<tr><td>criminologist</td><td>criminolo̊gist</td><td>crimin-o-log-ist</td><td>crimin-o-lo̊g-ist</td><td>n. a specialist in criminology</td></tr>
 <tr><td>criminally</td><td>criminållẏ</td><td>crim-in-al-ly</td><td>crim-in-ål-lẏ</td><td>adv. in violation of the law</td></tr>
 <tr><td>criminals</td><td>criminålṡ</td><td>crim-in-al-s</td><td>crim-in-ål-ṡ</td><td></td></tr>
-<tr><td>criminology</td><td>criminolo̊gẏ</td><td>crimin-o-log-y</td><td>crimin-o-lo̊g-ẏ</td><td>n. the scientific study of crime and criminal behavior and law enforcement</td></tr>
-<tr><td>criminological</td><td>crimino̊logicål</td><td>crimin-o-log-ic-al</td><td>crimin-o̊-log-ic-ål</td><td>a. of or relating to or involved in criminology</td></tr>
+<tr><td>criminologist</td><td>criminolo̊gist</td><td>crim-in-o-log-ist</td><td>crim-in-o-lo̊g-ist</td><td>n. a specialist in criminology</td></tr>
+<tr><td>criminology</td><td>criminolo̊gẏ</td><td>crim-in-o-log-y</td><td>crim-in-o-lo̊g-ẏ</td><td>n. the scientific study of crime and criminal behavior and law enforcement</td></tr>
+<tr><td>criminological</td><td>crimino̊logicål</td><td>crim-in-o-log-ic-al</td><td>crim-in-o̊-log-ic-ål</td><td>a. of or relating to or involved in criminology</td></tr>
 <tr><td>criminalization</td><td>criminålīzātio̊n</td><td>crim-in-al-iz-at-ion</td><td>crim-in-ål-īz-āt-io̊n</td><td>n. legislation that makes something illegal</td></tr>
-<tr><td>decriminalization</td><td>dėcriminålīzātio̊n</td><td>de-criminaliz-at-ion</td><td>dė-criminålīz-āt-io̊n</td><td>n. legislation that makes something legal that was formerly illegal</td></tr>
 <tr><td>decriminalize</td><td>dėcriminålīze</td><td>de-crim-in-al-ize</td><td>dė-crim-in-ål-īze</td><td>vt. make legal what was previously illegal; reduce the legal penalties for</td></tr>
-<tr><td>noncriminal</td><td>noncriminål</td><td>non-crimin-al</td><td>non-crimin-ål</td><td>a. not relating to or involving crime</td></tr>
+<tr><td>decriminalization</td><td>dėcriminålīzātio̊n</td><td>de-crim-in-al-iz-at-ion</td><td>dė-crim-in-ål-īz-āt-io̊n</td><td>n. legislation that makes something legal that was formerly illegal</td></tr>
+<tr><td>incriminate</td><td>incrimināte</td><td>in-crim-in-ate</td><td>in-crim-in-āte</td><td>v. suggest that someone is guilty</td></tr>
+<tr><td>incriminating</td><td>incrimināting</td><td>in-crim-in-at-ing</td><td>in-crim-in-āt-ing</td><td>a. suggesting involvement in a crime</td></tr>
+<tr><td>incrimination</td><td>incriminātio̊n</td><td>in-crim-in-at-ion</td><td>in-crim-in-āt-io̊n</td><td>n. an accusation that you are responsible for some lapse or misdeed</td></tr>
+<tr><td>noncriminal</td><td>noncriminål</td><td>non-crim-in-al</td><td>non-crim-in-ål</td><td>a. not relating to or involving crime</td></tr>
+<tr><td>recriminate</td><td>rėcrimināte</td><td>re-crim-in-ate</td><td>rė-crim-in-āte</td><td>v. to make a countercharge</td></tr>
+<tr><td>recrimination</td><td>rėcriminātio̊n</td><td>re-crim-in-at-ion</td><td>rė-crim-in-āt-io̊n</td><td>n. mutual accusations</td></tr>
+<tr><td>crimean</td><td>crīmēån</td><td>crime-an</td><td>crīmē-ån</td><td>a. of or relating to the Crimea</td></tr>
 <tr><td>discriminant</td><td>discriminånt</td><td>dis-crimin-ant</td><td>dis-crimin-ånt</td><td>n. an expression used to distinguish or separate things</td></tr>
 <tr><td>discriminate</td><td>discrimināte</td><td>dis-crimin-ate</td><td>dis-crimin-āte</td><td>v. to treat differently on the basis of race or sex<br>v. to recognize a distinction</td></tr>
 <tr><td>discriminating</td><td>discrimināting</td><td>dis-crimin-at-ing</td><td>dis-crimin-āt-ing</td><td>a. showing careful judgment and discernment</td></tr>
@@ -4457,36 +4361,30 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>discriminative</td><td>discriminåtive</td><td>dis-crimin-at-ive</td><td>dis-crimin-åt-ive</td><td>a. capable of making fine distinctions</td></tr>
 <tr><td>discriminator</td><td>discrimināto̊r</td><td>dis-crimin-at-or</td><td>dis-crimin-āt-o̊r</td><td>n. a person who (or that which) differentiates</td></tr>
 <tr><td>discriminatory</td><td>discriminåto̊rẏ</td><td>dis-crimin-at-ory</td><td>dis-crimin-åt-o̊rẏ</td><td>a. showing prejudice or partiality</td></tr>
-<tr><td>incriminate</td><td>incrimināte</td><td>in-crimin-ate</td><td>in-crimin-āte</td><td>v. suggest that someone is guilty</td></tr>
-<tr><td>incriminating</td><td>incrimināting</td><td>in-crimin-at-ing</td><td>in-crimin-āt-ing</td><td>a. suggesting involvement in a crime</td></tr>
-<tr><td>incrimination</td><td>incriminātio̊n</td><td>in-crimin-at-ion</td><td>in-crimin-āt-io̊n</td><td>n. an accusation that you are responsible for some lapse or misdeed</td></tr>
-<tr><td>recriminate</td><td>rėcrimināte</td><td>re-crimin-ate</td><td>rė-crimin-āte</td><td>v. to make a countercharge</td></tr>
-<tr><td>recrimination</td><td>rėcriminātio̊n</td><td>re-crimin-at-ion</td><td>rė-crimin-āt-io̊n</td><td>n. mutual accusations</td></tr>
 <tr><td>indiscriminate</td><td>indiscriminåte</td><td>in-dis-crimin-ate</td><td>in-dis-crimin-åte</td><td>a. failing to make or recognize distinctions<br>a. not marked by fine distinctions</td></tr>
 <tr><td>indiscriminately</td><td>indiscriminåt𝕖lẏ</td><td>in-dis-crimin-ate-ly</td><td>in-dis-crimin-åt𝕖-lẏ</td><td>adv. in a random manner</td></tr>
 <tr><td>undiscriminating</td><td>ûndiscrimināting</td><td>un-dis-crimin-at-ing</td><td>ûn-dis-crimin-āt-ing</td><td>a. not discriminating</td></tr>
 <tr><td>crimp</td><td>crimp</td><td>crimp</td><td>crimp</td><td>n. an agent who recruits sailors by trickery; a curl of hair<br>v. to make ridges by pinching together</td></tr>
 <tr><td>crimped</td><td>crimp𝕖ḋ</td><td>crimp-ed</td><td>crimp-𝕖ḋ</td><td>a. having ridges made by pinching together</td></tr>
 <tr><td>crimson</td><td>crimṡo̊n</td><td>crimson</td><td>crimṡo̊n</td><td>n. a deep and vivid red color<br>a. deep red in color</td></tr>
-<tr><td>crinoline</td><td>crino̊lĩne</td><td>crinoline</td><td>crino̊lĩne</td><td>n. a full stiff petticoat made of crinoline fabric<br>n. a stiff coarse fabric used to stiffen hats or clothing</td></tr>
+<tr><td>crinoline</td><td>crino̊lĩne</td><td>crin-o-line</td><td>crin-o̊-lĩne</td><td>n. a full stiff petticoat made of crinoline fabric<br>n. a stiff coarse fabric used to stiffen hats or clothing</td></tr>
 <tr><td>endocrine</td><td>endōcrīne</td><td>endo-crine</td><td>endō-crīne</td><td>a. of or belonging to endocrine glands or their secretions</td></tr>
 <tr><td>exocrine</td><td>eẋocrīne</td><td>exo-crine</td><td>eẋo-crīne</td><td>a. relating to glands that secrete through ducts</td></tr>
 <tr><td>endocrinologist</td><td>endōcrinolo̊gist</td><td>endo-crin-o-log-ist</td><td>endō-crin-o-lo̊g-ist</td><td>n. a physician specializing in endocrine system conditions</td></tr>
 <tr><td>endocrinology</td><td>endōcrinolo̊gẏ</td><td>endo-crin-o-log-y</td><td>endō-crin-o-lo̊g-ẏ</td><td>n. the branch of medicine dealing with the endocrine glands and their secretions</td></tr>
+<tr><td>neuroendocrine</td><td>neūrōendōcrīne</td><td>neur-o-endo-crine</td><td>neūr-ō-endō-crīne</td><td>a. relating to the nervous and endocrine systems working together</td></tr>
 <tr><td>cringe</td><td>cringe</td><td>cringe</td><td>cringe</td><td>v. to recoil in fear or disgust<br>v. to feel embarrassed on someone&#x27;s behalf</td></tr>
 <tr><td>cringing</td><td>cringing</td><td>cring-ing</td><td>cring-ing</td><td>v. draw back as with fear or pain<br>a. behaving in a servile or submissive way</td></tr>
-<tr><td>crinkled</td><td>crinkl𝕖d</td><td>crinkl-ed</td><td>crinkl-𝕖d</td><td>a. uneven by virtue of having wrinkles or waves<br>v. make wrinkles or waves on</td></tr>
 <tr><td>crinkle</td><td>crinkle</td><td>crink-le</td><td>crink-le</td><td>n. a slight depression in a surface<br>v. to become wrinkled</td></tr>
-<tr><td>crinkly</td><td>crinklẏ</td><td>crinkl-y</td><td>crinkl-ẏ</td><td>a. uneven by virtue of having wrinkles or waves</td></tr>
-<tr><td>criollo</td><td>criollō</td><td>criollo</td><td>criollō</td><td>n. cocoa of superior quality<br>n. a Spanish American of pure European stock</td></tr>
-<tr><td>cripes</td><td>crīp𝕖s</td><td>crip-es</td><td>crīp-𝕖s</td><td>int. an exclamation of surprise, annoyance, or disgust (euphemism for &quot;Christ!&quot;)</td></tr>
-<tr><td>crippled</td><td>crippl𝕖d</td><td>crippl-ed</td><td>crippl-𝕖d</td><td>a. disabled in the feet or legs</td></tr>
+<tr><td>crinkled</td><td>crinkl𝕖d</td><td>crink-l-ed</td><td>crink-l-𝕖d</td><td>a. uneven by virtue of having wrinkles or waves<br>v. make wrinkles or waves on</td></tr>
+<tr><td>crinkly</td><td>crinklẏ</td><td>crink-l-y</td><td>crink-l-ẏ</td><td>a. uneven by virtue of having wrinkles or waves</td></tr>
+<tr><td>criollo</td><td>criollō</td><td>crioll-o</td><td>crioll-ō</td><td>n. cocoa of superior quality<br>n. a Spanish American of pure European stock</td></tr>
+<tr><td>cripes</td><td>crīp𝕖s</td><td>cripes</td><td>crīp𝕖s</td><td>int. an exclamation of surprise, annoyance, or disgust (euphemism for &quot;Christ!&quot;)</td></tr>
 <tr><td>cripple</td><td>cripple</td><td>cripp-le</td><td>cripp-le</td><td>n. a person who is unable to walk<br>vt. to disable or weaken</td></tr>
-<tr><td>crippling</td><td>crippling</td><td>cripp-ling</td><td>cripp-ling</td><td>a. causing severe damage or disability</td></tr>
+<tr><td>crippled</td><td>crippl𝕖d</td><td>cripp-l-ed</td><td>cripp-l-𝕖d</td><td>a. disabled in the feet or legs</td></tr>
+<tr><td>crippling</td><td>crippling</td><td>cripp-l-ing</td><td>cripp-l-ing</td><td>a. causing severe damage or disability</td></tr>
 <tr><td>cripples</td><td>crippl𝕖ṡ</td><td>cripp-le-s</td><td>cripp-l𝕖-ṡ</td><td></td></tr>
-<tr><td>transcriptase</td><td>transcriptāse</td><td>trans-cript-ase</td><td>trans-cript-āse</td><td>n. the enzyme that copies DNA into RNA</td></tr>
-<tr><td>hypocrisy</td><td>hẏpocri̊sẏ</td><td>hypo-cris-y</td><td>hẏpo-cri̊s-ẏ</td><td>n. the practice of claiming to have moral standards that one does not actually have</td></tr>
-<tr><td>crises</td><td>crīsēṡ</td><td>crises</td><td>crīsēṡ</td><td></td></tr>
+<tr><td>crises</td><td>crīsēṡ</td><td>cri-ses</td><td>crī-sēṡ</td><td></td></tr>
 <tr><td>crisis</td><td>crīsis</td><td>cri-sis</td><td>crī-sis</td><td>n. a time of intense difficulty or danger<br>n. a turning point in a situation</td></tr>
 <tr><td>crisp</td><td>crisp</td><td>crisp</td><td>crisp</td><td>a. firm and fresh; pleasantly dry and hard<br>a. pleasantly clear and sharp</td></tr>
 <tr><td>crisped</td><td>crisp𝕖ḋ</td><td>crisp-ed</td><td>crisp-𝕖ḋ</td><td>v. make brown and crisp by heating</td></tr>
@@ -4496,10 +4394,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>crispier</td><td>crispie̊r</td><td>crisp-i-er</td><td>crisp-i-e̊r</td><td>a. tender and brittle</td></tr>
 <tr><td>crispiest</td><td>crispiėst</td><td>crisp-i-est</td><td>crisp-i-ėst</td><td></td></tr>
 <tr><td>crit</td><td>crit</td><td>crit</td><td>crit</td><td>n. a critical hit in gaming</td></tr>
-<tr><td>criteria</td><td>crītēriå</td><td>crit-eria</td><td>crīt-ēriå</td><td>n. a basis for comparison; a reference point against which other things can be evaluated<br>n. the ideal in terms of which something can be judged</td></tr>
 <tr><td>critic</td><td>critic</td><td>crit-ic</td><td>crit-ic</td><td>n. a person professionally engaged in the analysis of works of art<br>n. anyone who expresses a reasoned judgment of something<br>n. someone who frequently finds fault</td></tr>
 <tr><td>critique</td><td>critĩque</td><td>crit-ique</td><td>crit-ĩque</td><td>n. a detailed analysis and assessment of something<br>v. to evaluate in a detailed and analytical way</td></tr>
 <tr><td>critical</td><td>criticål</td><td>crit-ic-al</td><td>crit-ic-ål</td><td>a. expressing disapproval<br>a. of or at a crisis point; crucial<br>a. involving careful evaluation</td></tr>
+<tr><td>criteria</td><td>crītēriå</td><td>crit-er-ia</td><td>crīt-ēr-iå</td><td>n. a basis for comparison; a reference point against which other things can be evaluated<br>n. the ideal in terms of which something can be judged</td></tr>
 <tr><td>criterion</td><td>crītērio̊n</td><td>crit-er-ion</td><td>crīt-ēr-io̊n</td><td>n. a standard by which something is judged</td></tr>
 <tr><td>criticise</td><td>criticīṡe</td><td>crit-ic-ise</td><td>crit-ic-īṡe</td><td>v. to express disapproval of; to judge critically</td></tr>
 <tr><td>criticism</td><td>criticiṡm</td><td>crit-ic-ism</td><td>crit-ic-iṡm</td><td>n. the expression of disapproval<br>n. a serious evaluation of a work</td></tr>
@@ -4514,6 +4412,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>criticizes</td><td>criticīzėṡ</td><td>crit-ic-ize-s</td><td>crit-ic-īzė-ṡ</td><td></td></tr>
 <tr><td>diacritical</td><td>dīåcriticål</td><td>dia-crit-ic-al</td><td>dīå-crit-ic-ål</td><td>a. capable of distinguishing</td></tr>
 <tr><td>hypocrite</td><td>hẏpo̊crite</td><td>hypo-crite</td><td>hẏpo̊-crite</td><td>n. a person who pretends to hold beliefs they do not actually hold</td></tr>
+<tr><td>hypocrisy</td><td>hẏpocri̊sẏ</td><td>hypo-cris-y</td><td>hẏpo-cri̊s-ẏ</td><td>n. the practice of claiming to have moral standards that one does not actually have</td></tr>
 <tr><td>hypercritical</td><td>hȳpe̊rcriticål</td><td>hyper-crit-ic-al</td><td>hȳpe̊r-crit-ic-ål</td><td>a. inclined to judge too severely</td></tr>
 <tr><td>hypocritical</td><td>hẏpo̊criticål</td><td>hypo-crit-ic-al</td><td>hẏpo̊-crit-ic-ål</td><td>a. professing feelings or virtues one does not have</td></tr>
 <tr><td>hypocritically</td><td>hẏpo̊criticållẏ</td><td>hypo-crit-ic-al-ly</td><td>hẏpo̊-crit-ic-ål-lẏ</td><td>adv. in a hypocritical manner</td></tr>
@@ -4531,21 +4430,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>croaker</td><td>crōake̊r</td><td>croak-er</td><td>crōak-e̊r</td><td>n. any of several fishes that make a croaking noise</td></tr>
 <tr><td>croaking</td><td>crōaking</td><td>croak-ing</td><td>crōak-ing</td><td>n. a harsh hoarse utterance<br>v. utter a hoarse sound, like a frog</td></tr>
 <tr><td>croaky</td><td>crōakẏ</td><td>croak-y</td><td>crōak-ẏ</td><td>a. having a rough, harsh sound like a frog or crow</td></tr>
-<tr><td>croatian</td><td>crōātiån</td><td>croatian</td><td>crōātiån</td><td>a. of or relating to Croatia or its people<br>n. a native or inhabitant of Croatia</td></tr>
+<tr><td>croatian</td><td>crōātiån</td><td>croat-ian</td><td>crōāt-iån</td><td>a. of or relating to Croatia or its people<br>n. a native or inhabitant of Croatia</td></tr>
 <tr><td>croc</td><td>croc</td><td>croc</td><td>croc</td><td>n. short for crocodile</td></tr>
-<tr><td>crochet</td><td>crōċhè𝕥</td><td>crochet</td><td>crōċhè𝕥</td><td>n. needlework done by interlocking looped stitches with a hooked needle<br>v. make a piece of needlework by interlocking thread with a hooked needle</td></tr>
-<tr><td>crocheted</td><td>crōċhè𝕥𝕖d</td><td>crochet-ed</td><td>crōċhè𝕥-𝕖d</td><td>v. made by looping yarn with a hooked needle</td></tr>
-<tr><td>crocheting</td><td>crōċhè𝕥ing</td><td>crochet-ing</td><td>crōċhè𝕥-ing</td><td>n. creating a garment of needlework</td></tr>
+<tr><td>crocus</td><td>crōcůs</td><td>croc-us</td><td>crōc-ůs</td><td>n. a small plant with white, yellow, or purple flowers that blooms in early spring</td></tr>
+<tr><td>crochet</td><td>crōċhè𝕥</td><td>croch-et</td><td>crōċh-è𝕥</td><td>n. needlework done by interlocking looped stitches with a hooked needle<br>v. make a piece of needlework by interlocking thread with a hooked needle</td></tr>
+<tr><td>crocheted</td><td>crōċhè𝕥𝕖d</td><td>croch-et-ed</td><td>crōċh-è𝕥-𝕖d</td><td>v. made by looping yarn with a hooked needle</td></tr>
+<tr><td>crocheting</td><td>crōċhè𝕥ing</td><td>croch-et-ing</td><td>crōċh-è𝕥-ing</td><td>n. creating a garment of needlework</td></tr>
 <tr><td>crock</td><td>crock</td><td>crock</td><td>crock</td><td>n. nonsense; foolish talk<br>n. an earthen jar</td></tr>
 <tr><td>crockery</td><td>crocke̊rẏ</td><td>crock-ery</td><td>crock-e̊rẏ</td><td>n. tableware (eating and serving dishes) collectively</td></tr>
-<tr><td>crocodilian</td><td>croco̊diliån</td><td>crocodil-ian</td><td>croco̊dil-iån</td><td>n. a large reptile of the crocodile family<br>a. relating to crocodiles</td></tr>
 <tr><td>crocodile</td><td>croco̊dīle</td><td>crocodile</td><td>croco̊dīle</td><td>n. a large reptile with a long snout and sharp teeth</td></tr>
-<tr><td>crocus</td><td>crōcůs</td><td>crocus</td><td>crōcůs</td><td>n. a small plant with white, yellow, or purple flowers that blooms in early spring</td></tr>
+<tr><td>crocodilian</td><td>croco̊diliån</td><td>crocodil-ian</td><td>croco̊dil-iån</td><td>n. a large reptile of the crocodile family<br>a. relating to crocodiles</td></tr>
 <tr><td>croft</td><td>croft</td><td>croft</td><td>croft</td><td>n. a small farm worked by a crofter</td></tr>
 <tr><td>crofter</td><td>crofte̊r</td><td>croft-er</td><td>croft-e̊r</td><td>n. an owner or tenant of a small farm in Great Britain</td></tr>
-<tr><td>croissant</td><td>croissànt</td><td>croissant</td><td>croissànt</td><td>n. a rich flaky crescent-shaped roll</td></tr>
-<tr><td>cronyism</td><td>crōnẏiṡm</td><td>crony-ism</td><td>crōnẏ-iṡm</td><td>n. favoritism shown to friends and associates</td></tr>
+<tr><td>croissant</td><td>croissànt</td><td>croiss-ant</td><td>croiss-ànt</td><td>n. a rich flaky crescent-shaped roll</td></tr>
 <tr><td>crony</td><td>crōnẏ</td><td>cron-y</td><td>crōn-ẏ</td><td>n. a close friend or companion</td></tr>
+<tr><td>cronyism</td><td>crōnẏiṡm</td><td>cron-y-ism</td><td>crōn-ẏ-iṡm</td><td>n. favoritism shown to friends and associates</td></tr>
 <tr><td>crone</td><td>crōne</td><td>crone</td><td>crōne</td><td>n. an ugly evil-looking old woman</td></tr>
 <tr><td>crook</td><td>crook</td><td>crook</td><td>crook</td><td>n. a long staff with one end being hook shaped<br>v. bend or cause to bend</td></tr>
 <tr><td>crooked</td><td>crookėd</td><td>crook-ed</td><td>crook-ėd</td><td>a. having or marked by bends or angles; not straight<br>a. not straight; dishonest or immoral</td></tr>
@@ -4559,16 +4458,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cropper</td><td>croppe̊r</td><td>cropp-er</td><td>cropp-e̊r</td><td>n. a person who cultivates crops</td></tr>
 <tr><td>cropland</td><td>croplånd</td><td>crop-land</td><td>crop-lånd</td><td>n. land used for growing crops</td></tr>
 <tr><td>intercropping</td><td>inte̊rcropping</td><td>inter-cropp-ing</td><td>inte̊r-cropp-ing</td><td>n. the practice of growing two or more crops in proximity</td></tr>
-<tr><td>croquet</td><td>crōquè𝕥</td><td>croquet</td><td>crōquè𝕥</td><td>n. a game of hitting a wooden ball through hoops<br>v. drive away by hitting with one&#x27;s ball<br>v. play croquet</td></tr>
-<tr><td>croquette</td><td>cro̊quette</td><td>croquette</td><td>cro̊quette</td><td>n. minced cooked meats (or vegetables) in thick white sauce; breaded and deep-fried</td></tr>
-<tr><td>crosier</td><td>crōṡie̊r</td><td>crosier</td><td>crōṡie̊r</td><td>n. a staff with a crook carried by bishops as a symbol of pastoral office</td></tr>
+<tr><td>croquet</td><td>crōquè𝕥</td><td>croqu-et</td><td>crōqu-è𝕥</td><td>n. a game of hitting a wooden ball through hoops<br>v. drive away by hitting with one&#x27;s ball<br>v. play croquet</td></tr>
+<tr><td>croquette</td><td>cro̊quette</td><td>croqu-ette</td><td>cro̊qu-ette</td><td>n. minced cooked meats (or vegetables) in thick white sauce; breaded and deep-fried</td></tr>
+<tr><td>crosier</td><td>crōṡie̊r</td><td>cros-ier</td><td>crōṡ-ie̊r</td><td>n. a staff with a crook carried by bishops as a symbol of pastoral office</td></tr>
+<tr><td>lacrosse</td><td>låcrosse</td><td>la-crosse</td><td>lå-crosse</td><td>n. a game played with long-handled rackets and a ball</td></tr>
 <tr><td>cross</td><td>cross</td><td>cross</td><td>cross</td><td>n. a mark or object formed by two lines crossing each other<br>v. go across or pass from one side to the other<br>a. annoyed or angry</td></tr>
 <tr><td>crossbar</td><td>crossbàr</td><td>cross-bar</td><td>cross-bàr</td><td>n. a horizontal bar that goes across something<br>n. long thin horizontal crosspiece between two vertical posts</td></tr>
 <tr><td>crossbeam</td><td>crossbēam</td><td>cross-beam</td><td>cross-bēam</td><td>n. a horizontal beam that extends across something</td></tr>
 <tr><td>crossbill</td><td>crossbill</td><td>cross-bill</td><td>cross-bill</td><td>n. a bird with a crossed beak adapted for extracting seeds</td></tr>
-<tr><td>crossbones</td><td>crossbōn𝕖ṡ</td><td>cross-bones</td><td>cross-bōn𝕖ṡ</td><td>n. a representation of two crossed bones, used as a symbol of danger</td></tr>
 <tr><td>crossbow</td><td>crossbōw</td><td>cross-bow</td><td>cross-bōw</td><td>n. a bow fixed transversely on a wooden stock grooved to direct the arrow</td></tr>
-<tr><td>crossbowman</td><td>crossbōwmån</td><td>cross-bowman</td><td>cross-bōwmån</td><td>n. one who shoots with a crossbow</td></tr>
 <tr><td>crossbred</td><td>crossbred</td><td>cross-bred</td><td>cross-bred</td><td>a. produced by crossbreeding<br>n. an animal produced by crossbreeding</td></tr>
 <tr><td>crossbreed</td><td>crossbrēed</td><td>cross-breed</td><td>cross-brēed</td><td>v. breed animals or plants using parents of different races and varieties</td></tr>
 <tr><td>crosscheck</td><td>crosscheck</td><td>cross-check</td><td>cross-check</td><td>n. a verification from another source<br>vt. to verify from another source</td></tr>
@@ -4591,6 +4489,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>crosswise</td><td>crosswīṡe</td><td>cross-wise</td><td>cross-wīṡe</td><td>adv. in the shape of a cross<br>adv. not in the intended manner</td></tr>
 <tr><td>crossword</td><td>crosswo̊rd</td><td>cross-word</td><td>cross-wo̊rd</td><td>n. a puzzle in which words corresponding to clues are written into squares</td></tr>
 <tr><td>crosscurrent</td><td>crosscûrre̊nt</td><td>cross-curr-ent</td><td>cross-cûrr-e̊nt</td><td>n. a stretch of turbulent water caused by one current flowing into or across another<br>n. actions counter to the main group activity</td></tr>
+<tr><td>crossbowman</td><td>crossbōwmån</td><td>cross-bow-man</td><td>cross-bōw-mån</td><td>n. one who shoots with a crossbow</td></tr>
+<tr><td>crossbones</td><td>crossbōn𝕖ṡ</td><td>cross-bone-s</td><td>cross-bōn𝕖-ṡ</td><td>n. a representation of two crossed bones, used as a symbol of danger</td></tr>
 <tr><td>crosshairs</td><td>crosshāirṡ</td><td>cross-hair-s</td><td>cross-hāir-ṡ</td><td>n. a center of interest<br>n. the intersecting lines in a telescopic sight</td></tr>
 <tr><td>crossroads</td><td>crossrōadṡ</td><td>cross-road-s</td><td>cross-rōad-ṡ</td><td>n. a point where two roads cross; a critical point of decision</td></tr>
 <tr><td>crosswords</td><td>crosswo̊rdṡ</td><td>cross-word-s</td><td>cross-wo̊rd-ṡ</td><td></td></tr>
@@ -4602,15 +4502,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>uncrossed</td><td>ûncross𝕖ḋ</td><td>un-cross-ed</td><td>ûn-cross-𝕖ḋ</td><td>a. (of a check) not crossed<br>a. not crossed</td></tr>
 <tr><td>crotch</td><td>crotch</td><td>crotch</td><td>crotch</td><td>n. the angle formed by the inner sides of the legs where they join the human trunk</td></tr>
 <tr><td>crotches</td><td>crotchėṡ</td><td>crotch-es</td><td>crotch-ėṡ</td><td></td></tr>
-<tr><td>crotchet</td><td>crotchėt</td><td>crotchet</td><td>crotchėt</td><td>n. a small hook; a strange notion or whim</td></tr>
-<tr><td>crotchety</td><td>crotchėtẏ</td><td>crotchet-y</td><td>crotchėt-ẏ</td><td>a. having a difficult and contrary disposition</td></tr>
+<tr><td>crotchet</td><td>crotchėt</td><td>crotch-et</td><td>crotch-ėt</td><td>n. a small hook; a strange notion or whim</td></tr>
+<tr><td>crotchety</td><td>crotchėtẏ</td><td>crotch-et-y</td><td>crotch-ėt-ẏ</td><td>a. having a difficult and contrary disposition</td></tr>
 <tr><td>croton</td><td>crōto̊n</td><td>croton</td><td>crōto̊n</td><td>n. tropical plant grown for its brightly colored foliage</td></tr>
 <tr><td>crouch</td><td>cròuch</td><td>crouch</td><td>cròuch</td><td>v. to bend close to the ground with the limbs drawn in<br>n. the act of crouching</td></tr>
 <tr><td>crouched</td><td>cròuch𝕖ḋ</td><td>crouch-ed</td><td>cròuch-𝕖ḋ</td><td>a. sitting with knees bent and body lowered</td></tr>
 <tr><td>crouching</td><td>cròuching</td><td>crouch-ing</td><td>cròuch-ing</td><td>v bend one&#x27;s back forward from the waist on down<br>v sit on one&#x27;s heels</td></tr>
 <tr><td>croup</td><td>croūp</td><td>croup</td><td>croūp</td><td>n. a disease of infants and young children with harsh coughing and difficult breathing</td></tr>
-<tr><td>croupier</td><td>croūpie̊r</td><td>croupier</td><td>croūpie̊r</td><td>n. someone who collects and pays bets at a gaming table</td></tr>
-<tr><td>crouton</td><td>croūton</td><td>crouton</td><td>croūton</td><td>n. a small piece of toasted or fried bread; served in soup or salads</td></tr>
+<tr><td>croupier</td><td>croūpie̊r</td><td>croup-ier</td><td>croūp-ie̊r</td><td>n. someone who collects and pays bets at a gaming table</td></tr>
+<tr><td>crouton</td><td>croūton</td><td>crout-on</td><td>croūt-on</td><td>n. a small piece of toasted or fried bread; served in soup or salads</td></tr>
 <tr><td>crow</td><td>crōw</td><td>crow</td><td>crōw</td><td>n. black birds having a raucous call<br>n. the cry of a cock (or an imitation of it)</td></tr>
 <tr><td>crowbar</td><td>crōwbàr</td><td>crow-bar</td><td>crōw-bàr</td><td>n. a heavy iron lever with one end forged into a wedge</td></tr>
 <tr><td>crowing</td><td>crōwing</td><td>crow-ing</td><td>crōw-ing</td><td>n. an instance of boastful talk<br>v. express pleasure verbally<br>v. utter shrill sounds</td></tr>
@@ -4628,18 +4528,20 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>crowns</td><td>cròwnṡ</td><td>crown-s</td><td>cròwn-ṡ</td><td></td></tr>
 <tr><td>uncrowned</td><td>ûncròwn𝕖d</td><td>un-crown-ed</td><td>ûn-cròwn-𝕖d</td><td>a. not provided with a crown</td></tr>
 <tr><td>cru</td><td>crū</td><td>cru</td><td>crū</td><td>n. a French vineyard, especially one of recognized quality</td></tr>
+<tr><td>cruet</td><td>crūėt</td><td>cru-et</td><td>crū-ėt</td><td>n. bottle that holds wine or oil or vinegar for the table</td></tr>
 <tr><td>accrue</td><td>åccrūe</td><td>ac-crue</td><td>åc-crūe</td><td>v. grow by addition; come into possession of</td></tr>
 <tr><td>accrual</td><td>åccrūål</td><td>ac-cru-al</td><td>åc-crū-ål</td><td>n. the act of accumulating</td></tr>
 <tr><td>accrued</td><td>åccrū𝕖d</td><td>ac-cru-ed</td><td>åc-crū-𝕖d</td><td>a. periodically accumulated over time</td></tr>
-<tr><td>crucifix</td><td>crūcifix</td><td>crucifix</td><td>crūcifix</td><td>n. a model of the cross on which Jesus died</td></tr>
-<tr><td>cruciform</td><td>crūciform</td><td>cruci-form</td><td>crūci-form</td><td>a. shaped like a cross</td></tr>
+<tr><td>ecru</td><td>ecrū</td><td>e-cru</td><td>e-crū</td><td>n. a very light brown</td></tr>
 <tr><td>crucible</td><td>crūcible</td><td>cruc-ible</td><td>crūc-ible</td><td>n. a vessel used for high temperature chemical reactions</td></tr>
-<tr><td>crucifixion</td><td>crūcifixio̊n</td><td>crucifix-ion</td><td>crūcifix-io̊n</td><td>n. the act of executing by nailing to a cross</td></tr>
 <tr><td>crucify</td><td>crūcifȳ</td><td>cruc-ify</td><td>crūc-ifȳ</td><td>v. kill by nailing onto a cross</td></tr>
 <tr><td>crucial</td><td>crūciål</td><td>cruc-i-al</td><td>crūc-i-ål</td><td>a. of extreme importance; vital to the resolution of a crisis</td></tr>
-<tr><td>cruciferous</td><td>crūcife̊ro̊us</td><td>cruci-fer-ous</td><td>crūci-fe̊r-o̊us</td><td>a. of or relating to or belonging to the plant family Cruciferae</td></tr>
-<tr><td>crucified</td><td>crūcifī𝕖d</td><td>cruc-i-fi-ed</td><td>crūc-i-fī-𝕖d</td><td>v. kill by nailing onto a cross<br>v. treat cruelly</td></tr>
+<tr><td>crucifix</td><td>crūcifix</td><td>cruc-i-fix</td><td>crūc-i-fix</td><td>n. a model of the cross on which Jesus died</td></tr>
+<tr><td>cruciform</td><td>crūciform</td><td>cruc-i-form</td><td>crūc-i-form</td><td>a. shaped like a cross</td></tr>
+<tr><td>crucified</td><td>crūcifī𝕖d</td><td>cruc-if-i-ed</td><td>crūc-if-ī-𝕖d</td><td>v. kill by nailing onto a cross<br>v. treat cruelly</td></tr>
+<tr><td>crucifixion</td><td>crūcifixio̊n</td><td>cruc-i-fix-ion</td><td>crūc-i-fix-io̊n</td><td>n. the act of executing by nailing to a cross</td></tr>
 <tr><td>crucially</td><td>crūciållẏ</td><td>cruc-i-al-ly</td><td>crūc-i-ål-lẏ</td><td>adv. to a crucial degree</td></tr>
+<tr><td>cruciferous</td><td>crūcife̊ro̊us</td><td>cruc-i-fer-ous</td><td>crūc-i-fe̊r-o̊us</td><td>a. of or relating to or belonging to the plant family Cruciferae</td></tr>
 <tr><td>excruciate</td><td>ėxcrūciāte</td><td>ex-cruc-i-ate</td><td>ėx-crūc-i-āte</td><td>vt. to torture; to cause intense pain</td></tr>
 <tr><td>excruciating</td><td>ėxcrūciāting</td><td>ex-cruc-i-at-ing</td><td>ėx-crūc-i-āt-ing</td><td>a. extremely painful</td></tr>
 <tr><td>excruciatingly</td><td>ėxcrūciātinglẏ</td><td>ex-cruc-i-at-ing-ly</td><td>ėx-crūc-i-āt-ing-lẏ</td><td>adv. in a very painful manner</td></tr>
@@ -4648,10 +4550,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>crudity</td><td>crūditẏ</td><td>crud-ity</td><td>crūd-itẏ</td><td>n. a wild or unrefined state<br>n. an impolite manner that is vulgar and lacking tact or refinement</td></tr>
 <tr><td>crudely</td><td>crūd𝕖lẏ</td><td>crude-ly</td><td>crūd𝕖-lẏ</td><td>adv. in a crude or unrefined manner</td></tr>
 <tr><td>crudeness</td><td>crūd𝕖nėss</td><td>crude-ness</td><td>crūd𝕖-nėss</td><td>n. a wild or unrefined state<br>n. an unpolished unrefined quality</td></tr>
+<tr><td>cruddy</td><td>crûddẏ</td><td>crudd-y</td><td>crûdd-ẏ</td><td>a. very dirty or unpleasant</td></tr>
+<tr><td>crudites</td><td>crūditèṡ</td><td>crud-ite-s</td><td>crūd-itè-ṡ</td><td>n. raw vegetables cut into bite-sized strips and served with a dip</td></tr>
 <tr><td>recrudescence</td><td>rėcrūdesce̊nce</td><td>re-crud-esc-ence</td><td>rė-crūd-esc-e̊nce</td><td>n. a return of something after a period of abatement</td></tr>
 <tr><td>recrudescent</td><td>rėcrūdesce̊nt</td><td>re-crud-esc-ent</td><td>rė-crūd-esc-e̊nt</td><td>a. breaking out again</td></tr>
-<tr><td>cruddy</td><td>crûddẏ</td><td>crudd-y</td><td>crûdd-ẏ</td><td>a. very dirty or unpleasant</td></tr>
-<tr><td>crudites</td><td>crūditèṡ</td><td>crudites</td><td>crūditèṡ</td><td>n. raw vegetables cut into bite-sized strips and served with a dip</td></tr>
 <tr><td>cruel</td><td>crūe̊l</td><td>cru-el</td><td>crū-e̊l</td><td>a. willfully causing pain or suffering to others</td></tr>
 <tr><td>crueler</td><td>crūe̊le̊r</td><td>cru-el-er</td><td>crū-e̊l-e̊r</td><td>n. a doughnut with a twisted shape</td></tr>
 <tr><td>cruelest</td><td>crūe̊lėst</td><td>cru-el-est</td><td>crū-e̊l-ėst</td><td></td></tr>
@@ -4659,10 +4561,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cruellest</td><td>crūe̊llėst</td><td>cru-ell-est</td><td>crū-e̊ll-ėst</td><td></td></tr>
 <tr><td>cruelly</td><td>crūe̊llẏ</td><td>cru-el-ly</td><td>crū-e̊l-lẏ</td><td>adv. in a cruel manner</td></tr>
 <tr><td>cruelty</td><td>crūe̊ltẏ</td><td>cru-el-ty</td><td>crū-e̊l-tẏ</td><td>n. a cruel act; a deliberate infliction of pain and suffering<br>n. the quality of being cruel</td></tr>
-<tr><td>cruet</td><td>crūėt</td><td>cruet</td><td>crūėt</td><td>n. bottle that holds wine or oil or vinegar for the table</td></tr>
 <tr><td>cruise</td><td>crūiṡe</td><td>cruise</td><td>crūiṡe</td><td>n. an ocean trip taken for pleasure<br>v. travel at a moderate speed</td></tr>
-<tr><td>cruiser</td><td>crūiṡe̊r</td><td>cruise-r</td><td>crūiṡe̊-r</td><td>n. a large fast warship<br>n. a police patrol car</td></tr>
+<tr><td>cruiser</td><td>crūiṡe̊r</td><td>cruis-er</td><td>crūiṡ-e̊r</td><td>n. a large fast warship<br>n. a police patrol car</td></tr>
 <tr><td>cruises</td><td>crūiṡėṡ</td><td>cruise-s</td><td>crūiṡė-ṡ</td><td></td></tr>
+<tr><td>cruiserweight</td><td>crūiṡe̊rwèi𝕘𝕙t</td><td>cruis-er-weight</td><td>crūiṡ-e̊r-wèi𝕘𝕙t</td><td>n. a professional boxer who weighs between 169 and 175 pounds</td></tr>
 <tr><td>recruit</td><td>rėcrūit</td><td>re-cruit</td><td>rė-crūit</td><td>n. a new member of an organization, especially the armed forces<br>vt. to enlist new members</td></tr>
 <tr><td>recruited</td><td>rėcrūitėd</td><td>re-cruit-ed</td><td>rė-crūit-ėd</td><td></td></tr>
 <tr><td>recruiter</td><td>rėcrūite̊r</td><td>re-cruit-er</td><td>rė-crūit-e̊r</td><td>n. someone who recruits people for jobs or military service</td></tr>
@@ -4671,15 +4573,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>recruits</td><td>rėcrūits</td><td>re-cruit-s</td><td>rė-crūit-s</td><td></td></tr>
 <tr><td>cruller</td><td>crûlle̊r</td><td>crull-er</td><td>crûll-e̊r</td><td>n. small friedcake formed into twisted strips and fried</td></tr>
 <tr><td>crumb</td><td>crûm𝕓</td><td>crumb</td><td>crûm𝕓</td><td>n. a small fragment of bread or cake<br>v. to break into crumbs</td></tr>
-<tr><td>crumbled</td><td>crûmbl𝕖d</td><td>crumbl-ed</td><td>crûmbl-𝕖d</td><td>a. fallen into decay or ruin</td></tr>
 <tr><td>crumble</td><td>crûmble</td><td>crumb-le</td><td>crûmb-le</td><td>v. to break or fall apart into fragments</td></tr>
-<tr><td>crumbling</td><td>crûmbling</td><td>crumb-ling</td><td>crûmb-ling</td><td>a. beginning to break into pieces</td></tr>
-<tr><td>crumbly</td><td>crûmblẏ</td><td>crumb-ly</td><td>crûmb-lẏ</td><td>a. easily broken into small fragments or reduced to powder</td></tr>
 <tr><td>crummy</td><td>crûmmẏ</td><td>crumm-y</td><td>crûmm-ẏ</td><td>a. of very poor quality; flimsy</td></tr>
+<tr><td>crumbled</td><td>crûmbl𝕖d</td><td>crumb-l-ed</td><td>crûmb-l-𝕖d</td><td>a. fallen into decay or ruin</td></tr>
+<tr><td>crumbling</td><td>crûmbling</td><td>crumb-l-ing</td><td>crûmb-l-ing</td><td>a. beginning to break into pieces</td></tr>
+<tr><td>crumbly</td><td>crûmblẏ</td><td>crumb-l-y</td><td>crûmb-l-ẏ</td><td>a. easily broken into small fragments or reduced to powder</td></tr>
 <tr><td>crumple</td><td>crûmple</td><td>crump-le</td><td>crûmp-le</td><td>v. to become wrinkled or creased; to collapse</td></tr>
+<tr><td>crumpled</td><td>crûmpl𝕖d</td><td>crump-l-ed</td><td>crûmp-l-𝕖d</td><td>a. crushed or pressed out of shape</td></tr>
 <tr><td>uncrumple</td><td>ûncrûmple</td><td>un-crump-le</td><td>ûn-crûmp-le</td><td>vt. to restore to a smooth state</td></tr>
 <tr><td>crumpet</td><td>crûmpėt</td><td>crumpet</td><td>crûmpėt</td><td>n. a thick soft cake with a porous texture; cooked on a griddle</td></tr>
-<tr><td>crumpled</td><td>crûmpl𝕖d</td><td>crumpl-ed</td><td>crûmpl-𝕖d</td><td>a. crushed or pressed out of shape</td></tr>
 <tr><td>crunch</td><td>crûnch</td><td>crunch</td><td>crûnch</td><td>n. a crushing sound<br>v. crush with a cracking noise</td></tr>
 <tr><td>crunched</td><td>crûnch𝕖ḋ</td><td>crunch-ed</td><td>crûnch-𝕖ḋ</td><td>v make a crushing noise<br>v press or grind with a crushing noise<br>v chew noisily<br>v reduce to small pieces or particles by pounding or abrading</td></tr>
 <tr><td>cruncher</td><td>crûnche̊r</td><td>crunch-er</td><td>crûnch-e̊r</td><td>n. one that crunches</td></tr>
@@ -4711,19 +4613,20 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cruzado</td><td>crūzàdō</td><td>cruz-ado</td><td>crūz-àdō</td><td>n. a former monetary unit of Brazil</td></tr>
 <tr><td>cry</td><td>crȳ</td><td>cry</td><td>crȳ</td><td>n. a loud inarticulate utterance of emotion<br>v. shed tears, typically as an expression of distress or pain<br>v. shout or scream</td></tr>
 <tr><td>cried</td><td>crī𝕖d</td><td>cri-ed</td><td>crī-𝕖d</td><td></td></tr>
-<tr><td>cries</td><td>crī𝕖ṡ</td><td>cr-ies</td><td>cr-ī𝕖ṡ</td><td></td></tr>
+<tr><td>cries</td><td>crī𝕖ṡ</td><td>cri-es</td><td>crī-𝕖ṡ</td><td></td></tr>
 <tr><td>crying</td><td>crȳing</td><td>cry-ing</td><td>crȳ-ing</td><td>n. the act of shedding tears; weeping<br>a. very noticeable or serious</td></tr>
 <tr><td>crier</td><td>crīe̊r</td><td>cr-i-er</td><td>cr-ī-e̊r</td><td>n. a person who shouts to announce something</td></tr>
-<tr><td>cryonic</td><td>crȳonic</td><td>cry-o-nic</td><td>crȳ-o-nic</td><td>a. of or relating to cryonics</td></tr>
-<tr><td>cryonics</td><td>crȳonics</td><td>cry-o-nics</td><td>crȳ-o-nics</td><td>n. the practice of freezing a person at death to preserve them for possible future revival</td></tr>
 <tr><td>decry</td><td>dėcrȳ</td><td>de-cry</td><td>dė-crȳ</td><td>v. to express strong disapproval of</td></tr>
+<tr><td>cryonic</td><td>crȳonic</td><td>cry-on-ic</td><td>crȳ-on-ic</td><td>a. of or relating to cryonics</td></tr>
 <tr><td>cryogenic</td><td>crȳōgenic</td><td>cry-o-gen-ic</td><td>crȳ-ō-gen-ic</td><td>a. of or relating to very low temperatures</td></tr>
-<tr><td>cryogenically</td><td>crȳōgenicållẏ</td><td>cryo-gen-ic-al-ly</td><td>crȳō-gen-ic-ål-lẏ</td><td>adv. by means of low-temperature processing</td></tr>
+<tr><td>cryonics</td><td>crȳonics</td><td>cry-on-ic-s</td><td>crȳ-on-ic-s</td><td>n. the practice of freezing a person at death to preserve them for possible future revival</td></tr>
 <tr><td>cryogenics</td><td>crȳōgenics</td><td>cry-o-gen-ic-s</td><td>crȳ-ō-gen-ic-s</td><td>n. the branch of physics that studies the phenomena that occur at very low temperatures</td></tr>
+<tr><td>cryogenically</td><td>crȳōgenicållẏ</td><td>cry-o-gen-ic-al-ly</td><td>crȳ-ō-gen-ic-ål-lẏ</td><td>adv. by means of low-temperature processing</td></tr>
+<tr><td>apocrypha</td><td>åpocrẏphå</td><td>apo-cryph-a</td><td>åpo-crẏph-å</td><td>n. writings of doubtful authority</td></tr>
 <tr><td>apocryphal</td><td>åpocrẏphål</td><td>apo-cryph-al</td><td>åpo-crẏph-ål</td><td>a. being of questionable authenticity</td></tr>
 <tr><td>crypt</td><td>crẏpt</td><td>crypt</td><td>crẏpt</td><td>n. an underground burial chamber</td></tr>
 <tr><td>cryptic</td><td>crẏptic</td><td>crypt-ic</td><td>crẏpt-ic</td><td>a. mysterious or obscure in meaning</td></tr>
-<tr><td>cryptographic</td><td>crẏpto̊graphic</td><td>crypto-graph-ic</td><td>crẏpto̊-graph-ic</td><td>a. of or relating to cryptanalysis or cryptography</td></tr>
+<tr><td>cryptographic</td><td>crẏpto̊graphic</td><td>crypt-o-graph-ic</td><td>crẏpt-o̊-graph-ic</td><td>a. of or relating to cryptanalysis or cryptography</td></tr>
 <tr><td>cryptically</td><td>crẏpticållẏ</td><td>crypt-ic-al-ly</td><td>crẏpt-ic-ål-lẏ</td><td>adv. in a cryptic manner</td></tr>
 <tr><td>cryptology</td><td>crẏptolo̊gẏ</td><td>crypt-o-log-y</td><td>crẏpt-o-lo̊g-ẏ</td><td>n. the science of analyzing and deciphering codes and ciphers</td></tr>
 <tr><td>cryptosporidium</td><td>crẏptōsporidiům</td><td>crypt-o-spor-id-ium</td><td>crẏpt-ō-spor-id-iům</td><td>n. a parasitic protozoan that can cause gastrointestinal illness</td></tr>
@@ -4744,7 +4647,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>crystallographic</td><td>crẏstållo̊graphic</td><td>cryst-all-o-graph-ic</td><td>crẏst-åll-o̊-graph-ic</td><td>a. of or relating to crystallography</td></tr>
 <tr><td>crystallography</td><td>crẏstållogråphẏ</td><td>cryst-all-o-graph-y</td><td>crẏst-åll-o-gråph-ẏ</td><td>n. the branch of science that studies the formation and structure of crystals</td></tr>
 <tr><td>paleocrystic</td><td>pālēōcrẏstic</td><td>paleo-cryst-ic</td><td>pālēō-crẏst-ic</td><td>a. relating to ancient ice formations</td></tr>
-<tr><td>recrystallize</td><td>rėcrẏstållīze</td><td>re-cryst-al-lize</td><td>rė-crẏst-ål-līze</td><td>v. to crystallize again</td></tr>
+<tr><td>polycrystalline</td><td>polẏcrẏstållīne</td><td>poly-cryst-all-ine</td><td>polẏ-crẏst-åll-īne</td><td>a. composed of aggregates of crystals</td></tr>
+<tr><td>recrystallize</td><td>rėcrẏstållīze</td><td>re-cryst-all-ize</td><td>rė-crẏst-åll-īze</td><td>v. to crystallize again</td></tr>
 <tr><td>cuatro</td><td>cuàtrō</td><td>cuatro</td><td>cuàtrō</td><td>n. a small guitar with four strings, used in Latin American music</td></tr>
 <tr><td>cub</td><td>cûb</td><td>cub</td><td>cûb</td><td>n. the young of certain mammals such as bears or lions</td></tr>
 <tr><td>cube</td><td>cūbe</td><td>cube</td><td>cūbe</td><td>n. a solid body with six equal square faces<br>n. the product of a number multiplied by itself twice</td></tr>
@@ -4757,22 +4661,24 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cubby</td><td>cûbbẏ</td><td>cubb-y</td><td>cûbb-ẏ</td><td>n. a small secluded room</td></tr>
 <tr><td>cubical</td><td>cūbicål</td><td>cub-ic-al</td><td>cūb-ic-ål</td><td>a. shaped like a cube</td></tr>
 <tr><td>cubicle</td><td>cūbicle</td><td>cub-ic-le</td><td>cūb-ic-le</td><td>n. a small partitioned area in a room</td></tr>
-<tr><td>concubinage</td><td>concūbinȧge</td><td>con-cubin-age</td><td>con-cūbin-ȧge</td><td>n. cohabitation without being legally married</td></tr>
 <tr><td>concubine</td><td>concūbīne</td><td>con-cub-ine</td><td>con-cūb-īne</td><td>n. a woman who cohabits with an important man</td></tr>
+<tr><td>concubinage</td><td>concūbinȧge</td><td>con-cub-in-age</td><td>con-cūb-in-ȧge</td><td>n. cohabitation without being legally married</td></tr>
 <tr><td>incubate</td><td>incūbāte</td><td>in-cub-ate</td><td>in-cūb-āte</td><td>v. to sit on eggs to hatch them<br>v. to develop slowly</td></tr>
+<tr><td>incubus</td><td>incūbůs</td><td>in-cub-us</td><td>in-cūb-ůs</td><td>n. a male demon that visits sleeping women<br>n. someone who depresses or worries others</td></tr>
 <tr><td>incubation</td><td>incūbātio̊n</td><td>in-cub-at-ion</td><td>in-cūb-āt-io̊n</td><td>n. maintaining something at the most favorable temperature for its development</td></tr>
 <tr><td>incubator</td><td>incūbāto̊r</td><td>in-cub-at-or</td><td>in-cūb-āt-o̊r</td><td>n. an apparatus for maintaining controlled conditions for hatching or growing</td></tr>
+<tr><td>succubus</td><td>sûccūbůs</td><td>suc-cub-us</td><td>sûc-cūb-ůs</td><td>n. a female demon believed to have sexual intercourse with sleeping men</td></tr>
+<tr><td>cuckold</td><td>cûckōld</td><td>cuck-old</td><td>cûck-ōld</td><td>n. a man whose wife committed adultery</td></tr>
 <tr><td>cuckoo</td><td>cùckoo</td><td>cuck-oo</td><td>cùck-oo</td><td>n. any of numerous European and North American birds having pointed wings and a long tail<br>v. repeat monotonously, like a cuckoo repeats his call</td></tr>
-<tr><td>cuckold</td><td>cûckōld</td><td>cuckold</td><td>cûckōld</td><td>n. a man whose wife committed adultery</td></tr>
-<tr><td>cuckolded</td><td>cûckōldėd</td><td>cuckold-ed</td><td>cûckōld-ėd</td><td>v be sexually unfaithful to one&#x27;s partner in marriage</td></tr>
+<tr><td>cuckolded</td><td>cûckōldėd</td><td>cuck-old-ed</td><td>cûck-ōld-ėd</td><td>v be sexually unfaithful to one&#x27;s partner in marriage</td></tr>
 <tr><td>cud</td><td>cûd</td><td>cud</td><td>cûd</td><td>n. food of a ruminant regurgitated to be chewed again</td></tr>
 <tr><td>cudgel</td><td>cûdge̊l</td><td>cud-gel</td><td>cûd-ge̊l</td><td>n. a short thick stick used as a weapon<br>v. strike with a cudgel</td></tr>
 <tr><td>cuddle</td><td>cûddle</td><td>cudd-le</td><td>cûdd-le</td><td>v. to hold close for warmth or comfort<br>n. a close affectionate embrace</td></tr>
-<tr><td>cuddling</td><td>cûddling</td><td>cudd-ling</td><td>cûdd-ling</td><td>n. affectionate holding close<br>v. hold close for affection or warmth</td></tr>
-<tr><td>cuddly</td><td>cûddlẏ</td><td>cudd-ly</td><td>cûdd-lẏ</td><td>a. inviting cuddling or hugging</td></tr>
 <tr><td>cuddy</td><td>cûddẏ</td><td>cudd-y</td><td>cûdd-ẏ</td><td>n. the galley or pantry of a small ship</td></tr>
 <tr><td>cuddled</td><td>cûddl𝕖d</td><td>cudd-l-ed</td><td>cûdd-l-𝕖d</td><td></td></tr>
+<tr><td>cuddling</td><td>cûddling</td><td>cudd-l-ing</td><td>cûdd-l-ing</td><td>n. affectionate holding close<br>v. hold close for affection or warmth</td></tr>
 <tr><td>cuddles</td><td>cûddl𝕖ṡ</td><td>cudd-le-s</td><td>cûdd-l𝕖-ṡ</td><td></td></tr>
+<tr><td>cuddly</td><td>cûddlẏ</td><td>cudd-l-y</td><td>cûdd-l-ẏ</td><td>a. inviting cuddling or hugging</td></tr>
 <tr><td>cue</td><td>cūe</td><td>cue</td><td>cūe</td><td>n. a signal for someone to do something<br>n. a long stick used for playing billiards or pool</td></tr>
 <tr><td>cueing</td><td>cū𝕖ing</td><td>cue-ing</td><td>cū𝕖-ing</td><td>v. assist (somebody acting or reciting) by suggesting the next words</td></tr>
 <tr><td>cues</td><td>cū𝕖ṡ</td><td>cue-s</td><td>cū𝕖-ṡ</td><td></td></tr>
@@ -4780,8 +4686,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cuff</td><td>cûff</td><td>cuff</td><td>cûff</td><td>n. the end of a sleeve around the wrist<br>v. to hit with the hand</td></tr>
 <tr><td>cuffed</td><td>cûff𝕖ḋ</td><td>cuff-ed</td><td>cûff-𝕖ḋ</td><td>v. hit with the hand<br>v. confine or restrain with handcuffs</td></tr>
 <tr><td>uncuffed</td><td>ûncûff𝕖ḋ</td><td>un-cuff-ed</td><td>ûn-cûff-𝕖ḋ</td><td>a. not having cuffs; not wearing handcuffs</td></tr>
-<tr><td>cuirass</td><td>cuirass</td><td>cuirass</td><td>cuirass</td><td>n. medieval body armor that covers the chest and back</td></tr>
-<tr><td>cuisine</td><td>cuiṡĩne</td><td>cuisine</td><td>cuiṡĩne</td><td>n. a style of cooking characteristic of a particular country or region</td></tr>
+<tr><td>cuirass</td><td>cuirass</td><td>cuir-ass</td><td>cuir-ass</td><td>n. medieval body armor that covers the chest and back</td></tr>
+<tr><td>cuisine</td><td>cuiṡĩne</td><td>cuis-ine</td><td>cuiṡ-ĩne</td><td>n. a style of cooking characteristic of a particular country or region</td></tr>
+<tr><td>culotte</td><td>cūlotte</td><td>cul-otte</td><td>cūl-otte</td><td>n. a divided skirt</td></tr>
 <tr><td>inculcate</td><td>incûlcāte</td><td>in-culc-ate</td><td>in-cûlc-āte</td><td>v. to teach and impress by frequent repetitions</td></tr>
 <tr><td>inculcation</td><td>incûlcātio̊n</td><td>in-culc-at-ion</td><td>in-cûlc-āt-io̊n</td><td>n. teaching or impressing upon the mind by frequent instruction or repetition</td></tr>
 <tr><td>culinary</td><td>cūlinårẏ</td><td>culin-ary</td><td>cūlin-årẏ</td><td>a. of or relating to or used in cooking</td></tr>
@@ -4790,15 +4697,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cullet</td><td>cûllėt</td><td>cullet</td><td>cûllėt</td><td>n. broken glass for remelting</td></tr>
 <tr><td>culminate</td><td>cûlmināte</td><td>culmin-ate</td><td>cûlmin-āte</td><td>v. reach a final or climactic stage<br>v. bring to the highest point</td></tr>
 <tr><td>culmination</td><td>cûlminātio̊n</td><td>culmin-at-ion</td><td>cûlmin-āt-io̊n</td><td>n. a heavenly body&#x27;s highest celestial point; the final or highest point</td></tr>
-<tr><td>culotte</td><td>cūlotte</td><td>culot-te</td><td>cūlot-te</td><td>n. a divided skirt</td></tr>
 <tr><td>culpable</td><td>cûlpåble</td><td>culp-able</td><td>cûlp-åble</td><td>a. deserving blame or censure as being wrong or injurious</td></tr>
+<tr><td>culprit</td><td>cûlprit</td><td>culp-rit</td><td>cûlp-rit</td><td>n. a person who is responsible for a crime or wrongdoing</td></tr>
 <tr><td>culpability</td><td>cûlpåbilitẏ</td><td>culp-abil-ity</td><td>cûlp-åbil-itẏ</td><td>n. a state of guilt</td></tr>
 <tr><td>exculpate</td><td>excûlpāte</td><td>ex-culp-ate</td><td>ex-cûlp-āte</td><td>v. pronounce not guilty of criminal charges</td></tr>
 <tr><td>exculpation</td><td>excûlpātio̊n</td><td>ex-culp-at-ion</td><td>ex-cûlp-āt-io̊n</td><td>n. the act of freeing from guilt or blame</td></tr>
 <tr><td>exculpatory</td><td>excûlpåto̊rẏ</td><td>ex-culp-at-ory</td><td>ex-cûlp-åt-o̊rẏ</td><td>a. clearing of guilt or blame</td></tr>
 <tr><td>inculpable</td><td>incûlpåble</td><td>in-culp-able</td><td>in-cûlp-åble</td><td>a. not guilty; blameless</td></tr>
 <tr><td>inculpate</td><td>incûlpāte</td><td>in-culp-ate</td><td>in-cûlp-āte</td><td>vt. to accuse or blame for a fault</td></tr>
-<tr><td>culprit</td><td>cûlprit</td><td>culprit</td><td>cûlprit</td><td>n. a person who is responsible for a crime or wrongdoing</td></tr>
 <tr><td>cult</td><td>cûlt</td><td>cult</td><td>cûlt</td><td>n. a system of religious veneration directed toward a particular figure or object<br>n. a relatively small group having beliefs or practices regarded as extreme</td></tr>
 <tr><td>cultic</td><td>cûltic</td><td>cult-ic</td><td>cûlt-ic</td><td>a. relating to or characteristic of a cult</td></tr>
 <tr><td>cultish</td><td>cûltish</td><td>cult-ish</td><td>cûlt-ish</td><td>a. relating to or characteristic of a cult</td></tr>
@@ -4808,9 +4714,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cultivate</td><td>cûltivāte</td><td>cult-iv-ate</td><td>cûlt-iv-āte</td><td>v. to prepare land for growing crops<br>v. to try to develop or improve something</td></tr>
 <tr><td>cultural</td><td>cûltůrål</td><td>cult-ur-al</td><td>cûlt-ůr-ål</td><td>a. relating to the ideas, customs, and art of a society</td></tr>
 <tr><td>cultured</td><td>cûltůr𝕖d</td><td>cult-ur-ed</td><td>cûlt-ůr-𝕖d</td><td>a. marked by refinement in taste and manners</td></tr>
-<tr><td>cultivation</td><td>cûltivātio̊n</td><td>cultiv-at-ion</td><td>cûltiv-āt-io̊n</td><td>n. the process of growing plants; the development of a skill or quality</td></tr>
 <tr><td>cultures</td><td>cûltůr𝕖ṡ</td><td>cult-ure-s</td><td>cûlt-ůr𝕖-ṡ</td><td></td></tr>
 <tr><td>cultivated</td><td>cûltivātėd</td><td>cult-iv-at-ed</td><td>cûlt-iv-āt-ėd</td><td>a. prepared for raising crops<br>a. refined and well-educated</td></tr>
+<tr><td>cultivation</td><td>cûltivātio̊n</td><td>cult-iv-at-ion</td><td>cûlt-iv-āt-io̊n</td><td>n. the process of growing plants; the development of a skill or quality</td></tr>
 <tr><td>culturalist</td><td>cûltůrålist</td><td>cult-ur-al-ist</td><td>cûlt-ůr-ål-ist</td><td>n. a specialist in the study of culture</td></tr>
 <tr><td>culturally</td><td>cûltůrållẏ</td><td>cult-ur-al-ly</td><td>cûlt-ůr-ål-lẏ</td><td>adv. in a way that relates to culture</td></tr>
 <tr><td>cultivator</td><td>cûltivāto̊r</td><td>cult-iv-at-or</td><td>cûlt-iv-āt-o̊r</td><td>n. a farm implement used to break up the surface of the soil</td></tr>
@@ -4819,16 +4725,19 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>aquaculture</td><td>aquåcûltůre</td><td>aqua-cult-ure</td><td>aquå-cûlt-ůre</td><td>n. rearing aquatic animals or cultivating aquatic plants for food</td></tr>
 <tr><td>acculturate</td><td>åccûltůrāte</td><td>ac-cult-ur-ate</td><td>åc-cûlt-ůr-āte</td><td>v. assimilate culturally</td></tr>
 <tr><td>agricultural</td><td>agricûltůrål</td><td>agri-cult-ur-al</td><td>agri-cûlt-ůr-ål</td><td>a. relating to or used in or promoting agriculture or farming</td></tr>
+<tr><td>agriculturist</td><td>agricûltůrist</td><td>agri-cult-ur-ist</td><td>agri-cûlt-ůr-ist</td><td>n. someone concerned with the science or art or business of cultivating the soil</td></tr>
 <tr><td>acculturation</td><td>åccûltůrātio̊n</td><td>ac-cult-ur-at-ion</td><td>åc-cûlt-ůr-āt-io̊n</td><td>n. the process of adopting cultural traits from another culture</td></tr>
 <tr><td>acculturative</td><td>åccûltůråtive</td><td>ac-cult-ur-at-ive</td><td>åc-cûlt-ůr-åt-ive</td><td>a. of or relating to acculturation</td></tr>
 <tr><td>agriculturalist</td><td>agricûltůrålist</td><td>agri-cult-ur-al-ist</td><td>agri-cûlt-ůr-ål-ist</td><td>n. someone concerned with the science or art or business of cultivating the soil</td></tr>
 <tr><td>agriculturally</td><td>agricûltůrållẏ</td><td>agri-cult-ur-al-ly</td><td>agri-cûlt-ůr-ål-lẏ</td><td>adv. in a manner related to agriculture</td></tr>
 <tr><td>bicultural</td><td>bīcûltůrål</td><td>bi-cult-ur-al</td><td>bī-cûlt-ůr-ål</td><td>a. combining two cultures</td></tr>
+<tr><td>counterculture</td><td>còunte̊rcûltůre</td><td>counter-cult-ure</td><td>còunte̊r-cûlt-ůre</td><td>n. a culture with lifestyles and values opposed to the established culture</td></tr>
+<tr><td>countercultural</td><td>còunte̊rcûltůrål</td><td>counter-cult-ur-al</td><td>còunte̊r-cûlt-ůr-ål</td><td>a. relating to or associated with a counterculture</td></tr>
 <tr><td>enculturation</td><td>encûltůrātio̊n</td><td>en-cult-ur-at-ion</td><td>en-cûlt-ůr-āt-io̊n</td><td>n the adoption of the behavior patterns of the surrounding culture</td></tr>
 <tr><td>incult</td><td>incûlt</td><td>in-cult</td><td>in-cûlt</td><td>a. uncultivated; unrefined</td></tr>
 <tr><td>intercultural</td><td>inte̊rcûltůrål</td><td>inter-cult-ur-al</td><td>inte̊r-cûlt-ůr-ål</td><td>a. relating to or involving different cultures</td></tr>
 <tr><td>intracultural</td><td>intråcûltůrål</td><td>intra-cult-ur-al</td><td>intrå-cûlt-ůr-ål</td><td>a. occurring within or involving members of the same culture</td></tr>
-<tr><td>inculturation</td><td>incûltůrātio̊n</td><td>in-cultur-at-ion</td><td>in-cûltůr-āt-io̊n</td><td>n. the adaptation of Christian teachings to a local culture</td></tr>
+<tr><td>inculturation</td><td>incûltůrātio̊n</td><td>in-cult-ur-at-ion</td><td>in-cûlt-ůr-āt-io̊n</td><td>n. the adaptation of Christian teachings to a local culture</td></tr>
 <tr><td>monoculture</td><td>monōcûltůre</td><td>mono-cult-ure</td><td>monō-cûlt-ůre</td><td>n. the cultivation of a single crop (on a farm or area or country)</td></tr>
 <tr><td>monocultural</td><td>monōcûltůrål</td><td>mono-cult-ur-al</td><td>monō-cûlt-ůr-ål</td><td>a. relating to a single culture</td></tr>
 <tr><td>multi-cultural</td><td>mûlti-cûltůrål</td><td>multi-cult-ur-al</td><td>mûlti-cûlt-ůr-ål</td><td>a. relating to several different cultures</td></tr>
@@ -4839,20 +4748,24 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>occultism</td><td>o̊ccûltiṡm</td><td>oc-cult-ism</td><td>o̊c-cûlt-iṡm</td><td>n. the study of the supernatural<br>n. a belief in supernatural powers that can be brought under human control</td></tr>
 <tr><td>occultist</td><td>o̊ccûltist</td><td>oc-cult-ist</td><td>o̊c-cûlt-ist</td><td>n. a believer in occultism; someone versed in the occult arts</td></tr>
 <tr><td>occultation</td><td>occůltātio̊n</td><td>oc-cult-at-ion</td><td>oc-cůlt-āt-io̊n</td><td>n. the passage of one celestial body in front of another</td></tr>
-<tr><td>overcultivation</td><td>ōve̊rcûltivātio̊n</td><td>over-cultiv-at-ion</td><td>ōve̊r-cûltiv-āt-io̊n</td><td>n. excessive cultivation of land</td></tr>
+<tr><td>overcultivation</td><td>ōve̊rcûltivātio̊n</td><td>over-cult-iv-at-ion</td><td>ōve̊r-cûlt-iv-āt-io̊n</td><td>n. excessive cultivation of land</td></tr>
 <tr><td>permaculture</td><td>pe̊rmåcûltůre</td><td>perma-cult-ure</td><td>pe̊rmå-cûlt-ůre</td><td>n. an approach to land management adopting arrangements observed in natural ecosystems</td></tr>
+<tr><td>polycultural</td><td>polẏcûltůrål</td><td>poly-cult-ur-al</td><td>polẏ-cûlt-ůr-ål</td><td>a. involving or relating to the cultivation of multiple crops or species together</td></tr>
 <tr><td>subculture</td><td>sûbcûltůre</td><td>sub-cult-ure</td><td>sûb-cûlt-ůre</td><td>n. a social group with distinctive patterns of behavior and beliefs within a culture</td></tr>
 <tr><td>subcultural</td><td>sûbcûltůrål</td><td>sub-cult-ur-al</td><td>sûb-cûlt-ůr-ål</td><td>a. relating to a subculture</td></tr>
 <tr><td>transcultural</td><td>transcûltůrål</td><td>trans-cult-ur-al</td><td>trans-cûlt-ůr-ål</td><td>a. extending through all human cultures</td></tr>
 <tr><td>uncultured</td><td>ûncûltůr𝕖d</td><td>un-cult-ur-ed</td><td>ûn-cûlt-ůr-𝕖d</td><td>a. (of persons) lacking art or knowledge</td></tr>
 <tr><td>uncultivated</td><td>ûncûltivātėd</td><td>un-cult-iv-at-ed</td><td>ûn-cûlt-iv-āt-ėd</td><td>a. (of land or fields) not prepared for raising crops</td></tr>
 <tr><td>arboriculture</td><td>àrboricûltůre</td><td>arbor-i-cult-ure</td><td>àrbor-i-cûlt-ůre</td><td>n. the cultivation of trees and shrubs</td></tr>
-<tr><td>agriculturist</td><td>agricûltůrist</td><td>ag-ri-cult-ur-ist</td><td>ag-ri-cûlt-ůr-ist</td><td>n. someone concerned with the science or art or business of cultivating the soil</td></tr>
 <tr><td>nonagricultural</td><td>nonagricûltůrål</td><td>non-agri-cult-ur-al</td><td>non-agri-cûlt-ůr-ål</td><td>a. not related to agriculture</td></tr>
 <tr><td>olericulture</td><td>ole̊ricûltůre</td><td>oler-i-cult-ure</td><td>ole̊r-i-cûlt-ůre</td><td>n. the cultivation of vegetables</td></tr>
 <tr><td>silvicultural</td><td>silvicûltůrål</td><td>silv-i-cult-ur-al</td><td>silv-i-cûlt-ůr-ål</td><td>a. of or relating to silviculture (the growing and cultivation of trees)</td></tr>
 <tr><td>cultch</td><td>cûltch</td><td>cultch</td><td>cûltch</td><td>n. crushed shells used for bedding</td></tr>
 <tr><td>culvert</td><td>cûlve̊rt</td><td>culvert</td><td>cûlve̊rt</td><td>n. a transverse and totally enclosed drain under a road or railway</td></tr>
+<tr><td>cumulate</td><td>cūmūlāte</td><td>cum-ul-ate</td><td>cūm-ūl-āte</td><td>v collect or gather</td></tr>
+<tr><td>cumulus</td><td>cūmūlůs</td><td>cum-ul-us</td><td>cūm-ūl-ůs</td><td>n. a globular cloud</td></tr>
+<tr><td>cumulative</td><td>cūmūlåtive</td><td>cum-ul-at-ive</td><td>cūm-ūl-åt-ive</td><td>a. increasing by successive addition</td></tr>
+<tr><td>cumulatively</td><td>cūmūlåtiv𝕖lẏ</td><td>cum-ul-at-ive-ly</td><td>cūm-ūl-åt-iv𝕖-lẏ</td><td>adv. in a cumulative manner</td></tr>
 <tr><td>accumulate</td><td>åccūmūlāte</td><td>ac-cum-ul-ate</td><td>åc-cūm-ūl-āte</td><td>v. collect or gather</td></tr>
 <tr><td>accumulated</td><td>åccūmūlātėd</td><td>ac-cum-ul-at-ed</td><td>åc-cūm-ūl-āt-ėd</td><td>a. periodically accumulated over time</td></tr>
 <tr><td>accumulating</td><td>åccūmūlāting</td><td>ac-cum-ul-at-ing</td><td>åc-cūm-ūl-āt-ing</td><td>v. get or gather together; collect</td></tr>
@@ -4866,31 +4779,29 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cucumber</td><td>cūcûmbe̊r</td><td>cu-cumb-er</td><td>cū-cûmb-e̊r</td><td>n. cylindrical green fruit with thin green rind and white flesh eaten as a vegetable</td></tr>
 <tr><td>decumbence</td><td>dėcûmbe̊nce</td><td>de-cumb-ence</td><td>dė-cûmb-e̊nce</td><td>n. the act of lying down</td></tr>
 <tr><td>encumber</td><td>encûmbe̊r</td><td>en-cumb-er</td><td>en-cûmb-e̊r</td><td>v. hold back</td></tr>
+<tr><td>encumbrance</td><td>encûmbrånce</td><td>en-cumb-r-ance</td><td>en-cûmb-r-ånce</td><td>n. a charge against property (as a lien or mortgage)</td></tr>
 <tr><td>incumbency</td><td>incûmbe̊ncẏ</td><td>in-cumb-ency</td><td>in-cûmb-e̊ncẏ</td><td>n. a duty that is incumbent upon you<br>n. the office of an incumbent</td></tr>
 <tr><td>incumbent</td><td>incûmbe̊nt</td><td>in-cumb-ent</td><td>in-cûmb-e̊nt</td><td>a. currently holding an office<br>n. the person who holds an office</td></tr>
 <tr><td>recumbent</td><td>rėcûmbe̊nt</td><td>re-cumb-ent</td><td>rė-cûmb-e̊nt</td><td>a. lying down; in a position of comfort or rest</td></tr>
 <tr><td>succumb</td><td>sůccûm𝕓</td><td>suc-cumb</td><td>sůc-cûm𝕓</td><td>v. be fatally overwhelmed</td></tr>
 <tr><td>disencumber</td><td>disencûmbe̊r</td><td>dis-en-cumb-er</td><td>dis-en-cûmb-e̊r</td><td>vt. to free from a burden or obstruction</td></tr>
 <tr><td>unencumbered</td><td>ûnencûmbe̊r𝕖d</td><td>un-en-cumb-er-ed</td><td>ûn-en-cûmb-e̊r-𝕖d</td><td>a. free of encumbrance; not burdened with cares or responsibilities</td></tr>
-<tr><td>encumbrance</td><td>encûmbrånce</td><td>en-cumbr-ance</td><td>en-cûmbr-ånce</td><td>n. a charge against property (as a lien or mortgage)</td></tr>
 <tr><td>cumin</td><td>cūmin</td><td>cumin</td><td>cūmin</td><td>n. a plant with aromatic seeds used as a spice</td></tr>
-<tr><td>cummerbund</td><td>cûmme̊rbûnd</td><td>cumm-er-bund</td><td>cûmm-e̊r-bûnd</td><td>n. a broad pleated sash worn as formal dress with a tuxedo</td></tr>
-<tr><td>cumulus</td><td>cūmūlůs</td><td>cumulus</td><td>cūmūlůs</td><td>n. a globular cloud</td></tr>
-<tr><td>cumulate</td><td>cūmūlāte</td><td>cumul-ate</td><td>cūmūl-āte</td><td>v collect or gather</td></tr>
-<tr><td>cumulative</td><td>cūmūlåtive</td><td>cumul-at-ive</td><td>cūmūl-åt-ive</td><td>a. increasing by successive addition</td></tr>
-<tr><td>cumulatively</td><td>cūmūlåtiv𝕖lẏ</td><td>cumul-at-ive-ly</td><td>cūmūl-åt-iv𝕖-lẏ</td><td>adv. in a cumulative manner</td></tr>
-<tr><td>cuneiform</td><td>cūnėiform</td><td>cunei-form</td><td>cūnėi-form</td><td>n. an ancient wedge-shaped script used in Mesopotamia and Persia</td></tr>
+<tr><td>cummerbund</td><td>cûmme̊rbûnd</td><td>cummer-bund</td><td>cûmme̊r-bûnd</td><td>n. a broad pleated sash worn as formal dress with a tuxedo</td></tr>
+<tr><td>cuneiform</td><td>cūnėiform</td><td>cune-i-form</td><td>cūnė-i-form</td><td>n. an ancient wedge-shaped script used in Mesopotamia and Persia</td></tr>
 <tr><td>cunning</td><td>cûnning</td><td>cunn-ing</td><td>cûnn-ing</td><td>n. crafty artfulness<br>a. clever or skillful in a deceptive way</td></tr>
 <tr><td>cunningly</td><td>cûnninglẏ</td><td>cunn-ing-ly</td><td>cûnn-ing-lẏ</td><td>adv. in a cunning manner</td></tr>
-<tr><td>cunnilingus</td><td>cûnnilingůs</td><td>cunnil-ing-us</td><td>cûnnil-ing-ůs</td><td>n. oral stimulation of the vulva or clitoris</td></tr>
+<tr><td>cunnilingus</td><td>cûnnilingůs</td><td>cunn-i-ling-us</td><td>cûnn-i-ling-ůs</td><td>n. oral stimulation of the vulva or clitoris</td></tr>
 <tr><td>cunt</td><td>cûnt</td><td>cunt</td><td>cûnt</td><td>n. a person (usually but not necessarily a woman) who is thoroughly disliked<br>n. obscene terms for female genitals</td></tr>
 <tr><td>cup</td><td>cûp</td><td>cup</td><td>cûp</td><td>n. a small bowl-shaped container for drinking from, typically with a handle</td></tr>
+<tr><td>cuppa</td><td>cûppå</td><td>cupp-a</td><td>cûpp-å</td><td>n. a cup of tea</td></tr>
 <tr><td>cupped</td><td>cûpp𝕖ḋ</td><td>cupp-ed</td><td>cûpp-𝕖ḋ</td><td>a. shaped like a cup</td></tr>
 <tr><td>cupful</td><td>cûpfůl</td><td>cup-ful</td><td>cûp-fůl</td><td>n. the quantity a cup will hold</td></tr>
 <tr><td>cupid</td><td>cūpid</td><td>cup-id</td><td>cūp-id</td><td>n. (Roman mythology) the god of love; the counterpart of Greek Eros</td></tr>
-<tr><td>cuppa</td><td>cûppå</td><td>cup-pa</td><td>cûp-på</td><td>n. a cup of tea</td></tr>
 <tr><td>cups</td><td>cûps</td><td>cup-s</td><td>cûp-s</td><td></td></tr>
+<tr><td>cupola</td><td>cūpōlå</td><td>cup-ol-a</td><td>cūp-ōl-å</td><td>n. a small dome on a roof</td></tr>
 <tr><td>cupidity</td><td>cūpiditẏ</td><td>cup-id-ity</td><td>cūp-id-itẏ</td><td>n extreme greed for material wealth</td></tr>
+<tr><td>cupcakes</td><td>cûpcāk𝕖s</td><td>cup-cake-s</td><td>cûp-cāk𝕖-s</td><td></td></tr>
 <tr><td>concupiscence</td><td>concūpisce̊nce</td><td>con-cup-isc-ence</td><td>con-cūp-isc-e̊nce</td><td>n. a desire for sexual intimacy</td></tr>
 <tr><td>occupant</td><td>occūpånt</td><td>oc-cup-ant</td><td>oc-cūp-ånt</td><td>n. someone who lives at a particular place for a prolonged period</td></tr>
 <tr><td>occupies</td><td>occūpī𝕖ṡ</td><td>oc-cup-ies</td><td>oc-cūp-ī𝕖ṡ</td><td></td></tr>
@@ -4910,24 +4821,23 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>reoccupy</td><td>rėoccūpȳ</td><td>re-oc-cup-y</td><td>rė-oc-cūp-ȳ</td><td>v. occupy again</td></tr>
 <tr><td>reoccupation</td><td>rėoccūpātio̊n</td><td>re-oc-cup-at-ion</td><td>rė-oc-cūp-āt-io̊n</td><td>n. the act of occupying again</td></tr>
 <tr><td>unoccupied</td><td>ûnoccūpī𝕖d</td><td>un-oc-cup-i-ed</td><td>ûn-oc-cūp-ī-𝕖d</td><td>a. not held or filled or in use</td></tr>
-<tr><td>cupola</td><td>cūpōlå</td><td>cupola</td><td>cūpōlå</td><td>n. a small dome on a roof</td></tr>
+<tr><td>kewpie</td><td>kew̄pie</td><td>kewp-ie</td><td>kew̄p-ie</td><td>n. a type of doll with a curl on top of its head</td></tr>
 <tr><td>cupreous</td><td>cūprėo̊us</td><td>cupr-e-ous</td><td>cūpr-ė-o̊us</td><td>a. consisting of or resembling copper</td></tr>
 <tr><td>cur</td><td>cůr</td><td>cur</td><td>cůr</td><td>n. an inferior dog or one of mixed breed<br>n. a cowardly and despicable person</td></tr>
 <tr><td>cure</td><td>cūre</td><td>cure</td><td>cūre</td><td>n. a treatment that heals a disease<br>vt. make someone healthy again</td></tr>
 <tr><td>curable</td><td>cūråble</td><td>cur-able</td><td>cūr-åble</td><td>a. capable of being cured</td></tr>
 <tr><td>curate</td><td>cūrāte</td><td>cur-ate</td><td>cūr-āte</td><td>n. a person authorized to conduct religious worship</td></tr>
 <tr><td>cured</td><td>cūr𝕖d</td><td>cur-ed</td><td>cūr-𝕖d</td><td>a. freed from illness or injury<br>a. (used of rubber, concrete) treated to improve its properties</td></tr>
+<tr><td>curfew</td><td>cůrfew̄</td><td>cur-few</td><td>cůr-few̄</td><td>n. an order restricting certain activities after a specific time<br>n. the time set for a curfew</td></tr>
 <tr><td>curing</td><td>cūring</td><td>cur-ing</td><td>cūr-ing</td><td></td></tr>
+<tr><td>currish</td><td>cûrrish</td><td>curr-ish</td><td>cûrr-ish</td><td>a. mean and bad-tempered</td></tr>
 <tr><td>cures</td><td>cūr𝕖ṡ</td><td>cure-s</td><td>cūr𝕖-ṡ</td><td></td></tr>
+<tr><td>curettage</td><td>cūrėttàge</td><td>cur-ett-age</td><td>cūr-ėtt-àge</td><td>n. surgery to remove tissue from a bodily cavity by scraping</td></tr>
+<tr><td>curandero</td><td>cūràndèrō</td><td>cur-and-ero</td><td>cūr-ànd-èrō</td><td>n. a folk healer in Latin America</td></tr>
 <tr><td>curation</td><td>cūrātio̊n</td><td>cur-at-ion</td><td>cūr-āt-io̊n</td><td>n. the act of curating or organizing content</td></tr>
 <tr><td>curative</td><td>cūråtive</td><td>cur-at-ive</td><td>cūr-åt-ive</td><td>a. tending to cure or restore to health<br>n. a medicine or therapy that cures</td></tr>
-<tr><td>cursive</td><td>cůrsive</td><td>cur-s-ive</td><td>cůr-s-ive</td><td>a. having successive letters joined together<br>n. a cursive script</td></tr>
 <tr><td>curator</td><td>cūrāto̊r</td><td>cur-at-or</td><td>cūr-āt-o̊r</td><td>n. a person in charge of a museum or collection</td></tr>
-<tr><td>cursor</td><td>cůrso̊r</td><td>cur-s-or</td><td>cůr-s-o̊r</td><td>n. a movable indicator on a computer screen</td></tr>
-<tr><td>cursory</td><td>cůrso̊rẏ</td><td>cur-s-ory</td><td>cůr-s-o̊rẏ</td><td>a. hasty and without attention to detail</td></tr>
 <tr><td>curatorial</td><td>cūråtoriål</td><td>cur-at-or-i-al</td><td>cūr-åt-or-i-ål</td><td>a. of or relating to a curator or the duties of a curator</td></tr>
-<tr><td>cursorial</td><td>cůrsoriål</td><td>cur-s-or-i-al</td><td>cůr-s-or-i-ål</td><td>a. adapted for running</td></tr>
-<tr><td>cursorily</td><td>cůrso̊ri̊lẏ</td><td>cur-s-or-i-ly</td><td>cůr-s-o̊r-i̊-lẏ</td><td>adv. without taking pains</td></tr>
 <tr><td>accuracy</td><td>accūråcy</td><td>ac-cur-acy</td><td>ac-cūr-åcy</td><td>n. the quality of being correct or precise</td></tr>
 <tr><td>accurate</td><td>accūrȧte</td><td>ac-cur-ate</td><td>ac-cūr-ȧte</td><td>a. conforming exactly or almost exactly to fact or to a standard</td></tr>
 <tr><td>accurately</td><td>accūrȧt𝕖lẏ</td><td>ac-cur-ate-ly</td><td>ac-cūr-ȧt𝕖-lẏ</td><td>adv. with few mistakes</td></tr>
@@ -4938,7 +4848,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>concurrently</td><td>co̊ncûrre̊ntlẏ</td><td>con-curr-ent-ly</td><td>co̊n-cûrr-e̊nt-lẏ</td><td>adv. overlapping in duration; at the same time</td></tr>
 <tr><td>incur</td><td>incůr</td><td>in-cur</td><td>in-cůr</td><td>v. make oneself subject to; bring upon oneself</td></tr>
 <tr><td>incurable</td><td>incūråble</td><td>in-cur-able</td><td>in-cūr-åble</td><td>a. incapable of being cured</td></tr>
-<tr><td>incursion</td><td>incůrsio̊n</td><td>in-cur-s-ion</td><td>in-cůr-s-io̊n</td><td>n. a sudden attack on or invasion of a place</td></tr>
 <tr><td>incurably</td><td>incūråblẏ</td><td>in-cur-ab-ly</td><td>in-cūr-åb-lẏ</td><td>adv. to an incurable degree; in a manner impossible to cure</td></tr>
 <tr><td>occur</td><td>o̊ccůr</td><td>oc-cur</td><td>o̊c-cůr</td><td>vi. to happen; to take place<br>vi. to come to mind</td></tr>
 <tr><td>occurred</td><td>o̊ccůrr𝕖d</td><td>oc-curr-ed</td><td>o̊c-cůrr-𝕖d</td><td></td></tr>
@@ -4946,6 +4855,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>occurring</td><td>o̊ccůrring</td><td>oc-curr-ing</td><td>o̊c-cůrr-ing</td><td>v. come to pass<br>v. come to one&#x27;s mind</td></tr>
 <tr><td>occurs</td><td>o̊ccůrṡ</td><td>oc-cur-s</td><td>o̊c-cůr-ṡ</td><td></td></tr>
 <tr><td>procure</td><td>pro̊cūre</td><td>pro-cure</td><td>pro̊-cūre</td><td>v. get by special effort</td></tr>
+<tr><td>pococurante</td><td>pōcōcūràntè</td><td>poco-cur-ante</td><td>pōcō-cūr-àntè</td><td>a. indifferent, uncaring</td></tr>
 <tr><td>procurer</td><td>pro̊cūre̊r</td><td>pro-cur-er</td><td>pro̊-cūr-e̊r</td><td>n. someone who obtains or acquires<br>n. someone who procures prostitutes</td></tr>
 <tr><td>procurement</td><td>pro̊cūr𝕖me̊nt</td><td>pro-cure-ment</td><td>pro̊-cūr𝕖-me̊nt</td><td>n. the act of obtaining goods or services</td></tr>
 <tr><td>procurator</td><td>pro̊cūrāto̊r</td><td>pro-cur-at-or</td><td>pro̊-cūr-āt-o̊r</td><td>n. (ancient Rome) someone employed by the Roman Emperor to manage finance and taxes</td></tr>
@@ -4953,7 +4863,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>recurrence</td><td>rėcûrre̊nce</td><td>re-curr-ence</td><td>rė-cûrr-e̊nce</td><td>n. the act of happening again</td></tr>
 <tr><td>recurrent</td><td>rėcûrre̊nt</td><td>re-curr-ent</td><td>rė-cûrr-e̊nt</td><td>a. occurring often or repeatedly</td></tr>
 <tr><td>recurring</td><td>rėcůrring</td><td>re-curr-ing</td><td>rė-cůrr-ing</td><td>a. occurring again repeatedly</td></tr>
-<tr><td>recursion</td><td>rėcůrsio̊n</td><td>re-cur-s-ion</td><td>rė-cůr-s-io̊n</td><td>n. (mathematics) an expression where each term is generated by a repeated operation</td></tr>
 <tr><td>recurrently</td><td>rėcûrre̊ntlẏ</td><td>re-curr-ent-ly</td><td>rė-cûrr-e̊nt-lẏ</td><td>adv. in a recurrent manner</td></tr>
 <tr><td>secure</td><td>sėcūre</td><td>se-cure</td><td>sė-cūre</td><td>a. free from fear or doubt; easy in mind<br>a. free from danger or risk<br>v. get by special effort</td></tr>
 <tr><td>sinecure</td><td>sīnėcūre</td><td>sine-cure</td><td>sīnė-cūre</td><td>n. an office that involves minimal duties</td></tr>
@@ -4978,16 +4887,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>reoccurrence</td><td>rėo̊ccůrre̊nce</td><td>re-oc-curr-ence</td><td>rė-o̊c-cůrr-e̊nce</td><td>n. the event of happening again</td></tr>
 <tr><td>reoccurring</td><td>rėo̊ccůrring</td><td>re-oc-curr-ing</td><td>rė-o̊c-cůrr-ing</td><td>v. occur again or repeatedly</td></tr>
 <tr><td>unsecured</td><td>ûnsėcūr𝕖d</td><td>un-se-cur-ed</td><td>ûn-sė-cūr-𝕖d</td><td>a. not firmly fastened or secured; without financial security</td></tr>
-<tr><td>curandero</td><td>cūràndèrō</td><td>curandero</td><td>cūràndèrō</td><td>n. a folk healer in Latin America</td></tr>
 <tr><td>curb</td><td>cůrb</td><td>curb</td><td>cůrb</td><td>n. an edge between a sidewalk and a roadway<br>v. to restrain or control</td></tr>
 <tr><td>curbing</td><td>cůrbing</td><td>curb-ing</td><td>cůrb-ing</td><td>n. an edge between a sidewalk and a roadway<br>v. lessen the intensity of; hold in restraint</td></tr>
 <tr><td>curbs</td><td>cůrbṡ</td><td>curb-s</td><td>cůrb-ṡ</td><td></td></tr>
+<tr><td>kerb</td><td>ke̊rb</td><td>kerb</td><td>ke̊rb</td><td>n. an edge between a sidewalk and a roadway consisting of a line of curbstones</td></tr>
 <tr><td>curd</td><td>cůrd</td><td>curd</td><td>cůrd</td><td>n. coagulated milk; used to make cheese</td></tr>
-<tr><td>curdled</td><td>cůrdl𝕖d</td><td>curdl-ed</td><td>cůrdl-𝕖d</td><td>v. turn into curds; coagulate<br>a. coagulated or congealed</td></tr>
 <tr><td>curdle</td><td>cůrdle</td><td>curd-le</td><td>cůrd-le</td><td>v. turn into curds<br>v. go bad or sour</td></tr>
-<tr><td>curettage</td><td>cūrėttàge</td><td>curett-age</td><td>cūrėtt-àge</td><td>n. surgery to remove tissue from a bodily cavity by scraping</td></tr>
-<tr><td>curfew</td><td>cůrfew̄</td><td>curfew</td><td>cůrfew̄</td><td>n. an order restricting certain activities after a specific time<br>n. the time set for a curfew</td></tr>
-<tr><td>curia</td><td>cūriå</td><td>curia</td><td>cūriå</td><td>n. (Roman Catholic Church) the central administration governing the Roman Catholic Church</td></tr>
+<tr><td>curdled</td><td>cůrdl𝕖d</td><td>curd-l-ed</td><td>cůrd-l-𝕖d</td><td>v. turn into curds; coagulate<br>a. coagulated or congealed</td></tr>
+<tr><td>curia</td><td>cūriå</td><td>curi-a</td><td>cūri-å</td><td>n. (Roman Catholic Church) the central administration governing the Roman Catholic Church</td></tr>
+<tr><td>curio</td><td>cūriō</td><td>curi-o</td><td>cūri-ō</td><td>n. something unusual perhaps worthy of collecting</td></tr>
 <tr><td>curious</td><td>cūrio̊us</td><td>curi-ous</td><td>cūri-o̊us</td><td>a. eager to investigate and learn or learn more<br>a. beyond or deviating from the usual or expected<br>a. having curiosity aroused; eagerly interested in learning more</td></tr>
 <tr><td>curiouser</td><td>cūrio̊use̊r</td><td>curi-ous-er</td><td>cūri-o̊us-e̊r</td><td></td></tr>
 <tr><td>curiousest</td><td>cūrio̊usėst</td><td>curi-ous-est</td><td>cūri-o̊us-ėst</td><td></td></tr>
@@ -4996,7 +4904,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>curiosities</td><td>cūriositi𝕖ṡ</td><td>curi-os-it-ies</td><td>cūri-os-it-i𝕖ṡ</td><td></td></tr>
 <tr><td>incurious</td><td>incūrio̊us</td><td>in-curi-ous</td><td>in-cūri-o̊us</td><td>a. showing absence of intellectual inquisitiveness or natural curiosity</td></tr>
 <tr><td>curie</td><td>cūrie</td><td>curie</td><td>cūrie</td><td>n. a unit of radioactivity</td></tr>
-<tr><td>curio</td><td>cūriō</td><td>curio</td><td>cūriō</td><td>n. something unusual perhaps worthy of collecting</td></tr>
 <tr><td>curl</td><td>cůrl</td><td>curl</td><td>cůrl</td><td>n. a piece of hair that curves round and round<br>v. to form into a curved or spiral shape</td></tr>
 <tr><td>curled</td><td>cůrl𝕖d</td><td>curl-ed</td><td>cůrl-𝕖d</td><td>a. of hair having curls</td></tr>
 <tr><td>curler</td><td>cůrle̊r</td><td>curl-er</td><td>cůrl-e̊r</td><td>n. a cylindrical device around which hair is wound to curl it</td></tr>
@@ -5012,22 +4919,29 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>curmudgeonly</td><td>cůrmûdg𝕖o̊nlẏ</td><td>curmudgeon-ly</td><td>cůrmûdg𝕖o̊n-lẏ</td><td>a. brusque and surly and forbidding</td></tr>
 <tr><td>currency</td><td>cûrre̊ncẏ</td><td>curr-ency</td><td>cûrr-e̊ncẏ</td><td>n. the system of money used in a particular country<br>n. the quality of being generally accepted or used</td></tr>
 <tr><td>current</td><td>cûrre̊nt</td><td>curr-ent</td><td>cûrr-e̊nt</td><td>a. belonging to the present time; happening now<br>n. a flow of water, air, or electricity in a particular direction</td></tr>
-<tr><td>currier</td><td>cûrrie̊r</td><td>curri-er</td><td>cûrri-e̊r</td><td>n. a person who dresses and colors leather</td></tr>
-<tr><td>currish</td><td>cûrrish</td><td>curr-ish</td><td>cûrr-ish</td><td>a. mean and bad-tempered</td></tr>
 <tr><td>curry</td><td>cûrrẏ</td><td>curr-y</td><td>cûrr-ẏ</td><td>n. a pungent dish of vegetables or meats flavored with curry powder</td></tr>
-<tr><td>curriculum</td><td>cûrricūlům</td><td>curr-i-culum</td><td>cûrr-i-cūlům</td><td>n. the subjects comprising a course of study</td></tr>
 <tr><td>curried</td><td>cûrri𝕖d</td><td>curr-i-ed</td><td>cûrr-i-𝕖d</td><td>v. season with a mixture of spices; typical of Indian cooking<br>v. give a neat appearance to</td></tr>
+<tr><td>currier</td><td>cûrrie̊r</td><td>curr-i-er</td><td>cûrr-i-e̊r</td><td>n. a person who dresses and colors leather</td></tr>
 <tr><td>currently</td><td>cûrre̊ntlẏ</td><td>curr-ent-ly</td><td>cûrr-e̊nt-lẏ</td><td>adv. at the present time; now</td></tr>
 <tr><td>curricular</td><td>cûrricūlår</td><td>curr-ic-ul-ar</td><td>cûrr-ic-ūl-år</td><td>a. of or relating to an academic course of study</td></tr>
+<tr><td>curriculum</td><td>cûrricūlům</td><td>curr-ic-ul-um</td><td>cûrr-ic-ūl-ům</td><td>n. the subjects comprising a course of study</td></tr>
+<tr><td>countercurrent</td><td>còunte̊rcûrre̊nt</td><td>counter-curr-ent</td><td>còunte̊r-cûrr-e̊nt</td><td>n. a current flowing in the opposite direction</td></tr>
+<tr><td>extracurricular</td><td>extråcůrricūlår</td><td>extra-curr-ic-ul-ar</td><td>extrå-cůrr-ic-ūl-år</td><td>a. outside the regular academic curriculum</td></tr>
 <tr><td>undercurrent</td><td>ûnde̊rcûrre̊nt</td><td>under-curr-ent</td><td>ûnde̊r-cûrr-e̊nt</td><td>n. a subdued emotional quality underlying an utterance<br>n. a current below the surface of a fluid</td></tr>
-<tr><td>extracurricular</td><td>extråcůrricūlår</td><td>ex-tra-curr-ic-ul-ar</td><td>ex-trå-cůrr-ic-ūl-år</td><td>a. outside the regular academic curriculum</td></tr>
 <tr><td>currant</td><td>cûrrånt</td><td>currant</td><td>cûrrånt</td><td>n. a small dried seedless grape; a small tart berry</td></tr>
+<tr><td>cursive</td><td>cůrsive</td><td>curs-ive</td><td>cůrs-ive</td><td>a. having successive letters joined together<br>n. a cursive script</td></tr>
+<tr><td>cursor</td><td>cůrso̊r</td><td>curs-or</td><td>cůrs-o̊r</td><td>n. a movable indicator on a computer screen</td></tr>
+<tr><td>cursory</td><td>cůrso̊rẏ</td><td>curs-ory</td><td>cůrs-o̊rẏ</td><td>a. hasty and without attention to detail</td></tr>
+<tr><td>cursorial</td><td>cůrsoriål</td><td>curs-or-i-al</td><td>cůrs-or-i-ål</td><td>a. adapted for running</td></tr>
+<tr><td>cursorily</td><td>cůrso̊ri̊lẏ</td><td>curs-or-i-ly</td><td>cůrs-o̊r-i̊-lẏ</td><td>adv. without taking pains</td></tr>
 <tr><td>discursive</td><td>discůrsive</td><td>dis-curs-ive</td><td>dis-cůrs-ive</td><td>a. digressing from subject to subject</td></tr>
 <tr><td>discursively</td><td>discůrsiv𝕖lẏ</td><td>dis-curs-ive-ly</td><td>dis-cůrs-iv𝕖-lẏ</td><td>adv. in a rambling manner</td></tr>
-<tr><td>excursus</td><td>excůrsůs</td><td>ex-cursus</td><td>ex-cůrsůs</td><td>n a message that departs from the main subject</td></tr>
 <tr><td>excursion</td><td>ėxcůrsio̊n</td><td>ex-curs-ion</td><td>ėx-cůrs-io̊n</td><td>n. a journey taken for pleasure</td></tr>
 <tr><td>excursive</td><td>excůrsive</td><td>ex-curs-ive</td><td>ex-cůrs-ive</td><td>a. wandering from the main subject; digressive</td></tr>
+<tr><td>excursus</td><td>excůrsůs</td><td>ex-curs-us</td><td>ex-cůrs-ůs</td><td>n a message that departs from the main subject</td></tr>
+<tr><td>incursion</td><td>incůrsio̊n</td><td>in-curs-ion</td><td>in-cůrs-io̊n</td><td>n. a sudden attack on or invasion of a place</td></tr>
 <tr><td>precursor</td><td>prėcůrso̊r</td><td>pre-curs-or</td><td>prė-cůrs-o̊r</td><td>n. a person or thing that comes before another</td></tr>
+<tr><td>recursion</td><td>rėcůrsio̊n</td><td>re-curs-ion</td><td>rė-cůrs-io̊n</td><td>n. (mathematics) an expression where each term is generated by a repeated operation</td></tr>
 <tr><td>recursive</td><td>rėcůrsive</td><td>re-curs-ive</td><td>rė-cůrs-ive</td><td>a. of or relating to a recursion</td></tr>
 <tr><td>curse</td><td>cůrse</td><td>curse</td><td>cůrse</td><td>n. an offensive word or phrase used to express anger<br>v. to use offensive words; to wish harm upon someone</td></tr>
 <tr><td>cursed</td><td>cůrs𝕖ḋ</td><td>curs-ed</td><td>cůrs-𝕖ḋ</td><td>a. deserving a curse; sometimes used as an intensifier</td></tr>
@@ -5040,17 +4954,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>curtained</td><td>cůrtåin𝕖d</td><td>curt-ain-ed</td><td>cůrt-åin-𝕖d</td><td>a. furnished or concealed with curtains or draperies</td></tr>
 <tr><td>curtainless</td><td>cůrtåinlėss</td><td>curt-ain-less</td><td>cůrt-åin-lėss</td><td>a. not provided with curtains</td></tr>
 <tr><td>curtains</td><td>cůrtåinṡ</td><td>curt-ain-s</td><td>cůrt-åin-ṡ</td><td></td></tr>
-<tr><td>curtsy</td><td>cůrtsẏ</td><td>curt-s-y</td><td>cůrt-s-ẏ</td><td>n. a gesture of respect made by women by bending the knees<br>v. make a curtsy</td></tr>
 <tr><td>uncurtained</td><td>ûncůrtain𝕖d</td><td>un-curt-ain-ed</td><td>ûn-cůrt-ain-𝕖d</td><td>a. not provided with curtains</td></tr>
-<tr><td>curtsey</td><td>cůrtsėy</td><td>curtsey</td><td>cůrtsėy</td><td>n. a gesture of respect made by women by bending the knees<br>v. bend the knees in a gesture of respectful greeting</td></tr>
 <tr><td>curve</td><td>cůrve</td><td>curve</td><td>cůrve</td><td>n. a smooth line that bends gradually<br>v. to form a curve</td></tr>
 <tr><td>curveball</td><td>cůrv𝕖bãll</td><td>curve-ball</td><td>cůrv𝕖-bãll</td><td>n. a pitch thrown with a spin that makes it curve</td></tr>
 <tr><td>curved</td><td>cůrv𝕖d</td><td>curv-ed</td><td>cůrv-𝕖d</td><td>a. having or marked by a curve or smoothly rounded bend</td></tr>
 <tr><td>curving</td><td>cůrving</td><td>curv-ing</td><td>cůrv-ing</td><td>a. having or marked by a curve</td></tr>
-<tr><td>curvature</td><td>cůrvåtůre</td><td>curvat-ure</td><td>cůrvåt-ůre</td><td>n. the property possessed by the curving of a line or surface</td></tr>
 <tr><td>curvy</td><td>cůrvẏ</td><td>curv-y</td><td>cůrv-ẏ</td><td>a. having curves; curvaceous</td></tr>
-<tr><td>curvilinear</td><td>cůrvilinēar</td><td>curv-i-linear</td><td>cůrv-i-linēar</td><td>a. characterized by or following a curved line</td></tr>
 <tr><td>curvaceous</td><td>cůrvāceo̊us</td><td>curv-ace-ous</td><td>cůrv-āce-o̊us</td><td>a. (of a woman&#x27;s body) having a large bosom and pleasing curves</td></tr>
+<tr><td>curvature</td><td>cůrvåtůre</td><td>curv-at-ure</td><td>cůrv-åt-ůre</td><td>n. the property possessed by the curving of a line or surface</td></tr>
+<tr><td>curvilinear</td><td>cůrvilinēar</td><td>curv-i-lin-ear</td><td>cůrv-i-lin-ēar</td><td>a. characterized by or following a curved line</td></tr>
 <tr><td>accuse</td><td>åccūṡe</td><td>ac-cuse</td><td>åc-cūṡe</td><td>v. bring an accusation against; level a charge against</td></tr>
 <tr><td>accused</td><td>åccūṡ𝕖d</td><td>ac-cus-ed</td><td>åc-cūṡ-𝕖d</td><td>n. a person charged with a crime</td></tr>
 <tr><td>accuser</td><td>åccūṡe̊r</td><td>ac-cus-er</td><td>åc-cūṡ-e̊r</td><td>n. someone who imputes guilt or blame</td></tr>
@@ -5078,8 +4990,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cushions</td><td>cùshio̊nṡ</td><td>cush-ion-s</td><td>cùsh-io̊n-ṡ</td><td></td></tr>
 <tr><td>cushiony</td><td>cùshio̊nẏ</td><td>cush-ion-y</td><td>cùsh-io̊n-ẏ</td><td>a. softened by the addition of cushions or padding</td></tr>
 <tr><td>cusp</td><td>cûsp</td><td>cusp</td><td>cûsp</td><td>n. point formed by two intersecting arcs<br>n. a point of transition between two different states</td></tr>
-<tr><td>cuspidor</td><td>cûspidor</td><td>cuspid-or</td><td>cûspid-or</td><td>n. a bowl for spitting into; a spittoon</td></tr>
-<tr><td>tricuspid</td><td>trīcûspid</td><td>tri-cuspid</td><td>trī-cûspid</td><td>a. having three cusps or points (especially a molar tooth)</td></tr>
+<tr><td>cuspidor</td><td>cûspidor</td><td>cusp-id-or</td><td>cûsp-id-or</td><td>n. a bowl for spitting into; a spittoon</td></tr>
+<tr><td>tricuspid</td><td>trīcûspid</td><td>tri-cusp-id</td><td>trī-cûsp-id</td><td>a. having three cusps or points (especially a molar tooth)</td></tr>
 <tr><td>cuss</td><td>cûss</td><td>cuss</td><td>cûss</td><td>n. a persistently annoying person<br>v. to utter obscenities</td></tr>
 <tr><td>cussed</td><td>cûss𝕖ḋ</td><td>cuss-ed</td><td>cûss-𝕖ḋ</td><td>a. stubborn; annoying</td></tr>
 <tr><td>cussing</td><td>cûssing</td><td>cuss-ing</td><td>cûss-ing</td><td>v utter obscenities or profanities</td></tr>
@@ -5112,15 +5024,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>accustom</td><td>åccûsto̊m</td><td>ac-custom</td><td>åc-cûsto̊m</td><td>v. make psychologically or physically used (to something)</td></tr>
 <tr><td>accustomed</td><td>åccûsto̊med</td><td>ac-custom-ed</td><td>åc-cûsto̊m-ed</td><td>a. (often followed by &#x27;to&#x27;) in the habit of or adapted to</td></tr>
 <tr><td>unaccustomed</td><td>ûnåccûsto̊m𝕖d</td><td>un-ac-custom-ed</td><td>ûn-åc-cûsto̊m-𝕖d</td><td>a. not habituated to; unfamiliar with<br>a. not customary or usual</td></tr>
-<tr><td>custodianship</td><td>cûstōdiånship</td><td>custodian-ship</td><td>cûstōdiån-ship</td><td>n. the position of custodian</td></tr>
 <tr><td>custody</td><td>cûsto̊dẏ</td><td>custod-y</td><td>cûsto̊d-ẏ</td><td>n. the right to care for a child<br>n. the state of being kept in prison</td></tr>
 <tr><td>custodial</td><td>cûstōdiål</td><td>custod-i-al</td><td>cûstōd-i-ål</td><td>a. relating to custody or guardianship</td></tr>
 <tr><td>custodian</td><td>cûstōdiån</td><td>custod-i-an</td><td>cûstōd-i-ån</td><td>n. a person responsible for the maintenance of a building</td></tr>
+<tr><td>custodianship</td><td>cûstōdiånship</td><td>custod-i-an-ship</td><td>cûstōd-i-ån-ship</td><td>n. the position of custodian</td></tr>
 <tr><td>cut</td><td>cût</td><td>cut</td><td>cût</td><td>v. to divide or separate with a sharp instrument<br>n. an opening or wound made by something sharp</td></tr>
-<tr><td>cutey</td><td>cūtėy</td><td>cut-ey</td><td>cūt-ėy</td><td></td></tr>
 <tr><td>cutter</td><td>cûtte̊r</td><td>cutt-er</td><td>cûtt-e̊r</td><td>n. a tool for cutting; a person who cuts</td></tr>
-<tr><td>cuttlefish</td><td>cûttl𝕖fish</td><td>cuttle-fish</td><td>cûttl𝕖-fish</td><td>n. a ten-armed cephalopod with a large calcareous internal shell</td></tr>
-<tr><td>cutie</td><td>cūtie</td><td>cut-ie</td><td>cūt-ie</td><td>n. an attractive or endearing person</td></tr>
 <tr><td>cutting</td><td>cûtting</td><td>cutt-ing</td><td>cûtt-ing</td><td>n. a piece cut off from something<br>a. (of speech) harsh or hurtful in tone</td></tr>
 <tr><td>cutlass</td><td>cûtlåss</td><td>cut-lass</td><td>cût-låss</td><td>n. a short heavy curved sword with one edge; formerly used by sailors</td></tr>
 <tr><td>cutlet</td><td>cûtlėt</td><td>cut-let</td><td>cût-lėt</td><td>n. thin slice of meat (especially veal) usually fried or broiled</td></tr>
@@ -5129,23 +5038,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>cut-rate</td><td></td><td>cut-rate</td><td></td><td>a. sold at a reduced price; cheap</td></tr>
 <tr><td>cuts</td><td>cûts</td><td>cut-s</td><td>cût-s</td><td></td></tr>
 <tr><td>cut-throat</td><td></td><td>cut-throat</td><td></td><td>a. fierce and ruthless<br>n. a murderer</td></tr>
+<tr><td>cutthroat</td><td>cûtthrōat</td><td>cut-throat</td><td>cût-thrōat</td><td>n. someone who murders by cutting the throat<br>a. ruthless in competition</td></tr>
+<tr><td>cutwork</td><td>cûtwo̊rk</td><td>cut-work</td><td>cût-wo̊rk</td><td>n. embroidery outlined in buttonhole stitch with intervening material cut away</td></tr>
 <tr><td>cuticle</td><td>cūticle</td><td>cut-ic-le</td><td>cūt-ic-le</td><td>n. the dead skin at the base of a fingernail or toenail</td></tr>
-<tr><td>cuteys</td><td>cūtėyṡ</td><td>cut-ey-s</td><td>cūt-ėy-ṡ</td><td></td></tr>
-<tr><td>cuties</td><td>cūti𝕖ṡ</td><td>cut-ie-s</td><td>cūt-i𝕖-ṡ</td><td></td></tr>
 <tr><td>cutaway</td><td>cûtåwāy</td><td>cut-a-way</td><td>cût-å-wāy</td><td>n. a representation of something in which the outside is omitted to reveal the inner parts<br>n. a man&#x27;s coat cut diagonally from the waist to the back of the knees</td></tr>
+<tr><td>cutaneous</td><td>cūtānėo̊us</td><td>cut-an-e-ous</td><td>cūt-ān-ė-o̊us</td><td>a. relating to or existing on or affecting the skin</td></tr>
 <tr><td>acute</td><td>åcūte</td><td>a-cute</td><td>å-cūte</td><td>a. having a sudden onset and short duration<br>a. extremely sharp or intense<br>a. (of an angle) less than 90 degrees</td></tr>
 <tr><td>acutely</td><td>åcūt𝕖lẏ</td><td>a-cute-ly</td><td>å-cūt𝕖-lẏ</td><td>adv. in an acute manner; severely</td></tr>
 <tr><td>acuteness</td><td>åcūt𝕖nėss</td><td>a-cute-ness</td><td>å-cūt𝕖-nėss</td><td>n. a sensitivity that is keen and highly developed<br>n. a quick and penetrating intelligence</td></tr>
-<tr><td>electrocute</td><td>ėlectro̊cūte</td><td>electro-cute</td><td>ėlectro̊-cūte</td><td>v. to kill by electric shock</td></tr>
-<tr><td>electrocuted</td><td>ėlectro̊cūtėd</td><td>electro-cut-ed</td><td>ėlectro̊-cūt-ėd</td><td>v. kill by electric shock</td></tr>
-<tr><td>electrocution</td><td>ėlectro̊cūtio̊n</td><td>electro-cut-ion</td><td>ėlectro̊-cūt-io̊n</td><td>n. execution by electricity<br>n. killing by electric shock</td></tr>
 <tr><td>intercut</td><td>inte̊rcût</td><td>inter-cut</td><td>inte̊r-cût</td><td>v. to insert a shot or scene into a sequence</td></tr>
-<tr><td>linocut</td><td>lino̊cût</td><td>lino-cut</td><td>lino̊-cût</td><td>n. a print made from a design carved in relief into a block of linoleum</td></tr>
-<tr><td>percutaneous</td><td>pe̊rcūtānėo̊us</td><td>per-cutaneous</td><td>pe̊r-cūtānėo̊us</td><td>a. through the unbroken skin</td></tr>
-<tr><td>subcutaneous</td><td>sûbcūtānėo̊us</td><td>sub-cutaneous</td><td>sûb-cūtānėo̊us</td><td>a. relating to or located below the epidermis</td></tr>
+<tr><td>percutaneous</td><td>pe̊rcūtānėo̊us</td><td>per-cut-an-e-ous</td><td>pe̊r-cūt-ān-ė-o̊us</td><td>a. through the unbroken skin</td></tr>
+<tr><td>subcutaneous</td><td>sûbcūtānėo̊us</td><td>sub-cut-an-e-ous</td><td>sûb-cūt-ān-ė-o̊us</td><td>a. relating to or located below the epidermis</td></tr>
+<tr><td>transcutaneous</td><td>transcūtānėo̊us</td><td>trans-cut-an-e-ous</td><td>trans-cūt-ān-ė-o̊us</td><td>a. through the unbroken skin</td></tr>
 <tr><td>uncut</td><td>ûncût</td><td>un-cut</td><td>ûn-cût</td><td>a. not cut; not shaped by cutting or trimming</td></tr>
 <tr><td>undercut</td><td>ûnde̊rcût</td><td>under-cut</td><td>ûnde̊r-cût</td><td>v. to offer goods at a lower price than a competitor; to cut away the underside of</td></tr>
 <tr><td>execute</td><td>exėcūte</td><td>ex-e-cute</td><td>ex-ė-cūte</td><td>vt. to carry out or perform an action or task<br>vt. to put someone to death as a legal punishment</td></tr>
+<tr><td>executable</td><td>exėcūtåble</td><td>ex-e-cut-able</td><td>ex-ė-cūt-åble</td><td>a. capable of being done with means at hand and circumstances as they are</td></tr>
 <tr><td>executed</td><td>exėcūtėd</td><td>ex-e-cut-ed</td><td>ex-ė-cūt-ėd</td><td>a. put to death as punishment</td></tr>
 <tr><td>executing</td><td>exėcūting</td><td>ex-e-cut-ing</td><td>ex-ė-cūt-ing</td><td></td></tr>
 <tr><td>execution</td><td>exėcūtio̊n</td><td>ex-e-cut-ion</td><td>ex-ė-cūt-io̊n</td><td>n. the carrying out of a plan or order<br>n. the killing of someone as punishment</td></tr>
@@ -5154,42 +5062,47 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>executes</td><td>exėcūt𝕖s</td><td>ex-e-cute-s</td><td>ex-ė-cūt𝕖-s</td><td></td></tr>
 <tr><td>executioner</td><td>exėcūtio̊ne̊r</td><td>ex-e-cut-ion-er</td><td>ex-ė-cūt-io̊n-e̊r</td><td>n. an official who inflicts capital punishment in pursuit of a warrant</td></tr>
 <tr><td>executives</td><td>ėẋecūtiv𝕖ṡ</td><td>ex-e-cut-ive-s</td><td>ėẋ-e-cūt-iv𝕖-ṡ</td><td></td></tr>
+<tr><td>linocut</td><td>lino̊cût</td><td>lin-o-cut</td><td>lin-o̊-cût</td><td>n. a print made from a design carved in relief into a block of linoleum</td></tr>
 <tr><td>persecute</td><td>pe̊rsėcūte</td><td>per-se-cute</td><td>pe̊r-sė-cūte</td><td>v. to treat someone cruelly or unfairly, especially because of their race or beliefs</td></tr>
 <tr><td>persecuted</td><td>pe̊rsėcūtėd</td><td>per-se-cut-ed</td><td>pe̊r-sė-cūt-ėd</td><td>v. cause to suffer</td></tr>
 <tr><td>persecution</td><td>pe̊rsėcūtio̊n</td><td>per-se-cut-ion</td><td>pe̊r-sė-cūt-io̊n</td><td>n. the act of persecuting (especially on the basis of race or religion)</td></tr>
 <tr><td>persecutor</td><td>pe̊rsėcūto̊r</td><td>per-se-cut-or</td><td>pe̊r-sė-cūt-o̊r</td><td>n. someone who torments</td></tr>
 <tr><td>uppercut</td><td>ûppe̊rcût</td><td>upp-er-cut</td><td>ûpp-e̊r-cût</td><td>n. a swinging blow directed upward (especially at an opponent&#x27;s chin)</td></tr>
-<tr><td>cutaneous</td><td>cūtānėo̊us</td><td>cutan-eous</td><td>cūtān-ėo̊us</td><td>a. relating to or existing on or affecting the skin</td></tr>
-<tr><td>transcutaneous</td><td>transcūtānėo̊us</td><td>trans-cutan-eous</td><td>trans-cūtān-ėo̊us</td><td>a. through the unbroken skin</td></tr>
+<tr><td>electrocute</td><td>ėlectro̊cūte</td><td>e-lectr-o-cute</td><td>ė-lectr-o̊-cūte</td><td>v. to kill by electric shock</td></tr>
+<tr><td>electrocuted</td><td>ėlectro̊cūtėd</td><td>e-lectr-o-cut-ed</td><td>ė-lectr-o̊-cūt-ėd</td><td>v. kill by electric shock</td></tr>
+<tr><td>electrocution</td><td>ėlectro̊cūtio̊n</td><td>e-lectr-o-cut-ion</td><td>ė-lectr-o̊-cūt-io̊n</td><td>n. execution by electricity<br>n. killing by electric shock</td></tr>
 <tr><td>cute</td><td>cūte</td><td>cute</td><td>cūte</td><td>a. attractive and endearing</td></tr>
 <tr><td>cuter</td><td>cūte̊r</td><td>cut-er</td><td>cūt-e̊r</td><td></td></tr>
 <tr><td>cutest</td><td>cūtėst</td><td>cut-est</td><td>cūt-ėst</td><td></td></tr>
+<tr><td>cutey</td><td>cūtėy</td><td>cut-ey</td><td>cūt-ėy</td><td></td></tr>
+<tr><td>cutie</td><td>cūtie</td><td>cut-ie</td><td>cūt-ie</td><td>n. an attractive or endearing person</td></tr>
 <tr><td>cutely</td><td>cūt𝕖lẏ</td><td>cute-ly</td><td>cūt𝕖-lẏ</td><td>adv. in an attractive manner</td></tr>
 <tr><td>cuteness</td><td>cūt𝕖nėss</td><td>cute-ness</td><td>cūt𝕖-nėss</td><td>n. the quality of being appealing in a delicate or graceful way</td></tr>
+<tr><td>cuteys</td><td>cūtėyṡ</td><td>cut-ey-s</td><td>cūt-ėy-ṡ</td><td></td></tr>
+<tr><td>cuties</td><td>cūti𝕖ṡ</td><td>cut-ie-s</td><td>cūt-i𝕖-ṡ</td><td></td></tr>
 <tr><td>cutesy</td><td>cūt𝕖sẏ</td><td>cute-s-y</td><td>cūt𝕖-s-ẏ</td><td>a. deliberately cute in an artificial or annoying way</td></tr>
 <tr><td>cutlery</td><td>cûtle̊rẏ</td><td>cutl-ery</td><td>cûtl-e̊rẏ</td><td>n. knives, forks, and spoons used for eating</td></tr>
+<tr><td>cuttlefish</td><td>cûttl𝕖fish</td><td>cuttle-fish</td><td>cûttl𝕖-fish</td><td>n. a ten-armed cephalopod with a large calcareous internal shell</td></tr>
 <tr><td>Cuzco</td><td>Cûzcō</td><td>Cuzco</td><td>Cûzcō</td><td>n. a city in southern Peru, former capital of the Inca Empire</td></tr>
 <tr><td>CV</td><td></td><td>CV</td><td></td><td>n. curriculum vitae; a summary of one&#x27;s qualifications and experience</td></tr>
 <tr><td>cyan</td><td>cȳan</td><td>cyan</td><td>cȳan</td><td>n. a primary subtractive color for light; has a blue-green color</td></tr>
-<tr><td>cyanobacteria</td><td>cȳånobactēriå</td><td>cyanobacteria</td><td>cȳånobactēriå</td><td>n. predominantly photosynthetic prokaryotic organisms containing a blue pigment</td></tr>
+<tr><td>cyanide</td><td>cȳånīde</td><td>cyan-ide</td><td>cȳån-īde</td><td>n. an extremely poisonous salt of hydrocyanic acid</td></tr>
 <tr><td>anthocyanin</td><td>antho̊cẏanin</td><td>anth-o-cyan-in</td><td>anth-o̊-cẏan-in</td><td>n. a water-soluble pigment responsible for the red, purple, and blue colors in plants</td></tr>
-<tr><td>cyanide</td><td>cȳånīde</td><td>cyanide</td><td>cȳånīde</td><td>n. an extremely poisonous salt of hydrocyanic acid</td></tr>
-<tr><td>cyberattack</td><td>cȳbe̊råttack</td><td>cyberattack</td><td>cȳbe̊råttack</td><td>n. an attempt to damage or disrupt a computer system or network</td></tr>
-<tr><td>cybernetics</td><td>cȳbe̊rnetics</td><td>cybernet-ic-s</td><td>cȳbe̊rnet-ic-s</td><td>n. the science of communication and control processes in biological and artificial systems</td></tr>
 <tr><td>cybernetic</td><td>cȳbe̊rnetic</td><td>cybernet-ic</td><td>cȳbe̊rnet-ic</td><td>a. of or relating to the principles of cybernetics</td></tr>
-<tr><td>cyberspace</td><td>cȳbe̊rspāce</td><td>cyberspace</td><td>cȳbe̊rspāce</td><td>n. the virtual world of computer networks</td></tr>
-<tr><td>cyberworld</td><td>cȳbe̊rwo̊rld</td><td>cyberworld</td><td>cȳbe̊rwo̊rld</td><td></td></tr>
-<tr><td>cyborg</td><td>cȳborg</td><td>cyborg</td><td>cȳborg</td><td>n. a person whose body has been partly taken over by electromechanical devices</td></tr>
+<tr><td>cybernetics</td><td>cȳbe̊rnetics</td><td>cybernet-ic-s</td><td>cȳbe̊rnet-ic-s</td><td>n. the science of communication and control processes in biological and artificial systems</td></tr>
 <tr><td>cycad</td><td>cȳcad</td><td>cycad</td><td>cȳcad</td><td>n. a tropical gymnosperm with an unbranched stem and a crown of fernlike leaves</td></tr>
 <tr><td>cycle</td><td>cȳcle</td><td>cycle</td><td>cȳcle</td><td>n. a series of events repeated regularly<br>n. a bicycle<br>v. ride a bicycle</td></tr>
 <tr><td>cyclic</td><td>cȳclic</td><td>cycl-ic</td><td>cȳcl-ic</td><td>a. of or relating to a cycle<br>a. of a compound having atoms arranged in a ring structure</td></tr>
 <tr><td>cycling</td><td>cȳcling</td><td>cycl-ing</td><td>cȳcl-ing</td><td>n. the sport of traveling on a bicycle or motorcycle</td></tr>
 <tr><td>cyclist</td><td>cȳclist</td><td>cycl-ist</td><td>cȳcl-ist</td><td>n. a person who rides a bicycle</td></tr>
+<tr><td>cyclo</td><td>cȳclō</td><td>cycl-o</td><td>cȳcl-ō</td><td>n. a motorized rickshaw or three-wheeled taxi</td></tr>
 <tr><td>cyclone</td><td>cȳclōne</td><td>cycl-one</td><td>cȳcl-ōne</td><td>n. a violent rotating windstorm</td></tr>
 <tr><td>cycles</td><td>cȳcl𝕖ṡ</td><td>cycle-s</td><td>cȳcl𝕖-ṡ</td><td></td></tr>
 <tr><td>cyclical</td><td>cȳclicål</td><td>cycl-ic-al</td><td>cȳcl-ic-ål</td><td>a. recurring in cycles</td></tr>
+<tr><td>cycladic</td><td>cȳcladic</td><td>cycl-ad-ic</td><td>cȳcl-ad-ic</td><td>a. of or relating to the Cyclades or their culture</td></tr>
 <tr><td>cyclonic</td><td>cȳclonic</td><td>cycl-on-ic</td><td>cȳcl-on-ic</td><td>a. of or relating to or characteristic of the atmosphere around a low pressure center<br>a. of or relating to or characteristic of a violent tropical storm</td></tr>
 <tr><td>cyclorama</td><td>cȳclo̊ràmå</td><td>cycl-o-rama</td><td>cȳcl-o̊-ràmå</td><td>n. a picture (or series of pictures) representing a continuous scene</td></tr>
+<tr><td>cyclotron</td><td>cȳclo̊tron</td><td>cycl-o-tron</td><td>cȳcl-o̊-tron</td><td>n. an accelerator that imparts energies of several million electron-volts to particles</td></tr>
 <tr><td>cyclically</td><td>cȳclicållẏ</td><td>cycl-ic-al-ly</td><td>cȳcl-ic-ål-lẏ</td><td>adv. in a cyclical manner</td></tr>
 <tr><td>anticyclone</td><td>anticȳclōne</td><td>anti-cycl-one</td><td>anti-cȳcl-ōne</td><td>n. a weather system with high atmospheric pressure</td></tr>
 <tr><td>acyclovir</td><td>åcȳclo̊vir</td><td>a-cycl-o-vir</td><td>å-cȳcl-o̊-vir</td><td>n. an oral antiviral drug used to treat genital herpes</td></tr>
@@ -5197,11 +5110,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>bicycling</td><td>bīcẏcling</td><td>bi-cycl-ing</td><td>bī-cẏcl-ing</td><td>n. riding a bicycle</td></tr>
 <tr><td>bicyclist</td><td>bīcẏclist</td><td>bi-cycl-ist</td><td>bī-cẏcl-ist</td><td>n. a person who rides a bicycle</td></tr>
 <tr><td>bicycles</td><td>bīcẏcl𝕖ṡ</td><td>bi-cycle-s</td><td>bī-cẏcl𝕖-ṡ</td><td></td></tr>
+<tr><td>doxycycline</td><td>doxẏcȳclīne</td><td>doxy-cycl-ine</td><td>doxẏ-cȳcl-īne</td><td>n. an antibiotic derived from tetracycline that is effective against many infections</td></tr>
 <tr><td>epicycle</td><td>epicȳcle</td><td>epi-cycle</td><td>epi-cȳcle</td><td>n. a circle that rolls around another circle; generates an epicycloid or hypocycloid</td></tr>
-<tr><td>encyclopedic</td><td>encȳclōpēdic</td><td>en-cycloped-ic</td><td>en-cȳclōpēd-ic</td><td>a. broad in scope or content</td></tr>
 <tr><td>encyclical</td><td>encẏclicål</td><td>en-cycl-ic-al</td><td>en-cẏcl-ic-ål</td><td>n. a letter from the pope sent to all bishops<br>a. intended for wide distribution</td></tr>
-<tr><td>encyclopaedia</td><td>encȳclo̊paēdiå</td><td>en-cyclo-paed-ia</td><td>en-cȳclo̊-paēd-iå</td><td>n. a reference work containing articles on various topics</td></tr>
-<tr><td>encyclopedia</td><td>encȳclōpēdiå</td><td>en-cyclo-ped-ia</td><td>en-cȳclō-pēd-iå</td><td>n. a reference work containing articles on various topics arranged alphabetically</td></tr>
+<tr><td>encyclopaedia</td><td>encȳclo̊paēdiå</td><td>en-cycl-o-paed-ia</td><td>en-cȳcl-o̊-paēd-iå</td><td>n. a reference work containing articles on various topics</td></tr>
+<tr><td>encyclopedia</td><td>encȳclōpēdiå</td><td>en-cycl-o-ped-ia</td><td>en-cȳcl-ō-pēd-iå</td><td>n. a reference work containing articles on various topics arranged alphabetically</td></tr>
+<tr><td>encyclopedic</td><td>encȳclōpēdic</td><td>en-cycl-o-ped-ic</td><td>en-cȳcl-ō-pēd-ic</td><td>a. broad in scope or content</td></tr>
 <tr><td>recycle</td><td>rėcȳcle</td><td>re-cycle</td><td>rė-cȳcle</td><td>v. to process used materials so they can be used again</td></tr>
 <tr><td>recyclable</td><td>rėcȳclåble</td><td>re-cycl-able</td><td>rė-cȳcl-åble</td><td>a. capable of being used again</td></tr>
 <tr><td>recycled</td><td>rėcȳcl𝕖d</td><td>re-cycl-ed</td><td>rė-cȳcl-𝕖d</td><td>a. having been processed for reuse</td></tr>
@@ -5209,6 +5123,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>recycling</td><td>rėcȳcling</td><td>re-cycl-ing</td><td>rė-cȳcl-ing</td><td>n. the process of collecting and processing used materials to make new products</td></tr>
 <tr><td>recycles</td><td>rėcȳcl𝕖ṡ</td><td>re-cycle-s</td><td>rė-cȳcl𝕖-ṡ</td><td></td></tr>
 <tr><td>recyclability</td><td>rėcȳclåbilitẏ</td><td>re-cycl-abil-ity</td><td>rė-cȳcl-åbil-itẏ</td><td>n. the ability to be recycled</td></tr>
+<tr><td>tricycle</td><td>trīcẏcle</td><td>tri-cycle</td><td>trī-cẏcle</td><td>n. a vehicle with three wheels that is moved by foot pedals</td></tr>
 <tr><td>tetracycline</td><td>tetråcȳclīne</td><td>tetra-cycl-ine</td><td>tetrå-cȳcl-īne</td><td>n. an antibiotic used broadly to treat infections</td></tr>
 <tr><td>tricyclic</td><td>trīcȳclic</td><td>tri-cycl-ic</td><td>trī-cȳcl-ic</td><td>n. an antidepressant that blocks the reuptake of norepinephrine and serotonin</td></tr>
 <tr><td>unicycle</td><td>ūnicȳcle</td><td>uni-cycle</td><td>ūni-cȳcle</td><td>n. a vehicle with a single wheel that is driven by pedals<br>v. ride a unicycle</td></tr>
@@ -5217,59 +5132,51 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>motorcycling</td><td>mōto̊rcȳcling</td><td>mot-or-cycl-ing</td><td>mōt-o̊r-cȳcl-ing</td><td>n. riding a motorcycle</td></tr>
 <tr><td>motorcyclist</td><td>mōto̊rcȳclist</td><td>mot-or-cycl-ist</td><td>mōt-o̊r-cȳcl-ist</td><td>n. a traveler who rides a motorcycle</td></tr>
 <tr><td>motorcycles</td><td>mōto̊rcȳcl𝕖ṡ</td><td>mot-or-cycle-s</td><td>mōt-o̊r-cȳcl𝕖-ṡ</td><td></td></tr>
-<tr><td>cycladic</td><td>cȳcladic</td><td>cyclad-ic</td><td>cȳclad-ic</td><td>a. of or relating to the Cyclades or their culture</td></tr>
 <tr><td>cyclamen</td><td>cȳclāmen</td><td>cyclamen</td><td>cȳclāmen</td><td>n. a plant cultivated for its showy dark green leaves and pink or white flowers</td></tr>
-<tr><td>cyclo</td><td>cȳclō</td><td>cyclo</td><td>cȳclō</td><td>n. a motorized rickshaw or three-wheeled taxi</td></tr>
-<tr><td>cyclopean</td><td>cȳclo̊pēån</td><td>cyclopean</td><td>cȳclo̊pēån</td><td>a. of or relating to or resembling the Cyclops</td></tr>
-<tr><td>cyclops</td><td>cȳclops</td><td>cyclops</td><td>cȳclops</td><td>n. one of a race of giants having a single eye in the middle of their forehead</td></tr>
-<tr><td>cyclotron</td><td>cȳclo̊tron</td><td>cyclotron</td><td>cȳclo̊tron</td><td>n. an accelerator that imparts energies of several million electron-volts to particles</td></tr>
-<tr><td>cygnet</td><td>cẏgnėt</td><td>cygnet</td><td>cẏgnėt</td><td>n. a young swan</td></tr>
+<tr><td>cygnet</td><td>cẏgnėt</td><td>cygn-et</td><td>cẏgn-ėt</td><td>n. a young swan</td></tr>
 <tr><td>cylinder</td><td>cẏlinde̊r</td><td>cylind-er</td><td>cẏlind-e̊r</td><td>n. a solid geometric figure with circular ends and straight sides<br>n. a chamber within which a piston moves</td></tr>
-<tr><td>cylindrical</td><td>cẏlindricål</td><td>cylindr-ic-al</td><td>cẏlindr-ic-ål</td><td>a. having the form of a cylinder</td></tr>
+<tr><td>cylindrical</td><td>cẏlindricål</td><td>cylind-r-ic-al</td><td>cẏlind-r-ic-ål</td><td>a. having the form of a cylinder</td></tr>
 <tr><td>cymbal</td><td>cẏmbål</td><td>cymb-al</td><td>cẏmb-ål</td><td>n. a percussion instrument consisting of a concave brass disk</td></tr>
 <tr><td>cynic</td><td>cẏnic</td><td>cyn-ic</td><td>cẏn-ic</td><td>n. someone who is critical of the motives of others</td></tr>
 <tr><td>cynical</td><td>cẏnicål</td><td>cyn-ic-al</td><td>cẏn-ic-ål</td><td>a. believing that people are motivated by self-interest</td></tr>
 <tr><td>cynicism</td><td>cẏniciṡm</td><td>cyn-ic-ism</td><td>cẏn-ic-iṡm</td><td>n. a cynical feeling of distrust</td></tr>
+<tr><td>cynosure</td><td>cȳnōs̃ůre</td><td>cyn-os-ure</td><td>cȳn-ōs̃-ůre</td><td>n. something that strongly attracts attention and admiration</td></tr>
 <tr><td>cynically</td><td>cẏnicållẏ</td><td>cyn-ic-al-ly</td><td>cẏn-ic-ål-lẏ</td><td>adv. with cynicism; in a cynical manner</td></tr>
-<tr><td>cynosure</td><td>cȳnōs̃ůre</td><td>cynosure</td><td>cȳnōs̃ůre</td><td>n. something that strongly attracts attention and admiration</td></tr>
-<tr><td>cynthia</td><td>cẏnthiå</td><td>cynthia</td><td>cẏnthiå</td><td>n. the moon goddess in Greek mythology</td></tr>
+<tr><td>cynthia</td><td>cẏnthiå</td><td>cynth-ia</td><td>cẏnth-iå</td><td>n. the moon goddess in Greek mythology</td></tr>
 <tr><td>cypress</td><td>cȳpre̊ss</td><td>cypr-ess</td><td>cȳpr-e̊ss</td><td>n. an evergreen tree with dark scale-like leaves</td></tr>
 <tr><td>cyrillic</td><td>cẏrillic</td><td>cyrill-ic</td><td>cẏrill-ic</td><td>n. an alphabet derived from the Greek alphabet and used for writing Slavic languages</td></tr>
 <tr><td>cyst</td><td>cẏst</td><td>cyst</td><td>cẏst</td><td>n. a closed sac that develops abnormally in some body structure</td></tr>
 <tr><td>cystic</td><td>cẏstic</td><td>cyst-ic</td><td>cẏst-ic</td><td>a. of or relating to a normal cyst</td></tr>
 <tr><td>cystitis</td><td>cẏstītis</td><td>cyst-itis</td><td>cẏst-ītis</td><td>n. inflammation of the urinary bladder and ureters</td></tr>
 <tr><td>oocyst</td><td>oocẏst</td><td>oo-cyst</td><td>oo-cẏst</td><td>n. a thick-walled spore in which sporozoites are formed</td></tr>
-<tr><td>pneumocystis</td><td>𝕡neūmo̊cẏstiṡ</td><td>pneumo-cyst-is</td><td>𝕡neūmo̊-cẏst-iṡ</td><td>n. a genus of fungi causing pneumonia in immunocompromised persons</td></tr>
 <tr><td>polycystic</td><td>polẏcẏstic</td><td>poly-cyst-ic</td><td>polẏ-cẏst-ic</td><td>a. having or involving many cysts</td></tr>
 <tr><td>blastocyst</td><td>blasto̊cẏst</td><td>blast-o-cyst</td><td>blast-o̊-cẏst</td><td>n. an early stage of embryonic development</td></tr>
 <tr><td>fibrocystic</td><td>fībro̊cẏstic</td><td>fibr-o-cyst-ic</td><td>fībr-o̊-cẏst-ic</td><td>a. of or relating to fibrous cysts</td></tr>
+<tr><td>pneumocystis</td><td>𝕡neūmo̊cẏstiṡ</td><td>pneum-o-cyst-is</td><td>𝕡neūm-o̊-cẏst-iṡ</td><td>n. a genus of fungi causing pneumonia in immunocompromised persons</td></tr>
+<tr><td>homocysteine</td><td>hōmōcẏstēine</td><td>homo-cyste-ine</td><td>hōmō-cẏstē-ine</td><td>n. an amino acid used as a biomarker for cardiovascular disease</td></tr>
+<tr><td>cytosine</td><td>cȳto̊sīne</td><td>cyt-os-ine</td><td>cȳt-o̊s-īne</td><td>n. a base found in DNA and RNA and derived from pyrimidine; pairs with guanine</td></tr>
+<tr><td>cytokine</td><td>cȳto̊kīne</td><td>cyt-o-kine</td><td>cȳt-o̊-kīne</td><td>n. protein molecules secreted by immune cells to regulate the immune system</td></tr>
+<tr><td>cytologic</td><td>cȳto̊logic</td><td>cyt-o-log-ic</td><td>cȳt-o̊-log-ic</td><td>a. of or relating to the science of cytology</td></tr>
 <tr><td>cytology</td><td>cȳtolo̊gẏ</td><td>cyt-o-log-y</td><td>cȳt-o-lo̊g-ẏ</td><td>n. the branch of biology that studies the structure and function of cells</td></tr>
-<tr><td>leukocyte</td><td>leūko̊cȳte</td><td>leuko-cyte</td><td>leūko̊-cȳte</td><td>n. a white blood cell that engulfs and digests bacteria; part of the body&#x27;s defense</td></tr>
-<tr><td>lymphocyte</td><td>lẏmpho̊cȳte</td><td>lympho-cyte</td><td>lẏmpho̊-cȳte</td><td>n. a type of white blood cell</td></tr>
 <tr><td>oocyte</td><td>oocȳte</td><td>oo-cyte</td><td>oo-cȳte</td><td>n. a female gametocyte that develops into an ovum after two meiotic divisions</td></tr>
 <tr><td>plasmacytoma</td><td>plaṡmåcẏtōmå</td><td>plasma-cyt-oma</td><td>plaṡmå-cẏt-ōmå</td><td>n. neoplasm of plasma cells usually in bone marrow</td></tr>
+<tr><td>archaeocyte</td><td>àrc𝕙aēo̊cȳte</td><td>archae-o-cyte</td><td>àrc𝕙aē-o̊-cȳte</td><td>n. a primitive cell found in early organisms</td></tr>
 <tr><td>astrocyte</td><td>astro̊cȳte</td><td>astr-o-cyte</td><td>astr-o̊-cȳte</td><td>n. comparatively large neuroglial cell</td></tr>
-<tr><td>archaeocyte</td><td>àrc𝕙aēo̊cȳte</td><td>archae-o-cyt-e</td><td>àrc𝕙aē-o̊-cȳt-e</td><td>n. a primitive cell found in early organisms</td></tr>
-<tr><td>erythrocyte</td><td>e̊rẏthro̊cȳte</td><td>erythr-o-cyt-e</td><td>e̊rẏthr-o̊-cȳt-e</td><td>n. a mature blood cell that contains hemoglobin to carry oxygen to the bodily tissues</td></tr>
+<tr><td>erythrocyte</td><td>e̊rẏthro̊cȳte</td><td>erythr-o-cyte</td><td>e̊rẏthr-o̊-cȳte</td><td>n. a mature blood cell that contains hemoglobin to carry oxygen to the bodily tissues</td></tr>
 <tr><td>hepatocyte</td><td>hepato̊cȳte</td><td>hepat-o-cyte</td><td>hepat-o̊-cȳte</td><td>n. a cell of the liver</td></tr>
 <tr><td>histiocyte</td><td>histio̊cȳte</td><td>histi-o-cyte</td><td>histi-o̊-cȳte</td><td>n. a macrophage that is found in connective tissue</td></tr>
 <tr><td>histiocytosis</td><td>histiōcȳtōsis</td><td>histi-o-cyt-osis</td><td>histi-ō-cȳt-ōsis</td><td>n. a blood disease characterized by an abnormal multiplication of macrophages</td></tr>
-<tr><td>leucocyte</td><td>leūco̊cȳte</td><td>leuc-o-cyt-e</td><td>leūc-o̊-cȳt-e</td><td>n. a white blood cell</td></tr>
+<tr><td>leucocyte</td><td>leūco̊cȳte</td><td>leuc-o-cyte</td><td>leūc-o̊-cȳte</td><td>n. a white blood cell</td></tr>
+<tr><td>leukocyte</td><td>leūko̊cȳte</td><td>leuk-o-cyte</td><td>leūk-o̊-cȳte</td><td>n. a white blood cell that engulfs and digests bacteria; part of the body&#x27;s defense</td></tr>
+<tr><td>lymphocyte</td><td>lẏmpho̊cȳte</td><td>lymph-o-cyte</td><td>lẏmph-o̊-cȳte</td><td>n. a type of white blood cell</td></tr>
 <tr><td>lymphocytic</td><td>lẏmpho̊cẏtic</td><td>lymph-o-cyt-ic</td><td>lẏmph-o̊-cẏt-ic</td><td>a. of or relating to lymphocytes</td></tr>
 <tr><td>leukocytosis</td><td>leūko̊cẏtōsis</td><td>leuk-o-cyt-osis</td><td>leūk-o̊-cẏt-ōsis</td><td>n. an abnormal increase in white blood cells as a result of infection (as in leukemia)</td></tr>
+<tr><td>melanocyte</td><td>melano̊cȳte</td><td>melan-o-cyte</td><td>melan-o̊-cȳte</td><td>n. a cell that produces melanin</td></tr>
 <tr><td>myocyte</td><td>mȳo̊cȳte</td><td>my-o-cyte</td><td>mȳ-o̊-cȳte</td><td>n. a muscle cell</td></tr>
-<tr><td>melanocyte</td><td>melano̊cȳte</td><td>melan-o-cyt-e</td><td>melan-o̊-cȳt-e</td><td>n. a cell that produces melanin</td></tr>
-<tr><td>cytokine</td><td>cȳto̊kīne</td><td>cytokine</td><td>cȳto̊kīne</td><td>n. protein molecules secreted by immune cells to regulate the immune system</td></tr>
-<tr><td>cytomegalovirus</td><td>cȳtōmegålōvīrůs</td><td>cytomegalovirus</td><td>cȳtōmegålōvīrůs</td><td>n. a herpes virus that can cause birth defects</td></tr>
-<tr><td>cytoplasm</td><td>cȳto̊plaṡm</td><td>cytoplasm</td><td>cȳto̊plaṡm</td><td>n. the protoplasm of a cell excluding the nucleus</td></tr>
-<tr><td>cytoplasmic</td><td>cȳto̊plaṡmic</td><td>cytoplasm-ic</td><td>cȳto̊plaṡm-ic</td><td>a. of or relating to cytoplasm</td></tr>
-<tr><td>cytosine</td><td>cȳto̊sīne</td><td>cytosine</td><td>cȳto̊sīne</td><td>n. a base found in DNA and RNA and derived from pyrimidine; pairs with guanine</td></tr>
 <tr><td>czar</td><td>𝕔zàr</td><td>czar</td><td>𝕔zàr</td><td>n. an emperor of Russia before 1917<br>n. a person with great power or authority</td></tr>
+<tr><td>czarina</td><td>𝕔zàrĩnå</td><td>czar-ina</td><td>𝕔zàr-ĩnå</td><td>n. the wife or widow of a czar</td></tr>
 <tr><td>czarist</td><td>𝕔zàrist</td><td>czar-ist</td><td>𝕔zàr-ist</td><td>a. of or relating to or characteristic of a czar<br>n. a supporter of the czar</td></tr>
-<tr><td>czarina</td><td>𝕔zàrĩnå</td><td>czarina</td><td>𝕔zàrĩnå</td><td>n. the wife or widow of a czar</td></tr>
 <tr><td>czech</td><td>czec𝕙</td><td>czech</td><td>czec𝕙</td><td>n. a native or inhabitant of the Czech Republic<br>a. of or relating to the Czech Republic</td></tr>
-<tr><td>czechoslovak</td><td>czec𝕙o̊slōvak</td><td>czechoslovak</td><td>czec𝕙o̊slōvak</td><td>a. of or relating to Czechoslovakia or its people<br>n. a native or inhabitant of Czechoslovakia</td></tr>
-<tr><td>czechoslovakian</td><td>czec𝕙o̊slo̊vakiån</td><td>czechoslovakian</td><td>czec𝕙o̊slo̊vakiån</td><td>a. of or relating to Czechoslovakia or its people</td></tr>
 </tbody>
 </table>
 </div>

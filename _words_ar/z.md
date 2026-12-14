@@ -2,8 +2,8 @@
 title: "كلمات تبدأ بـ Z"
 letter: z
 lang: ar
-count: 112
-description: "112 كلمة إنجليزية تبدأ بـ Z، مع نطق IPS وتحليل الصرف ISM ورموز IPSM."
+count: 119
+description: "119 كلمة إنجليزية تبدأ بـ Z، مع نطق IPS وتحليل الصرف ISM ورموز IPSM."
 back_label: "← العودة إلى فهرس الكلمات"
 hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 ---
@@ -11,7 +11,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <nav class="az-nav" aria-label="A-Z">
 <a href="/ar/words/a/">A</a> <a href="/ar/words/b/">B</a> <a href="/ar/words/c/">C</a> <a href="/ar/words/d/">D</a> <a href="/ar/words/e/">E</a> <a href="/ar/words/f/">F</a> <a href="/ar/words/g/">G</a> <a href="/ar/words/h/">H</a> <a href="/ar/words/i/">I</a> <a href="/ar/words/j/">J</a> <a href="/ar/words/k/">K</a> <a href="/ar/words/l/">L</a> <a href="/ar/words/m/">M</a> <a href="/ar/words/n/">N</a> <a href="/ar/words/o/">O</a> <a href="/ar/words/p/">P</a> <a href="/ar/words/q/">Q</a> <a href="/ar/words/r/">R</a> <a href="/ar/words/s/">S</a> <a href="/ar/words/t/">T</a> <a href="/ar/words/u/">U</a> <a href="/ar/words/v/">V</a> <a href="/ar/words/w/">W</a> <a href="/ar/words/x/">X</a> <a href="/ar/words/y/">Y</a> <strong>Z</strong>
 </nav>
-<p>112 كلمة</p>
+<p>119 كلمة</p>
 
 <div class="word-table-scroll" tabindex="0" role="region" aria-label="كلمات تبدأ بـ Z">
 <table>
@@ -21,7 +21,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tbody>
 <tr><td>zag</td><td>zag</td><td>zag</td><td>zag</td><td>n an angular shape characterized by sharp turns in alternating directions</td></tr>
 <tr><td>zagros</td><td>zagrōṡ</td><td>zagros</td><td>zagrōṡ</td><td>n. a mountain range in Iran</td></tr>
-<tr><td>zaibatsu</td><td>zāibatsū</td><td>zaibatsu</td><td>zāibatsū</td><td>n. a large Japanese industrial and financial conglomerate</td></tr>
+<tr><td>banzai</td><td>bànzaī</td><td>ban-zai</td><td>bàn-zaī</td><td>n. a Japanese cheer of enthusiasm or triumph</td></tr>
+<tr><td>zaibatsu</td><td>zāibatsū</td><td>zai-batsu</td><td>zāi-batsū</td><td>n. a large Japanese industrial and financial conglomerate</td></tr>
 <tr><td>zairean</td><td>zāire̊ån</td><td>zaire-an</td><td>zāire̊-ån</td><td>n. a native or inhabitant of Zaire</td></tr>
 <tr><td>zairian</td><td>zāiriån</td><td>zair-ian</td><td>zāir-iån</td><td>a. of or relating to Zaire (now the Democratic Republic of the Congo)</td></tr>
 <tr><td>zakat</td><td>zakat</td><td>zakat</td><td>zakat</td><td>n. the fourth pillar of Islam is almsgiving as an act of worship</td></tr>
@@ -30,7 +31,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>zaniness</td><td>zāninėss</td><td>zan-i-ness</td><td>zān-i-nėss</td><td>n. the quality of being zany</td></tr>
 <tr><td>zap</td><td>zap</td><td>zap</td><td>zap</td><td>v. to destroy or eliminate suddenly<br>n. a sudden event that imparts energy</td></tr>
 <tr><td>zapper</td><td>zappe̊r</td><td>zapp-er</td><td>zapp-e̊r</td><td>n. a remote control; a device for killing</td></tr>
-<tr><td>zarzuela</td><td>zàrzuèlå</td><td>zar-zue-la</td><td>zàr-zuè-lå</td><td>n. a Spanish traditional form of musical theater</td></tr>
+<tr><td>zarzuela</td><td>zàrzuèlå</td><td>zarzuela</td><td>zàrzuèlå</td><td>n. a Spanish traditional form of musical theater</td></tr>
 <tr><td>zeal</td><td>zēal</td><td>zeal</td><td>zēal</td><td>n. great energy or enthusiasm in pursuit of a cause or objective</td></tr>
 <tr><td>zealot</td><td>zèalo̊t</td><td>zeal-ot</td><td>zèal-o̊t</td><td>n. a person who is fanatical about something</td></tr>
 <tr><td>zealous</td><td>zèalo̊us</td><td>zeal-ous</td><td>zèal-o̊us</td><td>a. marked by active interest and enthusiasm</td></tr>
@@ -38,7 +39,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>zealousness</td><td>zèalo̊usnėss</td><td>zeal-ous-ness</td><td>zèal-o̊us-nėss</td><td>n. excessive fervor or enthusiasm</td></tr>
 <tr><td>zealotry</td><td>zèalo̊trẏ</td><td>zeal-ot-ry</td><td>zèal-o̊t-rẏ</td><td>n excessive intolerance of opposing views</td></tr>
 <tr><td>overzealous</td><td>ōve̊rzèalo̊us</td><td>over-zeal-ous</td><td>ōve̊r-zèal-o̊us</td><td>a. marked by excessive enthusiasm for a cause</td></tr>
-<tr><td>Zealand</td><td>Zēalånd</td><td>Zealand</td><td>Zēalånd</td><td>n. the largest island of Denmark</td></tr>
+<tr><td>Zealand</td><td>Zēalånd</td><td>Zea-land</td><td>Zēa-lånd</td><td>n. the largest island of Denmark</td></tr>
 <tr><td>zebra</td><td>zēbrå</td><td>ze-br-a</td><td>zē-br-å</td><td>n. an African wild animal with black-and-white stripes</td></tr>
 <tr><td>zebu</td><td>zebū</td><td>zebu</td><td>zebū</td><td>n. domesticated ox having a humped back and long horns</td></tr>
 <tr><td>zee</td><td>zēe</td><td>zee</td><td>zēe</td><td>n. the 26th letter of the Roman alphabet</td></tr>
@@ -56,7 +57,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>zidovudine</td><td>zido̊vūdĩne</td><td>zido-vud-ine</td><td>zido̊-vūd-ĩne</td><td>n. an antiviral drug used in the treatment of AIDS</td></tr>
 <tr><td>zig</td><td>zig</td><td>zig</td><td>zig</td><td>n. an angular shape characterized by sharp turns in alternating directions</td></tr>
 <tr><td>zigzag</td><td>zigzag</td><td>zig-zag</td><td>zig-zag</td><td>n. a line having sharp turns in alternating directions<br>a. having short sharp turns</td></tr>
-<tr><td>ziggurat</td><td>ziggùrat</td><td>zigg-ur-at</td><td>zigg-ùr-at</td><td>n. a rectangular tiered temple erected by the ancient Assyrians and Babylonians</td></tr>
+<tr><td>ziggurat</td><td>ziggùrat</td><td>ziggurat</td><td>ziggùrat</td><td>n. a rectangular tiered temple erected by the ancient Assyrians and Babylonians</td></tr>
 <tr><td>zilch</td><td>zilch</td><td>zilch</td><td>zilch</td><td>n. a quantity of no importance</td></tr>
 <tr><td>zillion</td><td>zillio̊n</td><td>zill-ion</td><td>zill-io̊n</td><td>n. a very large indeterminate number</td></tr>
 <tr><td>zillionaire</td><td>zillio̊nāire</td><td>zill-ion-aire</td><td>zill-io̊n-āire</td><td>n. an extremely rich person</td></tr>
@@ -68,7 +69,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>zing</td><td>zing</td><td>zing</td><td>zing</td><td>n. a brief high-pitched buzzing sound</td></tr>
 <tr><td>zinger</td><td>zinge̊r</td><td>zing-er</td><td>zing-e̊r</td><td>n. a striking or amusing or caustic remark</td></tr>
 <tr><td>zingy</td><td>zingẏ</td><td>zing-y</td><td>zing-ẏ</td><td>a. pleasantly stimulating, exciting</td></tr>
-<tr><td>zinnia</td><td>zinniå</td><td>zinnia</td><td>zinniå</td><td>n. any of various plants of the genus Zinnia cultivated for their colorful flower heads</td></tr>
+<tr><td>zinnia</td><td>zinniå</td><td>zinn-ia</td><td>zinn-iå</td><td>n. any of various plants of the genus Zinnia cultivated for their colorful flower heads</td></tr>
 <tr><td>Zionism</td><td>Zīo̊niṡm</td><td>Zion-ism</td><td>Zīo̊n-iṡm</td><td>n. a movement for Jewish homeland</td></tr>
 <tr><td>zionist</td><td>zīo̊nist</td><td>zion-ist</td><td>zīo̊n-ist</td><td>n. a supporter of Zionism</td></tr>
 <tr><td>zip</td><td>zip</td><td>zip</td><td>zip</td><td>n. a zipper; energy or speed<br>v. to close with a zipper; to move quickly</td></tr>
@@ -85,7 +86,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>zirconium</td><td>zi̊rcōniům</td><td>zircon-ium</td><td>zi̊rcōn-iům</td><td>n. a lustrous grey strong metallic element resembling titanium</td></tr>
 <tr><td>zit</td><td>zit</td><td>zit</td><td>zit</td><td>n. a small inflamed elevation of the skin; a pimple</td></tr>
 <tr><td>zither</td><td>ziṫhe̊r</td><td>zither</td><td>ziṫhe̊r</td><td>n. a stringed instrument with strings over a sounding board, played flat</td></tr>
+<tr><td>cither</td><td>ciṫhe̊r</td><td>cither</td><td>ciṫhe̊r</td><td>n. an ancient stringed musical instrument</td></tr>
 <tr><td>ziti</td><td>zĩti</td><td>ziti</td><td>zĩti</td><td>n. medium-sized tubular pasta in short pieces</td></tr>
+<tr><td>klezmer</td><td>klezme̊r</td><td>kle-zmer</td><td>kle-zme̊r</td><td>n. a Jewish folk musician who plays traditional Eastern European music<br>n. traditional Jewish instrumental music</td></tr>
+<tr><td>azoic</td><td>azōic</td><td>a-zo-ic</td><td>a-zō-ic</td><td>a. without life; relating to the earliest geological ages</td></tr>
 <tr><td>zodiac</td><td>zōdiac</td><td>zodi-ac</td><td>zōdi-ac</td><td>n. a belt-shaped region in the heavens divided into 12 constellations</td></tr>
 <tr><td>zodiacal</td><td>zōdiacål</td><td>zodi-ac-al</td><td>zōdi-ac-ål</td><td>a. relating to or included in the zodiac</td></tr>
 <tr><td>zombie</td><td>zombie</td><td>zombie</td><td>zombie</td><td>n. a corpse said to be revived by witchcraft<br>n. a cocktail made of rum and fruit juice</td></tr>
@@ -99,37 +103,40 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rezoning</td><td>rėzōning</td><td>re-zon-ing</td><td>rė-zōn-ing</td><td>n. the act of changing the zoning classification of a piece of land</td></tr>
 <tr><td>zonk</td><td>zonk</td><td>zonk</td><td>zonk</td><td>v. to hit or strike hard<br>v. to exhaust or make tired</td></tr>
 <tr><td>zoo</td><td>zoo</td><td>zoo</td><td>zoo</td><td>n. a place where animals are kept for people to see</td></tr>
-<tr><td>zooplankton</td><td>zooplankto̊n</td><td>zoo-plankton</td><td>zoo-plankto̊n</td><td>n. animal constituent of plankton; mainly small crustaceans and fish larvae</td></tr>
 <tr><td>zoos</td><td>zooṡ</td><td>zoo-s</td><td>zoo-ṡ</td><td></td></tr>
 <tr><td>zookeeper</td><td>zookēepe̊r</td><td>zoo-keep-er</td><td>zoo-kēep-e̊r</td><td>n. a person who manages or looks after animals in a zoo</td></tr>
 <tr><td>zoologist</td><td>zõolo̊gist</td><td>zoo-log-ist</td><td>zõo-lo̊g-ist</td><td>n. a specialist in the branch of biology dealing with animals</td></tr>
+<tr><td>zooplankton</td><td>zooplankto̊n</td><td>zoo-plankt-on</td><td>zoo-plankt-o̊n</td><td>n. animal constituent of plankton; mainly small crustaceans and fish larvae</td></tr>
 <tr><td>zoology</td><td>zõolo̊gẏ</td><td>zoo-log-y</td><td>zõo-lo̊g-ẏ</td><td>n. the branch of biology that studies animals</td></tr>
 <tr><td>zoological</td><td>zõo̊logicål</td><td>zoo-log-ic-al</td><td>zõo̊-log-ic-ål</td><td>a. concerning the study of animals and their classification and properties<br>a. of or relating to animals or animal groups</td></tr>
 <tr><td>enzootic</td><td>enzõotic</td><td>en-zo-ot-ic</td><td>en-zõ-ot-ic</td><td>a. of a disease constantly present in an animal community but affecting few cases</td></tr>
 <tr><td>epizootic</td><td>epizõotic</td><td>epi-zo-ot-ic</td><td>epi-zõ-ot-ic</td><td>a. (of animals) epidemic among animals of a single kind within a particular region</td></tr>
 <tr><td>metazoan</td><td>metåzōån</td><td>meta-zo-an</td><td>metå-zō-ån</td><td>n. any animal whose body is made of many cells</td></tr>
 <tr><td>paleozoologist</td><td>pālėōzõolo̊gist</td><td>paleo-zoo-log-ist</td><td>pālėō-zõo-lo̊g-ist</td><td>n. a scientist who studies fossil animals</td></tr>
+<tr><td>bryozoan</td><td>brȳo̊zōån</td><td>bry-o-zo-an</td><td>brȳ-o̊-zō-ån</td><td>n. a small aquatic animal forming mossy colonies</td></tr>
 <tr><td>protozoan</td><td>prōtōzōån</td><td>pro-to-zo-an</td><td>prō-tō-zō-ån</td><td>n. a minute single-celled organism</td></tr>
 <tr><td>spermatozoa</td><td>spe̊rmåto̊zōå</td><td>sperm-at-o-zo-a</td><td>spe̊rm-åt-o̊-zō-å</td><td>n. the male reproductive cells; sperm cells</td></tr>
 <tr><td>zoom</td><td>zoom</td><td>zoom</td><td>zoom</td><td>v. move along very quickly<br>n. an increase in size or scale</td></tr>
 <tr><td>zoomed</td><td>zoom𝕖d</td><td>zoom-ed</td><td>zoom-𝕖d</td><td></td></tr>
 <tr><td>zooming</td><td>zooming</td><td>zoom-ing</td><td>zoom-ing</td><td></td></tr>
 <tr><td>zooms</td><td>zoomṡ</td><td>zoom-s</td><td>zoom-ṡ</td><td></td></tr>
+<tr><td>zoroastrian</td><td>zorōastriån</td><td>zoro-astr-ian</td><td>zorō-astr-iån</td><td>n. a follower of Zoroastrianism<br>a. of or relating to Zoroastrianism</td></tr>
 <tr><td>zoster</td><td>zoste̊r</td><td>zost-er</td><td>zost-e̊r</td><td>n. eruptions along a nerve path often accompanied by severe neuralgia</td></tr>
 <tr><td>zoysia</td><td>zoẏṡiå</td><td>zoys-ia</td><td>zoẏṡ-iå</td><td>n. any of several creeping grasses of the genus Zoysia</td></tr>
 <tr><td>zucchini</td><td>zûcc𝕙ĩni</td><td>zucch-in-i</td><td>zûcc𝕙-ĩn-i</td><td>n. a green vegetable similar to a cucumber</td></tr>
 <tr><td>zulu</td><td>zūlū</td><td>zulu</td><td>zūlū</td><td>n. a member of a people of eastern South Africa<br>n. a Bantu language of southeastern Africa</td></tr>
 <tr><td>zydeco</td><td>zȳdēcō</td><td>zydeco</td><td>zȳdēcō</td><td>n. music of southern Louisiana combining French melodies with Caribbean music and blues</td></tr>
-<tr><td>zygote</td><td>zȳgōte</td><td>zygote</td><td>zȳgōte</td><td>n. the cell formed by the union of a sperm and an ovum</td></tr>
-<tr><td>dizygotic</td><td>dīzȳgotic</td><td>di-zygot-ic</td><td>dī-zȳgot-ic</td><td>a. derived from two separately fertilized eggs</td></tr>
+<tr><td>zygote</td><td>zȳgōte</td><td>zyg-ote</td><td>zȳg-ōte</td><td>n. the cell formed by the union of a sperm and an ovum</td></tr>
+<tr><td>dizygotic</td><td>dīzȳgotic</td><td>di-zyg-ot-ic</td><td>dī-zȳg-ot-ic</td><td>a. derived from two separately fertilized eggs</td></tr>
 <tr><td>homozygous</td><td>homo̊zȳgo̊us</td><td>homo-zyg-ous</td><td>homo̊-zȳg-o̊us</td><td>a. having identical alleles at corresponding chromosomal loci</td></tr>
-<tr><td>heterozygote</td><td>hete̊rōzȳgōte</td><td>heter-o-zygote</td><td>hete̊r-ō-zȳgōte</td><td>n. an organism having two different alleles of a gene and producing varying offspring</td></tr>
+<tr><td>heterozygote</td><td>hete̊rōzȳgōte</td><td>heter-o-zyg-ote</td><td>hete̊r-ō-zȳg-ōte</td><td>n. an organism having two different alleles of a gene and producing varying offspring</td></tr>
 <tr><td>heterozygous</td><td>hete̊ro̊zȳgo̊us</td><td>heter-o-zyg-ous</td><td>hete̊r-o̊-zȳg-o̊us</td><td>a. having dissimilar alleles at corresponding chromosomal loci</td></tr>
 <tr><td>heterozygosity</td><td>hete̊ro̊zȳgositẏ</td><td>heter-o-zyg-os-ity</td><td>hete̊r-o̊-zȳg-os-itẏ</td><td>n. the state of being heterozygous; having two different alleles of the same gene</td></tr>
-<tr><td>monozygotic</td><td>monōzẏgotic</td><td>mon-o-zygot-ic</td><td>mon-ō-zẏgot-ic</td><td>a. derived from a single fertilized egg</td></tr>
+<tr><td>monozygotic</td><td>monōzẏgotic</td><td>mon-o-zyg-ot-ic</td><td>mon-ō-zẏg-ot-ic</td><td>a. derived from a single fertilized egg</td></tr>
 <tr><td>zygomatic</td><td>zȳgo̊matic</td><td>zygom-at-ic</td><td>zȳgo̊m-at-ic</td><td>a. of or relating to the cheek region of the face</td></tr>
 <tr><td>enzyme</td><td>enzȳme</td><td>en-zyme</td><td>en-zȳme</td><td>n. a substance produced by cells that speeds up chemical reactions</td></tr>
 <tr><td>enzymatic</td><td>enzẏmatic</td><td>en-zym-at-ic</td><td>en-zẏm-at-ic</td><td>a. of or produced by an enzyme</td></tr>
+<tr><td>coenzyme</td><td>cōenzȳme</td><td>co-en-zyme</td><td>cō-en-zȳme</td><td>n. a small molecule essential for the activity of some enzymes</td></tr>
 <tr><td>ribozyme</td><td>rībo̊zȳme</td><td>rib-o-zyme</td><td>rīb-o̊-zȳme</td><td>n. an RNA molecule capable of acting as an enzyme</td></tr>
 </tbody>
 </table>

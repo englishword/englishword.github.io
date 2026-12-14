@@ -2,8 +2,8 @@
 title: "Q で始まる単語"
 letter: q
 lang: ja
-count: 312
-description: "Q で始まる英語単語 312 語、IPS 発音、ISM 形態素分解、IPSM 表記付き。"
+count: 315
+description: "Q で始まる英語単語 315 語、IPS 発音、ISM 形態素分解、IPSM 表記付き。"
 back_label: "← 単語インデックスに戻る"
 hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 ---
@@ -11,7 +11,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <nav class="az-nav" aria-label="A-Z">
 <a href="/ja/words/a/">A</a> <a href="/ja/words/b/">B</a> <a href="/ja/words/c/">C</a> <a href="/ja/words/d/">D</a> <a href="/ja/words/e/">E</a> <a href="/ja/words/f/">F</a> <a href="/ja/words/g/">G</a> <a href="/ja/words/h/">H</a> <a href="/ja/words/i/">I</a> <a href="/ja/words/j/">J</a> <a href="/ja/words/k/">K</a> <a href="/ja/words/l/">L</a> <a href="/ja/words/m/">M</a> <a href="/ja/words/n/">N</a> <a href="/ja/words/o/">O</a> <a href="/ja/words/p/">P</a> <strong>Q</strong> <a href="/ja/words/r/">R</a> <a href="/ja/words/s/">S</a> <a href="/ja/words/t/">T</a> <a href="/ja/words/u/">U</a> <a href="/ja/words/v/">V</a> <a href="/ja/words/w/">W</a> <a href="/ja/words/x/">X</a> <a href="/ja/words/y/">Y</a> <a href="/ja/words/z/">Z</a>
 </nav>
-<p>312 語</p>
+<p>315 語</p>
 
 <div class="word-table-scroll" tabindex="0" role="region" aria-label="Q で始まる単語">
 <table>
@@ -20,22 +20,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 </thead>
 <tbody>
 <tr><td>qatari</td><td>qatàri</td><td>qatar-i</td><td>qatàr-i</td><td>a. of or relating to Qatar or its people<br>n. a native or inhabitant of Qatar</td></tr>
-<tr><td>qigong</td><td>qigong</td><td>qigong</td><td>qigong</td><td>n. a Chinese system of breathing exercises and meditation</td></tr>
-<tr><td>Qomolangma</td><td></td><td>Qomolangma</td><td></td><td>n. the world&#x27;s highest mountain</td></tr>
+<tr><td>qigong</td><td>qigong</td><td>qi-gong</td><td>qi-gong</td><td>n. a Chinese system of breathing exercises and meditation</td></tr>
+<tr><td>Qomolangma</td><td></td><td>Qomo-langma</td><td></td><td>n. the world&#x27;s highest mountain</td></tr>
 <tr><td>quack</td><td>quack</td><td>quack</td><td>quack</td><td>n. an untrained person who pretends to be a physician<br>n. the harsh sound of a duck<br>v. to make the sound of a duck</td></tr>
 <tr><td>quackery</td><td>quacke̊rẏ</td><td>quack-ery</td><td>quack-e̊rẏ</td><td>n. medical practice based on ignorance of scientific findings</td></tr>
 <tr><td>quad</td><td>quãd</td><td>quad</td><td>quãd</td><td>n. a rectangular area surrounded by buildings<br>n. short for quadrilateral or quadrangle</td></tr>
-<tr><td>quadrant</td><td>quãdrånt</td><td>quad-rant</td><td>quãd-rånt</td><td>n. a quarter of a circle; one of four sections</td></tr>
-<tr><td>quadriceps</td><td>quãdriceps</td><td>quad-ri-ceps</td><td>quãd-ri-ceps</td><td>n. a muscle of the thigh that extends the leg</td></tr>
-<tr><td>quadrille</td><td>quãdrille</td><td>quad-r-ille</td><td>quãd-r-ille</td><td>n. music for dancing the quadrille<br>n. a square dance of 5 or more figures for 4 or more couples</td></tr>
-<tr><td>quadrillion</td><td>quãdrillio̊n</td><td>quad-r-illion</td><td>quãd-r-illio̊n</td><td>n. the number that is represented as a one followed by 15 zeros</td></tr>
+<tr><td>quadrant</td><td>quãdrånt</td><td>quadr-ant</td><td>quãdr-ånt</td><td>n. a quarter of a circle; one of four sections</td></tr>
+<tr><td>quadrille</td><td>quãdrille</td><td>quadr-ille</td><td>quãdr-ille</td><td>n. music for dancing the quadrille<br>n. a square dance of 5 or more figures for 4 or more couples</td></tr>
+<tr><td>quadratic</td><td>quãdratic</td><td>quadr-at-ic</td><td>quãdr-at-ic</td><td>n. a polynomial of the second degree<br>a. of or relating to the second power</td></tr>
+<tr><td>quadrillion</td><td>quãdrillio̊n</td><td>quadr-ill-ion</td><td>quãdr-ill-io̊n</td><td>n. the number that is represented as a one followed by 15 zeros</td></tr>
 <tr><td>quadruple</td><td>quãdrūple</td><td>quadr-u-ple</td><td>quãdr-ū-ple</td><td>a. four times as great or many<br>v. to multiply by four</td></tr>
 <tr><td>quadrature</td><td>quãdråtůre</td><td>quadr-at-ure</td><td>quãdr-åt-ůre</td><td>n. the construction of a square having the same area as some other figure</td></tr>
-<tr><td>quadrennial</td><td>quãdrenniål</td><td>quad-renn-i-al</td><td>quãd-renn-i-ål</td><td>a. occurring once every four years<br>a. comprising four years</td></tr>
+<tr><td>quadrennial</td><td>quãdrenniål</td><td>quadr-enn-i-al</td><td>quãdr-enn-i-ål</td><td>a. occurring once every four years<br>a. comprising four years</td></tr>
+<tr><td>quadrilateral</td><td>quãdrilate̊rål</td><td>quadr-i-later-al</td><td>quãdr-i-late̊r-ål</td><td>n. a four-sided polygon<br>a. having four sides</td></tr>
 <tr><td>quadruplet</td><td>quãdrūplėt</td><td>quadr-u-pl-et</td><td>quãdr-ū-pl-ėt</td><td>n. one of four children born at the same time from the same pregnancy</td></tr>
-<tr><td>quadratic</td><td>quãdratic</td><td>quad-r-at-ic</td><td>quãd-r-at-ic</td><td>n. a polynomial of the second degree<br>a. of or relating to the second power</td></tr>
 <tr><td>quadrupling</td><td>quãdrūpling</td><td>quadr-u-pl-ing</td><td>quãdr-ū-pl-ing</td><td>n. increase by a factor of four</td></tr>
-<tr><td>quadrilateral</td><td>quãdrilate̊rål</td><td>quad-r-i-later-al</td><td>quãd-r-i-late̊r-ål</td><td>n. a four-sided polygon<br>a. having four sides</td></tr>
 <tr><td>quaff</td><td>quãff</td><td>quaff</td><td>quãff</td><td>n. a hearty draft<br>v. to swallow hurriedly or large amounts of</td></tr>
 <tr><td>quagga</td><td>quaggå</td><td>quagga</td><td>quaggå</td><td>n. mammal of South Africa that resembled a zebra; extinct since late 19th century</td></tr>
 <tr><td>quahog</td><td>quahog</td><td>quahog</td><td>quahog</td><td>n. an edible American clam with a heavy shell</td></tr>
@@ -50,9 +49,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>acquaintanceship</td><td>åcquāintånc𝕖ship</td><td>ac-quaint-ance-ship</td><td>åc-quāint-ånc𝕖-ship</td><td>n. a relationship less intimate than friendship</td></tr>
 <tr><td>reacquaint</td><td>rēåcquāint</td><td>re-ac-quaint</td><td>rē-åc-quāint</td><td>v. familiarize anew</td></tr>
 <tr><td>unacquainted</td><td>ûnåcquāintėd</td><td>un-ac-quaint-ed</td><td>ûn-åc-quāint-ėd</td><td>a. having little or no knowledge of</td></tr>
+<tr><td>quake</td><td>quāke</td><td>quake</td><td>quāke</td><td>n. shaking and vibration at the surface of the earth<br>v. shake with fast, tremulous movements</td></tr>
 <tr><td>quaker</td><td>quāke̊r</td><td>quak-er</td><td>quāk-e̊r</td><td>n. a member of the Religious Society of Friends</td></tr>
 <tr><td>quaking</td><td>quāking</td><td>quak-ing</td><td>quāk-ing</td><td>a. shaking with tremulous movements<br>v. shake with seismic vibrations</td></tr>
-<tr><td>quake</td><td>quāke</td><td>quake</td><td>quāke</td><td>n. shaking and vibration at the surface of the earth<br>v. shake with fast, tremulous movements</td></tr>
 <tr><td>qualify</td><td>quãlifȳ</td><td>qu-al-ify</td><td>qu-ãl-ifȳ</td><td>v. prove capable or fit; meet requirements<br>v. make more specific<br>v. make fit or prepared</td></tr>
 <tr><td>quality</td><td>quãlitẏ</td><td>qu-al-ity</td><td>qu-ãl-itẏ</td><td>n. the standard of something compared with others; a distinctive attribute</td></tr>
 <tr><td>qualifies</td><td>quãlifī𝕖ṡ</td><td>qu-al-if-ies</td><td>qu-ãl-if-ī𝕖ṡ</td><td></td></tr>
@@ -73,20 +72,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>qualm</td><td>quà𝕝m</td><td>qualm</td><td>quà𝕝m</td><td>n. an uneasy feeling of doubt or nausea</td></tr>
 <tr><td>qualms</td><td>quà𝕝mṡ</td><td>qualm-s</td><td>quà𝕝m-ṡ</td><td>n. feelings of doubt or unease</td></tr>
 <tr><td>quandary</td><td>quãndårẏ</td><td>quand-ary</td><td>quãnd-årẏ</td><td>n. a difficult situation, especially an unpleasant one<br>n. uncertainty requiring a choice between unfavorable options</td></tr>
-<tr><td>quant</td><td>quãnt</td><td>quant</td><td>quãnt</td><td>n. A punting pole with a broad flange near the end to prevent<br>   it from sinking into the mud; a setting pole.</td></tr>
-<tr><td>quanta</td><td>quãntå</td><td>quanta</td><td>quãntå</td><td></td></tr>
-<tr><td>quantize</td><td>quãntīze</td><td>quant-ize</td><td>quãnt-īze</td><td>v. apply quantum theory to; restrict the number of possible values of a quantity</td></tr>
-<tr><td>quantum</td><td>quãntům</td><td>quant-um</td><td>quãnt-ům</td><td>n. the smallest possible discrete unit of a physical property<br>n. a required amount</td></tr>
-<tr><td>quantized</td><td>quãntīz𝕖d</td><td>quant-iz-ed</td><td>quãnt-īz-𝕖d</td><td>v. restrict the number of possible values of a quantity to a discrete set<br>a. of or relating to a quantum</td></tr>
+<tr><td>quant</td><td>quãnt</td><td>qu-ant</td><td>qu-ãnt</td><td>n. A punting pole with a broad flange near the end to prevent<br>   it from sinking into the mud; a setting pole.</td></tr>
+<tr><td>quanta</td><td>quãntå</td><td>qu-ant-a</td><td>qu-ãnt-å</td><td></td></tr>
 <tr><td>quantify</td><td>quãntifȳ</td><td>qu-ant-ify</td><td>qu-ãnt-ifȳ</td><td>v. express as a number or quantity</td></tr>
 <tr><td>quantity</td><td>quãntitẏ</td><td>qu-ant-ity</td><td>qu-ãnt-itẏ</td><td>n. an amount or number of something</td></tr>
-<tr><td>quantization</td><td>quãntīzātio̊n</td><td>quant-iz-at-ion</td><td>quãnt-īz-āt-io̊n</td><td>n. the process of dividing something into discrete units</td></tr>
+<tr><td>quantize</td><td>quãntīze</td><td>qu-ant-ize</td><td>qu-ãnt-īze</td><td>v. apply quantum theory to; restrict the number of possible values of a quantity</td></tr>
+<tr><td>quantum</td><td>quãntům</td><td>qu-ant-um</td><td>qu-ãnt-ům</td><td>n. the smallest possible discrete unit of a physical property<br>n. a required amount</td></tr>
+<tr><td>quantized</td><td>quãntīz𝕖d</td><td>qu-ant-iz-ed</td><td>qu-ãnt-īz-𝕖d</td><td>v. restrict the number of possible values of a quantity to a discrete set<br>a. of or relating to a quantum</td></tr>
 <tr><td>quantifiable</td><td>quãntifīåble</td><td>qu-ant-if-i-able</td><td>qu-ãnt-if-ī-åble</td><td>a. capable of being quantified</td></tr>
 <tr><td>quantified</td><td>quãntifī𝕖d</td><td>qu-ant-i-fi-ed</td><td>qu-ãnt-i-fī-𝕖d</td><td>v. express as a number or measure or quantity (quantify的过去式和过去分词)</td></tr>
 <tr><td>quantifier</td><td>quãntifīe̊r</td><td>qu-ant-i-fi-er</td><td>qu-ãnt-i-fī-e̊r</td><td>n. (logic) a word such as some, all, or no that binds variables in a logical proposition</td></tr>
 <tr><td>quantitative</td><td>quãntitåtive</td><td>qu-ant-it-at-ive</td><td>qu-ãnt-it-åt-ive</td><td>a. relating to the measurement of quantity</td></tr>
+<tr><td>quantization</td><td>quãntīzātio̊n</td><td>qu-ant-iz-at-ion</td><td>qu-ãnt-īz-āt-io̊n</td><td>n. the process of dividing something into discrete units</td></tr>
 <tr><td>quantification</td><td>quãntificātio̊n</td><td>qu-ant-i-fic-at-ion</td><td>qu-ãnt-i-fic-āt-io̊n</td><td>n. the act of discovering or expressing the quantity of something</td></tr>
 <tr><td>quantitatively</td><td>quãntitātiv𝕖lẏ</td><td>qu-ant-it-at-ive-ly</td><td>qu-ãnt-it-āt-iv𝕖-lẏ</td><td>adv. in a quantitative manner</td></tr>
+<tr><td>aliquant</td><td>aliquånt</td><td>ali-qu-ant</td><td>ali-qu-ånt</td><td>a. not dividing a number without a remainder</td></tr>
 <tr><td>unquantifiable</td><td>ûnquãntifīåble</td><td>un-qu-ant-if-i-able</td><td>ûn-qu-ãnt-if-ī-åble</td><td>a. not capable of being quantified or measured</td></tr>
 <tr><td>quarantine</td><td>quãråntĩne</td><td>quarant-ine</td><td>quãrånt-ĩne</td><td>n. isolation imposed to prevent the spread of disease<br>vt. to place in isolation</td></tr>
 <tr><td>quarantined</td><td>quãråntĩn𝕖d</td><td>quarant-in-ed</td><td>quãrånt-ĩn-𝕖d</td><td>v. place into enforced isolation, as for medical reasons</td></tr>
@@ -101,35 +101,36 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>quart</td><td>quãrt</td><td>quart</td><td>quãrt</td><td>n. a unit of liquid measure</td></tr>
 <tr><td>quarter</td><td>quãrte̊r</td><td>quart-er</td><td>quãrt-e̊r</td><td>n. one of four equal parts of something<br>n. a period of three months used as a division of a year</td></tr>
 <tr><td>quartet</td><td>quãrtet</td><td>quart-et</td><td>quãrt-et</td><td>n. a group of four musicians; a musical composition for four performers</td></tr>
-<tr><td>quartzite</td><td>quãrtzīte</td><td>quartz-ite</td><td>quãrtz-īte</td><td>n. hard metamorphic rock consisting essentially of interlocking quartz crystals</td></tr>
+<tr><td>quartile</td><td>quãrtīle</td><td>quart-ile</td><td>quãrt-īle</td><td>n. (statistics) any of three points that divide an ordered distribution into four parts</td></tr>
 <tr><td>quarto</td><td>quãrtō</td><td>quart-o</td><td>quãrt-ō</td><td>n. the size of a book whose pages are made by folding a sheet twice to form four leaves</td></tr>
 <tr><td>quartz</td><td>quãrtz</td><td>quart-z</td><td>quãrt-z</td><td>n. a hard glossy mineral consisting of silicon dioxide in crystal form</td></tr>
 <tr><td>quarterback</td><td>quãrte̊rback</td><td>quart-er-back</td><td>quãrt-e̊r-back</td><td>n. a player who directs the offensive play in American football</td></tr>
 <tr><td>quarterdeck</td><td>quãrte̊rdeck</td><td>quart-er-deck</td><td>quãrt-e̊r-deck</td><td>n. the stern area of a ship&#x27;s upper deck</td></tr>
 <tr><td>quartier</td><td>quãrtie̊r</td><td>quart-i-er</td><td>quãrt-i-e̊r</td><td>n. a quarter or district of a town or city</td></tr>
+<tr><td>quartzite</td><td>quãrtzīte</td><td>quart-z-ite</td><td>quãrt-z-īte</td><td>n. hard metamorphic rock consisting essentially of interlocking quartz crystals</td></tr>
 <tr><td>quarterly</td><td>quãrte̊rlẏ</td><td>quart-er-ly</td><td>quãrt-e̊r-lẏ</td><td>n. a periodical published every three months<br>a. occurring every three months<br>adv. once every quarter</td></tr>
-<tr><td>quartile</td><td>quãrtīle</td><td>quart-i-le</td><td>quãrt-ī-le</td><td>n. (statistics) any of three points that divide an ordered distribution into four parts</td></tr>
 <tr><td>quarters</td><td>quãrte̊rṡ</td><td>quart-er-s</td><td>quãrt-e̊r-ṡ</td><td></td></tr>
 <tr><td>quarterstaff</td><td>quãrte̊rstàff</td><td>quart-er-staff</td><td>quãrt-e̊r-stàff</td><td>n. a long stout staff used as a weapon</td></tr>
 <tr><td>quarterfinal</td><td>quãrte̊rfīnål</td><td>quart-er-fin-al</td><td>quãrt-e̊r-fīn-ål</td><td>n. one of the four competitions in an elimination tournament before the semifinals</td></tr>
 <tr><td>quartermaster</td><td>quãrte̊rmàste̊r</td><td>quart-er-mast-er</td><td>quãrt-e̊r-màst-e̊r</td><td>n. an army officer who provides clothing and subsistence for troops</td></tr>
 <tr><td>quarterbacks</td><td>quãrte̊rbacks</td><td>quart-er-back-s</td><td>quãrt-e̊r-back-s</td><td></td></tr>
 <tr><td>interquartile</td><td>inte̊rquãrtīle</td><td>inter-quart-ile</td><td>inte̊r-quãrt-īle</td><td>a. between the upper and lower quartiles</td></tr>
-<tr><td>quasar</td><td>quāṡàr</td><td>quasar</td><td>quāṡàr</td><td>n. a distant starlike object emitting large amounts of energy</td></tr>
+<tr><td>quasar</td><td>quāṡàr</td><td>quas-ar</td><td>quāṡ-àr</td><td>n. a distant starlike object emitting large amounts of energy</td></tr>
 <tr><td>quash</td><td>quãsh</td><td>quash</td><td>quãsh</td><td>v. to put down by force<br>v. to declare invalid</td></tr>
-<tr><td>quasi</td><td>quāṡī</td><td>quasi</td><td>quāṡī</td><td>a. having some resemblance; as if; seemingly</td></tr>
+<tr><td>quasi</td><td>quāṡī</td><td>qua-si</td><td>quā-ṡī</td><td>a. having some resemblance; as if; seemingly</td></tr>
 <tr><td>quaternary</td><td>quåte̊rnårẏ</td><td>quatern-ary</td><td>quåte̊rn-årẏ</td><td>n. the Quaternary period, the last 2 million years<br>a. consisting of four parts; fourth in order</td></tr>
 <tr><td>quatrain</td><td>quatrāin</td><td>quatr-ain</td><td>quatr-āin</td><td>n. a stanza of four lines</td></tr>
-<tr><td>quattrocento</td><td>quattrōcentō</td><td>quattrocento</td><td>quattrōcentō</td><td>n. the 15th century in Italian art and literature</td></tr>
+<tr><td>kumquat</td><td>kûmquat</td><td>kum-quat</td><td>kûm-quat</td><td>n. small oval citrus fruit with thin sweet rind and very acid pulp</td></tr>
+<tr><td>loquat</td><td>lōquãt</td><td>lo-quat</td><td>lō-quãt</td><td>n. yellow olive-sized semitropical fruit with a large free stone</td></tr>
 <tr><td>quaver</td><td>quāve̊r</td><td>quav-er</td><td>quāv-e̊r</td><td>n. a tremulous sound<br>v. give off unsteady sounds, alternating in amplitude or frequency</td></tr>
-<tr><td>quavery</td><td>quāve̊rẏ</td><td>quav-ery</td><td>quāv-e̊rẏ</td><td>a. unsteadily vibrating or shaking</td></tr>
 <tr><td>quavering</td><td>quāve̊ring</td><td>quav-er-ing</td><td>quāv-e̊r-ing</td><td>a. (of the voice) quivering as from weakness or fear</td></tr>
+<tr><td>quavery</td><td>quāve̊rẏ</td><td>quav-er-y</td><td>quāv-e̊r-ẏ</td><td>a. unsteadily vibrating or shaking</td></tr>
 <tr><td>quay</td><td>quay</td><td>quay</td><td>quay</td><td>n. wharf usually built parallel to the shoreline</td></tr>
-<tr><td>qubit</td><td>qūbit</td><td>qubit</td><td>qūbit</td><td>n. the basic unit of information in a quantum computer</td></tr>
 <tr><td>queasy</td><td>quēaṡẏ</td><td>queas-y</td><td>quēaṡ-ẏ</td><td>a. feeling nausea; causing uneasiness</td></tr>
 <tr><td>queasily</td><td>quēaṡilẏ</td><td>queas-i-ly</td><td>quēaṡ-i-lẏ</td><td>adv. in a queasy manner</td></tr>
 <tr><td>queasiness</td><td>quēaṡinėss</td><td>queas-i-ness</td><td>quēaṡ-i-nėss</td><td>n. a mild state of nausea</td></tr>
 <tr><td>bequeath</td><td>bėquēath</td><td>be-queath</td><td>bė-quēath</td><td>v. leave or give by will after one&#x27;s death</td></tr>
+<tr><td>bequest</td><td>bėquest</td><td>be-quest</td><td>bė-quest</td><td>n. a gift made in a will</td></tr>
 <tr><td>queen</td><td>quēen</td><td>queen</td><td>quēen</td><td>n. a female ruler of a country<br>n. the wife of a king</td></tr>
 <tr><td>queenly</td><td>quēenlẏ</td><td>queen-ly</td><td>quēen-lẏ</td><td>a. having the rank of or resembling a queen</td></tr>
 <tr><td>queens</td><td>quēenṡ</td><td>queen-s</td><td>quēen-ṡ</td><td></td></tr>
@@ -143,9 +144,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>quench</td><td>quench</td><td>quench</td><td>quench</td><td>v. to satisfy thirst<br>v. to put out a fire</td></tr>
 <tr><td>unquenchable</td><td>ûnquenchåble</td><td>un-quench-able</td><td>ûn-quench-åble</td><td>a. impossible to quench</td></tr>
 <tr><td>quenelle</td><td>quenelle</td><td>quenelle</td><td>quenelle</td><td>n. a small poached dumpling of finely chopped fish or meat</td></tr>
-<tr><td>querida</td><td>querĩdå</td><td>querida</td><td>querĩdå</td><td>n. a term of endearment meaning &quot;beloved&quot; in Spanish</td></tr>
-<tr><td>querimonious</td><td>que̊rimōnio̊us</td><td>querimon-ious</td><td>que̊rimōn-io̊us</td><td>a. given to complaining</td></tr>
 <tr><td>query</td><td>quērẏ</td><td>quer-y</td><td>quēr-ẏ</td><td>n. a question; an instance of questioning<br>v. ask a question</td></tr>
+<tr><td>querida</td><td>querĩdå</td><td>quer-id-a</td><td>quer-ĩd-å</td><td>n. a term of endearment meaning &quot;beloved&quot; in Spanish</td></tr>
+<tr><td>querulous</td><td>querūlo̊us</td><td>quer-ul-ous</td><td>quer-ūl-o̊us</td><td>a. habitually complaining</td></tr>
+<tr><td>querulously</td><td>querūlo̊uslẏ</td><td>quer-ul-ous-ly</td><td>quer-ūl-o̊us-lẏ</td><td>adv. in a peevish manner</td></tr>
+<tr><td>querimonious</td><td>que̊rimōnio̊us</td><td>quer-i-mon-i-ous</td><td>que̊r-i-mōn-i-o̊us</td><td>a. given to complaining</td></tr>
 <tr><td>conquer</td><td>conq𝕦e̊r</td><td>con-quer</td><td>con-q𝕦e̊r</td><td>v. to overcome and take control by force<br>v. to overcome a difficulty</td></tr>
 <tr><td>conquered</td><td>conq𝕦e̊r𝕖d</td><td>con-quer-ed</td><td>con-q𝕦e̊r-𝕖d</td><td>v. to put down by force or authority<br>v. take possession of by force<br>v. overcome by conquest</td></tr>
 <tr><td>conquering</td><td>conq𝕦e̊ring</td><td>con-quer-ing</td><td>con-q𝕦e̊r-ing</td><td>a. gaining control by force</td></tr>
@@ -154,10 +157,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>reconquer</td><td>rēconque̊r</td><td>re-con-quer</td><td>rē-con-que̊r</td><td>v. conquer anew</td></tr>
 <tr><td>unconquerable</td><td>ûnconq𝕦e̊råble</td><td>un-con-quer-able</td><td>ûn-con-q𝕦e̊r-åble</td><td>a. not capable of being conquered or vanquished or overcome</td></tr>
 <tr><td>unconquered</td><td>ûnconq𝕦e̊r𝕖d</td><td>un-con-quer-ed</td><td>ûn-con-q𝕦e̊r-𝕖d</td><td>a. not conquered</td></tr>
-<tr><td>quercetin</td><td>que̊rcėtin</td><td>quercetin</td><td>que̊rcėtin</td><td>n. a yellow crystalline pigment found in plants</td></tr>
-<tr><td>querulous</td><td>querūlo̊us</td><td>querul-ous</td><td>querūl-o̊us</td><td>a. habitually complaining</td></tr>
-<tr><td>querulously</td><td>querūlo̊uslẏ</td><td>querul-ous-ly</td><td>querūl-o̊us-lẏ</td><td>adv. in a peevish manner</td></tr>
-<tr><td>quesadilla</td><td>quèsådĩllå</td><td>quesadilla</td><td>quèsådĩllå</td><td>n. a tortilla that is filled with cheese and heated</td></tr>
+<tr><td>quercetin</td><td>que̊rcėtin</td><td>querc-et-in</td><td>que̊rc-ėt-in</td><td>n. a yellow crystalline pigment found in plants</td></tr>
+<tr><td>quesadilla</td><td>quèsådĩllå</td><td>ques-ad-ill-a</td><td>quès-åd-ĩll-å</td><td>n. a tortilla that is filled with cheese and heated</td></tr>
 <tr><td>quest</td><td>quest</td><td>quest</td><td>quest</td><td>n. a search or pursuit<br>v. search for something</td></tr>
 <tr><td>question</td><td>questio̊n</td><td>quest-ion</td><td>quest-io̊n</td><td>n. a sentence of inquiry; a problem for discussion; a doubt<br>v. to ask; to interrogate; to doubt</td></tr>
 <tr><td>quests</td><td>quests</td><td>quest-s</td><td>quest-s</td><td></td></tr>
@@ -169,7 +170,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>questions</td><td>questio̊nṡ</td><td>quest-ion-s</td><td>quest-io̊n-ṡ</td><td></td></tr>
 <tr><td>questionably</td><td>questio̊nåblẏ</td><td>quest-ion-ab-ly</td><td>quest-io̊n-åb-lẏ</td><td>adv. in a questionable and dubious manner</td></tr>
 <tr><td>questioningly</td><td>questio̊ninglẏ</td><td>quest-ion-ing-ly</td><td>quest-io̊n-ing-lẏ</td><td>adv. in a questioning manner</td></tr>
-<tr><td>bequest</td><td>bėquest</td><td>be-quest</td><td>bė-quest</td><td>n. a gift made in a will</td></tr>
 <tr><td>conquest</td><td>conquest</td><td>con-quest</td><td>con-quest</td><td>n. the act of conquering</td></tr>
 <tr><td>inquest</td><td>inquest</td><td>in-quest</td><td>in-quest</td><td>n. an inquiry into the cause of an unexpected death</td></tr>
 <tr><td>request</td><td>rėquest</td><td>re-quest</td><td>rė-quest</td><td>n. an act of asking for something<br>v. politely ask for</td></tr>
@@ -185,9 +185,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>preconquest</td><td>prēconquest</td><td>pre-con-quest</td><td>prē-con-quest</td><td>a. existing before a conquest</td></tr>
 <tr><td>queue</td><td>q𝕦eūe</td><td>queue</td><td>q𝕦eūe</td><td>n. a line of people waiting<br>v. to wait in a line</td></tr>
 <tr><td>queuing</td><td>q𝕦eūing</td><td>queu-ing</td><td>q𝕦eū-ing</td><td>v. form a queue, form a line, stand in line</td></tr>
-<tr><td>requiem</td><td>requiem</td><td>re-quiem</td><td>re-quiem</td><td>n. a musical setting for a Mass celebrating the dead; a Mass for the dead</td></tr>
+<tr><td>requiem</td><td>requiem</td><td>re-qui-em</td><td>re-qui-em</td><td>n. a musical setting for a Mass celebrating the dead; a Mass for the dead</td></tr>
 <tr><td>quibble</td><td>quibble</td><td>quibb-le</td><td>quibb-le</td><td>n. an evasion of the point of an argument<br>v. to argue over petty things</td></tr>
-<tr><td>quibbling</td><td>quibbling</td><td>quibb-ling</td><td>quibb-ling</td><td>v evade the truth of a point or question by raising irrelevant objections<br>v argue over petty things</td></tr>
+<tr><td>quibbling</td><td>quibbling</td><td>quibb-l-ing</td><td>quibb-l-ing</td><td>v evade the truth of a point or question by raising irrelevant objections<br>v argue over petty things</td></tr>
 <tr><td>quiche</td><td>quĩċhe</td><td>quiche</td><td>quĩċhe</td><td>n. a tart filled with rich unsweetened custard</td></tr>
 <tr><td>quick</td><td>quick</td><td>quick</td><td>quick</td><td>a. fast or rapid in movement or action<br>a. able to think and learn fast</td></tr>
 <tr><td>quicken</td><td>quicke̊n</td><td>quick-en</td><td>quick-e̊n</td><td>v. to make or become faster or more active</td></tr>
@@ -203,13 +203,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>quickening</td><td>quicke̊ning</td><td>quick-en-ing</td><td>quick-e̊n-ing</td><td>n. the process of showing signs of life; acceleration</td></tr>
 <tr><td>quid</td><td>quid</td><td>quid</td><td>quid</td><td>n. the basic unit of money in Great Britain; equal to 100 pence</td></tr>
 <tr><td>quidditch</td><td>quidditch</td><td>quidditch</td><td>quidditch</td><td>n. a fictional sport in the Harry Potter series played on flying broomsticks</td></tr>
-<tr><td>quiescence</td><td>quiesce̊nce</td><td>quiesc-ence</td><td>quiesc-e̊nce</td><td>n. quiet and inactive restfulness</td></tr>
-<tr><td>quiescent</td><td>quiesce̊nt</td><td>quiesc-ent</td><td>quiesc-e̊nt</td><td>a. not active or activated<br>a. marked by a state of tranquil repose</td></tr>
-<tr><td>acquiesce</td><td>acquiesce</td><td>ac-quiesce</td><td>ac-quiesce</td><td>v to agree or express agreement</td></tr>
-<tr><td>acquiescence</td><td>acquiesce̊nce</td><td>ac-quiesc-ence</td><td>ac-quiesc-e̊nce</td><td>n. acceptance without protest</td></tr>
-<tr><td>acquiescent</td><td>acquiesce̊nt</td><td>ac-quiesc-ent</td><td>ac-quiesc-e̊nt</td><td>a. willing to carry out the orders or wishes of another without protest</td></tr>
+<tr><td>quiescence</td><td>quiesce̊nce</td><td>qui-esc-ence</td><td>qui-esc-e̊nce</td><td>n. quiet and inactive restfulness</td></tr>
+<tr><td>quiescent</td><td>quiesce̊nt</td><td>qui-esc-ent</td><td>qui-esc-e̊nt</td><td>a. not active or activated<br>a. marked by a state of tranquil repose</td></tr>
+<tr><td>acquiesce</td><td>acquiesce</td><td>ac-qui-esce</td><td>ac-qui-esce</td><td>v to agree or express agreement</td></tr>
+<tr><td>acquiescence</td><td>acquiesce̊nce</td><td>ac-qui-esc-ence</td><td>ac-qui-esc-e̊nce</td><td>n. acceptance without protest</td></tr>
+<tr><td>acquiescent</td><td>acquiesce̊nt</td><td>ac-qui-esc-ent</td><td>ac-qui-esc-e̊nt</td><td>a. willing to carry out the orders or wishes of another without protest</td></tr>
 <tr><td>quiet</td><td>quīe̊t</td><td>qui-et</td><td>quī-e̊t</td><td>a. making very little noise<br>a. not disturbed or interrupted<br>v. make or become silent or calm</td></tr>
-<tr><td>quietus</td><td>quīe̊tůs</td><td>quiet-us</td><td>quīe̊t-ůs</td><td>n. release from life or obligation</td></tr>
 <tr><td>quieten</td><td>quīe̊te̊n</td><td>qui-et-en</td><td>quī-e̊t-e̊n</td><td>v. become quiet or quieter</td></tr>
 <tr><td>quieter</td><td>quīe̊te̊r</td><td>qui-et-er</td><td>quī-e̊t-e̊r</td><td></td></tr>
 <tr><td>quietest</td><td>quīe̊tėst</td><td>qui-et-est</td><td>quī-e̊t-ėst</td><td></td></tr>
@@ -219,6 +218,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>quietly</td><td>quīe̊tlẏ</td><td>qui-et-ly</td><td>quī-e̊t-lẏ</td><td>adv. with little or no sound<br>adv. with little or no activity or no agitation</td></tr>
 <tr><td>quietness</td><td>quīe̊tnėss</td><td>qui-et-ness</td><td>quī-e̊t-nėss</td><td>n. the property of making no sound</td></tr>
 <tr><td>quietude</td><td>quīe̊tūde</td><td>qui-et-ude</td><td>quī-e̊t-ūde</td><td>n. a state of peace and quiet</td></tr>
+<tr><td>quietus</td><td>quīe̊tůs</td><td>qui-et-us</td><td>quī-e̊t-ůs</td><td>n. release from life or obligation</td></tr>
 <tr><td>disquiet</td><td>disquīe̊t</td><td>dis-qui-et</td><td>dis-quī-e̊t</td><td>n. the trait of seeming ill at ease</td></tr>
 <tr><td>disquieting</td><td>disquīe̊ting</td><td>dis-qui-et-ing</td><td>dis-quī-e̊t-ing</td><td>a. causing mental discomfort</td></tr>
 <tr><td>inquietude</td><td>inquīe̊tūde</td><td>in-qui-et-ude</td><td>in-quī-e̊t-ūde</td><td>n. a feeling of uneasiness or anxiety</td></tr>
@@ -238,12 +238,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>quilter</td><td>quilte̊r</td><td>quilt-er</td><td>quilt-e̊r</td><td>n. one who or that which quilts</td></tr>
 <tr><td>quilting</td><td>quilting</td><td>quilt-ing</td><td>quilt-ing</td><td>n. stitching through layers of fabric and a filling so as to create a design<br>n. a material used for making a quilt, or a quilted fabric</td></tr>
 <tr><td>quiltmaker</td><td>quiltmāke̊r</td><td>quilt-mak-er</td><td>quilt-māk-e̊r</td><td>n. a maker of quilts</td></tr>
-<tr><td>quin</td><td>quin</td><td>quin</td><td>quin</td><td>n. one of five children born at the same time from the same pregnancy</td></tr>
-<tr><td>quinine</td><td>quinīne</td><td>quinine</td><td>quinīne</td><td>n. a bitter alkaloid extracted from chinchona bark; used in malaria therapy</td></tr>
-<tr><td>quina</td><td>quinå</td><td>quina</td><td>quinå</td><td>n. cinchona bark (source of quinine)</td></tr>
+<tr><td>quina</td><td>quinå</td><td>quin-a</td><td>quin-å</td><td>n. cinchona bark (source of quinine)</td></tr>
+<tr><td>quinine</td><td>quinīne</td><td>quin-ine</td><td>quin-īne</td><td>n. a bitter alkaloid extracted from chinchona bark; used in malaria therapy</td></tr>
+<tr><td>chloroquine</td><td>c𝕙loro̊quine</td><td>chlor-o-quine</td><td>c𝕙lor-o̊-quine</td><td>n. an antimalarial drug used to treat malaria, amebic dysentery and lupus</td></tr>
+<tr><td>hydroquinone</td><td>hȳdro̊quinōne</td><td>hy-dro-quin-one</td><td>hȳ-dro̊-quin-ōne</td><td>n. a white crystalline compound used as a photographic developer</td></tr>
 <tr><td>quince</td><td>quince</td><td>quince</td><td>quince</td><td>n. small Asian tree with pinkish flowers and pear-shaped fruit; widely cultivated<br>n. aromatic acid-tasting pear-shaped fruit used in preserves</td></tr>
 <tr><td>quincy</td><td>quincẏ</td><td>quincy</td><td>quincẏ</td><td>n. a city in Illinois, US</td></tr>
 <tr><td>quinoa</td><td>quinōå</td><td>quinoa</td><td>quinōå</td><td>n. a South American plant cultivated for its edible seeds</td></tr>
+<tr><td>quin</td><td>quin</td><td>quin</td><td>quin</td><td>n. one of five children born at the same time from the same pregnancy</td></tr>
 <tr><td>quint</td><td>quint</td><td>quint</td><td>quint</td><td>n. one of five children born at the same time from the same pregnancy</td></tr>
 <tr><td>quintet</td><td>quintet</td><td>quint-et</td><td>quint-et</td><td>n. a musical composition for five performers<br>n. five performers or singers who perform together</td></tr>
 <tr><td>quintuple</td><td>quintūple</td><td>quint-u-ple</td><td>quint-ū-ple</td><td>a. having five units or components<br>vt. increase fivefold</td></tr>
@@ -262,6 +264,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>acquiring</td><td>åcquīring</td><td>ac-quir-ing</td><td>åc-quīr-ing</td><td></td></tr>
 <tr><td>acquires</td><td>åcquīr𝕖ṡ</td><td>ac-quire-s</td><td>åc-quīr𝕖-ṡ</td><td></td></tr>
 <tr><td>acquisition</td><td>acquiṡitio̊n</td><td>ac-quis-it-ion</td><td>ac-quiṡ-it-io̊n</td><td>n. the act of gaining possession of something<br>n. something that has been acquired</td></tr>
+<tr><td>acquisitive</td><td>åcquiṡitive</td><td>ac-quis-it-ive</td><td>åc-quiṡ-it-ive</td><td>a. eager to acquire and possess things especially material possessions or ideas</td></tr>
+<tr><td>acquisitiveness</td><td>åcquiṡitiv𝕖nėss</td><td>ac-quis-it-ive-ness</td><td>åc-quiṡ-it-iv𝕖-nėss</td><td>n. strong desire to acquire and possess</td></tr>
 <tr><td>enquire</td><td>enquīre</td><td>en-quire</td><td>en-quīre</td><td>v. to ask about something</td></tr>
 <tr><td>enquiry</td><td>enquīrẏ</td><td>en-quir-y</td><td>en-quīr-ẏ</td><td>n. an instance of questioning; a search for knowledge</td></tr>
 <tr><td>inquire</td><td>inquīre</td><td>in-quire</td><td>in-quīre</td><td>v. to ask for information</td></tr>
@@ -281,8 +285,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>quirkiness</td><td>qui̊rkinėss</td><td>quirk-i-ness</td><td>qui̊rk-i-nėss</td><td>n. a strange attitude or habit</td></tr>
 <tr><td>quirt</td><td>qui̊rt</td><td>quirt</td><td>qui̊rt</td><td>n. whip with a leather thong at the end</td></tr>
 <tr><td>quisling</td><td>quiṡling</td><td>quis-ling</td><td>quiṡ-ling</td><td>n. a traitor who collaborates with an enemy</td></tr>
-<tr><td>acquisitive</td><td>åcquiṡitive</td><td>ac-quis-it-ive</td><td>åc-quiṡ-it-ive</td><td>a. eager to acquire and possess things especially material possessions or ideas</td></tr>
-<tr><td>acquisitiveness</td><td>åcquiṡitiv𝕖nėss</td><td>ac-quis-it-ive-ness</td><td>åc-quiṡ-it-iv𝕖-nėss</td><td>n. strong desire to acquire and possess</td></tr>
 <tr><td>disquisition</td><td>disquiṡitio̊n</td><td>dis-quis-it-ion</td><td>dis-quiṡ-it-io̊n</td><td>n. an elaborate analytical or explanatory essay or discussion</td></tr>
 <tr><td>exquisite</td><td>exquisite</td><td>ex-quis-ite</td><td>ex-quis-ite</td><td>a. lavishly elegant and refined<br>a. of extreme beauty</td></tr>
 <tr><td>exquisitely</td><td>exquisit𝕖lẏ</td><td>ex-quis-ite-ly</td><td>ex-quis-it𝕖-lẏ</td><td>adv. in a delicate and beautiful manner</td></tr>
@@ -296,6 +298,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>requisite</td><td>requiṡite</td><td>re-quis-ite</td><td>re-quiṡ-ite</td><td>n. something indispensable<br>a. necessary for a particular purpose</td></tr>
 <tr><td>requisition</td><td>requiṡitio̊n</td><td>re-quis-it-ion</td><td>re-quiṡ-it-io̊n</td><td>n. an authoritative request or demand<br>v. make a formal request for official services</td></tr>
 <tr><td>prerequisite</td><td>prērequiṡite</td><td>pre-re-quis-ite</td><td>prē-re-quiṡ-ite</td><td>n. something required before something else can happen<br>a. required as a prior condition</td></tr>
+<tr><td>conquistador</td><td>conq𝕦ĩstådor</td><td>con-quist-ad-or</td><td>con-q𝕦ĩst-åd-or</td><td>n. an adventurer who led the Spanish conquest of Mexico and Peru in the 16th century</td></tr>
 <tr><td>quit</td><td>quit</td><td>quit</td><td>quit</td><td>v. put an end to a state or an activity<br>v. give up or retire from a position</td></tr>
 <tr><td>quite</td><td>quīte</td><td>quite</td><td>quīte</td><td>adv. to a certain extent or degree; fairly<br>adv. completely; entirely</td></tr>
 <tr><td>quittance</td><td>quittånce</td><td>quitt-ance</td><td>quitt-ånce</td><td>n. a discharge from debt or obligation</td></tr>
@@ -316,19 +319,19 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>quizzable</td><td>quizzåble</td><td>quizz-able</td><td>quizz-åble</td><td>a. able to be made fun of</td></tr>
 <tr><td>quizzical</td><td>quizzicål</td><td>quizz-ic-al</td><td>quizz-ic-ål</td><td>a. playfully vexing (especially by ridicule)<br>a. perplexed (as if being expected to know something that you do not know)</td></tr>
 <tr><td>quizzically</td><td>quizzicållẏ</td><td>quizz-ic-al-ly</td><td>quizz-ic-ål-lẏ</td><td>adv. in a questioning or teasing manner</td></tr>
-<tr><td>quondam</td><td>quondåm</td><td>quondam</td><td>quondåm</td><td>a. former, sometime</td></tr>
-<tr><td>quorum</td><td>quorům</td><td>quorum</td><td>quorům</td><td>n. a gathering of the minimal number of members of an organization to conduct business</td></tr>
+<tr><td>quondam</td><td>quondåm</td><td>quon-dam</td><td>quon-dåm</td><td>a. former, sometime</td></tr>
+<tr><td>quorum</td><td>quorům</td><td>qu-orum</td><td>qu-orům</td><td>n. a gathering of the minimal number of members of an organization to conduct business</td></tr>
 <tr><td>quote</td><td>quōte</td><td>quote</td><td>quōte</td><td>v. repeat or copy out words from a text<br>v. give a price for something</td></tr>
+<tr><td>quota</td><td>quōtå</td><td>quot-a</td><td>quōt-å</td><td>n. a limited quantity of something that is allowed<br>n. a proportional share assigned to each participant</td></tr>
 <tr><td>quotable</td><td>quōtåble</td><td>quot-able</td><td>quōt-åble</td><td>a. suitable for or worthy of quotation</td></tr>
 <tr><td>quoted</td><td>quōtėd</td><td>quot-ed</td><td>quōt-ėd</td><td>v. repeat a passage from<br>v. name the price of</td></tr>
 <tr><td>quotient</td><td>quōtie̊nt</td><td>quot-ient</td><td>quōt-ie̊nt</td><td>n. the result of dividing one number by another</td></tr>
 <tr><td>quoting</td><td>quōting</td><td>quot-ing</td><td>quōt-ing</td><td></td></tr>
 <tr><td>quotes</td><td>quōt𝕖s</td><td>quote-s</td><td>quōt𝕖-s</td><td></td></tr>
 <tr><td>quotation</td><td>quōtātio̊n</td><td>quot-at-ion</td><td>quōt-āt-io̊n</td><td>n. a passage or expression that is quoted or cited<br>n. a statement of the current market price of a security or commodity</td></tr>
+<tr><td>aliquot</td><td>aliquot</td><td>ali-quot</td><td>ali-quot</td><td>n. an integer that is an exact divisor of some quantity<br>a. signifying an exact divisor or factor of a quantity</td></tr>
 <tr><td>misquote</td><td>misquōte</td><td>mis-quote</td><td>mis-quōte</td><td>v. quote incorrectly</td></tr>
 <tr><td>unquote</td><td>ûnquōte</td><td>un-quote</td><td>ûn-quōte</td><td>v. to close a quotation</td></tr>
-<tr><td>quota</td><td>quōtå</td><td>quota</td><td>quōtå</td><td>n. a limited quantity of something that is allowed<br>n. a proportional share assigned to each participant</td></tr>
-<tr><td>quotidian</td><td>quotidiån</td><td>quotidian</td><td>quotidiån</td><td>a. found in the ordinary course of events</td></tr>
 <tr><td>quran</td><td>qùràn</td><td>quran</td><td>qùràn</td><td>n. the sacred writings of Islam</td></tr>
 <tr><td>quranic</td><td>qùrànic</td><td>quran-ic</td><td>qùràn-ic</td><td>a. of or relating to the Quran</td></tr>
 </tbody>

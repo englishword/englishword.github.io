@@ -2,8 +2,8 @@
 title: "H 开头的单词"
 letter: h
 lang: zh
-count: 2043
-description: "2043 个 H 开头的英语单词,含 IPS 音形标注、ISM 词素划分与 IPSM 记忆符号。"
+count: 2019
+description: "2019 个 H 开头的英语单词,含 IPS 音形标注、ISM 词素划分与 IPSM 记忆符号。"
 back_label: "← 返回词库索引"
 hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 ---
@@ -11,7 +11,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <nav class="az-nav" aria-label="A-Z">
 <a href="/zh/words/a/">A</a> <a href="/zh/words/b/">B</a> <a href="/zh/words/c/">C</a> <a href="/zh/words/d/">D</a> <a href="/zh/words/e/">E</a> <a href="/zh/words/f/">F</a> <a href="/zh/words/g/">G</a> <strong>H</strong> <a href="/zh/words/i/">I</a> <a href="/zh/words/j/">J</a> <a href="/zh/words/k/">K</a> <a href="/zh/words/l/">L</a> <a href="/zh/words/m/">M</a> <a href="/zh/words/n/">N</a> <a href="/zh/words/o/">O</a> <a href="/zh/words/p/">P</a> <a href="/zh/words/q/">Q</a> <a href="/zh/words/r/">R</a> <a href="/zh/words/s/">S</a> <a href="/zh/words/t/">T</a> <a href="/zh/words/u/">U</a> <a href="/zh/words/v/">V</a> <a href="/zh/words/w/">W</a> <a href="/zh/words/x/">X</a> <a href="/zh/words/y/">Y</a> <a href="/zh/words/z/">Z</a>
 </nav>
-<p>2043 个单词</p>
+<p>2019 个单词</p>
 
 <div class="word-table-scroll" tabindex="0" role="region" aria-label="H 开头的单词">
 <table>
@@ -29,26 +29,29 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rehabilitation</td><td>rėhabilitātio̊n</td><td>re-hab-il-it-at-ion</td><td>rė-hab-il-it-āt-io̊n</td><td>n. 康复, 恢复, 复原</td></tr>
 <tr><td>rehabilitative</td><td>rėhabilitātive</td><td>re-hab-il-it-at-ive</td><td>rė-hab-il-it-āt-ive</td><td>a. 康复的, 使复原的</td></tr>
 <tr><td>rehabilitator</td><td>rėhåbilitāto̊r</td><td>re-hab-il-it-at-or</td><td>rė-håb-il-it-āt-o̊r</td><td>n. 康复师, 修复者</td></tr>
-<tr><td>habile</td><td>habīle</td><td>habil-e</td><td>habīl-e</td><td>a. 熟练的, 灵巧的</td></tr>
-<tr><td>habituate</td><td>habitūāte</td><td>habitu-ate</td><td>habitū-āte</td><td>vt. 使习惯于</td></tr>
+<tr><td>haberdasher</td><td>habe̊rdashe̊r</td><td>haberdash-er</td><td>habe̊rdash-e̊r</td><td>n. 男子服饰经售商, 杂货商人</td></tr>
+<tr><td>haberdashery</td><td>habe̊rdashe̊rẏ</td><td>haberdash-er-y</td><td>habe̊rdash-e̊r-ẏ</td><td>n. 男子服饰用品店</td></tr>
+<tr><td>habile</td><td>habīle</td><td>hab-ile</td><td>hab-īle</td><td>a. 熟练的, 灵巧的</td></tr>
+<tr><td>dishabille</td><td>dishabĩlle</td><td>dis-habille</td><td>dis-habĩlle</td><td>n. 穿着随便, 随便, 便服, 便装</td></tr>
 <tr><td>habit</td><td>habit</td><td>hab-it</td><td>hab-it</td><td>n. 习惯, 习性, 嗜好</td></tr>
-<tr><td>habitude</td><td>habitūde</td><td>habit-ude</td><td>habit-ūde</td><td>n. 习俗, 习惯</td></tr>
 <tr><td>habitable</td><td>habitåble</td><td>hab-it-able</td><td>hab-it-åble</td><td>a. 适于居住的, 可居住的</td></tr>
 <tr><td>habitat</td><td>habitat</td><td>hab-it-at</td><td>hab-it-at</td><td>n. 栖息地, 产地, 生境</td></tr>
-<tr><td>habitue</td><td>håbitūè</td><td>habit-u-e</td><td>håbit-ū-è</td><td>n. 常客</td></tr>
-<tr><td>habit-forming</td><td></td><td>hab-it-forming</td><td></td><td>a. 成习惯的, 上瘾的</td></tr>
 <tr><td>habits</td><td>habits</td><td>hab-it-s</td><td>hab-it-s</td><td></td></tr>
+<tr><td>habitude</td><td>habitūde</td><td>hab-it-ude</td><td>hab-it-ūde</td><td>n. 习俗, 习惯</td></tr>
+<tr><td>habitue</td><td>håbitūè</td><td>hab-it-ue</td><td>håb-it-ūè</td><td>n. 常客</td></tr>
 <tr><td>habitus</td><td>habitůs</td><td>hab-it-us</td><td>hab-it-ůs</td><td>n. 体质, 体型</td></tr>
 <tr><td>habitual</td><td>håbitūål</td><td>hab-it-u-al</td><td>håb-it-ū-ål</td><td>a. 习惯的, 惯常的</td></tr>
-<tr><td>habituated</td><td>habitūātėd</td><td>habit-u-at-ed</td><td>habit-ū-āt-ėd</td><td>v. 使习惯于</td></tr>
+<tr><td>habituate</td><td>habitūāte</td><td>hab-it-u-ate</td><td>hab-it-ū-āte</td><td>vt. 使习惯于</td></tr>
 <tr><td>habitability</td><td>habitåbilitẏ</td><td>hab-it-abil-ity</td><td>hab-it-åbil-itẏ</td><td>n. 可居住性, 适于居住</td></tr>
 <tr><td>habitation</td><td>habitātio̊n</td><td>hab-it-at-ion</td><td>hab-it-āt-io̊n</td><td>n. 居住, 住所</td></tr>
-<tr><td>habituation</td><td>habitūātio̊n</td><td>habit-u-at-ion</td><td>habit-ū-āt-io̊n</td><td>n. 习惯化, 适应</td></tr>
+<tr><td>habit-forming</td><td></td><td>hab-it-form-ing</td><td></td><td>a. 成习惯的, 上瘾的</td></tr>
+<tr><td>habituated</td><td>habitūātėd</td><td>hab-it-u-at-ed</td><td>hab-it-ū-āt-ėd</td><td>v. 使习惯于</td></tr>
+<tr><td>habituation</td><td>habitūātio̊n</td><td>hab-it-u-at-ion</td><td>hab-it-ū-āt-io̊n</td><td>n. 习惯化, 适应</td></tr>
 <tr><td>habitually</td><td>håbitūållẏ</td><td>hab-it-u-al-ly</td><td>håb-it-ū-ål-lẏ</td><td>adv. 习惯性地, 惯常</td></tr>
-<tr><td>cohabit</td><td>cōhabit</td><td>co-habit</td><td>cō-habit</td><td>vi. 同居</td></tr>
-<tr><td>cohabiting</td><td>cōhabiting</td><td>co-habit-ing</td><td>cō-habit-ing</td><td>v. 同居</td></tr>
-<tr><td>cohabitation</td><td>cōhabitātio̊n</td><td>co-habit-at-ion</td><td>cō-habit-āt-io̊n</td><td>n. 同居</td></tr>
-<tr><td>dishabituate</td><td>dishabitūāte</td><td>dis-habit-u-ate</td><td>dis-habit-ū-āte</td><td>vt. 使戒除习惯</td></tr>
+<tr><td>cohabit</td><td>cōhabit</td><td>co-hab-it</td><td>cō-hab-it</td><td>vi. 同居</td></tr>
+<tr><td>cohabiting</td><td>cōhabiting</td><td>co-hab-it-ing</td><td>cō-hab-it-ing</td><td>v. 同居</td></tr>
+<tr><td>cohabitation</td><td>cōhabitātio̊n</td><td>co-hab-it-at-ion</td><td>cō-hab-it-āt-io̊n</td><td>n. 同居</td></tr>
+<tr><td>dishabituate</td><td>dishabitūāte</td><td>dis-hab-it-u-ate</td><td>dis-hab-it-ū-āte</td><td>vt. 使戒除习惯</td></tr>
 <tr><td>inhabit</td><td>inhabit</td><td>in-hab-it</td><td>in-hab-it</td><td>vt. 居住于, 栖息</td></tr>
 <tr><td>inhabitable</td><td>inhabitåble</td><td>in-hab-it-able</td><td>in-hab-it-åble</td><td>a. 可居住的, 适于居住的</td></tr>
 <tr><td>inhabitant</td><td>inhabitånt</td><td>in-hab-it-ant</td><td>in-hab-it-ånt</td><td>n. 居民, 居住者</td></tr>
@@ -56,8 +59,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>microhabitat</td><td>mīcrōhabitat</td><td>micro-hab-it-at</td><td>mīcrō-hab-it-at</td><td>n. 微生物环境, 小栖息地</td></tr>
 <tr><td>uninhabitable</td><td>ûninhabitåble</td><td>un-in-hab-it-able</td><td>ûn-in-hab-it-åble</td><td>a. 不适宜居住的</td></tr>
 <tr><td>uninhabited</td><td>ûninhabitėd</td><td>un-in-hab-it-ed</td><td>ûn-in-hab-it-ėd</td><td>a. 无人居住的</td></tr>
-<tr><td>hacendado</td><td>hāce̊ndàdō</td><td>hacendado</td><td>hāce̊ndàdō</td><td>n. 庄园主, 农场主</td></tr>
-<tr><td>hacienda</td><td>hàciendå</td><td>hacienda</td><td>hàciendå</td><td>n. 大庄园</td></tr>
+<tr><td>hacienda</td><td>hàciendå</td><td>haciend-a</td><td>hàciend-å</td><td>n. 大庄园</td></tr>
+<tr><td>hacendado</td><td>hāce̊ndàdō</td><td>hacend-ad-o</td><td>hāce̊nd-àd-ō</td><td>n. 庄园主, 农场主</td></tr>
 <tr><td>hack</td><td>hack</td><td>hack</td><td>hack</td><td>n. 劈, 砍, 出租车<br>vt. 劈, 砍</td></tr>
 <tr><td>hacked</td><td>hack𝕖ḋ</td><td>hack-ed</td><td>hack-𝕖ḋ</td><td>a. 生气的</td></tr>
 <tr><td>hacker</td><td>hacke̊r</td><td>hack-er</td><td>hack-e̊r</td><td>n. 黑客, 计算机高手</td></tr>
@@ -69,22 +72,24 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hackney</td><td>hacknėy</td><td>hackn-ey</td><td>hackn-ėy</td><td>n. 出租马车, 乘用马</td></tr>
 <tr><td>hackneyed</td><td>hacknėy𝕖d</td><td>hackn-ey-ed</td><td>hackn-ėy-𝕖d</td><td>a. 使用过频的, 陈腐的, 老套的</td></tr>
 <tr><td>haddock</td><td>haddo̊ck</td><td>haddock</td><td>haddo̊ck</td><td>n. 黑线鳕</td></tr>
-<tr><td>hadron</td><td>hadron</td><td>hadron</td><td>hadron</td><td>n. 强子</td></tr>
-<tr><td>hadronic</td><td>hadronic</td><td>hadron-ic</td><td>hadron-ic</td><td>a. 强子的</td></tr>
-<tr><td>haemoglobin</td><td>h𝕒ēmo̊glōbin</td><td>haemoglobin</td><td>h𝕒ēmo̊glōbin</td><td>n. 血红蛋白</td></tr>
-<tr><td>haemorrhage</td><td>h𝕒emo̊rr𝕙ȧge</td><td>haemorrhage</td><td>h𝕒emo̊rr𝕙ȧge</td><td>n. 出血, 大出血, 溢血</td></tr>
+<tr><td>hadron</td><td>hadron</td><td>hadr-on</td><td>hadr-on</td><td>n. 强子</td></tr>
+<tr><td>hadronic</td><td>hadronic</td><td>hadr-on-ic</td><td>hadr-on-ic</td><td>a. 强子的</td></tr>
 <tr><td>haematic</td><td>h𝕒ēmatic</td><td>haemat-ic</td><td>h𝕒ēmat-ic</td><td>a. 血的</td></tr>
+<tr><td>haemorrhage</td><td>h𝕒emo̊rr𝕙ȧge</td><td>haem-o-rrhage</td><td>h𝕒em-o̊-rr𝕙ȧge</td><td>n. 出血, 大出血, 溢血</td></tr>
 <tr><td>haemostat</td><td>h𝕒ēmōstat</td><td>haem-o-stat</td><td>h𝕒ēm-ō-stat</td><td>n. 止血器, 止血药</td></tr>
+<tr><td>haemoglobin</td><td>h𝕒ēmo̊glōbin</td><td>haem-o-glob-in</td><td>h𝕒ēm-o̊-glōb-in</td><td>n. 血红蛋白</td></tr>
+<tr><td>haemolytic</td><td>h𝕒ēmo̊lẏtic</td><td>haem-o-lyt-ic</td><td>h𝕒ēm-o̊-lẏt-ic</td><td>a. 溶血的, 血球溶解的</td></tr>
 <tr><td>haemophilia</td><td>h𝕒ēmo̊philiå</td><td>haem-o-phil-ia</td><td>h𝕒ēm-o̊-phil-iå</td><td>n. 血友病</td></tr>
+<tr><td>haemorrhagic</td><td>h𝕒emo̊rr𝕙agic</td><td>haem-o-rrhag-ic</td><td>h𝕒em-o̊-rr𝕙ag-ic</td><td>a. 出血的, 出血性的</td></tr>
 <tr><td>hafnium</td><td>hafniům</td><td>hafn-ium</td><td>hafn-iům</td><td>n. 铪(化学元素)</td></tr>
 <tr><td>haft</td><td>haft</td><td>haft</td><td>haft</td><td>n. 柄, 把手<br>vt. 装上柄</td></tr>
 <tr><td>hag</td><td>hag</td><td>hag</td><td>hag</td><td>n. 丑老太婆, 女巫</td></tr>
 <tr><td>haggis</td><td>haggis</td><td>haggis</td><td>haggis</td><td>n. 羊杂碎布丁(苏格兰菜)</td></tr>
 <tr><td>haggle</td><td>haggle</td><td>hagg-le</td><td>hagg-le</td><td>n. 讨价还价, 争论<br>vi. 讨价还价</td></tr>
-<tr><td>haggling</td><td>haggling</td><td>hagg-ling</td><td>hagg-ling</td><td>n. 讨价还价<br>v. 讨价还价(haggle的现在分词)</td></tr>
-<tr><td>haggard</td><td>haggård</td><td>haggard</td><td>haggård</td><td>a. 憔悴的, 形容枯槁的</td></tr>
+<tr><td>haggling</td><td>haggling</td><td>hagg-l-ing</td><td>hagg-l-ing</td><td>n. 讨价还价<br>v. 讨价还价(haggle的现在分词)</td></tr>
+<tr><td>haggard</td><td>haggård</td><td>hagg-ard</td><td>hagg-ård</td><td>a. 憔悴的, 形容枯槁的</td></tr>
 <tr><td>hah</td><td>hà𝕙</td><td>hah</td><td>hà𝕙</td><td>int. 哈, 嘿</td></tr>
-<tr><td>haiku</td><td>haīkū</td><td>haiku</td><td>haīkū</td><td>n. 俳句</td></tr>
+<tr><td>haiku</td><td>haīkū</td><td>hai-ku</td><td>haī-kū</td><td>n. 俳句</td></tr>
 <tr><td>hail</td><td>hāil</td><td>hail</td><td>hāil</td><td>n. 冰雹, 欢呼<br>vt. 向...欢呼, 招呼<br>vi. 下冰雹</td></tr>
 <tr><td>hailed</td><td>hāil𝕖d</td><td>hail-ed</td><td>hāil-𝕖d</td><td></td></tr>
 <tr><td>hailing</td><td>hāiling</td><td>hail-ing</td><td>hāil-ing</td><td></td></tr>
@@ -116,11 +121,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hairlessness</td><td>hāirlėssnėss</td><td>hair-less-ness</td><td>hāir-lėss-nėss</td><td>n. 无毛, 秃发</td></tr>
 <tr><td>haircuts</td><td>hāircûts</td><td>hair-cut-s</td><td>hāir-cût-s</td><td></td></tr>
 <tr><td>hairbreadth</td><td>hāirbrèadth</td><td>hair-bread-th</td><td>hāir-brèad-th</td><td>n. 一发之差<br>a. 间不容发的</td></tr>
-<tr><td>haitian</td><td>hāitiån</td><td>hait-ian</td><td>hāit-iån</td><td>n. 海地人<br>a. 海地的</td></tr>
+<tr><td>mohair</td><td>mōhāir</td><td>mo-hair</td><td>mō-hāir</td><td>n. 马海毛</td></tr>
 <tr><td>Haiti</td><td>Hāiti</td><td>Haiti</td><td>Hāiti</td><td>n. 海地</td></tr>
+<tr><td>haitian</td><td>hāitiån</td><td>hait-ian</td><td>hāit-iån</td><td>n. 海地人<br>a. 海地的</td></tr>
 <tr><td>hajj</td><td>hajj</td><td>hajj</td><td>hajj</td><td>n. 麦加朝圣（伊斯兰教五功之一）</td></tr>
 <tr><td>hake</td><td>hāke</td><td>hake</td><td>hāke</td><td>n. 狗鳕</td></tr>
 <tr><td>halal</td><td>hålàl</td><td>hal-al</td><td>hål-àl</td><td>a. 清真的<br>n. 清真食品</td></tr>
+<tr><td>halide</td><td>halīde</td><td>hal-ide</td><td>hal-īde</td><td>n. 卤化物<br>a. 卤化物的</td></tr>
+<tr><td>halite</td><td>halīte</td><td>hal-ite</td><td>hal-īte</td><td>n. 岩盐</td></tr>
 <tr><td>exhale</td><td>exhāle</td><td>ex-hale</td><td>ex-hāle</td><td>v. 呼气, 呼出</td></tr>
 <tr><td>exhaled</td><td>exhāl𝕖d</td><td>ex-hal-ed</td><td>ex-hāl-𝕖d</td><td>v. 呼出, 呼气</td></tr>
 <tr><td>exhalation</td><td>exhålātio̊n</td><td>ex-hal-at-ion</td><td>ex-hål-āt-io̊n</td><td>n. 呼气, 蒸发</td></tr>
@@ -138,58 +146,55 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>halfdozen</td><td>hà𝕝fdôze̊n</td><td>half-dozen</td><td>hà𝕝f-dôze̊n</td><td>n. 半打, 六个</td></tr>
 <tr><td>halved</td><td>hà𝕝v𝕖d</td><td>halv-ed</td><td>hà𝕝v-𝕖d</td><td>vt. 将…减半, 平分</td></tr>
 <tr><td>halves</td><td>hàlv𝕖ṡ</td><td>halv-es</td><td>hàlv-𝕖ṡ</td><td></td></tr>
+<tr><td>half-hour</td><td>hà𝕝f-𝕙òur</td><td>half-hour</td><td>hà𝕝f-𝕙òur</td><td></td></tr>
 <tr><td>halfpipe</td><td>hà𝕝fpīpe</td><td>half-pipe</td><td>hà𝕝f-pīpe</td><td>n. U型滑道, 半管(滑板运动场地)</td></tr>
 <tr><td>half-time</td><td></td><td>half-time</td><td></td><td>n. 中场休息</td></tr>
 <tr><td>halftime</td><td>hà𝕝ftīme</td><td>half-time</td><td>hà𝕝f-tīme</td><td>n. 中场休息</td></tr>
 <tr><td>halftone</td><td>hà𝕝ftōne</td><td>half-tone</td><td>hà𝕝f-tōne</td><td>n. 网板, 半色调</td></tr>
 <tr><td>halfway</td><td>hà𝕝fwāy</td><td>half-way</td><td>hà𝕝f-wāy</td><td>a. 中途的, 不彻底的<br>adv. 半路地, 在中途</td></tr>
 <tr><td>halfhearted</td><td>hà𝕝fh𝕖àrtėd</td><td>half-heart-ed</td><td>hà𝕝f-h𝕖àrt-ėd</td><td>a. 不热心的, 敷衍的</td></tr>
+<tr><td>half-hours</td><td>hà𝕝f-𝕙òurṡ</td><td>half-hour-s</td><td>hà𝕝f-𝕙òur-ṡ</td><td></td></tr>
 <tr><td>halftimes</td><td>hà𝕝ftīm𝕖ṡ</td><td>half-time-s</td><td>hà𝕝f-tīm𝕖-ṡ</td><td></td></tr>
 <tr><td>behalf</td><td>bėhàlf</td><td>be-half</td><td>bė-hàlf</td><td>n. 利益, 代表</td></tr>
 <tr><td>behalves</td><td>bėhàlv𝕖ṡ</td><td>be-halv-es</td><td>bė-hàlv-𝕖ṡ</td><td></td></tr>
-<tr><td>halibut</td><td>halibůt</td><td>halibut</td><td>halibůt</td><td>n. 大比目鱼</td></tr>
-<tr><td>halide</td><td>halīde</td><td>halide</td><td>halīde</td><td>n. 卤化物<br>a. 卤化物的</td></tr>
-<tr><td>halite</td><td>halīte</td><td>halit-e</td><td>halīt-e</td><td>n. 岩盐</td></tr>
+<tr><td>halibut</td><td>halibůt</td><td>hali-but</td><td>hali-bůt</td><td>n. 大比目鱼</td></tr>
 <tr><td>halitosis</td><td>halitōsis</td><td>halit-osis</td><td>halit-ōsis</td><td>n. 口臭</td></tr>
 <tr><td>hall</td><td>hãll</td><td>hall</td><td>hãll</td><td>n. 大厅, 礼堂, 走廊, 门厅</td></tr>
 <tr><td>hallmark</td><td>hãllmàrk</td><td>hall-mark</td><td>hãll-màrk</td><td>n. 标志, 特征, 品质证明</td></tr>
 <tr><td>halls</td><td>hãllṡ</td><td>hall-s</td><td>hãll-ṡ</td><td></td></tr>
 <tr><td>hallway</td><td>hãllwāy</td><td>hall-way</td><td>hãll-wāy</td><td>n. 走廊, 过道</td></tr>
 <tr><td>hallways</td><td>hãllwāyṡ</td><td>hall-way-s</td><td>hãll-wāy-ṡ</td><td></td></tr>
-<tr><td>hallucinate</td><td>hållūcināte</td><td>hall-u-cin-ate</td><td>håll-ū-cin-āte</td><td>v. 产生幻觉</td></tr>
-<tr><td>hallucinogen</td><td>hållūcino̊ge̊n</td><td>hall-u-cin-o-gen</td><td>håll-ū-cin-o̊-ge̊n</td><td>n. 致幻剂</td></tr>
-<tr><td>hallucination</td><td>hållūcinātio̊n</td><td>hall-u-cin-at-ion</td><td>håll-ū-cin-āt-io̊n</td><td>n. 幻觉</td></tr>
-<tr><td>hallucinatory</td><td>hållūcinåto̊rẏ</td><td>hall-u-cin-at-ory</td><td>håll-ū-cin-åt-o̊rẏ</td><td>a. 幻觉的, 引起幻觉的</td></tr>
-<tr><td>hallucinogenic</td><td>hållūcinōgenic</td><td>hall-u-cin-o-gen-ic</td><td>håll-ū-cin-ō-gen-ic</td><td>a. 致幻的</td></tr>
-<tr><td>hallelujah</td><td>hallėlūjå𝕙</td><td>hallelujah</td><td>hallėlūjå𝕙</td><td>n. 赞美上帝的颂歌</td></tr>
-<tr><td>hallo</td><td>hallō</td><td>hallo</td><td>hallō</td><td>interj. 嘿, 喂, 哈罗</td></tr>
-<tr><td>hallowed</td><td>hallōw𝕖d</td><td>hallo-wed</td><td>hallō-w𝕖d</td><td>a. 神圣的</td></tr>
+<tr><td>hallelujah</td><td>hallėlūjå𝕙</td><td>hallel-u-jah</td><td>hallėl-ū-jå𝕙</td><td>n. 赞美上帝的颂歌</td></tr>
+<tr><td>alleluia</td><td>allėlūiå</td><td>allel-u-ia</td><td>allėl-ū-iå</td><td>int. 哈利路亚</td></tr>
 <tr><td>halloo</td><td>halloo</td><td>halloo</td><td>halloo</td><td>interj. 嘿, 嗬<br>v. 高呼, 高声喊叫</td></tr>
 <tr><td>hallow</td><td>hallōw</td><td>hallow</td><td>hallōw</td><td>vt. 使神圣, 尊敬</td></tr>
+<tr><td>hallowed</td><td>hallōw𝕖d</td><td>hallow-ed</td><td>hallōw-𝕖d</td><td>a. 神圣的</td></tr>
 <tr><td>Halloween</td><td>Hallōwēen</td><td>Hallow-een</td><td>Hallōw-ēen</td><td>n. 万圣节前夜</td></tr>
 <tr><td>Halloweens</td><td>Hallōwēenṡ</td><td>Hallow-een-s</td><td>Hallōw-ēen-ṡ</td><td></td></tr>
+<tr><td>hallucinate</td><td>hållūcināte</td><td>hallucin-ate</td><td>hållūcin-āte</td><td>v. 产生幻觉</td></tr>
 <tr><td>hallucinated</td><td>hållūcinātėd</td><td>hallucin-at-ed</td><td>hållūcin-āt-ėd</td><td>v. 使产生幻觉( hallucinate的过去式和过去分词 )</td></tr>
+<tr><td>hallucinogen</td><td>hållūcino̊ge̊n</td><td>hallucin-o-gen</td><td>hållūcin-o̊-ge̊n</td><td>n. 致幻剂</td></tr>
+<tr><td>hallucination</td><td>hållūcinātio̊n</td><td>hallucin-at-ion</td><td>hållūcin-āt-io̊n</td><td>n. 幻觉</td></tr>
+<tr><td>hallucinatory</td><td>hållūcinåto̊rẏ</td><td>hallucin-at-ory</td><td>hållūcin-åt-o̊rẏ</td><td>a. 幻觉的, 引起幻觉的</td></tr>
+<tr><td>hallucinogenic</td><td>hållūcinōgenic</td><td>hallucin-o-gen-ic</td><td>hållūcin-ō-gen-ic</td><td>a. 致幻的</td></tr>
 <tr><td>halo</td><td>hālō</td><td>halo</td><td>hālō</td><td>n. 光环, 晕轮</td></tr>
 <tr><td>haloed</td><td>hālō𝕖d</td><td>halo-ed</td><td>hālō-𝕖d</td><td>a. 带有光环的</td></tr>
 <tr><td>halogen</td><td>halo̊ge̊n</td><td>halo-gen</td><td>halo̊-ge̊n</td><td>n. 卤素</td></tr>
 <tr><td>halon</td><td>hālon</td><td>halon</td><td>hālon</td><td>n. 卤代烷 (灭火剂)</td></tr>
-<tr><td>haloperidol</td><td>halo̊peridol</td><td>haloperidol</td><td>halo̊peridol</td><td>n. 氟哌啶醇</td></tr>
+<tr><td>haloperidol</td><td>halo̊peridol</td><td>halo-perid-ol</td><td>halo̊-perid-ol</td><td>n. 氟哌啶醇</td></tr>
 <tr><td>halt</td><td>hãlt</td><td>halt</td><td>hãlt</td><td>n. 停止, 暂停<br>v. 停止, 使停止</td></tr>
 <tr><td>halter</td><td>hãlte̊r</td><td>halt-er</td><td>hãlt-e̊r</td><td>n. 缰绳, 笼头</td></tr>
 <tr><td>halting</td><td>hãlting</td><td>halt-ing</td><td>hãlt-ing</td><td>a. 犹豫的, 蹒跚的</td></tr>
 <tr><td>haltingly</td><td>hãltinglẏ</td><td>halt-ing-ly</td><td>hãlt-ing-lẏ</td><td>adv. 踌躇地, 结结巴巴地, 迟疑不决地</td></tr>
-<tr><td>halyard</td><td>halyàrd</td><td>halyard</td><td>halyàrd</td><td>n. 吊索, 升降索</td></tr>
+<tr><td>halyard</td><td>halyàrd</td><td>hal-yard</td><td>hal-yàrd</td><td>n. 吊索, 升降索</td></tr>
 <tr><td>ham</td><td>ham</td><td>ham</td><td>ham</td><td>n. 火腿</td></tr>
 <tr><td>hamlet</td><td>hamlėt</td><td>ham-let</td><td>ham-lėt</td><td>n. 小村庄</td></tr>
-<tr><td>hamper</td><td>hampe̊r</td><td>ham-per</td><td>ham-pe̊r</td><td>n. 食篮, 阻碍物<br>vt. 阻碍, 妨碍</td></tr>
 <tr><td>hams</td><td>hamṡ</td><td>ham-s</td><td>ham-ṡ</td><td></td></tr>
 <tr><td>hammy</td><td>hammẏ</td><td>hamm-y</td><td>hamm-ẏ</td><td>a. 表演过火的, 夸张的</td></tr>
-<tr><td>hampered</td><td>hampe̊r𝕖d</td><td>ham-per-ed</td><td>ham-pe̊r-𝕖d</td><td>v. 妨碍, 阻碍</td></tr>
 <tr><td>hamstring</td><td>hamstring</td><td>ham-str-ing</td><td>ham-str-ing</td><td>n. 腿筋, 腘绳肌腱<br>v. 使瘫痪, 削弱</td></tr>
-<tr><td>abrahamic</td><td>ābråhamic</td><td>a-bra-ham-ic</td><td>ā-brå-ham-ic</td><td>a. 亚伯拉罕的, 亚伯拉罕诸教的</td></tr>
 <tr><td>hamburger</td><td>hambůrge̊r</td><td>ham-burg-er</td><td>ham-bůrg-e̊r</td><td>n. 汉堡包</td></tr>
 <tr><td>hamburgers</td><td>hambůrge̊rṡ</td><td>ham-burg-er-s</td><td>ham-bůrg-e̊r-ṡ</td><td></td></tr>
-<tr><td>hamiltonian</td><td>hamiltōniån</td><td>hamilt-on-ian</td><td>hamilt-ōn-iån</td><td>a. 汉密尔顿的, 汉密尔顿式的</td></tr>
+<tr><td>hamiltonian</td><td>hamiltōniån</td><td>hamilton-ian</td><td>hamiltōn-iån</td><td>a. 汉密尔顿的, 汉密尔顿式的</td></tr>
 <tr><td>hamlin</td><td>hamlin</td><td>hamlin</td><td>hamlin</td><td>n. 哈姆林(姓)</td></tr>
 <tr><td>hammer</td><td>hamme̊r</td><td>hamm-er</td><td>hamm-e̊r</td><td>n. 锤子<br>vt. 锤击, 敲打</td></tr>
 <tr><td>hammered</td><td>hamme̊r𝕖d</td><td>hamm-er-ed</td><td>hamm-e̊r-𝕖d</td><td>a. 锤打的, 锻造的</td></tr>
@@ -201,9 +206,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hammock</td><td>hammo̊ck</td><td>hammock</td><td>hammo̊ck</td><td>n. 吊床</td></tr>
 <tr><td>hammocks</td><td>hammo̊cks</td><td>hammock-s</td><td>hammo̊ck-s</td><td></td></tr>
 <tr><td>Hampshire</td><td>Hampshi̊re</td><td>Hamp-shire</td><td>Hamp-shi̊re</td><td>n. 汉普郡(英国)</td></tr>
+<tr><td>hamper</td><td>hampe̊r</td><td>hamper</td><td>hampe̊r</td><td>n. 食篮, 阻碍物<br>vt. 阻碍, 妨碍</td></tr>
+<tr><td>hampered</td><td>hampe̊r𝕖d</td><td>hamper-ed</td><td>hampe̊r-𝕖d</td><td>v. 妨碍, 阻碍</td></tr>
 <tr><td>unhampered</td><td>ûnhampe̊r𝕖d</td><td>un-hamper-ed</td><td>ûn-hampe̊r-𝕖d</td><td>a. 无妨碍的, 无阻碍的</td></tr>
-<tr><td>hamster</td><td>hamste̊r</td><td>hamst-er</td><td>hamst-e̊r</td><td>n. 仓鼠</td></tr>
-<tr><td>hamsters</td><td>hamste̊rṡ</td><td>hamst-er-s</td><td>hamst-e̊r-ṡ</td><td></td></tr>
+<tr><td>hamster</td><td>hamste̊r</td><td>hamster</td><td>hamste̊r</td><td>n. 仓鼠</td></tr>
+<tr><td>hamsters</td><td>hamste̊rṡ</td><td>hamster-s</td><td>hamste̊r-ṡ</td><td></td></tr>
 <tr><td>enhance</td><td>ėnhance</td><td>en-hance</td><td>ėn-hance</td><td>vt. 提高, 加强, 增加</td></tr>
 <tr><td>enhanced</td><td>enhanc𝕖ḋ</td><td>en-hanc-ed</td><td>en-hanc-𝕖ḋ</td><td>a. 增强的, 提高的</td></tr>
 <tr><td>enhancer</td><td>enhance̊r</td><td>en-hanc-er</td><td>en-hanc-e̊r</td><td>n. 增强子, 增强剂</td></tr>
@@ -228,8 +235,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>handgun</td><td>handgûn</td><td>hand-gun</td><td>hand-gûn</td><td>n. 手枪</td></tr>
 <tr><td>handhold</td><td>handhōld</td><td>hand-hold</td><td>hand-hōld</td><td>n. 握把, 把手</td></tr>
 <tr><td>handing</td><td>handing</td><td>hand-ing</td><td>hand-ing</td><td></td></tr>
+<tr><td>hankie</td><td>hankie</td><td>hank-ie</td><td>hank-ie</td><td>n. 手帕（handkerchief的简称）</td></tr>
 <tr><td>handle</td><td>handle</td><td>hand-le</td><td>hand-le</td><td>n. 把手, 柄<br>vt. 处理, 操作</td></tr>
-<tr><td>handling</td><td>handling</td><td>hand-ling</td><td>hand-ling</td><td>n. 处理, 操作</td></tr>
 <tr><td>handmade</td><td>handmāde</td><td>hand-made</td><td>hand-māde</td><td>a. 手工的, 手制的</td></tr>
 <tr><td>handmaid</td><td>handmāid</td><td>hand-maid</td><td>hand-māid</td><td>n. 侍女, 女仆</td></tr>
 <tr><td>handoff</td><td>handoff</td><td>hand-off</td><td>hand-off</td><td>n. 交接, 移交</td></tr>
@@ -249,6 +256,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>handwash</td><td>handwãsh</td><td>hand-wash</td><td>hand-wãsh</td><td>v. 手洗</td></tr>
 <tr><td>handwork</td><td>handwo̊rk</td><td>hand-work</td><td>hand-wo̊rk</td><td>n. 手工</td></tr>
 <tr><td>handy</td><td>handẏ</td><td>hand-y</td><td>hand-ẏ</td><td>a. 便利的, 手边的, 手巧的</td></tr>
+<tr><td>hanky</td><td>hankẏ</td><td>hank-y</td><td>hank-ẏ</td><td>n. 手帕</td></tr>
 <tr><td>handlebar</td><td>handl𝕖bàr</td><td>hand-le-bar</td><td>hand-l𝕖-bàr</td><td>n. 车把, 八字胡</td></tr>
 <tr><td>handicap</td><td>handicap</td><td>hand-i-cap</td><td>hand-i-cap</td><td>n. 障碍, 不利条件<br>vt. 妨碍</td></tr>
 <tr><td>handicraft</td><td>handicràft</td><td>hand-i-craft</td><td>hand-i-cràft</td><td>n. 手工艺, 手艺</td></tr>
@@ -260,10 +268,13 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>handier</td><td>handie̊r</td><td>hand-i-er</td><td>hand-i-e̊r</td><td></td></tr>
 <tr><td>handiest</td><td>handiėst</td><td>hand-i-est</td><td>hand-i-ėst</td><td>a. 最方便的, 最手巧的 (handy的最高级)</td></tr>
 <tr><td>handled</td><td>handl𝕖d</td><td>hand-l-ed</td><td>hand-l-𝕖d</td><td></td></tr>
+<tr><td>handler</td><td>handle̊r</td><td>hand-l-er</td><td>hand-l-e̊r</td><td>n. 处理者, 操作者, 训练师</td></tr>
 <tr><td>handmaiden</td><td>handmāide̊n</td><td>hand-maid-en</td><td>hand-māid-e̊n</td><td>n. 侍女, 女仆</td></tr>
 <tr><td>handpicked</td><td>handpick𝕖ḋ</td><td>hand-pick-ed</td><td>hand-pick-𝕖ḋ</td><td>a. 精心挑选的</td></tr>
 <tr><td>handsomer</td><td>handso̊me̊r</td><td>hand-som-er</td><td>hand-so̊m-e̊r</td><td></td></tr>
 <tr><td>handsomest</td><td>handso̊mėst</td><td>hand-som-est</td><td>hand-so̊m-ėst</td><td></td></tr>
+<tr><td>handwritten</td><td>hand𝕨ritte̊n</td><td>hand-writt-en</td><td>hand-𝕨ritt-e̊n</td><td>a. 手写的</td></tr>
+<tr><td>handling</td><td>handling</td><td>hand-l-ing</td><td>hand-l-ing</td><td>n. 处理, 操作</td></tr>
 <tr><td>handshaking</td><td>handshāking</td><td>hand-shak-ing</td><td>hand-shāk-ing</td><td>n. 握手</td></tr>
 <tr><td>handspring</td><td>handspring</td><td>hand-spr-ing</td><td>hand-spr-ing</td><td>n. 手翻, 翻腾</td></tr>
 <tr><td>handwriting</td><td>hand𝕨rīting</td><td>hand-writ-ing</td><td>hand-𝕨rīt-ing</td><td>n. 笔迹, 书法</td></tr>
@@ -273,11 +284,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>handedness</td><td>handėdnėss</td><td>hand-ed-ness</td><td>hand-ėd-nėss</td><td>n. 惯用手（左撇子或右撇子）</td></tr>
 <tr><td>handiness</td><td>handinėss</td><td>hand-i-ness</td><td>hand-i-nėss</td><td>n. 灵巧, 轻便</td></tr>
 <tr><td>handsomeness</td><td>handso̊m𝕖nėss</td><td>hand-some-ness</td><td>hand-so̊m𝕖-nėss</td><td>n. 英俊, 漂亮</td></tr>
-<tr><td>handler</td><td>handle̊r</td><td>hand-le-r</td><td>hand-le̊-r</td><td>n. 处理者, 操作者, 训练师</td></tr>
 <tr><td>handfuls</td><td>handfůlṡ</td><td>hand-ful-s</td><td>hand-fůl-ṡ</td><td></td></tr>
 <tr><td>handles</td><td>handl𝕖ṡ</td><td>hand-le-s</td><td>hand-l𝕖-ṡ</td><td></td></tr>
 <tr><td>handshakes</td><td>handshāk𝕖s</td><td>hand-shake-s</td><td>hand-shāk𝕖-s</td><td></td></tr>
-<tr><td>handwritten</td><td>hand𝕨ritte̊n</td><td>hand-writ-ten</td><td>hand-𝕨rit-te̊n</td><td>a. 手写的</td></tr>
 <tr><td>handiwork</td><td>handiwo̊rk</td><td>hand-i-work</td><td>hand-i-wo̊rk</td><td>n. 手工, 手工艺, 手工</td></tr>
 <tr><td>handicapped</td><td>handicapp𝕖ḋ</td><td>hand-i-capp-ed</td><td>hand-i-capp-𝕖ḋ</td><td>a. 残疾的</td></tr>
 <tr><td>handicapper</td><td>handicappe̊r</td><td>hand-i-capp-er</td><td>hand-i-capp-e̊r</td><td>n. 让赛评定员, 障碍赛裁判</td></tr>
@@ -285,18 +294,16 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>handicaps</td><td>handicaps</td><td>hand-i-cap-s</td><td>hand-i-cap-s</td><td></td></tr>
 <tr><td>backhander</td><td>backhande̊r</td><td>back-hand-er</td><td>back-hand-e̊r</td><td>n. 反手一击, 回扣</td></tr>
 <tr><td>cowhand</td><td>còwhand</td><td>cow-hand</td><td>còw-hand</td><td>n. （美）牧牛工</td></tr>
-<tr><td>evenhandedness</td><td>ēve̊nhandėdnėss</td><td>even-handed-ness</td><td>ēve̊n-handėd-nėss</td><td>n. 公正, 不偏不倚</td></tr>
-<tr><td>evenhandedly</td><td>ēve̊nhandėdlẏ</td><td>even-hand-ed-ly</td><td>ēve̊n-hand-ėd-lẏ</td><td>adv. 公正地, 不偏不倚地</td></tr>
 <tr><td>forehand</td><td>for𝕖hand</td><td>fore-hand</td><td>for𝕖-hand</td><td>n. 正手击球<br>a. 正打的</td></tr>
-<tr><td>mishandled</td><td>mishandl𝕖d</td><td>mis-handl-ed</td><td>mis-handl-𝕖d</td><td>v. 处理不当, 粗暴对待 (mishandle的过去式和过去分词)</td></tr>
+<tr><td>manhandle</td><td>manhandle</td><td>man-hand-le</td><td>man-hand-le</td><td>vt. 人工推动, 粗暴地对待</td></tr>
 <tr><td>mishandle</td><td>mishandle</td><td>mis-hand-le</td><td>mis-hand-le</td><td>vt. 虐待, 胡乱处理</td></tr>
-<tr><td>mishandling</td><td>mishandling</td><td>mis-hand-ling</td><td>mis-hand-ling</td><td>n. 处理不当, 粗暴对待</td></tr>
-<tr><td>nonhandicapped</td><td>nonhandicapp𝕖ḋ</td><td>non-handicapp-ed</td><td>non-handicapp-𝕖ḋ</td><td>a. 非残疾的, 无障碍的</td></tr>
+<tr><td>mishandled</td><td>mishandl𝕖d</td><td>mis-hand-l-ed</td><td>mis-hand-l-𝕖d</td><td>v. 处理不当, 粗暴对待 (mishandle的过去式和过去分词)</td></tr>
+<tr><td>mishandling</td><td>mishandling</td><td>mis-hand-l-ing</td><td>mis-hand-l-ing</td><td>n. 处理不当, 粗暴对待</td></tr>
+<tr><td>nonhandicapped</td><td>nonhandicapp𝕖ḋ</td><td>non-hand-i-capp-ed</td><td>non-hand-i-capp-𝕖ḋ</td><td>a. 非残疾的, 无障碍的</td></tr>
 <tr><td>overhand</td><td>ōve̊rhand</td><td>over-hand</td><td>ōve̊r-hand</td><td>a. 投手的, 过手的<br>adv. 手举手投地<br>vt. 平式缝纫</td></tr>
 <tr><td>underhand</td><td>ûnde̊rhand</td><td>under-hand</td><td>ûnde̊r-hand</td><td>a. 低手的, 秘密的</td></tr>
 <tr><td>underhanded</td><td>ûnde̊rhandėd</td><td>under-hand-ed</td><td>ûnde̊r-hand-ėd</td><td>a. 不光明的, 卑鄙的, 阴险的</td></tr>
 <tr><td>hang</td><td>hang</td><td>hang</td><td>hang</td><td>v. 悬挂, 吊, 绞死, 悬而不决<br>n. 悬挂方式, 诀窍</td></tr>
-<tr><td>hangar</td><td>hangår</td><td>hang-ar</td><td>hang-år</td><td>n. 飞机库, 停机棚</td></tr>
 <tr><td>hangdog</td><td>hangdog</td><td>hang-dog</td><td>hang-dog</td><td>a. 忧愁的, 愧色的</td></tr>
 <tr><td>hanged</td><td>hang𝕖d</td><td>hang-ed</td><td>hang-𝕖d</td><td>v. 绞死, 悬挂</td></tr>
 <tr><td>hanger</td><td>hange̊r</td><td>hang-er</td><td>hang-e̊r</td><td>n. 衣架, 挂钩</td></tr>
@@ -307,14 +314,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hangover</td><td>hangōve̊r</td><td>hang-over</td><td>hang-ōve̊r</td><td>n. 宿醉, 残留物</td></tr>
 <tr><td>hangs</td><td>hangṡ</td><td>hang-s</td><td>hang-ṡ</td><td></td></tr>
 <tr><td>hangings</td><td>hangingṡ</td><td>hang-ing-s</td><td>hang-ing-ṡ</td><td>n. 门帘, 挂帘</td></tr>
+<tr><td>hung</td><td>hûng</td><td>hung</td><td>hûng</td><td>v. 悬挂, 吊起(hang的过去式和过去分词)<br>vt. 绞死</td></tr>
+<tr><td>hungover</td><td>hûngōve̊r</td><td>hung-over</td><td>hûng-ōve̊r</td><td>a. 因宿醉而感到不适的</td></tr>
+<tr><td>hangar</td><td>hangår</td><td>hangar</td><td>hangår</td><td>n. 飞机库, 停机棚</td></tr>
 <tr><td>hank</td><td>hank</td><td>hank</td><td>hank</td><td>n. 一束, 一圈</td></tr>
 <tr><td>hanker</td><td>hanke̊r</td><td>hank-er</td><td>hank-e̊r</td><td>vi. 渴望, 热切希望</td></tr>
-<tr><td>hankering</td><td>hanke̊ring</td><td>hanker-ing</td><td>hanke̊r-ing</td><td>n. 渴望, 切望</td></tr>
-<tr><td>hankie</td><td>hankie</td><td>hank-ie</td><td>hank-ie</td><td>n. 手帕（handkerchief的简称）</td></tr>
-<tr><td>hanky</td><td>hankẏ</td><td>hank-y</td><td>hank-ẏ</td><td>n. 手帕</td></tr>
-<tr><td>Hannibal</td><td>Hannibål</td><td>Hannibal</td><td>Hannibål</td><td>n. 汉尼拔</td></tr>
-<tr><td>hanoverian</td><td>hanōvēriån</td><td>hanov-er-ian</td><td>hanōv-ēr-iån</td><td>a. 汉诺威的, 汉诺威王朝的<br>n. 汉诺威人</td></tr>
-<tr><td>hanseatic</td><td>hansēatic</td><td>hanseat-ic</td><td>hansēat-ic</td><td>a. 汉萨同盟的</td></tr>
+<tr><td>hankering</td><td>hanke̊ring</td><td>hank-er-ing</td><td>hank-e̊r-ing</td><td>n. 渴望, 切望</td></tr>
+<tr><td>Hannibal</td><td>Hannibål</td><td>Hanni-bal</td><td>Hanni-bål</td><td>n. 汉尼拔</td></tr>
+<tr><td>hanoverian</td><td>hanōvēriån</td><td>hanover-ian</td><td>hanōvēr-iån</td><td>a. 汉诺威的, 汉诺威王朝的<br>n. 汉诺威人</td></tr>
+<tr><td>hanseatic</td><td>hansēatic</td><td>hanse-at-ic</td><td>hansē-at-ic</td><td>a. 汉萨同盟的</td></tr>
 <tr><td>hansom</td><td>hanso̊m</td><td>hansom</td><td>hanso̊m</td><td>n. 汉索姆马车（双轮马车）</td></tr>
 <tr><td>hao</td><td>hao</td><td>hao</td><td>hao</td><td>n. 毫(越南货币单位)</td></tr>
 <tr><td>haole</td><td>haolė</td><td>haole</td><td>haolė</td><td>n. 白人(夏威夷语)</td></tr>
@@ -325,7 +333,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>haphazardly</td><td>haphazårdlẏ</td><td>hap-haz-ard-ly</td><td>hap-haz-ård-lẏ</td><td>adv. 随意地, 杂乱地</td></tr>
 <tr><td>mishap</td><td>mishap</td><td>mis-hap</td><td>mis-hap</td><td>n. 不幸之事, 灾祸, 意外</td></tr>
 <tr><td>perhaps</td><td>pe̊rhaps</td><td>per-hap-s</td><td>pe̊r-hap-s</td><td>adv. 也许, 可能</td></tr>
-<tr><td>haploid</td><td>haploid</td><td>haploid</td><td>haploid</td><td>n. 单倍体<br>a. 单倍的</td></tr>
+<tr><td>haploid</td><td>haploid</td><td>hapl-oid</td><td>hapl-oid</td><td>n. 单倍体<br>a. 单倍的</td></tr>
 <tr><td>happen</td><td>happe̊n</td><td>happ-en</td><td>happ-e̊n</td><td>vi. 发生, 碰巧</td></tr>
 <tr><td>happy</td><td>happẏ</td><td>happ-y</td><td>happ-ẏ</td><td>a. 快乐的, 幸福的, 高兴的</td></tr>
 <tr><td>happened</td><td>happe̊n𝕖d</td><td>happ-en-ed</td><td>happ-e̊n-𝕖d</td><td></td></tr>
@@ -343,6 +351,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unhappiness</td><td>ûnhappinėss</td><td>un-happ-i-ness</td><td>ûn-happ-i-nėss</td><td>n. 忧愁, 苦恼</td></tr>
 <tr><td>haptic</td><td>haptic</td><td>hapt-ic</td><td>hapt-ic</td><td>a. 触觉的</td></tr>
 <tr><td>haptics</td><td>haptics</td><td>hapt-ic-s</td><td>hapt-ic-s</td><td>n. 触觉学, 触觉技术</td></tr>
+<tr><td>synapse</td><td>sẏnapse</td><td>syn-apse</td><td>sẏn-apse</td><td>n. 突触, 神经键</td></tr>
+<tr><td>synapsis</td><td>sẏnapsis</td><td>syn-aps-is</td><td>sẏn-aps-is</td><td>n. 突触, 染色体联会</td></tr>
+<tr><td>synaptic</td><td>sẏnaptic</td><td>syn-apt-ic</td><td>sẏn-apt-ic</td><td>a. 突触的</td></tr>
 <tr><td>harangue</td><td>hårangue</td><td>harangue</td><td>hårangue</td><td>n. 长篇大论, 慷慨激昂的演讲<br>vt. 向…高谈阔论</td></tr>
 <tr><td>harass</td><td>hårass</td><td>harass</td><td>hårass</td><td>vt. 使烦恼, 使困苦, 折磨</td></tr>
 <tr><td>harassed</td><td>hårass𝕖ḋ</td><td>harass-ed</td><td>hårass-𝕖ḋ</td><td>a. 受骚扰的, 烦恼的</td></tr>
@@ -354,8 +365,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>harbinger</td><td>hàrbinge̊r</td><td>harbing-er</td><td>hàrbing-e̊r</td><td>n. 先驱, 预兆<br>vt. 预告</td></tr>
 <tr><td>harbor</td><td>hàrbo̊r</td><td>harb-or</td><td>hàrb-o̊r</td><td>n. 港口, 避难所<br>vt. 庇护, 藏匿, 怀有</td></tr>
 <tr><td>harbour</td><td>hàrbo̊ur</td><td>harb-our</td><td>hàrb-o̊ur</td><td>n. 港, 避难所<br>v. 庇护, 藏匿, (使)入港停泊</td></tr>
-<tr><td>harbormaster</td><td>hàrbo̊rmaste̊r</td><td>harbor-mast-er</td><td>hàrbo̊r-mast-e̊r</td><td>n. 港务长</td></tr>
 <tr><td>harbored</td><td>hàrbo̊r𝕖d</td><td>harb-or-ed</td><td>hàrb-o̊r-𝕖d</td><td>v. 心怀, 庇护</td></tr>
+<tr><td>harbormaster</td><td>hàrbo̊rmaste̊r</td><td>harb-or-mast-er</td><td>hàrb-o̊r-mast-e̊r</td><td>n. 港务长</td></tr>
 <tr><td>hard</td><td>hàrd</td><td>hard</td><td>hàrd</td><td>a. 硬的, 困难的, 艰苦的, 坚固的<br>adv. 努力地, 猛烈地</td></tr>
 <tr><td>hardback</td><td>hàrdback</td><td>hard-back</td><td>hàrd-back</td><td>a. 硬封面的<br>n. 精装本</td></tr>
 <tr><td>hardball</td><td>hàrdbãll</td><td>hard-ball</td><td>hàrd-bãll</td><td>n. 硬式棒球, 强硬手段</td></tr>
@@ -388,10 +399,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hardiness</td><td>hàrdinėss</td><td>hard-i-ness</td><td>hàrd-i-nėss</td><td>n. 强壮, 耐劳, 大胆</td></tr>
 <tr><td>foolhardiness</td><td>foolhàrdinėss</td><td>fool-hard-i-ness</td><td>fool-hàrd-i-nėss</td><td>n. 愚勇, 蛮勇</td></tr>
 <tr><td>hare</td><td>hāre</td><td>hare</td><td>hāre</td><td>n. 野兔<br>vi. 飞跑</td></tr>
-<tr><td>haredi</td><td>hàrèdi</td><td>hare-di</td><td>hàrè-di</td><td>n. 哈雷迪犹太教徒(极端正统派)</td></tr>
-<tr><td>haredim</td><td>hàrèdim</td><td>hare-dim</td><td>hàrè-dim</td><td>n. 哈雷迪犹太教徒(超正统派)</td></tr>
 <tr><td>harelip</td><td>hār𝕖lip</td><td>hare-lip</td><td>hār𝕖-lip</td><td>n. 兔唇, 唇裂</td></tr>
 <tr><td>harebrained</td><td>hār𝕖brāin𝕖d</td><td>hare-brain-ed</td><td>hār𝕖-brāin-𝕖d</td><td>a. 轻率的, 欠考虑的</td></tr>
+<tr><td>haredi</td><td>hàrèdi</td><td>hared-i</td><td>hàrèd-i</td><td>n. 哈雷迪犹太教徒(极端正统派)</td></tr>
+<tr><td>haredim</td><td>hàrèdim</td><td>hared-im</td><td>hàrèd-im</td><td>n. 哈雷迪犹太教徒(超正统派)</td></tr>
 <tr><td>harem</td><td>hàrēm</td><td>harem</td><td>hàrēm</td><td>n. 后宫, 妻妾群</td></tr>
 <tr><td>Hari</td><td>Hàri</td><td>Hari</td><td>Hàri</td><td>n. 哈利(男名)</td></tr>
 <tr><td>haricot</td><td>haricot</td><td>haricot</td><td>haricot</td><td>n. 蔬菜炖羊肉, 菜豆</td></tr>
@@ -407,25 +418,25 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>harming</td><td>hàrming</td><td>harm-ing</td><td>hàrm-ing</td><td></td></tr>
 <tr><td>harmless</td><td>hàrmlėss</td><td>harm-less</td><td>hàrm-lėss</td><td>a. 无害的, 无恶意的</td></tr>
 <tr><td>harms</td><td>hàrmṡ</td><td>harm-s</td><td>hàrm-ṡ</td><td></td></tr>
+<tr><td>harmonic</td><td>hàrmonic</td><td>harm-on-ic</td><td>hàrm-on-ic</td><td>a. 和声的, 调和的, 谐波的<br>n. 泛音, 谐波</td></tr>
 <tr><td>harmonious</td><td>hàrmōnio̊us</td><td>harm-on-ious</td><td>hàrm-ōn-io̊us</td><td>a. 和谐的, 和睦的</td></tr>
 <tr><td>harmonise</td><td>hàrmo̊nīṡe</td><td>harm-on-ise</td><td>hàrm-o̊n-īṡe</td><td>vt. 使和谐, 使一致</td></tr>
+<tr><td>harmonium</td><td>hàrmōniům</td><td>harm-on-ium</td><td>hàrm-ōn-iům</td><td>n. 簧风琴</td></tr>
+<tr><td>harmonize</td><td>hàrmo̊nīze</td><td>harm-on-ize</td><td>hàrm-o̊n-īze</td><td>v. 使协调, 使和谐</td></tr>
 <tr><td>harmfully</td><td>hàrmfůllẏ</td><td>harm-ful-ly</td><td>hàrm-fůl-lẏ</td><td>adv. 有害地</td></tr>
 <tr><td>harmlessly</td><td>hàrmlėsslẏ</td><td>harm-less-ly</td><td>hàrm-lėss-lẏ</td><td>adv. 无害地；无恶意地</td></tr>
 <tr><td>harmfulness</td><td>hàrmfůlnėss</td><td>harm-ful-ness</td><td>hàrm-fůl-nėss</td><td>n. 有害；伤害</td></tr>
 <tr><td>harmlessness</td><td>hàrmlėssnėss</td><td>harm-less-ness</td><td>hàrm-lėss-nėss</td><td>n. 无害</td></tr>
 <tr><td>harmony</td><td>hàrmo̊nẏ</td><td>harm-on-y</td><td>hàrm-o̊n-ẏ</td><td>n. 协调, 和睦, 和谐</td></tr>
-<tr><td>harmonium</td><td>hàrmōniům</td><td>harm-o-n-ium</td><td>hàrm-ō-n-iům</td><td>n. 簧风琴</td></tr>
+<tr><td>harmonica</td><td>hàrmonicå</td><td>harm-on-ic-a</td><td>hàrm-on-ic-å</td><td>n. 口琴</td></tr>
+<tr><td>harmonized</td><td>hàrmo̊nīz𝕖d</td><td>harm-on-iz-ed</td><td>hàrm-o̊n-īz-𝕖d</td><td>v. 使和谐, 使协调 (harmonize的过去式和过去分词)<br>a. 和谐的, 协调的</td></tr>
 <tr><td>harmoniously</td><td>hàrmōnio̊uslẏ</td><td>harm-on-ious-ly</td><td>hàrm-ōn-io̊us-lẏ</td><td>adv. 和谐地, 调和地</td></tr>
-<tr><td>disharmonious</td><td>dishàrmōnio̊us</td><td>dis-harmon-ious</td><td>dis-hàrmōn-io̊us</td><td>a. 不调和的, 不和谐的</td></tr>
-<tr><td>disharmony</td><td>dishàrmo̊nẏ</td><td>dis-harmon-y</td><td>dis-hàrmo̊n-ẏ</td><td>n. 不和谐, 不一致, 失调</td></tr>
+<tr><td>harmonization</td><td>hàrmo̊nīzātio̊n</td><td>harm-on-iz-at-ion</td><td>hàrm-o̊n-īz-āt-io̊n</td><td>n. 协调, 融洽</td></tr>
+<tr><td>harmonically</td><td>hàrmonicållẏ</td><td>harm-on-ic-al-ly</td><td>hàrm-on-ic-ål-lẏ</td><td>adv. 调和地, 和声地</td></tr>
+<tr><td>disharmonious</td><td>dishàrmōnio̊us</td><td>dis-harm-on-ious</td><td>dis-hàrm-ōn-io̊us</td><td>a. 不调和的, 不和谐的</td></tr>
+<tr><td>disharmony</td><td>dishàrmo̊nẏ</td><td>dis-harm-on-y</td><td>dis-hàrm-o̊n-ẏ</td><td>n. 不和谐, 不一致, 失调</td></tr>
+<tr><td>philharmonic</td><td>philhàrmonic</td><td>phil-harm-on-ic</td><td>phil-hàrm-on-ic</td><td>a. 爱乐的, 交响乐的<br>n. 交响乐团</td></tr>
 <tr><td>unharmed</td><td>ûnhàrm𝕖d</td><td>un-harm-ed</td><td>ûn-hàrm-𝕖d</td><td>a. 未受伤的, 平安的</td></tr>
-<tr><td>harmonic</td><td>hàrmonic</td><td>harmon-ic</td><td>hàrmon-ic</td><td>a. 和声的, 调和的, 谐波的<br>n. 泛音, 谐波</td></tr>
-<tr><td>harmonize</td><td>hàrmo̊nīze</td><td>harmon-ize</td><td>hàrmo̊n-īze</td><td>v. 使协调, 使和谐</td></tr>
-<tr><td>harmonized</td><td>hàrmo̊nīz𝕖d</td><td>harmon-iz-ed</td><td>hàrmo̊n-īz-𝕖d</td><td>v. 使和谐, 使协调 (harmonize的过去式和过去分词)<br>a. 和谐的, 协调的</td></tr>
-<tr><td>harmonization</td><td>hàrmo̊nīzātio̊n</td><td>harmon-iz-at-ion</td><td>hàrmo̊n-īz-āt-io̊n</td><td>n. 协调, 融洽</td></tr>
-<tr><td>harmonica</td><td>hàrmonicå</td><td>har-m-on-ica</td><td>hàr-m-on-icå</td><td>n. 口琴</td></tr>
-<tr><td>harmonically</td><td>hàrmonicållẏ</td><td>harmon-ic-al-ly</td><td>hàrmon-ic-ål-lẏ</td><td>adv. 调和地, 和声地</td></tr>
-<tr><td>philharmonic</td><td>philhàrmonic</td><td>phil-harmon-ic</td><td>phil-hàrmon-ic</td><td>a. 爱乐的, 交响乐的<br>n. 交响乐团</td></tr>
 <tr><td>harness</td><td>hàrnėss</td><td>har-ness</td><td>hàr-nėss</td><td>n. 马具, 挽具<br>vt. 利用, 驾驭</td></tr>
 <tr><td>harnessing</td><td>hàrnėssing</td><td>har-ness-ing</td><td>hàr-nėss-ing</td><td>v. 利用, 治理</td></tr>
 <tr><td>harp</td><td>hàrp</td><td>harp</td><td>hàrp</td><td>n. 竖琴<br>vi. 弹奏竖琴, 唠叨</td></tr>
@@ -436,10 +447,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>harpoon</td><td>hàrpoon</td><td>harp-oon</td><td>hàrp-oon</td><td>n. 鱼叉<br>vt. 用鱼叉叉, 用鱼叉捕获</td></tr>
 <tr><td>harpsichord</td><td>hàrpsic𝕙ord</td><td>harp-si-chord</td><td>hàrp-si-c𝕙ord</td><td>n. 拨弦古钢琴</td></tr>
 <tr><td>harpsichordist</td><td>hàrpsic𝕙ordist</td><td>harp-si-chord-ist</td><td>hàrp-si-c𝕙ord-ist</td><td>n. 演奏大键琴者</td></tr>
+<tr><td>arpeggio</td><td>àrpeggiō</td><td>arp-eggi-o</td><td>àrp-eggi-ō</td><td>n. 琶音</td></tr>
 <tr><td>harry</td><td>harrẏ</td><td>harr-y</td><td>harr-ẏ</td><td>vt. 掠夺, 使苦恼, 强使前行, 折磨, 骚扰</td></tr>
-<tr><td>harridan</td><td>harridån</td><td>harr-id-an</td><td>harr-id-ån</td><td>n. 凶恶的老妇, 丑婆, 鬼婆</td></tr>
 <tr><td>harried</td><td>harri𝕖d</td><td>harr-i-ed</td><td>harr-i-𝕖d</td><td>a. 受骚扰的, 疲惫的</td></tr>
 <tr><td>harrier</td><td>harrie̊r</td><td>harr-i-er</td><td>harr-i-e̊r</td><td>n. 猎兔犬, 越野赛跑者, 骚扰者</td></tr>
+<tr><td>harridan</td><td>harridån</td><td>harr-id-an</td><td>harr-id-ån</td><td>n. 凶恶的老妇, 丑婆, 鬼婆</td></tr>
 <tr><td>harrow</td><td>harrōw</td><td>harrow</td><td>harrōw</td><td>n. 耙<br>vt. 耙地, 使苦恼</td></tr>
 <tr><td>harrowing</td><td>harrōwing</td><td>harrow-ing</td><td>harrōw-ing</td><td>a. 令人痛苦的, 悲惨的</td></tr>
 <tr><td>harsh</td><td>hàrsh</td><td>harsh</td><td>hàrsh</td><td>a. 粗糙的, 严厉的, 刺耳的</td></tr>
@@ -448,21 +460,20 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>harshly</td><td>hàrshlẏ</td><td>harsh-ly</td><td>hàrsh-lẏ</td><td>adv. 粗暴地, 严厉地</td></tr>
 <tr><td>harshness</td><td>hàrshnėss</td><td>harsh-ness</td><td>hàrsh-nėss</td><td>n. 粗糙, 严厉, 苛刻</td></tr>
 <tr><td>hart</td><td>hàrt</td><td>hart</td><td>hàrt</td><td>n. 雄赤鹿</td></tr>
-<tr><td>Harvard</td><td>Hàrvård</td><td>Harvard</td><td>Hàrvård</td><td>n. 哈佛大学</td></tr>
 <tr><td>harvest</td><td>hàrvėst</td><td>harv-est</td><td>hàrv-ėst</td><td>n. 收获, 成果<br>v. 收割, 收获</td></tr>
 <tr><td>harvestable</td><td>hàrvėståble</td><td>harv-est-able</td><td>hàrv-ėst-åble</td><td>a. 可收获的, 可采收的</td></tr>
 <tr><td>harvested</td><td>hàrvėstėd</td><td>harv-est-ed</td><td>hàrv-ėst-ėd</td><td>a. 收获的, 采集的</td></tr>
 <tr><td>harvester</td><td>hàrvėste̊r</td><td>harv-est-er</td><td>hàrv-ėst-e̊r</td><td>n. 收获者, 收割机</td></tr>
 <tr><td>harvesting</td><td>hàrvėsting</td><td>harv-est-ing</td><td>hàrv-ėst-ing</td><td>n. 收割, 收获</td></tr>
-<tr><td>has</td><td>haṡ</td><td>has</td><td>haṡ</td><td>v. 有(have的第三人称单数)</td></tr>
+<tr><td>Harvard</td><td>Hàrvård</td><td>Harvard</td><td>Hàrvård</td><td>n. 哈佛大学</td></tr>
 <tr><td>hash</td><td>hash</td><td>hash</td><td>hash</td><td>n. 剁碎的食物, 杂烩<br>vt. 切碎</td></tr>
 <tr><td>rehash</td><td>rėhash</td><td>re-hash</td><td>rė-hash</td><td>vt. 重复, 改头换面地重述<br>n. 改头换面的作品</td></tr>
 <tr><td>rehashing</td><td>rėhashing</td><td>re-hash-ing</td><td>rė-hash-ing</td><td>v. 重述, 翻新</td></tr>
 <tr><td>hasidic</td><td>håsidic</td><td>hasid-ic</td><td>håsid-ic</td><td>a. 哈西德派的, 哈西德派教徒的</td></tr>
+<tr><td>hassidic</td><td>hassidic</td><td>hassid-ic</td><td>hassid-ic</td><td>a. 哈西德派的(犹太教)</td></tr>
 <tr><td>hasp</td><td>hasp</td><td>hasp</td><td>hasp</td><td>n. 搭扣<br>vt. 把搭扣扣上</td></tr>
-<tr><td>hassled</td><td>hassl𝕖d</td><td>hassl-ed</td><td>hassl-𝕖d</td><td>v. 不断烦扰( hassle的过去式和过去分词 )</td></tr>
 <tr><td>hassle</td><td>hassle</td><td>hass-le</td><td>hass-le</td><td>n. 麻烦, 烦恼<br>v. 烦扰, 争辩</td></tr>
-<tr><td>hassidic</td><td>hassidic</td><td>hass-id-ic</td><td>hass-id-ic</td><td>a. 哈西德派的(犹太教)</td></tr>
+<tr><td>hassled</td><td>hassl𝕖d</td><td>hass-l-ed</td><td>hass-l-𝕖d</td><td>v. 不断烦扰( hassle的过去式和过去分词 )</td></tr>
 <tr><td>hassock</td><td>hasso̊ck</td><td>hassock</td><td>hasso̊ck</td><td>n. 当座凳用的厚垫子, 跪垫, 草丛</td></tr>
 <tr><td>haste</td><td>hāste</td><td>haste</td><td>hāste</td><td>n. 匆忙, 急忙</td></tr>
 <tr><td>hasten</td><td>hāste̊n</td><td>hast-en</td><td>hāst-e̊n</td><td>vt. 催促, 加速<br>vi. 赶紧, 急忙</td></tr>
@@ -479,9 +490,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hateful</td><td>hāt𝕖fůl</td><td>hate-ful</td><td>hāt𝕖-fůl</td><td>a. 可恨的, 讨厌的, 充满仇恨的</td></tr>
 <tr><td>hating</td><td>hāting</td><td>hat-ing</td><td>hāt-ing</td><td></td></tr>
 <tr><td>hatless</td><td>hatlėss</td><td>hat-less</td><td>hat-lėss</td><td>a. 不戴帽子的</td></tr>
-<tr><td>hatmaker</td><td>hatmāke̊r</td><td>hat-maker</td><td>hat-māke̊r</td><td>n. 制帽匠</td></tr>
 <tr><td>hates</td><td>hāt𝕖s</td><td>hate-s</td><td>hāt𝕖-s</td><td></td></tr>
 <tr><td>hats</td><td>hats</td><td>hat-s</td><td>hat-s</td><td></td></tr>
+<tr><td>hatmaker</td><td>hatmāke̊r</td><td>hat-mak-er</td><td>hat-māk-e̊r</td><td>n. 制帽匠</td></tr>
 <tr><td>hatefully</td><td>hāt𝕖fůllẏ</td><td>hate-ful-ly</td><td>hāt𝕖-fůl-lẏ</td><td>adv. 可憎地, 憎恨地</td></tr>
 <tr><td>hatch</td><td>hatch</td><td>hatch</td><td>hatch</td><td>n. 孵化, 舱口<br>vt. 孵, 孵出, 策划<br>vi. 孵化</td></tr>
 <tr><td>hatchback</td><td>hatchback</td><td>hatch-back</td><td>hatch-back</td><td>n. 掀背式汽车, 舱盖式汽车</td></tr>
@@ -508,15 +519,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hausa</td><td>hauså</td><td>hausa</td><td>hauså</td><td>n. 豪萨语（西非语言）</td></tr>
 <tr><td>exhaust</td><td>ėẋhãust</td><td>ex-haust</td><td>ėẋ-hãust</td><td>vt. 耗尽, 使筋疲力尽<br>n. 排气, 废气</td></tr>
 <tr><td>exhausted</td><td>eẋ𝕙ãustėd</td><td>ex-haust-ed</td><td>eẋ-𝕙ãust-ėd</td><td>a. 耗尽的, 疲惫的</td></tr>
+<tr><td>exhaustible</td><td>eẋ𝕙ãustible</td><td>ex-haust-ible</td><td>eẋ-𝕙ãust-ible</td><td>a. 可用完的, 会枯竭的</td></tr>
 <tr><td>exhausting</td><td>eẋ𝕙ãusting</td><td>ex-haust-ing</td><td>eẋ-𝕙ãust-ing</td><td>a. 令人筋疲力尽的</td></tr>
 <tr><td>exhaustion</td><td>eẋ𝕙ãustio̊n</td><td>ex-haust-ion</td><td>eẋ-𝕙ãust-io̊n</td><td>n. 疲惫, 筋疲力尽, 耗尽</td></tr>
 <tr><td>exhaustive</td><td>eẋ𝕙ãustive</td><td>ex-haust-ive</td><td>eẋ-𝕙ãust-ive</td><td>a. 彻底的, 详尽的</td></tr>
 <tr><td>exhausts</td><td>ėẋhãusts</td><td>ex-haust-s</td><td>ėẋ-hãust-s</td><td></td></tr>
-<tr><td>exhaustible</td><td>eẋ𝕙ãustible</td><td>ex-haust-i-ble</td><td>eẋ-𝕙ãust-i-ble</td><td>a. 可用完的, 会枯竭的</td></tr>
 <tr><td>exhaustively</td><td>eẋ𝕙ãustiv𝕖lẏ</td><td>ex-haust-ive-ly</td><td>eẋ-𝕙ãust-iv𝕖-lẏ</td><td>adv. 彻底地, 详尽无遗地</td></tr>
 <tr><td>exhaustiveness</td><td>eẋ𝕙ãustiv𝕖nėss</td><td>ex-haust-ive-ness</td><td>eẋ-𝕙ãust-iv𝕖-nėss</td><td>n. 全面, 详尽</td></tr>
 <tr><td>inexhaustible</td><td>ineẋ𝕙ãustible</td><td>in-ex-haust-ible</td><td>in-eẋ-𝕙ãust-ible</td><td>a. 用不完的, 不知疲倦的</td></tr>
-<tr><td>hauteur</td><td>𝕙aute̊ur</td><td>hauteur</td><td>𝕙aute̊ur</td><td>n. 傲慢；自大</td></tr>
+<tr><td>hauteur</td><td>𝕙aute̊ur</td><td>haut-eur</td><td>𝕙aut-e̊ur</td><td>n. 傲慢；自大</td></tr>
+<tr><td>had</td><td>had</td><td>had</td><td>had</td><td>v. 有(have的过去式)</td></tr>
+<tr><td>has</td><td>haṡ</td><td>has</td><td>haṡ</td><td>v. 有(have的第三人称单数)</td></tr>
 <tr><td>have</td><td>have</td><td>have</td><td>have</td><td>vt. 有, 拥有, 进行<br>aux. 已经</td></tr>
 <tr><td>having</td><td>having</td><td>hav-ing</td><td>hav-ing</td><td></td></tr>
 <tr><td>haven</td><td>hāve̊n</td><td>have-n</td><td>hāve̊-n</td><td>n. 避难所, 港口</td></tr>
@@ -529,18 +542,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>behaviour</td><td>bėhāvio̊ur</td><td>be-hav-i-our</td><td>bė-hāv-i-o̊ur</td><td>n. 行为, 举止</td></tr>
 <tr><td>behavioral</td><td>bėhāvio̊rål</td><td>be-hav-i-or-al</td><td>bė-hāv-i-o̊r-ål</td><td>a. 行为的, 关于行为的</td></tr>
 <tr><td>behavioural</td><td>bėhāvio̊urål</td><td>be-hav-i-our-al</td><td>bė-hāv-i-o̊ur-ål</td><td>a. 行为的</td></tr>
-<tr><td>behavioralist</td><td>bėhāvio̊rålist</td><td>be-hav-ior-al-ist</td><td>bė-hāv-io̊r-ål-ist</td><td>n. 行为主义者</td></tr>
 <tr><td>behaviorism</td><td>bėhāvio̊riṡm</td><td>be-hav-i-or-ism</td><td>bė-hāv-i-o̊r-iṡm</td><td>n. 行为主义</td></tr>
 <tr><td>behaviorist</td><td>bėhāvio̊rist</td><td>be-hav-i-or-ist</td><td>bė-hāv-i-o̊r-ist</td><td>n. 行为主义者</td></tr>
 <tr><td>behaviors</td><td>bėhāvio̊rṡ</td><td>be-hav-i-or-s</td><td>bė-hāv-i-o̊r-ṡ</td><td></td></tr>
+<tr><td>behavioralist</td><td>bėhāvio̊rålist</td><td>be-hav-i-or-al-ist</td><td>bė-hāv-i-o̊r-ål-ist</td><td>n. 行为主义者</td></tr>
 <tr><td>behavioristic</td><td>bėhāvio̊ristic</td><td>be-hav-i-or-ist-ic</td><td>bė-hāv-i-o̊r-ist-ic</td><td>a. 行动主义的</td></tr>
 <tr><td>behaviorally</td><td>bėhāvio̊rållẏ</td><td>be-hav-i-or-al-ly</td><td>bė-hāv-i-o̊r-ål-lẏ</td><td>adv. 行为方面地</td></tr>
 <tr><td>misbehave</td><td>misbėhāve</td><td>mis-be-have</td><td>mis-bė-hāve</td><td>v. (使)行为无礼貌, (使)行为不端</td></tr>
 <tr><td>misbehaving</td><td>misbėhāving</td><td>mis-be-hav-ing</td><td>mis-bė-hāv-ing</td><td>v. 行为不端( misbehave的现在分词 )</td></tr>
 <tr><td>misbehavior</td><td>misbėhāvio̊r</td><td>mis-be-hav-i-or</td><td>mis-bė-hāv-i-o̊r</td><td>n. 不当行为, 行为不端</td></tr>
 <tr><td>misbehaviour</td><td>misbėhāvio̊ur</td><td>mis-be-hav-i-our</td><td>mis-bė-hāv-i-o̊ur</td><td>n. 不良行为</td></tr>
-<tr><td>neurobehavioral</td><td>neūrōbėhāvio̊rål</td><td>neur-o-be-hav-ior-al</td><td>neūr-ō-bė-hāv-io̊r-ål</td><td>a. 神经行为的</td></tr>
-<tr><td>had</td><td>had</td><td>had</td><td>had</td><td>v. 有(have的过去式)</td></tr>
+<tr><td>neurobehavioral</td><td>neūrōbėhāvio̊rål</td><td>neur-o-be-hav-i-or-al</td><td>neūr-ō-bė-hāv-i-o̊r-ål</td><td>a. 神经行为的</td></tr>
 <tr><td>havoc</td><td>havo̊c</td><td>havoc</td><td>havo̊c</td><td>n. 大破坏, 浩劫</td></tr>
 <tr><td>haw</td><td>hãw</td><td>haw</td><td>hãw</td><td>n. 山楂, 吆喝声使向左转, 第三眼睑<br>vt. 使向左转<br>vi. 向左转</td></tr>
 <tr><td>hawthorn</td><td>hãwthorn</td><td>haw-thorn</td><td>hãw-thorn</td><td>n. 山楂</td></tr>
@@ -555,22 +567,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>Hayes</td><td>Hāy𝕖ṡ</td><td>Hay-es</td><td>Hāy-𝕖ṡ</td><td>n. 海斯(姓)</td></tr>
 <tr><td>hayfield</td><td>hāyfiēld</td><td>hay-field</td><td>hāy-fiēld</td><td>n. 草田</td></tr>
 <tr><td>hayloft</td><td>hāyloft</td><td>hay-loft</td><td>hāy-loft</td><td>n. 干草棚, 干草仓</td></tr>
-<tr><td>haymaker</td><td>hāymāke̊r</td><td>hay-maker</td><td>hāy-māke̊r</td><td>n. 干草机, 强力一击</td></tr>
 <tr><td>hayride</td><td>hāyrīde</td><td>hay-ride</td><td>hāy-rīde</td><td>n. 乘干草车出游</td></tr>
 <tr><td>hays</td><td>hāyṡ</td><td>hay-s</td><td>hāy-ṡ</td><td></td></tr>
 <tr><td>hayseed</td><td>hāysēed</td><td>hay-seed</td><td>hāy-sēed</td><td>n. 乡下佬, 乡巴佬</td></tr>
 <tr><td>haystack</td><td>hāystack</td><td>hay-stack</td><td>hāy-stack</td><td>n. 干草堆</td></tr>
 <tr><td>haywire</td><td>hāywīre</td><td>hay-wire</td><td>hāy-wīre</td><td>a. 混乱的, 出了毛病的</td></tr>
+<tr><td>haymaker</td><td>hāymāke̊r</td><td>hay-mak-er</td><td>hāy-māk-e̊r</td><td>n. 干草机, 强力一击</td></tr>
 <tr><td>hazard</td><td>hazård</td><td>haz-ard</td><td>haz-ård</td><td>n. 危险, 风险<br>vt. 冒…的危险</td></tr>
-<tr><td>hazing</td><td>hāzing</td><td>haz-ing</td><td>hāz-ing</td><td>n. 欺凌, 戏弄(新生等)</td></tr>
-<tr><td>hazy</td><td>hāzẏ</td><td>haz-y</td><td>hāz-ẏ</td><td>a. 朦胧的, 模糊的</td></tr>
-<tr><td>haziness</td><td>hāzinėss</td><td>haz-i-ness</td><td>hāz-i-nėss</td><td>n. 朦胧, 模糊</td></tr>
 <tr><td>hazardous</td><td>hazårdo̊us</td><td>haz-ard-ous</td><td>haz-ård-o̊us</td><td>a. 危险的, 冒险的</td></tr>
 <tr><td>biohazard</td><td>bīōhazård</td><td>bio-haz-ard</td><td>bīō-haz-ård</td><td>n. 生物危害</td></tr>
 <tr><td>haze</td><td>hāze</td><td>haze</td><td>hāze</td><td>n. 薄雾, 阴霾<br>v. 使变朦胧</td></tr>
+<tr><td>hazing</td><td>hāzing</td><td>haz-ing</td><td>hāz-ing</td><td>n. 欺凌, 戏弄(新生等)</td></tr>
+<tr><td>hazy</td><td>hāzẏ</td><td>haz-y</td><td>hāz-ẏ</td><td>a. 朦胧的, 模糊的</td></tr>
+<tr><td>hazily</td><td>hāzilẏ</td><td>haz-i-ly</td><td>hāz-i-lẏ</td><td>adv. 朦胧地, 模糊地</td></tr>
+<tr><td>haziness</td><td>hāzinėss</td><td>haz-i-ness</td><td>hāz-i-nėss</td><td>n. 朦胧, 模糊</td></tr>
 <tr><td>hazel</td><td>hāze̊l</td><td>hazel</td><td>hāze̊l</td><td>n. 榛树, 榛子, 淡褐色<br>a. 淡褐色的</td></tr>
 <tr><td>hazelnut</td><td>hāze̊lnût</td><td>hazel-nut</td><td>hāze̊l-nût</td><td>n. 榛子</td></tr>
-<tr><td>hazily</td><td>hāzilẏ</td><td>haz-i-ly</td><td>hāz-i-lẏ</td><td>adv. 朦胧地, 模糊地</td></tr>
 <tr><td>he</td><td>hē</td><td>he</td><td>hē</td><td>pron. 他</td></tr>
 <tr><td>head</td><td>hèad</td><td>head</td><td>hèad</td><td>n. 头, 领袖, 头脑<br>vt. 率领, 朝向<br>vi. 朝...行进</td></tr>
 <tr><td>headache</td><td>hèadāche</td><td>head-ache</td><td>hèad-āche</td><td>n. 头痛, 令人头痛的事</td></tr>
@@ -589,7 +601,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>headless</td><td>hèadlėss</td><td>head-less</td><td>hèad-lėss</td><td>a. 无头的, 无领导者的</td></tr>
 <tr><td>headlight</td><td>hèadlī𝕘𝕙t</td><td>head-light</td><td>hèad-lī𝕘𝕙t</td><td>n. 前灯, 车头灯</td></tr>
 <tr><td>headline</td><td>hèadlīne</td><td>head-line</td><td>hèad-līne</td><td>n. 大字标题, 新闻提要<br>vt. 加标题于</td></tr>
-<tr><td>headlined</td><td>hèadlīn𝕖d</td><td>head-lined</td><td>hèad-līn𝕖d</td><td>vt. 给…加标题, 作为头条报道</td></tr>
 <tr><td>headlock</td><td>hèadlock</td><td>head-lock</td><td>hèad-lock</td><td>n. (摔跤中的)夹头</td></tr>
 <tr><td>headlong</td><td>hèadlong</td><td>head-long</td><td>hèad-long</td><td>a. 轻率的, 头朝前的<br>adv. 猛然地, 头向前地</td></tr>
 <tr><td>headman</td><td>hèadmån</td><td>head-man</td><td>hèad-mån</td><td>n. 首领, 酋长, 领班</td></tr>
@@ -615,16 +626,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>heady</td><td>hèadẏ</td><td>head-y</td><td>hèad-ẏ</td><td>a. 令人陶醉的, 冲动的</td></tr>
 <tr><td>headbanger</td><td>hèadbange̊r</td><td>head-bang-er</td><td>hèad-bang-e̊r</td><td>n. 重金属音乐迷, 摇头族</td></tr>
 <tr><td>headhunter</td><td>hèadhûnte̊r</td><td>head-hunt-er</td><td>hèad-hûnt-e̊r</td><td>n. 猎头, 物色人才者</td></tr>
+<tr><td>headlined</td><td>hèadlīn𝕖d</td><td>head-lin-ed</td><td>hèad-līn-𝕖d</td><td>vt. 给…加标题, 作为头条报道</td></tr>
 <tr><td>headliner</td><td>hèadlīne̊r</td><td>head-lin-er</td><td>hèad-līn-e̊r</td><td>n. 主要演员, 头牌明星</td></tr>
 <tr><td>headmaster</td><td>hèadmàste̊r</td><td>head-mast-er</td><td>hèad-màst-e̊r</td><td>n. (中小学)校长, 监工</td></tr>
 <tr><td>headmistress</td><td>hèadmistre̊ss</td><td>head-mistr-ess</td><td>hèad-mistr-e̊ss</td><td>n. (中、小学)女校长</td></tr>
-<tr><td>headphones</td><td>hèadphōn𝕖ṡ</td><td>head-phon-es</td><td>hèad-phōn-𝕖ṡ</td><td>n. 耳机</td></tr>
 <tr><td>headquarter</td><td>hèadquãrte̊r</td><td>head-quart-er</td><td>hèad-quãrt-e̊r</td><td>vt. 设总部于…</td></tr>
 <tr><td>headteacher</td><td>hèadtēache̊r</td><td>head-teach-er</td><td>hèad-tēach-e̊r</td><td>n. 中小学校长</td></tr>
 <tr><td>headwaiter</td><td>hèadwāite̊r</td><td>head-wait-er</td><td>hèad-wāit-e̊r</td><td>n. 服务员领班</td></tr>
 <tr><td>headwater</td><td>hèadwãte̊r</td><td>head-wat-er</td><td>hèad-wãt-e̊r</td><td>n. 河源, 上游</td></tr>
 <tr><td>headlining</td><td>hèadlīning</td><td>head-lin-ing</td><td>hèad-līn-ing</td><td>v. 作为主角演出, 标题报道 (headline的现在分词)<br>n. 车顶内衬</td></tr>
 <tr><td>headaches</td><td>hèadāch𝕖s</td><td>head-ache-s</td><td>hèad-āch𝕖-s</td><td></td></tr>
+<tr><td>headphones</td><td>hèadphōn𝕖ṡ</td><td>head-phone-s</td><td>hèad-phōn𝕖-ṡ</td><td>n. 耳机</td></tr>
 <tr><td>headquarters</td><td>hèadquãrte̊rṡ</td><td>head-quart-er-s</td><td>hèad-quãrt-e̊r-ṡ</td><td>n. 总部, 司令部, 总店人员</td></tr>
 <tr><td>headwaters</td><td>hèadwãte̊rṡ</td><td>head-wat-er-s</td><td>hèad-wãt-e̊r-ṡ</td><td>n. 源头, 上游</td></tr>
 <tr><td>ahead</td><td>åhèad</td><td>a-head</td><td>å-hèad</td><td>adv. 在前面, 向前, 提前<br>a. 领先的</td></tr>
@@ -636,14 +648,13 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>egghead</td><td>egghèad</td><td>egg-head</td><td>egg-hèad</td><td>n. 书呆子, 知识分子</td></tr>
 <tr><td>hogshead</td><td>hogṡhèad</td><td>hogs-head</td><td>hogṡ-hèad</td><td>n. 大桶（约63加仑容量）</td></tr>
 <tr><td>jarhead</td><td>jàrhèad</td><td>jar-head</td><td>jàr-hèad</td><td>n. 美国海军陆战队员(俚语)</td></tr>
-<tr><td>knucklehead</td><td>𝕜nûckl𝕖hèad</td><td>knuckle-head</td><td>𝕜nûckl𝕖-hèad</td><td>n. 蠢人, 傻瓜</td></tr>
-<tr><td>maidenhead</td><td>māide̊nhèad</td><td>maiden-head</td><td>māide̊n-hèad</td><td>n. 处女膜</td></tr>
 <tr><td>masthead</td><td>màsthèad</td><td>mast-head</td><td>màst-hèad</td><td>n. 刊头, 桅顶</td></tr>
 <tr><td>redhead</td><td>redhèad</td><td>red-head</td><td>red-hèad</td><td>n. 红发的人</td></tr>
 <tr><td>subhead</td><td>sûbhèad</td><td>sub-head</td><td>sûb-hèad</td><td>n. 小标题, 副标题</td></tr>
 <tr><td>subheading</td><td>sûbhèading</td><td>sub-head-ing</td><td>sûb-hèad-ing</td><td>n. 副标题</td></tr>
 <tr><td>arrowhead</td><td>arrōwhèad</td><td>arr-ow-head</td><td>arr-ōw-hèad</td><td>n. 箭头, 箭头状物</td></tr>
 <tr><td>copperhead</td><td>coppe̊rhèad</td><td>copp-er-head</td><td>copp-e̊r-hèad</td><td>n. 铜头蝮蛇</td></tr>
+<tr><td>knucklehead</td><td>𝕜nûckl𝕖hèad</td><td>knuck-le-head</td><td>𝕜nûck-l𝕖-hèad</td><td>n. 蠢人, 傻瓜</td></tr>
 <tr><td>letterhead</td><td>lette̊rhèad</td><td>lett-er-head</td><td>lett-e̊r-hèad</td><td>n. 信头, 印有抬头的信笺</td></tr>
 <tr><td>loggerhead</td><td>logge̊rhèad</td><td>logg-er-head</td><td>logg-e̊r-hèad</td><td>n. 红海龟, 笨蛋</td></tr>
 <tr><td>heal</td><td>hēal</td><td>heal</td><td>hēal</td><td>vt. 治愈, 使恢复<br>vi. 痊愈</td></tr>
@@ -663,7 +674,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unhealed</td><td>ûnhēal𝕖d</td><td>un-heal-ed</td><td>ûn-hēal-𝕖d</td><td>a. 未治愈的, 未愈合的</td></tr>
 <tr><td>unhealthful</td><td>ûnhèalthfůl</td><td>un-heal-th-ful</td><td>ûn-hèal-th-fůl</td><td>a. 有害健康的, 不卫生的</td></tr>
 <tr><td>unhealthy</td><td>ûnhèalthẏ</td><td>un-heal-th-y</td><td>ûn-hèal-th-ẏ</td><td>a. 不健康的, 有害健康的</td></tr>
-<tr><td>unhealthily</td><td>ûnhèalthilẏ</td><td>un-health-i-ly</td><td>ûn-hèalth-i-lẏ</td><td>adv. 不健康地</td></tr>
+<tr><td>unhealthily</td><td>ûnhèalthilẏ</td><td>un-heal-th-i-ly</td><td>ûn-hèal-th-i-lẏ</td><td>adv. 不健康地</td></tr>
 <tr><td>heap</td><td>hēap</td><td>heap</td><td>hēap</td><td>n. 堆, 大量<br>vt. 堆积, 装满</td></tr>
 <tr><td>heaped</td><td>hēap𝕖ḋ</td><td>heap-ed</td><td>hēap-𝕖ḋ</td><td>v. 堆积<br>a. 堆满的</td></tr>
 <tr><td>hear</td><td>hēar</td><td>hear</td><td>hēar</td><td>vt. 听到, 倾听, 听说<br>vi. 听见</td></tr>
@@ -675,7 +686,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hearsay</td><td>hēarsāy</td><td>hear-say</td><td>hēar-sāy</td><td>n. 传闻, 谣言</td></tr>
 <tr><td>hearings</td><td>hēaringṡ</td><td>hear-ing-s</td><td>hēar-ing-ṡ</td><td></td></tr>
 <tr><td>mishear</td><td>mishēar</td><td>mis-hear</td><td>mis-hēar</td><td>v. 听错</td></tr>
-<tr><td>overheard</td><td>ōve̊rhe̊ard</td><td>over-heard</td><td>ōve̊r-he̊ard</td><td>v. 无意中听到, 偷听到</td></tr>
 <tr><td>rehear</td><td>rėhēar</td><td>re-hear</td><td>rė-hēar</td><td>vt. 复审, 再审</td></tr>
 <tr><td>rehearing</td><td>rėhēaring</td><td>re-hear-ing</td><td>rė-hēar-ing</td><td>n. 重审, 复审</td></tr>
 <tr><td>unheard</td><td>ûnhe̊ard</td><td>un-heard</td><td>ûn-he̊ard</td><td>a. 未被听到的, 未予理睬的</td></tr>
@@ -700,7 +710,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>heartless</td><td>h𝕖àrtlėss</td><td>heart-less</td><td>h𝕖àrt-lėss</td><td>a. 无情的, 残忍的</td></tr>
 <tr><td>hearts</td><td>h𝕖àrts</td><td>heart-s</td><td>h𝕖àrt-s</td><td></td></tr>
 <tr><td>heartsick</td><td>h𝕖àrtsick</td><td>heart-sick</td><td>h𝕖àrt-sick</td><td>a. 悲痛的, 苦恼的</td></tr>
-<tr><td>heartstring</td><td>h𝕖àrtstring</td><td>heart-string</td><td>h𝕖àrt-string</td><td>n. 心弦, 内心感情</td></tr>
 <tr><td>heartthrob</td><td>h𝕖àrtthrob</td><td>heart-throb</td><td>h𝕖àrt-throb</td><td>n. 令人心动的男人, 心跳, 情人</td></tr>
 <tr><td>heartwood</td><td>h𝕖àrtwood</td><td>heart-wood</td><td>h𝕖àrt-wood</td><td>n. 心材</td></tr>
 <tr><td>heartworm</td><td>h𝕖àrtwo̊rm</td><td>heart-worm</td><td>h𝕖àrt-wo̊rm</td><td>n. 犬恶丝虫, 心丝虫</td></tr>
@@ -711,18 +720,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>heartbreaking</td><td>h𝕖àrtbreāking</td><td>heart-break-ing</td><td>h𝕖àrt-breāk-ing</td><td>a. 令人心碎的, 令人悲伤的</td></tr>
 <tr><td>heartening</td><td>h𝕖àrte̊ning</td><td>heart-en-ing</td><td>h𝕖àrt-e̊n-ing</td><td>a. 令人振奋的, 鼓舞人心的</td></tr>
 <tr><td>heartrending</td><td>h𝕖àrtrending</td><td>heart-rend-ing</td><td>h𝕖àrt-rend-ing</td><td>a. 令人心碎的</td></tr>
+<tr><td>heartstring</td><td>h𝕖àrtstring</td><td>heart-str-ing</td><td>h𝕖àrt-str-ing</td><td>n. 心弦, 内心感情</td></tr>
 <tr><td>heartwarming</td><td>h𝕖àrtwãrming</td><td>heart-warm-ing</td><td>h𝕖àrt-wãrm-ing</td><td>a. 暖人心房的, 感人的</td></tr>
-<tr><td>heartbreakingly</td><td>h𝕖àrtbreākinglẏ</td><td>heart-breaking-ly</td><td>h𝕖àrt-breāking-lẏ</td><td>adv. 令人心碎地</td></tr>
 <tr><td>heartily</td><td>h𝕖àrtilẏ</td><td>heart-i-ly</td><td>h𝕖àrt-i-lẏ</td><td>adv. 衷心地, 热心地</td></tr>
 <tr><td>heartlessly</td><td>h𝕖àrtlėsslẏ</td><td>heart-less-ly</td><td>h𝕖àrt-lėss-lẏ</td><td>adv. 无情地；冷酷地</td></tr>
 <tr><td>heartiness</td><td>h𝕖àrtinėss</td><td>heart-i-ness</td><td>h𝕖àrt-i-nėss</td><td>n. 诚实, 热心</td></tr>
 <tr><td>heartlessness</td><td>h𝕖àrtlėssnėss</td><td>heart-less-ness</td><td>h𝕖àrt-lėss-nėss</td><td>n. 无情, 冷酷</td></tr>
+<tr><td>heartbreakingly</td><td>h𝕖àrtbreākinglẏ</td><td>heart-break-ing-ly</td><td>h𝕖àrt-breāk-ing-lẏ</td><td>adv. 令人心碎地</td></tr>
 <tr><td>dishearten</td><td>dish𝕖àrte̊n</td><td>dis-heart-en</td><td>dis-h𝕖àrt-e̊n</td><td>vt. 使气馁, 使沮丧</td></tr>
 <tr><td>downhearted</td><td>dòwnh𝕖àrtėd</td><td>down-heart-ed</td><td>dòwn-h𝕖àrt-ėd</td><td>a. 垂头丧气的</td></tr>
 <tr><td>disheartened</td><td>dish𝕖àrte̊n𝕖d</td><td>dis-heart-en-ed</td><td>dis-h𝕖àrt-e̊n-𝕖d</td><td>a. 沮丧的, 气馁的</td></tr>
 <tr><td>disheartening</td><td>dish𝕖àrte̊ning</td><td>dis-heart-en-ing</td><td>dis-h𝕖àrt-e̊n-ing</td><td>a. 令人沮丧的</td></tr>
-<tr><td>lightheartedly</td><td>lī𝕘𝕙th𝕖àrtėdlẏ</td><td>light-heart-ed-ly</td><td>lī𝕘𝕙t-h𝕖àrt-ėd-lẏ</td><td>adv. 无忧无虑地, 轻松愉快地</td></tr>
-<tr><td>lightheartedness</td><td>lī𝕘𝕙th𝕖àrtėdnėss</td><td>light-heart-ed-ness</td><td>lī𝕘𝕙t-h𝕖àrt-ėd-nėss</td><td>n. 自由自在, 无忧无虑</td></tr>
 <tr><td>hearth</td><td>h𝕖àrth</td><td>hearth</td><td>h𝕖àrth</td><td>n. 壁炉地面, 炉床<br>n. 家, 温暖的所在</td></tr>
 <tr><td>hearthside</td><td>h𝕖àrthsīde</td><td>hearth-side</td><td>h𝕖àrth-sīde</td><td>n. 炉边, 家</td></tr>
 <tr><td>hearthstone</td><td>h𝕖àrthstōne</td><td>hearth-stone</td><td>h𝕖àrth-stōne</td><td>n. 炉底石, 砌炉石块, 家庭</td></tr>
@@ -756,25 +764,26 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>heavy</td><td>hèavẏ</td><td>heav-y</td><td>hèav-ẏ</td><td>a. 重的, 沉重的, 大量的<br>adv. 沉重地</td></tr>
 <tr><td>heavier</td><td>hèavie̊r</td><td>heav-i-er</td><td>hèav-i-e̊r</td><td>a. 更重的</td></tr>
 <tr><td>heaviest</td><td>hèaviėst</td><td>heav-i-est</td><td>hèav-i-ėst</td><td></td></tr>
-<tr><td>heavy-handed</td><td>hèavẏ-handėd</td><td>heav-y-handed</td><td>hèav-ẏ-handėd</td><td>a. 笨拙的, 粗暴的</td></tr>
 <tr><td>heavenly</td><td>hèave̊nlẏ</td><td>heav-en-ly</td><td>hèav-e̊n-lẏ</td><td>a. 天上的, 神圣的, 极好的</td></tr>
 <tr><td>heavily</td><td>hèavilẏ</td><td>heav-i-ly</td><td>hèav-i-lẏ</td><td>adv. 沉重地, 严重地, 大量地</td></tr>
 <tr><td>heaviness</td><td>hèavinėss</td><td>heav-i-ness</td><td>hèav-i-nėss</td><td>n. 重, 沉重<br>n. 忧伤, 情绪低落</td></tr>
 <tr><td>heavens</td><td>hèave̊nṡ</td><td>heav-en-s</td><td>hèav-e̊n-ṡ</td><td></td></tr>
 <tr><td>heavenward</td><td>hèave̊nwård</td><td>heav-en-ward</td><td>hèav-e̊n-wård</td><td>a. 朝向天空的, 朝向天国的<br>adv. 朝向天空地, 朝向天国地</td></tr>
 <tr><td>heavyweight</td><td>hèavẏwèi𝕘𝕙t</td><td>heav-y-weight</td><td>hèav-ẏ-wèi𝕘𝕙t</td><td>n. 重量级拳击手, 重要人物</td></tr>
-<tr><td>heavy-handedness</td><td></td><td>heav-y-handed-ness</td><td></td><td>n. 笨拙, 粗暴</td></tr>
+<tr><td>heavy-handed</td><td>hèavẏ-handėd</td><td>heav-y-hand-ed</td><td>hèav-ẏ-hand-ėd</td><td>a. 笨拙的, 粗暴的</td></tr>
+<tr><td>heavy-handedness</td><td></td><td>heav-y-hand-ed-ness</td><td></td><td>n. 笨拙, 粗暴</td></tr>
 <tr><td>upheave</td><td>ûphēave</td><td>up-heave</td><td>ûp-hēave</td><td>v. 隆起, 举起</td></tr>
 <tr><td>upheaval</td><td>ûphēavål</td><td>up-heav-al</td><td>ûp-hēav-ål</td><td>n. 剧变, 大变动, 动乱</td></tr>
 <tr><td>hebrew</td><td>hēbrew̄</td><td>hebrew</td><td>hēbrew̄</td><td>n. 希伯来语, 希伯来人<br>a. 希伯来的</td></tr>
+<tr><td>hecatomb</td><td>hecåtõm𝕓</td><td>hecatomb</td><td>hecåtõm𝕓</td><td>n. (古希腊的)大祭,百牲祭, 大屠杀</td></tr>
 <tr><td>heck</td><td>heck</td><td>heck</td><td>heck</td><td>int. 真见鬼, 见鬼(hell的委婉说法)</td></tr>
 <tr><td>heckle</td><td>heckle</td><td>heck-le</td><td>heck-le</td><td>vt. 诘问, 激烈质问</td></tr>
-<tr><td>heckling</td><td>heckling</td><td>heck-ling</td><td>heck-ling</td><td>n. 诘问, 起哄</td></tr>
-<tr><td>heckler</td><td>heckle̊r</td><td>heckl-er</td><td>heckl-e̊r</td><td>n. 激烈质问者</td></tr>
+<tr><td>heckler</td><td>heckle̊r</td><td>heck-l-er</td><td>heck-l-e̊r</td><td>n. 激烈质问者</td></tr>
+<tr><td>heckling</td><td>heckling</td><td>heck-l-ing</td><td>heck-l-ing</td><td>n. 诘问, 起哄</td></tr>
 <tr><td>hectare</td><td>hectāre</td><td>hect-are</td><td>hect-āre</td><td>n. 公顷</td></tr>
 <tr><td>hectic</td><td>hectic</td><td>hect-ic</td><td>hect-ic</td><td>a. 忙乱的, 兴奋的</td></tr>
-<tr><td>hectoring</td><td>hecto̊ring</td><td>hector-ing</td><td>hecto̊r-ing</td><td>v. 威吓, 欺凌</td></tr>
 <tr><td>hector</td><td>hecto̊r</td><td>hect-or</td><td>hect-o̊r</td><td>vt. 恐吓, 威逼<br>n. 威吓者, 虚张声势的人</td></tr>
+<tr><td>hectoring</td><td>hecto̊ring</td><td>hect-or-ing</td><td>hect-o̊r-ing</td><td>v. 威吓, 欺凌</td></tr>
 <tr><td>hedge</td><td>hedge</td><td>hedge</td><td>hedge</td><td>n. 树篱<br>v. 回避, 搪塞</td></tr>
 <tr><td>hedged</td><td>hedg𝕖d</td><td>hedg-ed</td><td>hedg-𝕖d</td><td>a. 含糊其辞的, 闪烁其词的</td></tr>
 <tr><td>hedger</td><td>hedge̊r</td><td>hedg-er</td><td>hedg-e̊r</td><td>n. 树篱修剪者, 骑墙派, 套期保值者</td></tr>
@@ -787,6 +796,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hedonistic</td><td>hēdo̊nistic</td><td>hedon-ist-ic</td><td>hēdo̊n-ist-ic</td><td>a. 享乐主义的, 快乐主义的</td></tr>
 <tr><td>icosahedral</td><td>īco̊såhēdrål</td><td>icosa-hedr-al</td><td>īco̊så-hēdr-ål</td><td>a. 二十面的</td></tr>
 <tr><td>icosahedron</td><td>īco̊såhēdro̊n</td><td>icosa-hedr-on</td><td>īco̊så-hēdr-o̊n</td><td>n. 二十面体</td></tr>
+<tr><td>tetrahedral</td><td>tetråhēdrål</td><td>tetra-hedr-al</td><td>tetrå-hēdr-ål</td><td>a. 四面体的</td></tr>
+<tr><td>tetrahedron</td><td>tetråhēdro̊n</td><td>tetra-hedr-on</td><td>tetrå-hēdr-o̊n</td><td>n. 四面体</td></tr>
 <tr><td>heed</td><td>hēed</td><td>heed</td><td>hēed</td><td>n. 注意, 留心<br>v. 注意, 留心</td></tr>
 <tr><td>heedful</td><td>hēedfůl</td><td>heed-ful</td><td>hēed-fůl</td><td>a. 注意的, 留心的</td></tr>
 <tr><td>heedless</td><td>hēedlėss</td><td>heed-less</td><td>hēed-lėss</td><td>a. 不留心的, 不谨慎的</td></tr>
@@ -799,14 +810,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>heelpiece</td><td>hēelpiēce</td><td>heel-piece</td><td>hēel-piēce</td><td>n. 鞋后跟</td></tr>
 <tr><td>heels</td><td>hēelṡ</td><td>heel-s</td><td>hēel-ṡ</td><td></td></tr>
 <tr><td>well-heeled</td><td></td><td>well-heel-ed</td><td></td><td>a. 富有的, 有钱的</td></tr>
-<tr><td>hefty</td><td>heftẏ</td><td>hef-ty</td><td>hef-tẏ</td><td>a. 重的, 肌肉发达的</td></tr>
 <tr><td>heft</td><td>heft</td><td>heft</td><td>heft</td><td>n. 重量, 影响, 重要性<br>vt. 举起试重量, 举起<br>vi. 称重量</td></tr>
+<tr><td>hefty</td><td>heftẏ</td><td>heft-y</td><td>heft-ẏ</td><td>a. 重的, 肌肉发达的</td></tr>
 <tr><td>hegelian</td><td>hėgēliån</td><td>hegel-ian</td><td>hėgēl-iån</td><td>a. 黑格尔的, 黑格尔哲学的<br>n. 黑格尔主义者</td></tr>
 <tr><td>hegemonic</td><td>hegėmonic</td><td>hegemon-ic</td><td>hegėmon-ic</td><td>a. 支配的, 霸权的</td></tr>
 <tr><td>hegemony</td><td>hėgemo̊nẏ</td><td>hegemon-y</td><td>hėgemo̊n-ẏ</td><td>n. 霸权, 领导权</td></tr>
 <tr><td>heh</td><td>heh</td><td>heh</td><td>heh</td><td>int. 嗨（表示惊异、质问）</td></tr>
 <tr><td>hehe</td><td>hēhē</td><td>hehe</td><td>hēhē</td><td></td></tr>
-<tr><td>heian</td><td>heīån</td><td>heian</td><td>heīån</td><td>a. 平安时代的(日本)</td></tr>
+<tr><td>heian</td><td>heīån</td><td>hei-an</td><td>heī-ån</td><td>a. 平安时代的(日本)</td></tr>
 <tr><td>heiau</td><td>heīau</td><td>heiau</td><td>heīau</td><td>n. (夏威夷的)古神殿,古神坛</td></tr>
 <tr><td>heideggerian</td><td>heīdegge̊riån</td><td>heidegg-er-ian</td><td>heīdegg-e̊r-iån</td><td>a. 海德格尔的, 海德格尔哲学的</td></tr>
 <tr><td>heifer</td><td>heife̊r</td><td>heif-er</td><td>heif-e̊r</td><td>n. 小母牛</td></tr>
@@ -823,15 +834,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>heirship</td><td>hei̊rship</td><td>heir-ship</td><td>hei̊r-ship</td><td>n. 继承权</td></tr>
 <tr><td>heist</td><td>heīst</td><td>heist</td><td>heīst</td><td>n. 抢劫, 盗窃<br>vt. 抢劫</td></tr>
 <tr><td>aphelion</td><td>aphēlio̊n</td><td>ap-hel-ion</td><td>ap-hēl-io̊n</td><td>n. 远日点</td></tr>
-<tr><td>held</td><td>held</td><td>held</td><td>held</td><td>v. 拿, 握, 举行 (hold的过去式和过去分词)</td></tr>
-<tr><td>heli</td><td>heli</td><td>heli</td><td>heli</td><td>n. 直升机(helicopter的简称)</td></tr>
+<tr><td>perihelion</td><td>perihelio̊n</td><td>peri-hel-ion</td><td>peri-hel-io̊n</td><td>n. 近日点, 最高点</td></tr>
 <tr><td>helium</td><td>hēliům</td><td>heli-um</td><td>hēli-ům</td><td>n. 氦</td></tr>
+<tr><td>heliotrope</td><td>hēlio̊trōpe</td><td>heli-o-trope</td><td>hēli-o̊-trōpe</td><td>n. 天芥菜属植物, 淡紫色</td></tr>
+<tr><td>heli</td><td>heli</td><td>heli</td><td>heli</td><td>n. 直升机(helicopter的简称)</td></tr>
+<tr><td>helix</td><td>hēlix</td><td>helix</td><td>hēlix</td><td>n. 螺旋, 螺旋状物</td></tr>
+<tr><td>helo</td><td>hēlō</td><td>helo</td><td>hēlō</td><td>n. 直升机</td></tr>
 <tr><td>helical</td><td>helicål</td><td>helic-al</td><td>helic-ål</td><td>a. 螺旋状的</td></tr>
 <tr><td>helicopter</td><td>helicopte̊r</td><td>heli-copt-er</td><td>heli-copt-e̊r</td><td>n. 直升机<br>vt. 用直升机运送<br>vi. 乘直升机</td></tr>
 <tr><td>helicopters</td><td>helicopte̊rṡ</td><td>heli-copt-er-s</td><td>heli-copt-e̊r-ṡ</td><td></td></tr>
-<tr><td>perihelion</td><td>perihelio̊n</td><td>peri-helion</td><td>peri-helio̊n</td><td>n. 近日点, 最高点</td></tr>
-<tr><td>heliotrope</td><td>hēlio̊trōpe</td><td>heliotrope</td><td>hēlio̊trōpe</td><td>n. 天芥菜属植物, 淡紫色</td></tr>
-<tr><td>helix</td><td>hēlix</td><td>helix</td><td>hēlix</td><td>n. 螺旋, 螺旋状物</td></tr>
 <tr><td>hell</td><td>hell</td><td>hell</td><td>hell</td><td>n. 地狱, 苦境<br>int. 见鬼, 该死</td></tr>
 <tr><td>hello</td><td>he̊llō</td><td>hello</td><td>he̊llō</td><td>interj. 喂, 嘿</td></tr>
 <tr><td>hellcat</td><td>hellcat</td><td>hell-cat</td><td>hell-cat</td><td>n. 悍妇, 泼妇</td></tr>
@@ -843,16 +854,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>helluva</td><td>hellůvå</td><td>hell-uva</td><td>hell-ůvå</td><td>a. 极大的, 异常的, 难以应付的</td></tr>
 <tr><td>hellacious</td><td>hellācio̊us</td><td>hell-ac-ious</td><td>hell-āc-io̊us</td><td>a. 极好的, 了不起的（口语）</td></tr>
 <tr><td>hellishly</td><td>hellishlẏ</td><td>hell-ish-ly</td><td>hell-ish-lẏ</td><td>adv. 极其, 可怕地</td></tr>
+<tr><td>hallo</td><td>hallō</td><td>hallo</td><td>hallō</td><td>interj. 嘿, 喂, 哈罗</td></tr>
+<tr><td>hullo</td><td>hûllō</td><td>hullo</td><td>hûllō</td><td>int. 喂, 哈啰（等于hello）</td></tr>
 <tr><td>hellebore</td><td>hellėbore</td><td>hellebore</td><td>hellėbore</td><td>[医] 嚏根草</td></tr>
 <tr><td>hellenic</td><td>hellenic</td><td>hellen-ic</td><td>hellen-ic</td><td>a. 希腊的, 希腊人的<br>n. 希腊语族</td></tr>
 <tr><td>hellenistic</td><td>helle̊nistic</td><td>hellen-ist-ic</td><td>helle̊n-ist-ic</td><td>a. 希腊化的, 希腊风格的</td></tr>
 <tr><td>helm</td><td>helm</td><td>helm</td><td>helm</td><td>n. 舵, 驾驶盘<br>vt. 掌舵, 指挥</td></tr>
 <tr><td>helmet</td><td>helmėt</td><td>helm-et</td><td>helm-ėt</td><td>n. 头盔, 钢盔</td></tr>
-<tr><td>helmsman</td><td>helmṡmån</td><td>helm-sman</td><td>helm-ṡmån</td><td>n. 舵手</td></tr>
 <tr><td>helmeted</td><td>helmėtėd</td><td>helm-et-ed</td><td>helm-ėt-ėd</td><td>a. 戴头盔的</td></tr>
+<tr><td>helmsman</td><td>helmṡmån</td><td>helm-s-man</td><td>helm-ṡ-mån</td><td>n. 舵手</td></tr>
 <tr><td>helmets</td><td>helmėts</td><td>helm-et-s</td><td>helm-ėt-s</td><td></td></tr>
 <tr><td>helminth</td><td>helminth</td><td>helminth</td><td>helminth</td><td>n. 寄生虫, 蠕虫</td></tr>
-<tr><td>helo</td><td>hēlō</td><td>helo</td><td>hēlō</td><td>n. 直升机</td></tr>
 <tr><td>helot</td><td>helot</td><td>helot</td><td>helot</td><td>n. (斯巴达的)奴隶</td></tr>
 <tr><td>help</td><td>help</td><td>help</td><td>help</td><td>n. 帮助, 帮助者<br>vt. 帮助, 治疗<br>vi. 有用</td></tr>
 <tr><td>helped</td><td>help𝕖ḋ</td><td>help-ed</td><td>help-𝕖ḋ</td><td>v. 帮助(help的过去式和过去分词)</td></tr>
@@ -872,26 +884,31 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unhelpfully</td><td>ûnhelpfůllẏ</td><td>un-help-ful-ly</td><td>ûn-help-fůl-lẏ</td><td>adv. 不起帮助作用地, 无用地, 不予帮组地</td></tr>
 <tr><td>helve</td><td>helve</td><td>helve</td><td>helve</td><td>n. 柄, 把手</td></tr>
 <tr><td>hem</td><td>hem</td><td>hem</td><td>hem</td><td>n. 褶边, 贴边<br>v. 缝边</td></tr>
-<tr><td>hemline</td><td>hemlīne</td><td>hem-line</td><td>hem-līne</td><td>n. 裙摆, 下摆</td></tr>
-<tr><td>hemlock</td><td>hemlock</td><td>hem-lock</td><td>hem-lock</td><td>n. 毒芹, 铁杉</td></tr>
-<tr><td>hemangioma</td><td>hemångiōmå</td><td>hemangioma</td><td>hemångiōmå</td><td>n. 血管瘤</td></tr>
-<tr><td>hematite</td><td>hemåtīte</td><td>hemat-ite</td><td>hemåt-īte</td><td>n. 赤铁矿</td></tr>
-<tr><td>hematoma</td><td>hemåtōmå</td><td>hemat-oma</td><td>hemåt-ōmå</td><td>n. 血肿</td></tr>
-<tr><td>hematologist</td><td>hemåtolo̊gist</td><td>hemat-o-log-ist</td><td>hemåt-o-lo̊g-ist</td><td>n. 血液学家</td></tr>
-<tr><td>hematology</td><td>hemåtolo̊gẏ</td><td>hemat-o-log-y</td><td>hemåt-o-lo̊g-ẏ</td><td>n. 血液学</td></tr>
-<tr><td>heme</td><td>hēme</td><td>heme</td><td>hēme</td><td>n. 血红素</td></tr>
 <tr><td>hemmed</td><td>hemm𝕖d</td><td>hemm-ed</td><td>hemm-𝕖d</td><td>v. 缝褶边, 包围</td></tr>
 <tr><td>hemming</td><td>hemming</td><td>hemm-ing</td><td>hemm-ing</td><td>v. 缝边, 卷边</td></tr>
-<tr><td>hemoglobin</td><td>hēmo̊glōbin</td><td>hemo-globin</td><td>hēmo̊-glōbin</td><td>n. 血红蛋白, 血色素</td></tr>
-<tr><td>hemophiliac</td><td>hēmo̊philiac</td><td>hemo-philiac</td><td>hēmo̊-philiac</td><td>n. 血友病患者</td></tr>
-<tr><td>hemodynamic</td><td>hēmo̊dȳnamic</td><td>hemo-dynam-ic</td><td>hēmo̊-dȳnam-ic</td><td>a. 血液动力的</td></tr>
-<tr><td>hemolytic</td><td>hēmo̊lẏtic</td><td>hemo-lyt-ic</td><td>hēmo̊-lẏt-ic</td><td>a. 溶血的</td></tr>
-<tr><td>hemophilia</td><td>hēmo̊philiå</td><td>hemo-phil-ia</td><td>hēmo̊-phil-iå</td><td>n. 血友病</td></tr>
-<tr><td>hemostatic</td><td>hēmōstatic</td><td>hemo-stat-ic</td><td>hēmō-stat-ic</td><td>a. 止血的<br>n. 止血剂</td></tr>
-<tr><td>hemorrhoid</td><td>hemo̊rr𝕙oid</td><td>hemorr-hoid</td><td>hemo̊rr-𝕙oid</td><td>n. 痔, 痔疮</td></tr>
-<tr><td>hemorrhagic</td><td>hemo̊rr𝕙agic</td><td>hemorr-hag-ic</td><td>hemo̊rr-𝕙ag-ic</td><td>a. 出血的</td></tr>
-<tr><td>hemorrhaging</td><td>hemo̊rr𝕙ȧging</td><td>hemorr-hag-ing</td><td>hemo̊rr-𝕙ȧg-ing</td><td>v. hemorrhage的现在分词</td></tr>
-<tr><td>hemorrhage</td><td>hemo̊rr𝕙ȧge</td><td>hem-o-rrhage</td><td>hem-o̊-rr𝕙ȧge</td><td>n. 出血</td></tr>
+<tr><td>hemline</td><td>hemlīne</td><td>hem-line</td><td>hem-līne</td><td>n. 裙摆, 下摆</td></tr>
+<tr><td>hemolysis</td><td>hēmolẙsis</td><td>hem-o-lysis</td><td>hēm-o-lẙsis</td><td>n. 溶血</td></tr>
+<tr><td>hemangioma</td><td>hemångiōmå</td><td>hem-angi-oma</td><td>hem-ångi-ōmå</td><td>n. 血管瘤</td></tr>
+<tr><td>hemorrhage</td><td>hemo̊rr𝕙ȧge</td><td>hem-or-rhage</td><td>hem-o̊r-r𝕙ȧge</td><td>n. 出血</td></tr>
+<tr><td>hemorrhoid</td><td>hemo̊rr𝕙oid</td><td>hem-or-rhoid</td><td>hem-o̊r-r𝕙oid</td><td>n. 痔, 痔疮</td></tr>
+<tr><td>hemostat</td><td>hēmōstat</td><td>hem-o-stat</td><td>hēm-ō-stat</td><td>n. 止血器, 止血剂</td></tr>
+<tr><td>hemodynamic</td><td>hēmo̊dȳnamic</td><td>hem-o-dynam-ic</td><td>hēm-o̊-dȳnam-ic</td><td>a. 血液动力的</td></tr>
+<tr><td>hemoglobin</td><td>hēmo̊glōbin</td><td>hem-o-glob-in</td><td>hēm-o̊-glōb-in</td><td>n. 血红蛋白, 血色素</td></tr>
+<tr><td>hemolytic</td><td>hēmo̊lẏtic</td><td>hem-o-lyt-ic</td><td>hēm-o̊-lẏt-ic</td><td>a. 溶血的</td></tr>
+<tr><td>hemophilia</td><td>hēmo̊philiå</td><td>hem-o-phil-ia</td><td>hēm-o̊-phil-iå</td><td>n. 血友病</td></tr>
+<tr><td>hemorrhagic</td><td>hemo̊rr𝕙agic</td><td>hem-or-rhag-ic</td><td>hem-o̊r-r𝕙ag-ic</td><td>a. 出血的</td></tr>
+<tr><td>hemorrhaging</td><td>hemo̊rr𝕙ȧging</td><td>hem-or-rhag-ing</td><td>hem-o̊r-r𝕙ȧg-ing</td><td>v. hemorrhage的现在分词</td></tr>
+<tr><td>hemostatic</td><td>hēmōstatic</td><td>hem-o-stat-ic</td><td>hēm-ō-stat-ic</td><td>a. 止血的<br>n. 止血剂</td></tr>
+<tr><td>hemophiliac</td><td>hēmo̊philiac</td><td>hem-o-phil-i-ac</td><td>hēm-o̊-phil-i-ac</td><td>n. 血友病患者</td></tr>
+<tr><td>hematite</td><td>hemåtīte</td><td>hemat-ite</td><td>hemåt-īte</td><td>n. 赤铁矿</td></tr>
+<tr><td>hematoma</td><td>hemåtōmå</td><td>hemat-oma</td><td>hemåt-ōmå</td><td>n. 血肿</td></tr>
+<tr><td>hematologic</td><td>hemåto̊logic</td><td>hemat-o-log-ic</td><td>hemåt-o̊-log-ic</td><td>a. 血液学的</td></tr>
+<tr><td>hematologist</td><td>hemåtolo̊gist</td><td>hemat-o-log-ist</td><td>hemåt-o-lo̊g-ist</td><td>n. 血液学家</td></tr>
+<tr><td>hematology</td><td>hemåtolo̊gẏ</td><td>hemat-o-log-y</td><td>hemåt-o-lo̊g-ẏ</td><td>n. 血液学</td></tr>
+<tr><td>hematological</td><td>hemåto̊logicål</td><td>hemat-o-log-ic-al</td><td>hemåt-o̊-log-ic-ål</td><td>a. 血液学的</td></tr>
+<tr><td>haematological</td><td>h𝕒ēmåto̊logicål</td><td>haemat-o-log-ic-al</td><td>h𝕒ēmåt-o̊-log-ic-ål</td><td>a. 血液学的</td></tr>
+<tr><td>heme</td><td>hēme</td><td>heme</td><td>hēme</td><td>n. 血红素</td></tr>
+<tr><td>hemlock</td><td>hemlock</td><td>hemlock</td><td>hemlock</td><td>n. 毒芹, 铁杉</td></tr>
 <tr><td>hemp</td><td>hemp</td><td>hemp</td><td>hemp</td><td>n. 大麻, 麻类植物</td></tr>
 <tr><td>hen</td><td>hen</td><td>hen</td><td>hen</td><td>n. 母鸡, 雌禽</td></tr>
 <tr><td>henhouse</td><td>henhòuse</td><td>hen-house</td><td>hen-hòuse</td><td>n. 鸡舍</td></tr>
@@ -901,14 +918,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hence</td><td>hence</td><td>hence</td><td>hence</td><td>adv. 因此, 从此, 由此</td></tr>
 <tr><td>henceforth</td><td>henc𝕖forth</td><td>hence-forth</td><td>henc𝕖-forth</td><td>adv. 从此以后, 今后</td></tr>
 <tr><td>henceforward</td><td>henc𝕖forwård</td><td>hence-for-ward</td><td>henc𝕖-for-wård</td><td>adv. 从今以后, 今后</td></tr>
-<tr><td>henchman</td><td>henchmån</td><td>henchman</td><td>henchmån</td><td>n. 亲信, 追随者</td></tr>
-<tr><td>Henderson</td><td>Hende̊rso̊n</td><td>Henderson</td><td>Hende̊rso̊n</td><td>n. 亨德森(姓)</td></tr>
+<tr><td>henchman</td><td>henchmån</td><td>hench-man</td><td>hench-mån</td><td>n. 亲信, 追随者</td></tr>
 <tr><td>apprehend</td><td>apprėhend</td><td>ap-pre-hend</td><td>ap-prė-hend</td><td>vt. 逮捕, 理解, 忧虑</td></tr>
 <tr><td>comprehend</td><td>comprėhend</td><td>com-pre-hend</td><td>com-prė-hend</td><td>vt. 理解, 领悟, 包含</td></tr>
 <tr><td>reprehend</td><td>rėprėhend</td><td>re-pre-hend</td><td>rė-prė-hend</td><td>vt. 责备, 指责</td></tr>
 <tr><td>misapprehend</td><td>misapprėhend</td><td>mis-ap-pre-hend</td><td>mis-ap-prė-hend</td><td>vt. 误解</td></tr>
 <tr><td>uncomprehending</td><td>ûncomprėhending</td><td>un-com-pre-hend-ing</td><td>ûn-com-prė-hend-ing</td><td>a. 不理解的, 不明白的</td></tr>
 <tr><td>uncomprehendingly</td><td>ûncomprėhendinglẏ</td><td>un-com-pre-hend-ing-ly</td><td>ûn-com-prė-hend-ing-lẏ</td><td>adv. 不解地, 茫然地</td></tr>
+<tr><td>Henderson</td><td>Hende̊rso̊n</td><td>Hender-son</td><td>Hende̊r-so̊n</td><td>n. 亨德森(姓)</td></tr>
 <tr><td>henna</td><td>hennå</td><td>henna</td><td>hennå</td><td>n. 指甲花, 散沫花染料, 红棕色<br>vt. 用指甲花染</td></tr>
 <tr><td>prehensile</td><td>prėhensīle</td><td>pre-hens-ile</td><td>prė-hens-īle</td><td>a. 适于抓握的, 善于领会的</td></tr>
 <tr><td>prehension</td><td>prėhensio̊n</td><td>pre-hens-ion</td><td>prė-hens-io̊n</td><td>n. 抓住, 握紧</td></tr>
@@ -919,91 +936,93 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>comprehensible</td><td>comprėhensible</td><td>com-pre-hens-ible</td><td>com-prė-hens-ible</td><td>a. 可理解的</td></tr>
 <tr><td>comprehension</td><td>comprėhensio̊n</td><td>com-pre-hens-ion</td><td>com-prė-hens-io̊n</td><td>n. 理解, 包含</td></tr>
 <tr><td>comprehensive</td><td>comprėhensive</td><td>com-pre-hens-ive</td><td>com-prė-hens-ive</td><td>a. 广泛的, 综合理解的, 综合的</td></tr>
+<tr><td>comprehensibility</td><td>comprėhensi̊bilitẏ</td><td>com-pre-hens-ib-ility</td><td>com-prė-hens-i̊b-ilitẏ</td><td>n. 可了解性；能理解</td></tr>
 <tr><td>comprehensively</td><td>comprėhensiv𝕖lẏ</td><td>com-pre-hens-ive-ly</td><td>com-prė-hens-iv𝕖-lẏ</td><td>adv. 全面地, 综合地</td></tr>
 <tr><td>comprehensiveness</td><td>comprėhensiv𝕖nėss</td><td>com-pre-hens-ive-ness</td><td>com-prė-hens-iv𝕖-nėss</td><td>n. 详尽, 综合性</td></tr>
-<tr><td>comprehensibility</td><td>comprėhensi̊bilitẏ</td><td>com-pre-hens-ib-il-ity</td><td>com-prė-hens-i̊b-il-itẏ</td><td>n. 可了解性；能理解</td></tr>
 <tr><td>reprehensible</td><td>rėprėhensible</td><td>re-pre-hens-ible</td><td>rė-prė-hens-ible</td><td>a. 应受谴责的</td></tr>
 <tr><td>incomprehensible</td><td>incomprėhensible</td><td>in-com-pre-hens-ible</td><td>in-com-prė-hens-ible</td><td>a. 不能理解的, 费解的</td></tr>
 <tr><td>incomprehension</td><td>incomprėhensio̊n</td><td>in-com-pre-hens-ion</td><td>in-com-prė-hens-io̊n</td><td>n. 缺乏理解, 不了解</td></tr>
-<tr><td>incomprehensibility</td><td>incomprėhensi̊bilitẏ</td><td>in-com-pre-hens-ibil-ity</td><td>in-com-prė-hens-i̊bil-itẏ</td><td>n. 不可理解, 不可思议</td></tr>
+<tr><td>incomprehensibility</td><td>incomprėhensi̊bilitẏ</td><td>in-com-pre-hens-ib-ility</td><td>in-com-prė-hens-i̊b-ilitẏ</td><td>n. 不可理解, 不可思议</td></tr>
 <tr><td>incomprehensibly</td><td>incomprėhensiblẏ</td><td>in-com-pre-hens-ib-ly</td><td>in-com-prė-hens-ib-lẏ</td><td>adv. 不能理解地, 费解地</td></tr>
 <tr><td>misapprehension</td><td>misapprėhensio̊n</td><td>mis-ap-pre-hens-ion</td><td>mis-ap-prė-hens-io̊n</td><td>n. 误会, 误解</td></tr>
-<tr><td>heparin</td><td>hepårin</td><td>heparin</td><td>hepårin</td><td>n. 肝素</td></tr>
+<tr><td>heparin</td><td>hepårin</td><td>hepar-in</td><td>hepår-in</td><td>n. 肝素</td></tr>
 <tr><td>hepatic</td><td>hepatic</td><td>hepat-ic</td><td>hepat-ic</td><td>a. 肝的, 肝病的, 肝脏色的</td></tr>
 <tr><td>hepatitis</td><td>hepåtītis</td><td>hepat-itis</td><td>hepåt-ītis</td><td>n. 肝炎</td></tr>
-<tr><td>heptagon</td><td>heptago̊n</td><td>hept-agon</td><td>hept-ago̊n</td><td>n. 七边形</td></tr>
 <tr><td>her</td><td>he̊r</td><td>her</td><td>he̊r</td><td>pron. 她的, 她</td></tr>
-<tr><td>heretic</td><td>here̊tic</td><td>her-etic</td><td>her-e̊tic</td><td>n. 异教徒, 异端者</td></tr>
 <tr><td>hers</td><td>he̊rṡ</td><td>her-s</td><td>he̊r-ṡ</td><td>pron. 她的</td></tr>
+<tr><td>heritable</td><td>heritåble</td><td>her-it-able</td><td>her-it-åble</td><td>a. 可继承的, 可遗传的</td></tr>
+<tr><td>heritage</td><td>heritȧge</td><td>her-it-age</td><td>her-it-ȧge</td><td>n. 遗产, 继承物, 传统</td></tr>
+<tr><td>heritability</td><td>heritåbilitẏ</td><td>her-it-abil-ity</td><td>her-it-åbil-itẏ</td><td>n. 遗传率, 遗传性</td></tr>
+<tr><td>heritages</td><td>heritȧgėṡ</td><td>her-it-age-s</td><td>her-it-ȧgė-ṡ</td><td></td></tr>
 <tr><td>adhere</td><td>ådhēre</td><td>ad-here</td><td>åd-hēre</td><td>vi. 粘附, 坚持, 遵守</td></tr>
 <tr><td>adherence</td><td>ådhēre̊nce</td><td>ad-her-ence</td><td>åd-hēr-e̊nce</td><td>n. 坚持, 遵守, 附着</td></tr>
 <tr><td>adherent</td><td>ådhēre̊nt</td><td>ad-her-ent</td><td>åd-hēr-e̊nt</td><td>n. 追随者, 信徒</td></tr>
+<tr><td>adhesion</td><td>ådhēsio̊n</td><td>ad-hes-ion</td><td>åd-hēs-io̊n</td><td>n. 附着, 粘合, 支持</td></tr>
+<tr><td>adhesive</td><td>ådhēsive</td><td>ad-hes-ive</td><td>åd-hēs-ive</td><td>a. 粘着的, 涂有粘性物质的<br>n. 粘合剂, 橡皮膏</td></tr>
+<tr><td>cohere</td><td>cōhēre</td><td>co-here</td><td>cō-hēre</td><td>vi. 凝聚, 连贯, 一致</td></tr>
 <tr><td>coherence</td><td>cōhēre̊nce</td><td>co-her-ence</td><td>cō-hēr-e̊nce</td><td>n. 连贯性, 一致性</td></tr>
 <tr><td>coherency</td><td>cōhēre̊ncẏ</td><td>co-her-ency</td><td>cō-hēr-e̊ncẏ</td><td>n. 连贯性, 一致性</td></tr>
 <tr><td>coherent</td><td>cōhēre̊nt</td><td>co-her-ent</td><td>cō-hēr-e̊nt</td><td>a. 连贯的, 一致的, 表达清楚的</td></tr>
+<tr><td>cohesion</td><td>cōhēsio̊n</td><td>co-hes-ion</td><td>cō-hēs-io̊n</td><td>n. 凝聚力, 结合</td></tr>
+<tr><td>cohesive</td><td>cōhēsive</td><td>co-hes-ive</td><td>cō-hēs-ive</td><td>a. 凝聚的, 团结的</td></tr>
 <tr><td>coherently</td><td>cōhēre̊ntlẏ</td><td>co-her-ent-ly</td><td>cō-hēr-e̊nt-lẏ</td><td>adv. 连贯地, 一致地</td></tr>
+<tr><td>cohesiveness</td><td>cōhēsiv𝕖nėss</td><td>co-hes-ive-ness</td><td>cō-hēs-iv𝕖-nėss</td><td>n. 凝聚力, 粘结性</td></tr>
 <tr><td>inherent</td><td>inhēre̊nt</td><td>in-her-ent</td><td>in-hēr-e̊nt</td><td>a. 固有的, 内在的</td></tr>
 <tr><td>inherit</td><td>inherit</td><td>in-her-it</td><td>in-her-it</td><td>vt. 继承, 遗传<br>vi. 接受遗产</td></tr>
 <tr><td>inheritable</td><td>inheritåble</td><td>in-her-it-able</td><td>in-her-it-åble</td><td>a. 可继承的, 可遗传的</td></tr>
+<tr><td>inheritance</td><td>inheritånce</td><td>in-her-it-ance</td><td>in-her-it-ånce</td><td>n. 遗产, 遗传</td></tr>
 <tr><td>inherited</td><td>inheritėd</td><td>in-her-it-ed</td><td>in-her-it-ėd</td><td>a. 遗传的, 继承的</td></tr>
 <tr><td>inherently</td><td>inhēre̊ntlẏ</td><td>in-her-ent-ly</td><td>in-hēr-e̊nt-lẏ</td><td>adv. 内在地, 固有地</td></tr>
 <tr><td>inheritor</td><td>inherito̊r</td><td>in-her-it-or</td><td>in-her-it-o̊r</td><td>n. 继承人, 后继者</td></tr>
-<tr><td>inheritance</td><td>inheritånce</td><td>in-her-it-a-nce</td><td>in-her-it-å-nce</td><td>n. 遗产, 遗传</td></tr>
-<tr><td>superhero</td><td>sūpe̊rhērō</td><td>super-her-o</td><td>sūpe̊r-hēr-ō</td><td>n. 超级英雄</td></tr>
-<tr><td>superheroes</td><td>sūpe̊rhērō𝕖ṡ</td><td>super-her-o-es</td><td>sūpe̊r-hēr-ō-𝕖ṡ</td><td></td></tr>
-<tr><td>unheralded</td><td>ûnheråldėd</td><td>un-her-ald-ed</td><td>ûn-her-åld-ėd</td><td>a. 未事先通知的, 出人意料的</td></tr>
-<tr><td>unheroic</td><td>ûnhėrōic</td><td>un-her-o-ic</td><td>ûn-hėr-ō-ic</td><td>a. 不英勇的, 平凡的</td></tr>
 <tr><td>disinherit</td><td>disinherit</td><td>dis-in-her-it</td><td>dis-in-her-it</td><td>vt. 剥夺…的继承权</td></tr>
 <tr><td>disinherited</td><td>disinheritėd</td><td>dis-in-her-it-ed</td><td>dis-in-her-it-ėd</td><td>v. 剥夺继承权</td></tr>
 <tr><td>incoherence</td><td>incōhēre̊nce</td><td>in-co-her-ence</td><td>in-cō-hēr-e̊nce</td><td>n. 不连贯, 无条理, 支离破碎</td></tr>
+<tr><td>incoherent</td><td>incōhēre̊nt</td><td>in-co-her-ent</td><td>in-cō-hēr-e̊nt</td><td>a. 不连贯的, 语无伦次的</td></tr>
 <tr><td>incoherently</td><td>incōhēre̊ntlẏ</td><td>in-co-her-ent-ly</td><td>in-cō-hēr-e̊nt-lẏ</td><td>adv. 无条理地, 语无伦次地</td></tr>
 <tr><td>herald</td><td>heråld</td><td>her-ald</td><td>her-åld</td><td>n. 使者, 先驱<br>vt. 预报, 宣布</td></tr>
 <tr><td>heraldic</td><td>he̊raldic</td><td>her-ald-ic</td><td>he̊r-ald-ic</td><td>a. 纹章学的, 纹章的</td></tr>
 <tr><td>heraldry</td><td>heråldrẏ</td><td>her-ald-ry</td><td>her-åld-rẏ</td><td>n. 纹章学, 纹章, 家徽</td></tr>
+<tr><td>unheralded</td><td>ûnheråldėd</td><td>un-her-ald-ed</td><td>ûn-her-åld-ėd</td><td>a. 未事先通知的, 出人意料的</td></tr>
 <tr><td>herb</td><td>he̊rb</td><td>herb</td><td>he̊rb</td><td>n. 草本植物, 药草, 香草</td></tr>
 <tr><td>herbal</td><td>he̊rbål</td><td>herb-al</td><td>he̊rb-ål</td><td>a. 草药的, 草本的</td></tr>
 <tr><td>herbarium</td><td>he̊rbāriům</td><td>herb-arium</td><td>he̊rb-āriům</td><td>n. 植物标本馆, 植物标本集</td></tr>
-<tr><td>herbed</td><td>he̊rb𝕖d</td><td>her-bed</td><td>he̊r-b𝕖d</td><td>a. 加了香草味的</td></tr>
-<tr><td>herbalism</td><td>he̊rbåliṡm</td><td>herbal-ism</td><td>he̊rbål-iṡm</td><td>n. 草药学, 草药疗法</td></tr>
+<tr><td>herbed</td><td>he̊rb𝕖d</td><td>herb-ed</td><td>he̊rb-𝕖d</td><td>a. 加了香草味的</td></tr>
+<tr><td>herbalism</td><td>he̊rbåliṡm</td><td>herb-al-ism</td><td>he̊rb-ål-iṡm</td><td>n. 草药学, 草药疗法</td></tr>
 <tr><td>herbalist</td><td>he̊rbålist</td><td>herb-al-ist</td><td>he̊rb-ål-ist</td><td>n. 草药医生</td></tr>
+<tr><td>herbaceous</td><td>he̊rbāceo̊us</td><td>herb-ace-ous</td><td>he̊rb-āce-o̊us</td><td>a. 草本的, 叶状的, 绿色的</td></tr>
 <tr><td>herbivore</td><td>he̊rbivore</td><td>herb-i-vore</td><td>he̊rb-i-vore</td><td>n. 草食动物</td></tr>
-<tr><td>herbaceous</td><td>he̊rbāceo̊us</td><td>herb-ac-e-ous</td><td>he̊rb-āc-e-o̊us</td><td>a. 草本的, 叶状的, 绿色的</td></tr>
 <tr><td>herbivorous</td><td>he̊rbivo̊ro̊us</td><td>herb-i-vor-ous</td><td>he̊rb-i-vo̊r-o̊us</td><td>a. 食草的</td></tr>
-<tr><td>herculean</td><td>he̊rcūlēån</td><td>her-culean</td><td>he̊r-cūlēån</td><td>a. 艰巨的, 力大无比的</td></tr>
+<tr><td>herculean</td><td>he̊rcūlēån</td><td>hercul-ean</td><td>he̊rcūl-ēån</td><td>a. 艰巨的, 力大无比的</td></tr>
 <tr><td>herd</td><td>he̊rd</td><td>herd</td><td>he̊rd</td><td>n. 兽群, 牧群<br>vt. 放牧, 驱集</td></tr>
 <tr><td>herder</td><td>he̊rde̊r</td><td>herd-er</td><td>he̊rd-e̊r</td><td>n. 牧人</td></tr>
 <tr><td>herding</td><td>he̊rding</td><td>herd-ing</td><td>he̊rd-ing</td><td>v. 放牧, 聚集 (herd的现在分词)<br>n. 放牧, 畜牧</td></tr>
-<tr><td>herdsman</td><td>he̊rdṡmån</td><td>herd-sman</td><td>he̊rd-ṡmån</td><td>n. 牧人, 牧主</td></tr>
+<tr><td>herdsman</td><td>he̊rdṡmån</td><td>herd-s-man</td><td>he̊rd-ṡ-mån</td><td>n. 牧人, 牧主</td></tr>
 <tr><td>shepherd</td><td>shep𝕙e̊rd</td><td>shep-herd</td><td>shep-𝕙e̊rd</td><td>n. 牧羊人, 牧羊犬<br>vt. 引导, 看护</td></tr>
 <tr><td>shepherdess</td><td>shep𝕙e̊rdėss</td><td>shep-herd-ess</td><td>shep-𝕙e̊rd-ėss</td><td>n. 牧羊女</td></tr>
 <tr><td>here</td><td>hēre</td><td>here</td><td>hēre</td><td>adv. 在这里, 此时<br>n. 这里</td></tr>
 <tr><td>hereabout</td><td>hēr𝕖åbòut</td><td>here-about</td><td>hēr𝕖-åbòut</td><td>adv. 在这附近</td></tr>
 <tr><td>hereafter</td><td>hēr𝕖àfte̊r</td><td>here-after</td><td>hēr𝕖-àfte̊r</td><td>adv. 此后, 将来<br>n. 来世</td></tr>
-<tr><td>hereinafter</td><td>hēr𝕖inàfte̊r</td><td>herein-after</td><td>hēr𝕖in-àfte̊r</td><td>adv. 在下文中, 以下</td></tr>
 <tr><td>hereby</td><td>hēr𝕖bȳ</td><td>here-by</td><td>hēr𝕖-bȳ</td><td>adv. 因此, 据此, 特此</td></tr>
 <tr><td>herein</td><td>hēr𝕖in</td><td>here-in</td><td>hēr𝕖-in</td><td>adv. 在此处, 此地</td></tr>
 <tr><td>hereof</td><td>hēr𝕖of</td><td>here-of</td><td>hēr𝕖-of</td><td>adv. 关于此点, 于此</td></tr>
 <tr><td>hereto</td><td>hēr𝕖tõ</td><td>here-to</td><td>hēr𝕖-tõ</td><td>adv. 关于这个, 随附</td></tr>
 <tr><td>herewith</td><td>hēr𝕖wiṫh</td><td>here-with</td><td>hēr𝕖-wiṫh</td><td>adv. 同此, 用此方法</td></tr>
+<tr><td>hereinafter</td><td>hēr𝕖inàfte̊r</td><td>here-in-after</td><td>hēr𝕖-in-àfte̊r</td><td>adv. 在下文中, 以下</td></tr>
 <tr><td>hereabouts</td><td>hēr𝕖åbòuts</td><td>here-about-s</td><td>hēr𝕖-åbòut-s</td><td>adv. 在这附近</td></tr>
-<tr><td>cohere</td><td>cōhēre</td><td>co-here</td><td>cō-hēre</td><td>vi. 凝聚, 连贯, 一致</td></tr>
 <tr><td>heredity</td><td>he̊reditẏ</td><td>hered-ity</td><td>he̊red-itẏ</td><td>n. 遗传, 遗传性</td></tr>
 <tr><td>hereditary</td><td>he̊reditårẏ</td><td>hered-it-ary</td><td>he̊red-it-årẏ</td><td>a. 世袭的, 遗传的</td></tr>
 <tr><td>heresy</td><td>here̊sẏ</td><td>heres-y</td><td>here̊s-ẏ</td><td>n. 异端, 异教</td></tr>
+<tr><td>heretic</td><td>here̊tic</td><td>heret-ic</td><td>here̊t-ic</td><td>n. 异教徒, 异端者</td></tr>
 <tr><td>heretical</td><td>hėreticål</td><td>heret-ic-al</td><td>hėret-ic-ål</td><td>a. 异端的, 异教的</td></tr>
-<tr><td>heritable</td><td>heritåble</td><td>herit-able</td><td>herit-åble</td><td>a. 可继承的, 可遗传的</td></tr>
-<tr><td>heritage</td><td>heritȧge</td><td>herit-age</td><td>herit-ȧge</td><td>n. 遗产, 继承物, 传统</td></tr>
-<tr><td>heritability</td><td>heritåbilitẏ</td><td>herit-abil-ity</td><td>herit-åbil-itẏ</td><td>n. 遗传率, 遗传性</td></tr>
-<tr><td>heritages</td><td>heritȧgėṡ</td><td>herit-age-s</td><td>herit-ȧgė-ṡ</td><td></td></tr>
 <tr><td>hermit</td><td>he̊rmit</td><td>her-mit</td><td>he̊r-mit</td><td>n. 隐士, 隐居者</td></tr>
-<tr><td>hermaphrodite</td><td>he̊rmaphro̊dīte</td><td>hermaphrod-ite</td><td>he̊rmaphro̊d-īte</td><td>n. 两性体, 阴阳人<br>a. 雌雄同体的</td></tr>
-<tr><td>hermaphroditic</td><td>he̊rmåphro̊ditic</td><td>hermaphrodit-ic</td><td>he̊rmåphro̊dit-ic</td><td>a. 雌雄同体的</td></tr>
+<tr><td>hermitage</td><td>he̊rmitȧge</td><td>her-mit-age</td><td>he̊r-mit-ȧge</td><td>n. 隐士居所, 隐居处</td></tr>
+<tr><td>hermaphrodite</td><td>he̊rmaphro̊dīte</td><td>herm-aphrod-ite</td><td>he̊rm-aphro̊d-īte</td><td>n. 两性体, 阴阳人<br>a. 雌雄同体的</td></tr>
+<tr><td>hermaphroditic</td><td>he̊rmåphro̊ditic</td><td>herm-aphrod-it-ic</td><td>he̊rm-åphro̊d-it-ic</td><td>a. 雌雄同体的</td></tr>
 <tr><td>hermeneutic</td><td>he̊rme̊neūtic</td><td>hermeneut-ic</td><td>he̊rme̊neūt-ic</td><td>a. 诠释的<br>n. 诠释学, 圣经注释学</td></tr>
 <tr><td>hermeneutical</td><td>he̊rme̊neūticål</td><td>hermeneut-ic-al</td><td>he̊rme̊neūt-ic-ål</td><td>a. 诠释学的, 解释的</td></tr>
 <tr><td>hermeneutics</td><td>he̊rme̊neūtics</td><td>hermeneut-ic-s</td><td>he̊rme̊neūt-ic-s</td><td>n. 诠释学, 解释学</td></tr>
 <tr><td>hermetic</td><td>he̊rmetic</td><td>hermet-ic</td><td>he̊rmet-ic</td><td>a. 密封的, 不透气的, 炼金术的</td></tr>
 <tr><td>hermetically</td><td>he̊rmeticållẏ</td><td>hermet-ic-al-ly</td><td>he̊rmet-ic-ål-lẏ</td><td>adv. 密封地, 不透气地, 不漏气地</td></tr>
-<tr><td>hermitage</td><td>he̊rmitȧge</td><td>hermit-age</td><td>he̊rmit-ȧge</td><td>n. 隐士居所, 隐居处</td></tr>
 <tr><td>hernia</td><td>he̊rniå</td><td>hern-ia</td><td>he̊rn-iå</td><td>n. 疝气</td></tr>
 <tr><td>herniated</td><td>he̊rniātėd</td><td>herni-at-ed</td><td>he̊rni-āt-ėd</td><td>a. 疝气的, 患疝的</td></tr>
 <tr><td>herniation</td><td>he̊rniātio̊n</td><td>herni-at-ion</td><td>he̊rni-āt-io̊n</td><td>n. 疝, 突出</td></tr>
@@ -1015,52 +1034,48 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>heroes</td><td>hērō𝕖ṡ</td><td>her-o-es</td><td>hēr-ō-𝕖ṡ</td><td></td></tr>
 <tr><td>heroics</td><td>hērōics</td><td>hero-ic-s</td><td>hērō-ic-s</td><td>n. 耍英雄, 豪言壮语</td></tr>
 <tr><td>heroically</td><td>hėrōicållẏ</td><td>hero-ic-al-ly</td><td>hėrō-ic-ål-lẏ</td><td>adv. 英雄般地, 英勇地</td></tr>
+<tr><td>superhero</td><td>sūpe̊rhērō</td><td>super-her-o</td><td>sūpe̊r-hēr-ō</td><td>n. 超级英雄</td></tr>
+<tr><td>superheroes</td><td>sūpe̊rhērō𝕖ṡ</td><td>super-her-o-es</td><td>sūpe̊r-hēr-ō-𝕖ṡ</td><td></td></tr>
+<tr><td>unheroic</td><td>ûnhėrōic</td><td>un-hero-ic</td><td>ûn-hėrō-ic</td><td>a. 不英勇的, 平凡的</td></tr>
 <tr><td>heron</td><td>hero̊n</td><td>heron</td><td>hero̊n</td><td>n. 鹭</td></tr>
 <tr><td>herpes</td><td>he̊rpēṡ</td><td>herp-es</td><td>he̊rp-ēṡ</td><td>n. 疱疹</td></tr>
 <tr><td>herpeses</td><td>he̊rpėsėṡ</td><td>herp-es-es</td><td>he̊rp-ės-ėṡ</td><td></td></tr>
 <tr><td>herpetologist</td><td>he̊rpėtolo̊gist</td><td>herpet-o-log-ist</td><td>he̊rpėt-o-lo̊g-ist</td><td>n. 爬虫学者</td></tr>
+<tr><td>herpetology</td><td>he̊rpėtolo̊gẏ</td><td>herpet-o-log-y</td><td>he̊rpėt-o-lo̊g-ẏ</td><td>n. 爬行动物学<br>[医] 爬虫学</td></tr>
 <tr><td>herringbone</td><td>herringbōne</td><td>herring-bone</td><td>herring-bōne</td><td>n. 人字形<br>a. 人字形的</td></tr>
 <tr><td>herring</td><td>herring</td><td>her-ring</td><td>her-ring</td><td>n. 鲱鱼</td></tr>
 <tr><td>gigahertz</td><td>gigåhe̊rtz</td><td>giga-hertz</td><td>gigå-he̊rtz</td><td>n. 千兆赫, 吉赫</td></tr>
 <tr><td>kilohertz</td><td>kilo̊he̊rtz</td><td>kilo-hertz</td><td>kilo̊-he̊rtz</td><td>n. 千赫</td></tr>
+<tr><td>hesitance</td><td>heṡitånce</td><td>hes-it-ance</td><td>heṡ-it-ånce</td><td>n. 踌躇, 犹豫</td></tr>
+<tr><td>hesitant</td><td>heṡitånt</td><td>hes-it-ant</td><td>heṡ-it-ånt</td><td>a. 迟疑的, 踌躇的, 犹豫的</td></tr>
 <tr><td>hesitate</td><td>heṡitāte</td><td>hes-it-ate</td><td>heṡ-it-āte</td><td>vi. 犹豫, 踌躇, 含糊, 停顿</td></tr>
-<tr><td>adhesion</td><td>ådhēsio̊n</td><td>ad-hes-ion</td><td>åd-hēs-io̊n</td><td>n. 附着, 粘合, 支持</td></tr>
-<tr><td>adhesive</td><td>ådhēsive</td><td>ad-hes-ive</td><td>åd-hēs-ive</td><td>a. 粘着的, 涂有粘性物质的<br>n. 粘合剂, 橡皮膏</td></tr>
-<tr><td>cohesion</td><td>cōhēsio̊n</td><td>co-hes-ion</td><td>cō-hēs-io̊n</td><td>n. 凝聚力, 结合</td></tr>
-<tr><td>cohesive</td><td>cōhēsive</td><td>co-hes-ive</td><td>cō-hēs-ive</td><td>a. 凝聚的, 团结的</td></tr>
-<tr><td>cohesiveness</td><td>cōhēsiv𝕖nėss</td><td>co-hes-ive-ness</td><td>cō-hēs-iv𝕖-nėss</td><td>n. 凝聚力, 粘结性</td></tr>
-<tr><td>hesitance</td><td>heṡitånce</td><td>hesit-ance</td><td>heṡit-ånce</td><td>n. 踌躇, 犹豫</td></tr>
-<tr><td>hesitancy</td><td>heṡitåncẏ</td><td>hesit-ancy</td><td>heṡit-åncẏ</td><td>n. 踌躇, 犹豫</td></tr>
-<tr><td>hesitant</td><td>heṡitånt</td><td>hesit-ant</td><td>heṡit-ånt</td><td>a. 迟疑的, 踌躇的, 犹豫的</td></tr>
-<tr><td>hesitation</td><td>heṡitātio̊n</td><td>hesit-at-ion</td><td>heṡit-āt-io̊n</td><td>n. 犹豫, 踌躇</td></tr>
-<tr><td>hesitantly</td><td>heṡitåntlẏ</td><td>hesit-ant-ly</td><td>heṡit-ånt-lẏ</td><td>adv. 迟疑地, 踌躇地</td></tr>
-<tr><td>hesitatingly</td><td>heṡitātinglẏ</td><td>hesit-at-ing-ly</td><td>heṡit-āt-ing-lẏ</td><td>adv. 犹豫地, 踌躇地</td></tr>
-<tr><td>unhesitating</td><td>ûnheṡitāting</td><td>un-hesit-at-ing</td><td>ûn-heṡit-āt-ing</td><td>a. 不犹豫的, 迅速的</td></tr>
-<tr><td>unhesitatingly</td><td>ûnheṡitātinglẏ</td><td>un-hesit-at-ing-ly</td><td>ûn-heṡit-āt-ing-lẏ</td><td>adv. 毫不犹豫地, 坚定地</td></tr>
-<tr><td>hessian</td><td>hessiån</td><td>hessian</td><td>hessiån</td><td>n. 麻布</td></tr>
+<tr><td>hesitation</td><td>heṡitātio̊n</td><td>hes-it-at-ion</td><td>heṡ-it-āt-io̊n</td><td>n. 犹豫, 踌躇</td></tr>
+<tr><td>hesitantly</td><td>heṡitåntlẏ</td><td>hes-it-ant-ly</td><td>heṡ-it-ånt-lẏ</td><td>adv. 迟疑地, 踌躇地</td></tr>
+<tr><td>hesitancy</td><td>heṡitåncẏ</td><td>hes-it-anc-y</td><td>heṡ-it-ånc-ẏ</td><td>n. 踌躇, 犹豫</td></tr>
+<tr><td>hesitatingly</td><td>heṡitātinglẏ</td><td>hes-it-at-ing-ly</td><td>heṡ-it-āt-ing-lẏ</td><td>adv. 犹豫地, 踌躇地</td></tr>
+<tr><td>unhesitating</td><td>ûnheṡitāting</td><td>un-hes-it-at-ing</td><td>ûn-heṡ-it-āt-ing</td><td>a. 不犹豫的, 迅速的</td></tr>
+<tr><td>unhesitatingly</td><td>ûnheṡitātinglẏ</td><td>un-hes-it-at-ing-ly</td><td>ûn-heṡ-it-āt-ing-lẏ</td><td>adv. 毫不犹豫地, 坚定地</td></tr>
+<tr><td>hessian</td><td>hessiån</td><td>hess-ian</td><td>hess-iån</td><td>n. 麻布</td></tr>
 <tr><td>behest</td><td>bėhest</td><td>be-hest</td><td>bė-hest</td><td>n. 命令</td></tr>
 <tr><td>hetero</td><td>hete̊rō</td><td>hetero</td><td>hete̊rō</td><td>a. 异性恋的<br>n. 异性恋者</td></tr>
-<tr><td>heterodox</td><td>hete̊ro̊dox</td><td>hetero-dox</td><td>hete̊ro̊-dox</td><td>a. 非正统的, 异端的</td></tr>
-<tr><td>heterogeneity</td><td>hete̊ro̊gėnēi̊tẏ</td><td>hetero-gene-ity</td><td>hete̊ro̊-gėnē-i̊tẏ</td><td>n. 异质性, 多样性</td></tr>
-<tr><td>heuchera</td><td>heūc𝕙e̊rå</td><td>heuchera</td><td>heūc𝕙e̊rå</td><td>n. 矾根属植物</td></tr>
+<tr><td>heuchera</td><td>heūc𝕙e̊rå</td><td>heucher-a</td><td>heūc𝕙e̊r-å</td><td>n. 矾根属植物</td></tr>
+<tr><td>heuristic</td><td>heūristic</td><td>heur-ist-ic</td><td>heūr-ist-ic</td><td>a. 启发式的, 探索的<br>n. 启发式规则</td></tr>
+<tr><td>heuristics</td><td>heūristics</td><td>heur-ist-ic-s</td><td>heūr-ist-ic-s</td><td>n. 启发式方法, 经验法则</td></tr>
 <tr><td>heuristically</td><td>heūristicållẏ</td><td>heur-ist-ic-al-ly</td><td>heūr-ist-ic-ål-lẏ</td><td>adv. 启发式地</td></tr>
-<tr><td>heuristic</td><td>heūristic</td><td>heurist-ic</td><td>heūrist-ic</td><td>a. 启发式的, 探索的<br>n. 启发式规则</td></tr>
-<tr><td>heuristics</td><td>heūristics</td><td>heurist-ic-s</td><td>heūrist-ic-s</td><td>n. 启发式方法, 经验法则</td></tr>
+<tr><td>bonheur</td><td>bon𝕙e̊ur</td><td>bon-heur</td><td>bon-𝕙e̊ur</td><td>n. 幸福, 快乐</td></tr>
 <tr><td>dishevel</td><td>disheve̊l</td><td>dis-hevel</td><td>dis-heve̊l</td><td>vt. 使蓬乱, 弄乱</td></tr>
 <tr><td>disheveled</td><td>disheve̊l𝕖d</td><td>dis-hevel-ed</td><td>dis-heve̊l-𝕖d</td><td>a. 凌乱的, 不整洁的</td></tr>
-<tr><td>dishevelment</td><td>disheve̊lme̊nt</td><td>dis-hevel-ment</td><td>dis-heve̊l-me̊nt</td><td>n. 蓬乱, 凌乱</td></tr>
 <tr><td>dishevelled</td><td>disheve̊ll𝕖d</td><td>dis-hevell-ed</td><td>dis-heve̊ll-𝕖d</td><td>a. 凌乱的, 衣冠不整的</td></tr>
+<tr><td>dishevelment</td><td>disheve̊lme̊nt</td><td>dis-hevel-ment</td><td>dis-heve̊l-me̊nt</td><td>n. 蓬乱, 凌乱</td></tr>
 <tr><td>hew</td><td>hew̄</td><td>hew</td><td>hew̄</td><td>vt. 砍, 劈<br>vi. 坚持</td></tr>
-<tr><td>hewn</td><td>hew̄n</td><td>hewn</td><td>hew̄n</td><td>v. 砍, 劈 (hew的过去分词)<br>a. 粗削的, 粗凿的</td></tr>
+<tr><td>hewn</td><td>hew̄n</td><td>hew-n</td><td>hew̄-n</td><td>v. 砍, 劈 (hew的过去分词)<br>a. 粗削的, 粗凿的</td></tr>
 <tr><td>hex</td><td>hex</td><td>hex</td><td>hex</td><td>n. 巫术, 诅咒<br>vt. 施巫术于</td></tr>
-<tr><td>hexagon</td><td>hexågon</td><td>hex-agon</td><td>hex-ågon</td><td>n. 六角形, 六边形</td></tr>
-<tr><td>hexagonal</td><td>hexago̊nål</td><td>hex-agon-al</td><td>hex-ago̊n-ål</td><td>a. 六角形的, 六边的</td></tr>
+<tr><td>cathexis</td><td>cathexis</td><td>cat-hex-is</td><td>cat-hex-is</td><td>n. 精神投入, 投注</td></tr>
 <tr><td>hey</td><td>hèy</td><td>hey</td><td>hèy</td><td>int. 嗨, 嘿</td></tr>
 <tr><td>heyday</td><td>hèydāy</td><td>hey-day</td><td>hèy-dāy</td><td>n. 全盛期</td></tr>
 <tr><td>hi</td><td>hī</td><td>hi</td><td>hī</td><td>int. 喂, 你好</td></tr>
 <tr><td>hiya</td><td>hīyå</td><td>hi-ya</td><td>hī-yå</td><td>int. 你好!</td></tr>
-<tr><td>hi-fi</td><td>hī-fī</td><td>hi-fi</td><td>hī-fī</td><td>n. 高保真音响<br>a. 高保真的</td></tr>
-<tr><td>hiatus</td><td>hīātůs</td><td>hiatus</td><td>hīātůs</td><td>n. 中断, 空隙</td></tr>
+<tr><td>hiatus</td><td>hīātůs</td><td>hiat-us</td><td>hīāt-ůs</td><td>n. 中断, 空隙</td></tr>
 <tr><td>exhibit</td><td>ėẋ𝕙ibit</td><td>ex-hib-it</td><td>ėẋ-𝕙ib-it</td><td>n. 展览品, 展览<br>vt. 展示, 展览, 显示</td></tr>
 <tr><td>exhibited</td><td>eẋ𝕙ibitėd</td><td>ex-hib-it-ed</td><td>eẋ-𝕙ib-it-ėd</td><td>v. 展出, 展示</td></tr>
 <tr><td>exhibiting</td><td>eẋ𝕙ibiting</td><td>ex-hib-it-ing</td><td>eẋ-𝕙ib-it-ing</td><td>v. 展示, 展览</td></tr>
@@ -1069,28 +1084,30 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>exhibits</td><td>ėẋ𝕙ibits</td><td>ex-hib-it-s</td><td>ėẋ-𝕙ib-it-s</td><td></td></tr>
 <tr><td>exhibitionism</td><td>ex𝕙ibitio̊niṡm</td><td>ex-hib-it-ion-ism</td><td>ex-𝕙ib-it-io̊n-iṡm</td><td>n. 喜出风头, 裸露癖</td></tr>
 <tr><td>exhibitionist</td><td>ex𝕙ibitio̊nist</td><td>ex-hib-it-ion-ist</td><td>ex-𝕙ib-it-io̊n-ist</td><td>n. 爱出风头的人</td></tr>
+<tr><td>exhibitionistic</td><td>ex𝕙ibitio̊nistic</td><td>ex-hib-it-ion-ist-ic</td><td>ex-𝕙ib-it-io̊n-ist-ic</td><td>a. 爱出风头的, 露阴癖的</td></tr>
+<tr><td>inhibit</td><td>inhibit</td><td>in-hib-it</td><td>in-hib-it</td><td>vt. 抑制, 禁止<br>vi. 起抑制作用</td></tr>
+<tr><td>inhibition</td><td>inhibitio̊n</td><td>in-hibit-ion</td><td>in-hibit-io̊n</td><td>n. 抑制, 压抑</td></tr>
+<tr><td>inhibited</td><td>inhibitėd</td><td>in-hib-it-ed</td><td>in-hib-it-ėd</td><td>a. 抑制的, 拘谨的</td></tr>
+<tr><td>inhibiting</td><td>inhibiting</td><td>in-hib-it-ing</td><td>in-hib-it-ing</td><td>v. 抑制, 阻碍</td></tr>
+<tr><td>inhibitor</td><td>inhibito̊r</td><td>in-hib-it-or</td><td>in-hib-it-o̊r</td><td>n. 抑制剂, 抑制物</td></tr>
+<tr><td>inhibitory</td><td>inhibito̊rẏ</td><td>in-hib-it-ory</td><td>in-hib-it-o̊rẏ</td><td>a. 抑制的, 禁止的</td></tr>
 <tr><td>prohibit</td><td>pro̊hibit</td><td>pro-hib-it</td><td>pro̊-hib-it</td><td>vt. 禁止, 阻止</td></tr>
 <tr><td>prohibition</td><td>prōhibitio̊n</td><td>pro-hibit-ion</td><td>prō-hibit-io̊n</td><td>n. 禁令, 禁止</td></tr>
 <tr><td>prohibited</td><td>pro̊hibitėd</td><td>pro-hib-it-ed</td><td>pro̊-hib-it-ėd</td><td>a. 被禁止的</td></tr>
 <tr><td>prohibitionist</td><td>pro̊hibitio̊nist</td><td>pro-hibit-ion-ist</td><td>pro̊-hibit-io̊n-ist</td><td>n. 禁酒主义者</td></tr>
 <tr><td>prohibitive</td><td>pro̊hibitive</td><td>pro-hib-it-ive</td><td>pro̊-hib-it-ive</td><td>a. 禁止的, 高得令人望而却步的</td></tr>
 <tr><td>prohibitively</td><td>pro̊hibitiv𝕖lẏ</td><td>pro-hib-it-ive-ly</td><td>pro̊-hib-it-iv𝕖-lẏ</td><td>adv. 禁止性地, 过高地(令人望而却步)</td></tr>
-<tr><td>hibachi</td><td>hibàchi</td><td>hibachi</td><td>hibàchi</td><td>n. (日本)木炭火盆</td></tr>
+<tr><td>disinhibition</td><td>disinhibitio̊n</td><td>dis-in-hibit-ion</td><td>dis-in-hibit-io̊n</td><td>n. 抑制解除, 去抑制</td></tr>
+<tr><td>uninhibited</td><td>ûninhibitėd</td><td>un-in-hib-it-ed</td><td>ûn-in-hib-it-ėd</td><td>a. 不受拘束的, 无拘无束的</td></tr>
+<tr><td>hibachi</td><td>hibàchi</td><td>hi-bachi</td><td>hi-bàchi</td><td>n. (日本)木炭火盆</td></tr>
 <tr><td>hibernate</td><td>hībe̊rnāte</td><td>hibern-ate</td><td>hībe̊rn-āte</td><td>vi. 冬眠</td></tr>
 <tr><td>hibernating</td><td>hībe̊rnāting</td><td>hibern-at-ing</td><td>hībe̊rn-āt-ing</td><td>v. 冬眠, 蛰伏</td></tr>
 <tr><td>hibernation</td><td>hībe̊rnātio̊n</td><td>hibern-at-ion</td><td>hībe̊rn-āt-io̊n</td><td>n. 冬眠, 过冬</td></tr>
 <tr><td>hibiscus</td><td>hibiscůs</td><td>hibiscus</td><td>hibiscůs</td><td>n. 木槿, 芙蓉</td></tr>
-<tr><td>exhibitionistic</td><td>ex𝕙ibitio̊nistic</td><td>ex-hibit-ion-ist-ic</td><td>ex-𝕙ibit-io̊n-ist-ic</td><td>a. 爱出风头的, 露阴癖的</td></tr>
-<tr><td>inhibited</td><td>inhibitėd</td><td>in-hibit-ed</td><td>in-hibit-ėd</td><td>a. 抑制的, 拘谨的</td></tr>
-<tr><td>inhibit</td><td>inhibit</td><td>in-hib-it</td><td>in-hib-it</td><td>vt. 抑制, 禁止<br>vi. 起抑制作用</td></tr>
-<tr><td>inhibiting</td><td>inhibiting</td><td>in-hibit-ing</td><td>in-hibit-ing</td><td>v. 抑制, 阻碍</td></tr>
-<tr><td>inhibition</td><td>inhibitio̊n</td><td>in-hibit-ion</td><td>in-hibit-io̊n</td><td>n. 抑制, 压抑</td></tr>
-<tr><td>inhibitor</td><td>inhibito̊r</td><td>in-hibit-or</td><td>in-hibit-o̊r</td><td>n. 抑制剂, 抑制物</td></tr>
-<tr><td>inhibitory</td><td>inhibito̊rẏ</td><td>in-hibit-ory</td><td>in-hibit-o̊rẏ</td><td>a. 抑制的, 禁止的</td></tr>
-<tr><td>uninhibited</td><td>ûninhibitėd</td><td>un-in-hib-it-ed</td><td>ûn-in-hib-it-ėd</td><td>a. 不受拘束的, 无拘无束的</td></tr>
 <tr><td>hiccup</td><td>hiccûp</td><td>hiccup</td><td>hiccûp</td><td>n. 打嗝<br>v. 打嗝</td></tr>
 <tr><td>hick</td><td>hick</td><td>hick</td><td>hick</td><td>n. 乡巴佬, 土头土脑的人</td></tr>
 <tr><td>hickey</td><td>hickėy</td><td>hick-ey</td><td>hick-ėy</td><td>n. 吻痕, 唇印</td></tr>
+<tr><td>doohickey</td><td>doohickėy</td><td>doo-hick-ey</td><td>doo-hick-ėy</td><td>n. 小玩意, 小装置</td></tr>
 <tr><td>hickory</td><td>hicko̊rẏ</td><td>hickory</td><td>hicko̊rẏ</td><td>n. 山核桃树, 山核桃木</td></tr>
 <tr><td>hid</td><td>hid</td><td>hid</td><td>hid</td><td></td></tr>
 <tr><td>hide</td><td>hīde</td><td>hide</td><td>hīde</td><td>vt. 隐藏, 隐瞒<br>vi. 躲藏<br>n. 兽皮</td></tr>
@@ -1102,14 +1119,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hiddenness</td><td>hidde̊nnėss</td><td>hidd-en-ness</td><td>hidd-e̊n-nėss</td><td>n. 隐藏, 隐秘</td></tr>
 <tr><td>hide-and-seek</td><td>hīde-and-sēek</td><td>hide-and-seek</td><td>hīde-and-sēek</td><td>n. 捉迷藏</td></tr>
 <tr><td>hideaway</td><td>hīd𝕖åwāy</td><td>hide-a-way</td><td>hīd𝕖-å-wāy</td><td>n. 隐匿处, 藏身处</td></tr>
-<tr><td>rawhide</td><td>rãwhīde</td><td>raw-hide</td><td>rãw-hīde</td><td>n. 生皮, 生皮鞭<br>vt. (用生皮鞭)抽打</td></tr>
-<tr><td>hidalgo</td><td>hidalgō</td><td>hidalgo</td><td>hidalgō</td><td>n. 西班牙下级贵族</td></tr>
 <tr><td>cowhide</td><td>còwhīde</td><td>cow-hide</td><td>còw-hīde</td><td>n. 牛皮, 牛皮鞭<br>vt. 用牛皮鞭打</td></tr>
-<tr><td>hideous</td><td>hidėo̊us</td><td>hideous</td><td>hidėo̊us</td><td>a. 极丑的, 可怕的</td></tr>
-<tr><td>hideously</td><td>hidėo̊uslẏ</td><td>hideous-ly</td><td>hidėo̊us-lẏ</td><td>adv. 可怕地, 非常讨厌地</td></tr>
-<tr><td>hideousness</td><td>hidėo̊usnėss</td><td>hideous-ness</td><td>hidėo̊us-nėss</td><td>n. 可怕, 丑陋</td></tr>
+<tr><td>rawhide</td><td>rãwhīde</td><td>raw-hide</td><td>rãw-hīde</td><td>n. 生皮, 生皮鞭<br>vt. (用生皮鞭)抽打</td></tr>
+<tr><td>hidalgo</td><td>hidalgō</td><td>hi-d-algo</td><td>hi-d-algō</td><td>n. 西班牙下级贵族</td></tr>
+<tr><td>hideous</td><td>hidėo̊us</td><td>hid-e-ous</td><td>hid-ė-o̊us</td><td>a. 极丑的, 可怕的</td></tr>
+<tr><td>hideously</td><td>hidėo̊uslẏ</td><td>hid-e-ous-ly</td><td>hid-ė-o̊us-lẏ</td><td>adv. 可怕地, 非常讨厌地</td></tr>
+<tr><td>hideousness</td><td>hidėo̊usnėss</td><td>hid-e-ous-ness</td><td>hid-ė-o̊us-nėss</td><td>n. 可怕, 丑陋</td></tr>
 <tr><td>hie</td><td>hīe</td><td>hie</td><td>hīe</td><td>vt. 使急行, 催促</td></tr>
-<tr><td>hieratic</td><td>hīe̊ratic</td><td>hierat-ic</td><td>hīe̊rat-ic</td><td>a. 僧侣的, 僧侣书写体的</td></tr>
+<tr><td>hieratic</td><td>hīe̊ratic</td><td>hier-at-ic</td><td>hīe̊r-at-ic</td><td>a. 僧侣的, 僧侣书写体的</td></tr>
 <tr><td>Higgins</td><td>Higginṡ</td><td>Higgins</td><td>Higginṡ</td><td>n. 希金斯(姓)</td></tr>
 <tr><td>high</td><td>hīgh</td><td>high</td><td>hīgh</td><td>a. 高的, 高级的, 主要的, 昂贵的<br>adv. 高度地<br>n. 高度, 高处</td></tr>
 <tr><td>highball</td><td>hī𝕘𝕙bãll</td><td>high-ball</td><td>hī𝕘𝕙-bãll</td><td>n. 高球鸡尾酒</td></tr>
@@ -1119,7 +1136,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>highchair</td><td>hī𝕘𝕙chāir</td><td>high-chair</td><td>hī𝕘𝕙-chāir</td><td>n. 小孩吃饭时用的高脚椅子</td></tr>
 <tr><td>higher</td><td>hīghe̊r</td><td>high-er</td><td>hīgh-e̊r</td><td></td></tr>
 <tr><td>highest</td><td>hīghėst</td><td>high-est</td><td>hīgh-ėst</td><td></td></tr>
-<tr><td>highjack</td><td>hī𝕘𝕙jack</td><td>high-jack</td><td>hī𝕘𝕙-jack</td><td>vt. 劫持</td></tr>
+<tr><td>hi-fi</td><td>hī-fī</td><td>hi-fi</td><td>hī-fī</td><td>n. 高保真音响<br>a. 高保真的</td></tr>
 <tr><td>highland</td><td>hī𝕘𝕙lånd</td><td>high-land</td><td>hī𝕘𝕙-lånd</td><td>n. 高地</td></tr>
 <tr><td>highlight</td><td>hī𝕘𝕙lī𝕘𝕙t</td><td>high-light</td><td>hī𝕘𝕙-lī𝕘𝕙t</td><td>n. 亮点, 最精彩的部分<br>vt. 强调, 突出, 使显著</td></tr>
 <tr><td>highly</td><td>hīghlẏ</td><td>high-ly</td><td>hīgh-lẏ</td><td>adv. 非常, 高度地</td></tr>
@@ -1129,10 +1146,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hightail</td><td>hī𝕘𝕙tāil</td><td>high-tail</td><td>hī𝕘𝕙-tāil</td><td>vi. 迅速逃走</td></tr>
 <tr><td>highway</td><td>hīghwāy</td><td>high-way</td><td>hīgh-wāy</td><td>n. 公路, 大道, 捷径</td></tr>
 <tr><td>highhanded</td><td>hī𝕘𝕙handėd</td><td>high-hand-ed</td><td>hī𝕘𝕙-hand-ėd</td><td>a. 专横的, 高压的</td></tr>
+<tr><td>highlighted</td><td>hī𝕘𝕙lī𝕘𝕙tėd</td><td>high-light-ed</td><td>hī𝕘𝕙-lī𝕘𝕙t-ėd</td><td>a. 突出的, 强调的</td></tr>
 <tr><td>highlighter</td><td>hī𝕘𝕙lī𝕘𝕙te̊r</td><td>high-light-er</td><td>hī𝕘𝕙-lī𝕘𝕙t-e̊r</td><td>n. 荧光笔</td></tr>
 <tr><td>high-pitched</td><td></td><td>high-pitch-ed</td><td></td><td>a. 尖声的, 高音调的</td></tr>
 <tr><td>high-riser</td><td></td><td>high-ris-er</td><td></td><td>n. 高层建筑, 高架床</td></tr>
-<tr><td>high-spirited</td><td></td><td>high-spirit-ed</td><td></td><td>a. 精神饱满的, 勇敢的</td></tr>
 <tr><td>high-profile</td><td>hī𝕘𝕙-prōfīle</td><td>high-pro-file</td><td>hī𝕘𝕙-prō-fīle</td><td>a. 备受瞩目的</td></tr>
 <tr><td>highlighting</td><td>hī𝕘𝕙lī𝕘𝕙ting</td><td>high-light-ing</td><td>hī𝕘𝕙-lī𝕘𝕙t-ing</td><td>n. 突出显示, 亮点<br>v. 强调, 突出 (highlight的现在分词)</td></tr>
 <tr><td>high-ranking</td><td></td><td>high-rank-ing</td><td></td><td>a. 高级别的, 高级的</td></tr>
@@ -1140,6 +1157,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>highwayman</td><td>hī𝕘𝕙wāymån</td><td>high-way-man</td><td>hī𝕘𝕙-wāy-mån</td><td>n. 拦路强盗</td></tr>
 <tr><td>highlights</td><td>hī𝕘𝕙lī𝕘𝕙ts</td><td>high-light-s</td><td>hī𝕘𝕙-lī𝕘𝕙t-s</td><td></td></tr>
 <tr><td>highways</td><td>hī𝕘𝕙wāyṡ</td><td>high-way-s</td><td>hī𝕘𝕙-wāy-ṡ</td><td></td></tr>
+<tr><td>high-spirited</td><td></td><td>high-spir-it-ed</td><td></td><td>a. 精神饱满的, 勇敢的</td></tr>
 <tr><td>high-energy</td><td>hī𝕘𝕙-ene̊rgẏ</td><td>high-en-erg-y</td><td>hī𝕘𝕙-en-e̊rg-ẏ</td><td>a. 高能的</td></tr>
 <tr><td>high-definition</td><td>hī𝕘𝕙-definitio̊n</td><td>high-de-fin-it-ion</td><td>hī𝕘𝕙-de-fin-it-io̊n</td><td>a. 高清晰度的</td></tr>
 <tr><td>superhighway</td><td>sūpe̊rhī𝕘𝕙wāy</td><td>super-high-way</td><td>sūpe̊r-hī𝕘𝕙-wāy</td><td>n. 超级高速公路</td></tr>
@@ -1169,19 +1187,19 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>uphill</td><td>ûphill</td><td>up-hill</td><td>ûp-hill</td><td>a. 上坡的<br>adv. 往上坡</td></tr>
 <tr><td>hilt</td><td>hilt</td><td>hilt</td><td>hilt</td><td>n. 柄, 刀把</td></tr>
 <tr><td>him</td><td>him</td><td>him</td><td>him</td><td>pron. 他</td></tr>
-<tr><td>Himalaya</td><td>Himålāyå</td><td>Himalay-a</td><td>Himålāy-å</td><td>n. 喜马拉雅山脉</td></tr>
-<tr><td>himalayan</td><td>himålāyån</td><td>himalay-an</td><td>himålāy-ån</td><td>a. 喜马拉雅的</td></tr>
+<tr><td>Himalaya</td><td>Himålāyå</td><td>Him-alaya</td><td>Him-ålāyå</td><td>n. 喜马拉雅山脉</td></tr>
+<tr><td>himalayan</td><td>himålāyån</td><td>him-alay-an</td><td>him-ålāy-ån</td><td>a. 喜马拉雅的</td></tr>
 <tr><td>hind</td><td>hīnd</td><td>hind</td><td>hīnd</td><td>n. 雌鹿<br>a. 后部的</td></tr>
-<tr><td>hinder</td><td>hinde̊r</td><td>hind-er</td><td>hind-e̊r</td><td>v. 阻碍, 打扰<br>a. 后面的</td></tr>
 <tr><td>hindmost</td><td>hīndmōst</td><td>hind-most</td><td>hīnd-mōst</td><td>a. 最后面的, 最后部的</td></tr>
 <tr><td>hindsight</td><td>hīndsī𝕘𝕙t</td><td>hind-sight</td><td>hīnd-sī𝕘𝕙t</td><td>n. 事后认识, 后见之明</td></tr>
-<tr><td>hindered</td><td>hinde̊r𝕖d</td><td>hind-er-ed</td><td>hind-e̊r-𝕖d</td><td>v. 阻碍, 妨碍</td></tr>
 <tr><td>hindquarter</td><td>hīndquãrte̊r</td><td>hind-quart-er</td><td>hīnd-quãrt-e̊r</td><td>n. 后腿肉, 臀部</td></tr>
-<tr><td>hindquarters</td><td>hīndquãrte̊rṡ</td><td>hind-quarter-s</td><td>hīnd-quãrte̊r-ṡ</td><td>n. (动物的)后腿, 尾部</td></tr>
+<tr><td>hindquarters</td><td>hīndquãrte̊rṡ</td><td>hind-quart-er-s</td><td>hīnd-quãrt-e̊r-ṡ</td><td>n. (动物的)后腿, 尾部</td></tr>
 <tr><td>behind</td><td>bėhīnd</td><td>be-hind</td><td>bė-hīnd</td><td>prep. 在...后面, 落后于<br>adv. 在后面, 落后</td></tr>
-<tr><td>unhindered</td><td>ûnhinde̊r𝕖d</td><td>un-hinder-ed</td><td>ûn-hinde̊r-𝕖d</td><td>a. 不受阻碍的, 不受妨碍的</td></tr>
-<tr><td>hindi</td><td>hindi</td><td>hindi</td><td>hindi</td><td>n. 印地语<br>a. 印地语的</td></tr>
+<tr><td>hindi</td><td>hindi</td><td>hind-i</td><td>hind-i</td><td>n. 印地语<br>a. 印地语的</td></tr>
 <tr><td>hindrance</td><td>hindrånce</td><td>hindr-ance</td><td>hindr-ånce</td><td>n. 妨碍, 障碍</td></tr>
+<tr><td>hinder</td><td>hinde̊r</td><td>hind-er</td><td>hind-e̊r</td><td>v. 阻碍, 打扰<br>a. 后面的</td></tr>
+<tr><td>hindered</td><td>hinde̊r𝕖d</td><td>hind-er-ed</td><td>hind-e̊r-𝕖d</td><td>v. 阻碍, 妨碍</td></tr>
+<tr><td>unhindered</td><td>ûnhinde̊r𝕖d</td><td>un-hind-er-ed</td><td>ûn-hind-e̊r-𝕖d</td><td>a. 不受阻碍的, 不受妨碍的</td></tr>
 <tr><td>hindu</td><td>hindū</td><td>hindu</td><td>hindū</td><td>n. 印度教徒<br>a. 印度教的</td></tr>
 <tr><td>Hinduism</td><td>Hindūiṡm</td><td>Hindu-ism</td><td>Hindū-iṡm</td><td>n. 印度教</td></tr>
 <tr><td>hinge</td><td>hinge</td><td>hinge</td><td>hinge</td><td>n. 铰链, 关键<br>vt. 装铰链</td></tr>
@@ -1191,7 +1209,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hinky</td><td>hinkẏ</td><td>hink-y</td><td>hink-ẏ</td><td>a. &lt;俚&gt;可疑的, 不对劲的</td></tr>
 <tr><td>hint</td><td>hint</td><td>hint</td><td>hint</td><td>n. 暗示, 提示, 线索<br>v. 暗示, 示意</td></tr>
 <tr><td>hints</td><td>hints</td><td>hint-s</td><td>hint-s</td><td></td></tr>
-<tr><td>hinterland</td><td>hinte̊rland</td><td>hint-er-land</td><td>hint-e̊r-land</td><td>n. 内地, 腹地</td></tr>
 <tr><td>hip</td><td>hip</td><td>hip</td><td>hip</td><td>n. 臀部, 蔷薇果, 屋脊<br>a. 熟悉内情的<br>vt. 使忧郁, 使(房顶)有屋脊</td></tr>
 <tr><td>hipbelt</td><td>hipbelt</td><td>hip-belt</td><td>hip-belt</td><td>n. 腰带, 臀带</td></tr>
 <tr><td>hipbone</td><td>hipbōne</td><td>hip-bone</td><td>hip-bōne</td><td>n. 髋骨</td></tr>
@@ -1200,15 +1217,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hipness</td><td>hipnėss</td><td>hip-ness</td><td>hip-nėss</td><td>n. 时髦, 新潮</td></tr>
 <tr><td>hips</td><td>hips</td><td>hip-s</td><td>hip-s</td><td></td></tr>
 <tr><td>hippy</td><td>hippẏ</td><td>hipp-y</td><td>hipp-ẏ</td><td></td></tr>
+<tr><td>hipster</td><td>hipste̊r</td><td>hip-st-er</td><td>hip-st-e̊r</td><td>n. 世面灵通的人</td></tr>
 <tr><td>hippies</td><td>hippi𝕖ṡ</td><td>hipp-ie-s</td><td>hipp-i𝕖-ṡ</td><td></td></tr>
 <tr><td>unhip</td><td>ûnhip</td><td>un-hip</td><td>ûn-hip</td><td>a. 不时髦的, 不入流的</td></tr>
 <tr><td>eohippus</td><td>ēo̊hippůs</td><td>eo-hipp-us</td><td>ēo̊-hipp-ůs</td><td>n. 始祖马</td></tr>
 <tr><td>hippo</td><td>hippō</td><td>hippo</td><td>hippō</td><td>n. 河马</td></tr>
-<tr><td>hippopotamus</td><td>hippo̊potåmůs</td><td>hippo-potamus</td><td>hippo̊-potåmůs</td><td>n. 河马</td></tr>
 <tr><td>hippocampus</td><td>hippo̊campůs</td><td>hippo-camp-us</td><td>hippo̊-camp-ůs</td><td>n. 海马体</td></tr>
-<tr><td>hippocratic</td><td>hippo̊cratic</td><td>hippocrat-ic</td><td>hippo̊crat-ic</td><td>a. 希波克拉底的, 希波克拉底医学派的</td></tr>
-<tr><td>Hippomenes</td><td>Hippome̊nēṡ</td><td>Hippomenes</td><td>Hippome̊nēṡ</td><td>n. 希波墨涅斯(希腊神话人名)</td></tr>
-<tr><td>hipster</td><td>hipste̊r</td><td>hipst-er</td><td>hipst-e̊r</td><td>n. 世面灵通的人</td></tr>
+<tr><td>hippopotamus</td><td>hippo̊potåmůs</td><td>hippo-potam-us</td><td>hippo̊-potåm-ůs</td><td>n. 河马</td></tr>
+<tr><td>hippocratic</td><td>hippo̊cratic</td><td>hippo-crat-ic</td><td>hippo̊-crat-ic</td><td>a. 希波克拉底的, 希波克拉底医学派的</td></tr>
+<tr><td>Hippomenes</td><td>Hippome̊nēṡ</td><td>Hippo-men-es</td><td>Hippo-me̊n-ēṡ</td><td>n. 希波墨涅斯(希腊神话人名)</td></tr>
 <tr><td>hire</td><td>hīre</td><td>hire</td><td>hīre</td><td>vt. 雇佣, 出租<br>n. 租金, 雇佣</td></tr>
 <tr><td>hired</td><td>hīr𝕖d</td><td>hir-ed</td><td>hīr-𝕖d</td><td>a. 雇用的, 租用的</td></tr>
 <tr><td>hiring</td><td>hīring</td><td>hir-ing</td><td>hīr-ing</td><td>n. 雇用, 租用</td></tr>
@@ -1225,34 +1242,29 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>histone</td><td>histōne</td><td>hist-one</td><td>hist-ōne</td><td>n. 组蛋白</td></tr>
 <tr><td>histogram</td><td>histo̊gram</td><td>hist-o-gram</td><td>hist-o̊-gram</td><td>n. 直方图</td></tr>
 <tr><td>histidine</td><td>histidĩne</td><td>hist-id-ine</td><td>hist-id-ĩne</td><td>n. 组氨酸</td></tr>
-<tr><td>historicism</td><td>historiciṡm</td><td>hist-or-ic-ism</td><td>hist-or-ic-iṡm</td><td>n. 历史决定论</td></tr>
-<tr><td>historicity</td><td>historicitẏ</td><td>hist-or-ic-ity</td><td>hist-or-ic-itẏ</td><td>n. 史实性, 真实存在</td></tr>
 <tr><td>histologic</td><td>histo̊logic</td><td>hist-o-log-ic</td><td>hist-o̊-log-ic</td><td>a. 组织学的</td></tr>
 <tr><td>histology</td><td>histolo̊gẏ</td><td>hist-o-log-y</td><td>hist-o-lo̊g-ẏ</td><td>n. 组织学</td></tr>
-<tr><td>historically</td><td>historicållẏ</td><td>hist-or-ic-al-ly</td><td>hist-or-ic-ål-lẏ</td><td>adv. 历史上地, 从历史观点上说</td></tr>
-<tr><td>historiography</td><td>historiogråphẏ</td><td>hist-or-i-o-graph-y</td><td>hist-or-i-o-gråph-ẏ</td><td>n. 编史, 历史之编纂</td></tr>
+<tr><td>histological</td><td>histo̊logicål</td><td>hist-o-log-ic-al</td><td>hist-o̊-log-ic-ål</td><td>a. 组织学的</td></tr>
+<tr><td>histologically</td><td>histo̊logicållẏ</td><td>hist-o-log-ic-al-ly</td><td>hist-o̊-log-ic-ål-lẏ</td><td>adv. 组织学上地</td></tr>
 <tr><td>antihistamine</td><td>antihiståmĩne</td><td>anti-hist-amine</td><td>anti-hist-åmĩne</td><td>n. 抗组胺药</td></tr>
-<tr><td>prehistory</td><td>prēhisto̊rẏ</td><td>pre-hist-ory</td><td>prē-hist-o̊rẏ</td><td>n. 史前学, 史前史, 历史背景<br>[法] 史前的, 史前考古学, 史前背景</td></tr>
-<tr><td>prehistoric</td><td>prēhistoric</td><td>pre-hist-or-ic</td><td>prē-hist-or-ic</td><td>a. 史前的</td></tr>
-<tr><td>transhistorical</td><td>transhistoricål</td><td>trans-hist-or-ic-al</td><td>trans-hist-or-ic-ål</td><td>a. 超越历史的, 跨时代的</td></tr>
 <tr><td>histrionic</td><td>histrionic</td><td>histr-ion-ic</td><td>histr-ion-ic</td><td>a. 戏剧性的, 矫揉造作的</td></tr>
 <tr><td>histrionics</td><td>histrionics</td><td>histr-ion-ic-s</td><td>histr-ion-ic-s</td><td>n. 装模作样, 戏剧化行为</td></tr>
 <tr><td>hit</td><td>hit</td><td>hit</td><td>hit</td><td>v. 打, 击, 击中, 碰撞<br>n. 打击, 命中, 成功</td></tr>
 <tr><td>hitter</td><td>hitte̊r</td><td>hitt-er</td><td>hitt-e̊r</td><td>n. 击球手, 打击者</td></tr>
 <tr><td>hitting</td><td>hitting</td><td>hitt-ing</td><td>hitt-ing</td><td>n. 击中, 打击</td></tr>
 <tr><td>hitless</td><td>hitlėss</td><td>hit-less</td><td>hit-lėss</td><td>a. 无安打的（棒球用语）</td></tr>
-<tr><td>hitmaker</td><td>hitmāke̊r</td><td>hit-maker</td><td>hit-māke̊r</td><td>n. 制造热门歌曲的人</td></tr>
 <tr><td>hitman</td><td>hitmån</td><td>hit-man</td><td>hit-mån</td><td>n. 职业杀手</td></tr>
 <tr><td>hits</td><td>hits</td><td>hit-s</td><td>hit-s</td><td></td></tr>
+<tr><td>hitmaker</td><td>hitmāke̊r</td><td>hit-mak-er</td><td>hit-māk-e̊r</td><td>n. 制造热门歌曲的人</td></tr>
 <tr><td>hitch</td><td>hitch</td><td>hitch</td><td>hitch</td><td>n. 故障, 拖车装置<br>v. 搭配, 钩住</td></tr>
 <tr><td>hitched</td><td>hitch𝕖ḋ</td><td>hitch-ed</td><td>hitch-𝕖ḋ</td><td>v. 拴住, 搭便车</td></tr>
 <tr><td>hitches</td><td>hitchėṡ</td><td>hitch-es</td><td>hitch-ėṡ</td><td>n. 障碍, 挂钩</td></tr>
 <tr><td>hitchhike</td><td>hitchhīke</td><td>hitch-hike</td><td>hitch-hīke</td><td>vi. 搭便车</td></tr>
 <tr><td>hitching</td><td>hitching</td><td>hitch-ing</td><td>hitch-ing</td><td>v. 搭便车, 拴住</td></tr>
 <tr><td>hitchhiker</td><td>hitchhīke̊r</td><td>hitch-hik-er</td><td>hitch-hīk-e̊r</td><td>n. 搭便车的人</td></tr>
-<tr><td>hitchcockian</td><td>hitchcockiån</td><td>hitch-cock-ian</td><td>hitch-cock-iån</td><td>a. 希区柯克风格的</td></tr>
 <tr><td>hitchhiking</td><td>hitchhīking</td><td>hitch-hik-ing</td><td>hitch-hīk-ing</td><td>v. 搭便车旅行</td></tr>
 <tr><td>unhitch</td><td>ûnhitch</td><td>un-hitch</td><td>ûn-hitch</td><td>vt. 解开...的套具, 放松</td></tr>
+<tr><td>hitchcockian</td><td>hitchcockiån</td><td>hitch-cock-ian</td><td>hitch-cock-iån</td><td>a. 希区柯克风格的</td></tr>
 <tr><td>hither</td><td>hiṫhe̊r</td><td>hith-er</td><td>hiṫh-e̊r</td><td>adv. 到此处, 向此处</td></tr>
 <tr><td>hitherto</td><td>hiṫhe̊rtõ</td><td>hith-er-to</td><td>hiṫh-e̊r-tõ</td><td>adv. 迄今, 至今</td></tr>
 <tr><td>hitlerian</td><td>hitle̊riån</td><td>hitler-ian</td><td>hitle̊r-iån</td><td>a. 希特勒式的, 纳粹的</td></tr>
@@ -1263,9 +1275,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hmm</td><td>hmm</td><td>hmm</td><td>hmm</td><td>int. 嗯(表示思考、犹豫或怀疑)</td></tr>
 <tr><td>mm-hmm</td><td>mm-hmm</td><td>mm-hmm</td><td>mm-hmm</td><td></td></tr>
 <tr><td>ho</td><td>hō</td><td>ho</td><td>hō</td><td>interj. 嗬, 噢(表示惊讶或高兴)</td></tr>
-<tr><td>hoagie</td><td>hōagie</td><td>hoagie</td><td>hōagie</td><td>n. 大型三明治(英雄三明治)</td></tr>
+<tr><td>hoagie</td><td>hōagie</td><td>hoag-ie</td><td>hōag-ie</td><td>n. 大型三明治(英雄三明治)</td></tr>
 <tr><td>hoar</td><td>hōar</td><td>hoar</td><td>hōar</td><td>a. 白的, 灰色的, 发白的<br>n. 灰白, 灰白色, 白霜</td></tr>
 <tr><td>hoarfrost</td><td>hōarfrost</td><td>hoar-frost</td><td>hōar-frost</td><td>n. 白霜</td></tr>
+<tr><td>horehound</td><td>hor𝕖hòund</td><td>hore-hound</td><td>hor𝕖-hòund</td><td>n. 夏至草, 苦薄荷</td></tr>
 <tr><td>hoary</td><td>hōarẏ</td><td>hoar-y</td><td>hōar-ẏ</td><td>a. 须发花白的, 古老的</td></tr>
 <tr><td>hoard</td><td>hōard</td><td>hoard</td><td>hōard</td><td>n. 贮藏物, 积蓄<br>v. 囤积, 贮藏</td></tr>
 <tr><td>hoarded</td><td>hōardėd</td><td>hoard-ed</td><td>hōard-ėd</td><td></td></tr>
@@ -1280,62 +1293,69 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hob</td><td>hob</td><td>hob</td><td>hob</td><td>n. 滚刀, 铁架, 炉旁搁板</td></tr>
 <tr><td>hobble</td><td>hobble</td><td>hob-ble</td><td>hob-ble</td><td>v. 蹒跚, 阻碍<br>n. 跛行</td></tr>
 <tr><td>hobnail</td><td>hobnāil</td><td>hob-nail</td><td>hob-nāil</td><td>n. 鞋钉</td></tr>
+<tr><td>hobbled</td><td>hobbl𝕖d</td><td>hob-bl-ed</td><td>hob-bl-𝕖d</td><td>v. 跛行, 蹒跚<br>v. 妨碍, 阻碍</td></tr>
 <tr><td>Hobart</td><td>Hōbàrt</td><td>Hobart</td><td>Hōbàrt</td><td>n. 霍巴特(澳大利亚城市)</td></tr>
 <tr><td>hobbies</td><td>hobbi𝕖ṡ</td><td>hobb-ies</td><td>hobb-i𝕖ṡ</td><td></td></tr>
-<tr><td>hobbyist</td><td>hobbẏist</td><td>hobby-ist</td><td>hobbẏ-ist</td><td>n. 业余爱好者</td></tr>
 <tr><td>hobby</td><td>hobbẏ</td><td>hobb-y</td><td>hobb-ẏ</td><td>n. 爱好, 业余爱好</td></tr>
 <tr><td>hobbyhorse</td><td>hobbẏhorse</td><td>hobb-y-horse</td><td>hobb-ẏ-horse</td><td>n. 木马, 摇马</td></tr>
-<tr><td>hobbesian</td><td>hobb𝕖ṡiån</td><td>hobbesian</td><td>hobb𝕖ṡiån</td><td>a. 霍布斯的, 霍布斯哲学的</td></tr>
+<tr><td>hobbyist</td><td>hobbẏist</td><td>hobb-y-ist</td><td>hobb-ẏ-ist</td><td>n. 业余爱好者</td></tr>
+<tr><td>hobbesian</td><td>hobb𝕖ṡiån</td><td>hobbes-ian</td><td>hobb𝕖ṡ-iån</td><td>a. 霍布斯的, 霍布斯哲学的</td></tr>
 <tr><td>hobbit</td><td>hobbit</td><td>hobbit</td><td>hobbit</td><td>n. 霍比特人</td></tr>
-<tr><td>hobbled</td><td>hobbl𝕖d</td><td>hobbl-ed</td><td>hobbl-𝕖d</td><td>v. 跛行, 蹒跚<br>v. 妨碍, 阻碍</td></tr>
-<tr><td>hobnob</td><td>hobnob</td><td>hobnob</td><td>hobnob</td><td>vi. 亲切交谈, 共饮, 闲谈<br>n. 交谈, 闲谈</td></tr>
+<tr><td>hobnob</td><td>hobnob</td><td>hob-nob</td><td>hob-nob</td><td>vi. 亲切交谈, 共饮, 闲谈<br>n. 交谈, 闲谈</td></tr>
 <tr><td>hobo</td><td>hōbō</td><td>hobo</td><td>hōbō</td><td>n. 流浪汉, 无业游民</td></tr>
 <tr><td>hoboes</td><td>hōbō𝕖ṡ</td><td>hobo-es</td><td>hōbō-𝕖ṡ</td><td></td></tr>
 <tr><td>hobos</td><td>hōbōṡ</td><td>hobo-s</td><td>hōbō-ṡ</td><td></td></tr>
 <tr><td>hock</td><td>hock</td><td>hock</td><td>hock</td><td>n. 踝关节, 德国白葡萄酒<br>vt. 典当</td></tr>
 <tr><td>hockey</td><td>hockėy</td><td>hock-ey</td><td>hock-ėy</td><td>n. 冰球, 曲棍球</td></tr>
 <tr><td>hod</td><td>hod</td><td>hod</td><td>hod</td><td>n. 木制容器, 煤斗, 装木炭容器</td></tr>
-<tr><td>hodgepodge</td><td>hodg𝕖podge</td><td>hodgepodge</td><td>hodg𝕖podge</td><td>n. 杂烩, 混杂物</td></tr>
 <tr><td>hoe</td><td>hōe</td><td>hoe</td><td>hōe</td><td>n. 锄头<br>v. 用锄耕地, 锄</td></tr>
 <tr><td>hoedown</td><td>hō𝕖dòwn</td><td>hoe-down</td><td>hō𝕖-dòwn</td><td>n. 方形舞, 乡村舞会</td></tr>
 <tr><td>hog</td><td>hog</td><td>hog</td><td>hog</td><td>n. 猪, 贪婪者<br>v. 贪取, 独占</td></tr>
-<tr><td>hogan</td><td>hōgån</td><td>hog-an</td><td>hōg-ån</td><td>n. 泥盖木屋（纳瓦霍人传统住所）</td></tr>
 <tr><td>hogback</td><td>hogback</td><td>hog-back</td><td>hog-back</td><td>n. 拱起的背部, 鬃丘</td></tr>
 <tr><td>hogged</td><td>hogg𝕖d</td><td>hogg-ed</td><td>hogg-𝕖d</td><td></td></tr>
 <tr><td>hogging</td><td>hogging</td><td>hogg-ing</td><td>hogg-ing</td><td></td></tr>
+<tr><td>hoggish</td><td>hoggish</td><td>hogg-ish</td><td>hogg-ish</td><td>a. 贪婪的, 自私的</td></tr>
 <tr><td>hogs</td><td>hogṡ</td><td>hog-s</td><td>hog-ṡ</td><td></td></tr>
 <tr><td>hogwash</td><td>hogwãsh</td><td>hog-wash</td><td>hog-wãsh</td><td>n. 废话, 胡说</td></tr>
 <tr><td>warthog</td><td>wãrthog</td><td>wart-hog</td><td>wãrt-hog</td><td>n. 疣猪（一种非洲野猪）</td></tr>
-<tr><td>hoggish</td><td>hoggish</td><td>hogg-ish</td><td>hogg-ish</td><td>a. 贪婪的, 自私的</td></tr>
+<tr><td>hogan</td><td>hōgån</td><td>hogan</td><td>hōgån</td><td>n. 泥盖木屋（纳瓦霍人传统住所）</td></tr>
 <tr><td>hohokam</td><td>hōhōkàm</td><td>hohokam</td><td>hōhōkàm</td><td>a. 霍霍坎文化的</td></tr>
 <tr><td>hoi</td><td>hoi</td><td>hoi</td><td>hoi</td><td>int. 喂！嘿！（引起注意）</td></tr>
 <tr><td>hoist</td><td>hoist</td><td>hoi-st</td><td>hoi-st</td><td>n. 起重机, 升起<br>v. 升起, 举起</td></tr>
 <tr><td>hokey</td><td>hōkėy</td><td>hok-ey</td><td>hōk-ėy</td><td>a. 虚情假意的, 做作的</td></tr>
-<tr><td>hokum</td><td>hōkům</td><td>hokum</td><td>hōkům</td><td>n. 废话, 低级噱头</td></tr>
+<tr><td>hokum</td><td>hōkům</td><td>hok-um</td><td>hōk-ům</td><td>n. 废话, 低级噱头</td></tr>
 <tr><td>hole</td><td>hōle</td><td>hole</td><td>hōle</td><td>n. 洞, 孔<br>vt. 挖洞</td></tr>
-<tr><td>holiday</td><td>holidāy</td><td>holi-day</td><td>holi-dāy</td><td>n. 假日, 假期, 节日<br>vi. 度假</td></tr>
 <tr><td>holism</td><td>hōliṡm</td><td>hol-ism</td><td>hōl-iṡm</td><td>n. 整体论</td></tr>
-<tr><td>holly</td><td>hollẏ</td><td>hol-ly</td><td>hol-lẏ</td><td>n. 冬青树</td></tr>
 <tr><td>holes</td><td>hōl𝕖ṡ</td><td>hole-s</td><td>hōl𝕖-ṡ</td><td></td></tr>
+<tr><td>holey</td><td>hōl𝕖ẏ</td><td>hole-y</td><td>hōl𝕖-ẏ</td><td>a. 有洞的, 多孔的</td></tr>
+<tr><td>holly</td><td>hollẏ</td><td>holl-y</td><td>holl-ẏ</td><td>n. 冬青树</td></tr>
 <tr><td>holy</td><td>hōlẏ</td><td>hol-y</td><td>hōl-ẏ</td><td>a. 神圣的, 圣洁的</td></tr>
 <tr><td>holocaust</td><td>holo̊cãust</td><td>hol-o-caust</td><td>hol-o̊-cãust</td><td>n. 大屠杀, 大火灾, 毁灭, 大规模烧杀</td></tr>
+<tr><td>holiday</td><td>holidāy</td><td>hol-i-day</td><td>hol-i-dāy</td><td>n. 假日, 假期, 节日<br>vi. 度假</td></tr>
 <tr><td>holodeck</td><td>holōdeck</td><td>hol-o-deck</td><td>hol-ō-deck</td><td>n. 全息甲板(科幻中的虚拟现实空间)</td></tr>
 <tr><td>holier</td><td>hōlie̊r</td><td>hol-i-er</td><td>hōl-i-e̊r</td><td></td></tr>
 <tr><td>holiest</td><td>hōliėst</td><td>hol-i-est</td><td>hōl-i-ėst</td><td></td></tr>
 <tr><td>hologram</td><td>holo̊gram</td><td>hol-o-gram</td><td>hol-o̊-gram</td><td>n. 全息图, 全息照片</td></tr>
+<tr><td>hollyhock</td><td>hollẏhock</td><td>holl-y-hock</td><td>holl-ẏ-hock</td><td>n. 蜀葵</td></tr>
 <tr><td>holistic</td><td>ho̊listic</td><td>hol-ist-ic</td><td>ho̊l-ist-ic</td><td>a. 整体的, 全面的</td></tr>
 <tr><td>holiness</td><td>hōlinėss</td><td>hol-i-ness</td><td>hōl-i-nėss</td><td>n. 神圣；圣座（大写, 对教宗等的尊称）</td></tr>
-<tr><td>holidays</td><td>holi̊dāyṡ</td><td>holi-day-s</td><td>holi̊-dāy-ṡ</td><td></td></tr>
 <tr><td>Hollywood</td><td>Hollẏwood</td><td>Holl-y-wood</td><td>Holl-ẏ-wood</td><td>n. 好莱坞</td></tr>
 <tr><td>holographic</td><td>holo̊graphic</td><td>hol-o-graph-ic</td><td>hol-o̊-graph-ic</td><td>a. 全息的</td></tr>
+<tr><td>holidays</td><td>holi̊dāyṡ</td><td>hol-i-day-s</td><td>hol-i̊-dāy-ṡ</td><td></td></tr>
 <tr><td>holistically</td><td>ho̊listicållẏ</td><td>hol-ist-ic-al-ly</td><td>ho̊l-ist-ic-ål-lẏ</td><td>adv. 整体地, 全面地</td></tr>
 <tr><td>armhole</td><td>àrmhōle</td><td>arm-hole</td><td>àrm-hōle</td><td>n. 袖孔</td></tr>
+<tr><td>asshole</td><td>asshōle</td><td>ass-hole</td><td>ass-hōle</td><td>n. 混蛋, 令人讨厌的人</td></tr>
+<tr><td>assholes</td><td>asshōl𝕖ṡ</td><td>ass-hole-s</td><td>ass-hōl𝕖-ṡ</td><td></td></tr>
 <tr><td>bunghole</td><td>bûnghōle</td><td>bung-hole</td><td>bûng-hōle</td><td>n. 桶孔</td></tr>
-<tr><td>cubbyhole</td><td>cûbbẏhōle</td><td>cubby-hole</td><td>cûbbẏ-hōle</td><td>n. 小房间, 文件格</td></tr>
 <tr><td>eyehole</td><td>eȳ𝕖hōle</td><td>eye-hole</td><td>eȳ𝕖-hōle</td><td>n. 视孔, 窥视孔</td></tr>
+<tr><td>keyhole</td><td>kēyhōle</td><td>key-hole</td><td>kēy-hōle</td><td>n. 锁眼, 钥匙孔</td></tr>
+<tr><td>knothole</td><td>𝕜nothōle</td><td>knot-hole</td><td>𝕜not-hōle</td><td>n. 节孔</td></tr>
+<tr><td>manhole</td><td>manhōle</td><td>man-hole</td><td>man-hōle</td><td>n. 人孔, 检修孔</td></tr>
 <tr><td>mudhole</td><td>mûdhōle</td><td>mud-hole</td><td>mûd-hōle</td><td>n. 泥坑, 污水坑</td></tr>
+<tr><td>posthole</td><td>pōsthōle</td><td>post-hole</td><td>pōst-hōle</td><td>n. 埋桩用的洞</td></tr>
 <tr><td>rathole</td><td>rathōle</td><td>rat-hole</td><td>rat-hōle</td><td>n. 鼠洞, 肮脏的小房间</td></tr>
 <tr><td>unholy</td><td>ûnhōlẏ</td><td>un-hol-y</td><td>ûn-hōl-ẏ</td><td>a. 不神圣的, 邪恶的</td></tr>
+<tr><td>cubbyhole</td><td>cûbbẏhōle</td><td>cubb-y-hole</td><td>cûbb-ẏ-hōle</td><td>n. 小房间, 文件格</td></tr>
 <tr><td>hold</td><td>hōld</td><td>hold</td><td>hōld</td><td>vt. 拿住, 握住, 保持, 占据, 持有<br>vi. 支持, 有效<br>n. 把握, 控制</td></tr>
 <tr><td>holdall</td><td>hōldãll</td><td>hold-all</td><td>hōld-ãll</td><td>n. 手提旅行袋</td></tr>
 <tr><td>holdback</td><td>hōldback</td><td>hold-back</td><td>hōld-back</td><td>n. 妨害, 障碍</td></tr>
@@ -1349,28 +1369,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>holders</td><td>hōlde̊rṡ</td><td>hold-er-s</td><td>hōld-e̊r-ṡ</td><td></td></tr>
 <tr><td>ahold</td><td>åhōld</td><td>a-hold</td><td>å-hōld</td><td>n. 抓住, 握住</td></tr>
 <tr><td>behold</td><td>bėhōld</td><td>be-hold</td><td>bė-hōld</td><td>vt. 注视, 看到</td></tr>
-<tr><td>beholden</td><td>bėhōlde̊n</td><td>be-holden</td><td>bė-hōlde̊n</td><td>a. 负有义务的, 受惠的</td></tr>
+<tr><td>beholden</td><td>bėhōlde̊n</td><td>be-hold-en</td><td>bė-hōld-e̊n</td><td>a. 负有义务的, 受惠的</td></tr>
 <tr><td>beholder</td><td>bėhōlde̊r</td><td>be-hold-er</td><td>bė-hōld-e̊r</td><td>n. 观看者</td></tr>
 <tr><td>toehold</td><td>tō𝕖hōld</td><td>toe-hold</td><td>tō𝕖-hōld</td><td>n. 攀登时的小立足点, 稍微站稳的办法</td></tr>
-<tr><td>holey</td><td>hōl𝕖ẏ</td><td>hol-ey</td><td>hōl-𝕖ẏ</td><td>a. 有洞的, 多孔的</td></tr>
-<tr><td>asshole</td><td>asshōle</td><td>ass-hole</td><td>ass-hōle</td><td>n. 混蛋, 令人讨厌的人</td></tr>
-<tr><td>assholes</td><td>asshōl𝕖ṡ</td><td>ass-hole-s</td><td>ass-hōl𝕖-ṡ</td><td></td></tr>
-<tr><td>keyhole</td><td>kēyhōle</td><td>key-hole</td><td>kēy-hōle</td><td>n. 锁眼, 钥匙孔</td></tr>
-<tr><td>knothole</td><td>𝕜nothōle</td><td>knot-hole</td><td>𝕜not-hōle</td><td>n. 节孔</td></tr>
-<tr><td>manhole</td><td>manhōle</td><td>man-hole</td><td>man-hōle</td><td>n. 人孔, 检修孔</td></tr>
+<tr><td>held</td><td>held</td><td>held</td><td>held</td><td>v. 拿, 握, 举行 (hold的过去式和过去分词)</td></tr>
 <tr><td>holler</td><td>holle̊r</td><td>holl-er</td><td>holl-e̊r</td><td>v. 叫喊, 大喊<br>n. 叫喊</td></tr>
 <tr><td>hollow</td><td>hollōw</td><td>holl-ow</td><td>holl-ōw</td><td>a. 空的, 中空的, 凹的<br>n. 洞, 山谷<br>vt. 挖空</td></tr>
-<tr><td>holloware</td><td>hollōwāre</td><td>holl-ow-are</td><td>holl-ōw-āre</td><td>n. 锅, 盘子</td></tr>
 <tr><td>hollowed</td><td>hollōw𝕖d</td><td>holl-ow-ed</td><td>holl-ōw-𝕖d</td><td>v. 挖空, 挖出</td></tr>
 <tr><td>hollering</td><td>holle̊ring</td><td>holl-er-ing</td><td>holl-e̊r-ing</td><td>v. 叫喊, 呼喊</td></tr>
 <tr><td>hollowing</td><td>hollōwing</td><td>holl-ow-ing</td><td>holl-ōw-ing</td><td>v. 挖空, 掏空</td></tr>
 <tr><td>hollowly</td><td>hollōwlẏ</td><td>holl-ow-ly</td><td>holl-ōw-lẏ</td><td>adv. 空洞地, 不诚实地</td></tr>
 <tr><td>hollowness</td><td>hollōwnėss</td><td>holl-ow-ness</td><td>holl-ōw-nėss</td><td>n. 空虚, 中空</td></tr>
-<tr><td>Holland</td><td>Hollånd</td><td>Holland</td><td>Hollånd</td><td>n. 荷兰</td></tr>
-<tr><td>hollandaise</td><td>hollåndāiṡe</td><td>hollandaise</td><td>hollåndāiṡe</td><td>n. 荷兰酱（一种蛋黄奶油酱汁）</td></tr>
-<tr><td>hollyhock</td><td>hollẏhock</td><td>holly-hock</td><td>hollẏ-hock</td><td>n. 蜀葵</td></tr>
+<tr><td>holloware</td><td>hollōwāre</td><td>holl-o-ware</td><td>holl-ō-wāre</td><td>n. 锅, 盘子</td></tr>
+<tr><td>Holland</td><td>Hollånd</td><td>Hol-land</td><td>Hol-lånd</td><td>n. 荷兰</td></tr>
+<tr><td>hollandaise</td><td>hollåndāiṡe</td><td>hol-land-aise</td><td>hol-lånd-āiṡe</td><td>n. 荷兰酱（一种蛋黄奶油酱汁）</td></tr>
 <tr><td>holm</td><td>hō𝕝m</td><td>holm</td><td>hō𝕝m</td><td>n. 小岛</td></tr>
-<tr><td>holocene</td><td>holōcēne</td><td>holo-cene</td><td>holō-cēne</td><td>a. 全新世的</td></tr>
+<tr><td>holocene</td><td>holōcēne</td><td>hol-o-cene</td><td>hol-ō-cēne</td><td>a. 全新世的</td></tr>
 <tr><td>holster</td><td>hōlste̊r</td><td>holst-er</td><td>hōlst-e̊r</td><td>n. 手枪皮套</td></tr>
 <tr><td>holstered</td><td>hōlste̊r𝕖d</td><td>holst-er-ed</td><td>hōlst-e̊r-𝕖d</td><td>a. 带枪套的</td></tr>
 <tr><td>upholster</td><td>ûp𝕙ōlste̊r</td><td>up-holst-er</td><td>ûp-𝕙ōlst-e̊r</td><td>vt. 为(沙发等)装上垫, 装饰, 装璜</td></tr>
@@ -1378,6 +1392,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>upholsterer</td><td>ûp𝕙ōlste̊re̊r</td><td>up-holst-er-er</td><td>ûp-𝕙ōlst-e̊r-e̊r</td><td>n. 室内装潢商, 家具商</td></tr>
 <tr><td>upholstery</td><td>ûp𝕙ōlste̊rẏ</td><td>up-holst-er-y</td><td>ûp-𝕙ōlst-e̊r-ẏ</td><td>n. 室内装潢, 室内装潢业</td></tr>
 <tr><td>home</td><td>hōme</td><td>home</td><td>hōme</td><td>n. 家, 故乡<br>a. 家庭的, 国内的<br>adv. 在家</td></tr>
+<tr><td>homage</td><td>homȧge</td><td>hom-age</td><td>hom-ȧge</td><td>n. 尊崇, 尊敬, 效忠</td></tr>
+<tr><td>hombre</td><td>hombre̊</td><td>hom-bre</td><td>hom-bre̊</td><td>n. 家伙, 男人</td></tr>
 <tr><td>homebody</td><td>hōm𝕖bodẏ</td><td>home-body</td><td>hōm𝕖-bodẏ</td><td>n. 喜欢待在家里的人</td></tr>
 <tr><td>homebound</td><td>hōm𝕖bòund</td><td>home-bound</td><td>hōm𝕖-bòund</td><td>a. 回家的, 被困在家中的</td></tr>
 <tr><td>homeboy</td><td>hōm𝕖boẏ</td><td>home-boy</td><td>hōm𝕖-boẏ</td><td>n. 老乡, 同乡兄弟</td></tr>
@@ -1385,6 +1401,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>homer</td><td>hōme̊r</td><td>hom-er</td><td>hōm-e̊r</td><td>n. 本垒打</td></tr>
 <tr><td>homefront</td><td>hōm𝕖frônt</td><td>home-front</td><td>hōm𝕖-frônt</td><td>n. 大后方（战争时期的国内）</td></tr>
 <tr><td>homegirl</td><td>hōm𝕖gi̊rl</td><td>home-girl</td><td>hōm𝕖-gi̊rl</td><td>n. 闺蜜</td></tr>
+<tr><td>homie</td><td>hōmie</td><td>hom-ie</td><td>hōm-ie</td><td>n. &lt;俚&gt;老乡, 哥们儿</td></tr>
 <tr><td>homing</td><td>hōming</td><td>hom-ing</td><td>hōm-ing</td><td>n. 归航, 返巢<br>a. 导航的, 归航的</td></tr>
 <tr><td>homeland</td><td>hōm𝕖land</td><td>home-land</td><td>hōm𝕖-land</td><td>n. 祖国, 故乡</td></tr>
 <tr><td>homeless</td><td>hōm𝕖lėss</td><td>home-less</td><td>hōm𝕖-lėss</td><td>a. 无家可归的</td></tr>
@@ -1412,85 +1429,71 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>homeowner</td><td>hōm𝕖ōwne̊r</td><td>home-own-er</td><td>hōm𝕖-ōwn-e̊r</td><td>n. 房主, 业主</td></tr>
 <tr><td>homesteader</td><td>hōm𝕖stèade̊r</td><td>home-stead-er</td><td>hōm𝕖-stèad-e̊r</td><td>n. 拓荒者, 分得土地的定居者</td></tr>
 <tr><td>homecoming</td><td>hōm𝕖côming</td><td>home-com-ing</td><td>hōm𝕖-côm-ing</td><td>n. 回家, 归国<br>n. 校友返校节</td></tr>
-<tr><td>homeric</td><td>hōmeric</td><td>hom-er-ic</td><td>hōm-er-ic</td><td>a. 荷马的, 荷马风格的</td></tr>
 <tr><td>homemaking</td><td>hōm𝕖māking</td><td>home-mak-ing</td><td>hōm𝕖-māk-ing</td><td>n. 家政</td></tr>
 <tr><td>homesteading</td><td>hōm𝕖stèading</td><td>home-stead-ing</td><td>hōm𝕖-stèad-ing</td><td>v. 安家, 拓荒定居</td></tr>
-<tr><td>homology</td><td>ho̊molo̊gẏ</td><td>hom-o-logy</td><td>ho̊m-o-lo̊gẏ</td><td>n. 同源, 相同</td></tr>
 <tr><td>homelessness</td><td>hōm𝕖lėssnėss</td><td>home-less-ness</td><td>hōm𝕖-lėss-nėss</td><td>n. 无家可归</td></tr>
+<tr><td>homeliness</td><td>hōm𝕖linėss</td><td>home-li-ness</td><td>hōm𝕖-li-nėss</td><td>n. 朴素, 粗野, 寻常</td></tr>
 <tr><td>homesickness</td><td>hōm𝕖sicknėss</td><td>home-sick-ness</td><td>hōm𝕖-sick-nėss</td><td>n. 想家, 思乡</td></tr>
 <tr><td>homeownership</td><td>hōm𝕖ōwne̊rship</td><td>home-own-er-ship</td><td>hōm𝕖-ōwn-e̊r-ship</td><td>n. 房屋所有权</td></tr>
+<tr><td>bonhomie</td><td>bon𝕙o̊miē</td><td>bon-hom-ie</td><td>bon-𝕙o̊m-iē</td><td>n. 愉快, 温和, 和蔼</td></tr>
 <tr><td>motorhome</td><td>mōto̊rhōme</td><td>mot-or-home</td><td>mōt-o̊r-hōme</td><td>n. 房车, 旅宿车</td></tr>
-<tr><td>homage</td><td>homȧge</td><td>homage</td><td>homȧge</td><td>n. 尊崇, 尊敬, 效忠</td></tr>
-<tr><td>hombre</td><td>hombre̊</td><td>hombre</td><td>hombre̊</td><td>n. 家伙, 男人</td></tr>
-<tr><td>homburg</td><td>hombůrg</td><td>homburg</td><td>hombůrg</td><td>n. 汉堡帽, 小礼帽</td></tr>
-<tr><td>homeliness</td><td>hōm𝕖linėss</td><td>home-li-ness</td><td>hōm𝕖-li-nėss</td><td>n. 朴素, 粗野, 寻常</td></tr>
-<tr><td>homicidal</td><td>homicīdål</td><td>homicid-al</td><td>homicīd-ål</td><td>a. 杀人的, 行凶的</td></tr>
-<tr><td>homie</td><td>hōmie</td><td>homie</td><td>hōmie</td><td>n. &lt;俚&gt;老乡, 哥们儿</td></tr>
-<tr><td>homiletic</td><td>homiletic</td><td>homilet-ic</td><td>homilet-ic</td><td>a. 说教术的, 说教的, 教训的</td></tr>
-<tr><td>homiletics</td><td>homiletics</td><td>homilet-ic-s</td><td>homilet-ic-s</td><td>n. 说教术</td></tr>
-<tr><td>homily</td><td>homi̊lẏ</td><td>homily</td><td>homi̊lẏ</td><td>n. 说教, 训诫</td></tr>
+<tr><td>homburg</td><td>hombůrg</td><td>hom-burg</td><td>hom-bůrg</td><td>n. 汉堡帽, 小礼帽</td></tr>
+<tr><td>homeric</td><td>hōmeric</td><td>homer-ic</td><td>hōmer-ic</td><td>a. 荷马的, 荷马风格的</td></tr>
+<tr><td>homily</td><td>homi̊lẏ</td><td>homil-y</td><td>homi̊l-ẏ</td><td>n. 说教, 训诫</td></tr>
+<tr><td>homiletic</td><td>homiletic</td><td>homil-et-ic</td><td>homil-et-ic</td><td>a. 说教术的, 说教的, 教训的</td></tr>
+<tr><td>homiletics</td><td>homiletics</td><td>homil-et-ic-s</td><td>homil-et-ic-s</td><td>n. 说教术</td></tr>
 <tr><td>hominid</td><td>hominid</td><td>homin-id</td><td>homin-id</td><td>n. 人科动物, 原始人类</td></tr>
 <tr><td>hominy</td><td>hominẏ</td><td>hominy</td><td>hominẏ</td><td>n. 玉米粥</td></tr>
 <tr><td>homo</td><td>hōmō</td><td>homo</td><td>hōmō</td><td>n. 同性恋者(俚语)<br>n. 人属</td></tr>
-<tr><td>homocysteine</td><td>hōmōcẏstēine</td><td>homo-cysteine</td><td>hōmō-cẏstēine</td><td>n. 高半胱氨酸</td></tr>
-<tr><td>homologue</td><td>homo̊log𝕦e</td><td>homo-logue</td><td>homo̊-log𝕦e</td><td>n. 同系物, 同源体</td></tr>
-<tr><td>homonym</td><td>homo̊nẏm</td><td>homo-nym</td><td>homo̊-nẏm</td><td>n. 同音异义词, 同形异义词</td></tr>
-<tr><td>homogenized</td><td>ho̊moge̊nīz𝕖d</td><td>homo-geniz-ed</td><td>ho̊mo-ge̊nīz-𝕖d</td><td>a. 均质的, 均匀分布的</td></tr>
-<tr><td>homogeneity</td><td>homo̊ge̊nēi̊tẏ</td><td>homo-gene-ity</td><td>homo̊-ge̊nē-i̊tẏ</td><td>n. 同质性, 均匀</td></tr>
-<tr><td>homogenize</td><td>ho̊moge̊nīze</td><td>homo-gen-ize</td><td>ho̊mo-ge̊n-īze</td><td>vt. 使均匀, 使均质</td></tr>
-<tr><td>homogenizing</td><td>ho̊moge̊nīzing</td><td>homo-geniz-ing</td><td>ho̊mo-ge̊nīz-ing</td><td>v. 使均质化, 使均匀</td></tr>
-<tr><td>homogenous</td><td>ho̊moge̊no̊us</td><td>homo-gen-ous</td><td>ho̊mo-ge̊n-o̊us</td><td>a. 同质的, 相似的<br>[医] 同源的, 纯系的, 同质的</td></tr>
-<tr><td>homologous</td><td>ho̊molo̊go̊us</td><td>homo-log-ous</td><td>ho̊mo-lo̊g-o̊us</td><td>a. 同源的, 一致的</td></tr>
-<tr><td>homogenization</td><td>ho̊moge̊nīzātio̊n</td><td>homo-geniz-at-ion</td><td>ho̊mo-ge̊nīz-āt-io̊n</td><td>n. 均化, 均质化</td></tr>
 <tr><td>homunculus</td><td>ho̊mûncūlůs</td><td>hom-un-cul-us</td><td>ho̊m-ûn-cūl-ůs</td><td>n. 侏儒, 微小的人</td></tr>
-<tr><td>honcho</td><td>honchō</td><td>hon-cho</td><td>hon-chō</td><td>n. 老板</td></tr>
 <tr><td>honest</td><td>𝕙onėst</td><td>hon-est</td><td>𝕙on-ėst</td><td>a. 诚实的, 坦白的, 正直的</td></tr>
 <tr><td>honey</td><td>hônėy</td><td>hon-ey</td><td>hôn-ėy</td><td>n. 蜂蜜, 爱人, 甜蜜<br>a. 蜂蜜似的, 亲爱的, 极好的<br>vt. 加蜜使甜, 对…说甜言蜜语<br>vi. 说甜言蜜语, 奉承</td></tr>
+<tr><td>honor</td><td>𝕙ono̊r</td><td>hon-or</td><td>𝕙on-o̊r</td><td>n. 荣誉, 尊敬, 名誉<br>vt. 尊敬, 授予荣誉</td></tr>
 <tr><td>honour</td><td>𝕙ono̊ur</td><td>hon-our</td><td>𝕙on-o̊ur</td><td>n. 荣誉, 尊敬<br>vt. 尊敬, 授予荣誉</td></tr>
+<tr><td>honorable</td><td>𝕙ono̊råble</td><td>hon-or-able</td><td>𝕙on-o̊r-åble</td><td>a. 值得尊敬的, 荣誉的, 高尚的</td></tr>
+<tr><td>honorary</td><td>𝕙ono̊rårẏ</td><td>hon-or-ary</td><td>𝕙on-o̊r-årẏ</td><td>a. 荣誉的, 名誉的</td></tr>
 <tr><td>honourable</td><td>𝕙ono̊uråble</td><td>hon-our-able</td><td>𝕙on-o̊ur-åble</td><td>a. 可敬的, 荣誉的</td></tr>
+<tr><td>honeybee</td><td>hônėybēe</td><td>hon-ey-bee</td><td>hôn-ėy-bēe</td><td>n. 蜜蜂</td></tr>
+<tr><td>honeycomb</td><td>hônėycōm𝕓</td><td>hon-ey-comb</td><td>hôn-ėy-cōm𝕓</td><td>n. 蜂巢, 蜂窝</td></tr>
+<tr><td>honeydew</td><td>hônėydew̄</td><td>hon-ey-dew</td><td>hôn-ėy-dew̄</td><td>n. 蜜瓜, 蜜露</td></tr>
 <tr><td>honester</td><td>𝕙onėste̊r</td><td>hon-est-er</td><td>𝕙on-ėst-e̊r</td><td></td></tr>
 <tr><td>honestest</td><td>𝕙onėstėst</td><td>hon-est-est</td><td>𝕙on-ėst-ėst</td><td></td></tr>
+<tr><td>honeyed</td><td>hônėy𝕖d</td><td>hon-ey-ed</td><td>hôn-ėy-𝕖d</td><td>a. 甜如蜜的, 加蜂蜜的, 甜蜜的</td></tr>
+<tr><td>honored</td><td>𝕙ono̊r𝕖d</td><td>hon-or-ed</td><td>𝕙on-o̊r-𝕖d</td><td>a. 受尊敬的, 荣幸的</td></tr>
+<tr><td>honoree</td><td>𝕙ono̊rēe</td><td>hon-or-ee</td><td>𝕙on-o̊r-ēe</td><td>n. 领奖人, 主宾</td></tr>
 <tr><td>honesties</td><td>𝕙onėsti𝕖ṡ</td><td>hon-est-ies</td><td>𝕙on-ėst-i𝕖ṡ</td><td></td></tr>
+<tr><td>honoring</td><td>𝕙ono̊ring</td><td>hon-or-ing</td><td>𝕙on-o̊r-ing</td><td>v. 尊敬, 给以荣誉( honor的现在分词 )</td></tr>
 <tr><td>honestly</td><td>𝕙onėstlẏ</td><td>hon-est-ly</td><td>𝕙on-ėst-lẏ</td><td>adv. 真诚地, 老实说</td></tr>
 <tr><td>honeymoon</td><td>hônėymoon</td><td>hon-ey-moon</td><td>hôn-ėy-moon</td><td>n. 蜜月, 蜜月假期<br>vi. 度蜜月</td></tr>
+<tr><td>honors</td><td>𝕙ono̊rṡ</td><td>hon-or-s</td><td>𝕙on-o̊r-ṡ</td><td></td></tr>
 <tr><td>honesty</td><td>𝕙onėstẏ</td><td>hon-est-y</td><td>𝕙on-ėst-ẏ</td><td>n. 诚实, 正直</td></tr>
+<tr><td>honeycombed</td><td>hônėycōm𝕓𝕖d</td><td>hon-ey-comb-ed</td><td>hôn-ėy-cōm𝕓-𝕖d</td><td>v. 使成蜂窝状 (honeycomb的过去式和过去分词)<br>a. 蜂窝状的</td></tr>
+<tr><td>honeymooner</td><td>hônėymoone̊r</td><td>hon-ey-moon-er</td><td>hôn-ėy-moon-e̊r</td><td>n. 度蜜月的人</td></tr>
+<tr><td>honorific</td><td>𝕙ono̊rific</td><td>hon-or-if-ic</td><td>𝕙on-o̊r-if-ic</td><td>a. 尊敬的, 敬称的<br>n. 敬语</td></tr>
+<tr><td>honorably</td><td>𝕙ono̊råblẏ</td><td>hon-or-ab-ly</td><td>𝕙on-o̊r-åb-lẏ</td><td>adv. 体面地, 光荣地</td></tr>
+<tr><td>honeysuckle</td><td>hônėysûckle</td><td>hon-ey-suck-le</td><td>hôn-ėy-sûck-le</td><td>n. 忍冬, 金银花</td></tr>
 <tr><td>honeymoons</td><td>hônėymoonṡ</td><td>hon-ey-moon-s</td><td>hôn-ėy-moon-ṡ</td><td></td></tr>
-<tr><td>dishonest</td><td>dis𝕙onėst</td><td>dis-honest</td><td>dis-𝕙onėst</td><td>a. 不诚实的, 欺诈的</td></tr>
-<tr><td>dishonestly</td><td>dis𝕙onėstlẏ</td><td>dis-honest-ly</td><td>dis-𝕙onėst-lẏ</td><td>adv. 不诚实地, 不正直地</td></tr>
+<tr><td>honorarium</td><td>𝕙ono̊rāriům</td><td>hon-or-ar-i-um</td><td>𝕙on-o̊r-ār-i-ům</td><td>n. 酬金, 谢礼</td></tr>
+<tr><td>dishonest</td><td>dis𝕙onėst</td><td>dis-hon-est</td><td>dis-𝕙on-ėst</td><td>a. 不诚实的, 欺诈的</td></tr>
 <tr><td>dishonor</td><td>dis𝕙ono̊r</td><td>dis-hon-or</td><td>dis-𝕙on-o̊r</td><td>n. 不名誉, 耻辱<br>vt. 玷辱, 使蒙羞</td></tr>
 <tr><td>dishonour</td><td>dis𝕙ono̊ur</td><td>dis-hon-our</td><td>dis-𝕙on-o̊ur</td><td>n. 耻辱, 丢脸</td></tr>
-<tr><td>dishonesty</td><td>dis𝕙onėstẏ</td><td>dis-hones-ty</td><td>dis-𝕙onės-tẏ</td><td>n. 不诚实, 欺诈</td></tr>
 <tr><td>dishonorable</td><td>dis𝕙ono̊råble</td><td>dis-hon-or-able</td><td>dis-𝕙on-o̊r-åble</td><td>a. 不名誉的, 可耻的, 无信誉的, 不诚实的</td></tr>
 <tr><td>dishonourable</td><td>dis𝕙ono̊uråble</td><td>dis-hon-our-able</td><td>dis-𝕙on-o̊ur-åble</td><td>a. 不名誉的, 可耻的</td></tr>
 <tr><td>dishonored</td><td>dis𝕙ono̊r𝕖d</td><td>dis-hon-or-ed</td><td>dis-𝕙on-o̊r-𝕖d</td><td>v. 羞辱, 侮辱 (dishonor的过去式和过去分词)</td></tr>
+<tr><td>dishonestly</td><td>dis𝕙onėstlẏ</td><td>dis-hon-est-ly</td><td>dis-𝕙on-ėst-lẏ</td><td>adv. 不诚实地, 不正直地</td></tr>
+<tr><td>dishonesty</td><td>dis𝕙onėstẏ</td><td>dis-hon-est-y</td><td>dis-𝕙on-ėst-ẏ</td><td>n. 不诚实, 欺诈</td></tr>
 <tr><td>dishonorably</td><td>dis𝕙ono̊råblẏ</td><td>dis-hon-or-ab-ly</td><td>dis-𝕙on-o̊r-åb-lẏ</td><td>adv. 不名誉地, 卑劣地</td></tr>
-<tr><td>honduran</td><td>hondūrån</td><td>hondur-an</td><td>hondūr-ån</td><td>n. 洪都拉斯人<br>a. 洪都拉斯的</td></tr>
+<tr><td>honduran</td><td>hondūrån</td><td>hond-ur-an</td><td>hond-ūr-ån</td><td>n. 洪都拉斯人<br>a. 洪都拉斯的</td></tr>
 <tr><td>hone</td><td>hōne</td><td>hone</td><td>hōne</td><td>n. 磨刀石<br>vt. 磨练, 磨砺</td></tr>
-<tr><td>honeybee</td><td>hônėybēe</td><td>honey-bee</td><td>hônėy-bēe</td><td>n. 蜜蜂</td></tr>
-<tr><td>honeycomb</td><td>hônėycōm𝕓</td><td>honey-comb</td><td>hônėy-cōm𝕓</td><td>n. 蜂巢, 蜂窝</td></tr>
-<tr><td>honeydew</td><td>hônėydew̄</td><td>honey-dew</td><td>hônėy-dew̄</td><td>n. 蜜瓜, 蜜露</td></tr>
-<tr><td>honeyed</td><td>hônėy𝕖d</td><td>honey-ed</td><td>hônėy-𝕖d</td><td>a. 甜如蜜的, 加蜂蜜的, 甜蜜的</td></tr>
-<tr><td>honeycombed</td><td>hônėycōm𝕓𝕖d</td><td>honey-comb-ed</td><td>hônėy-cōm𝕓-𝕖d</td><td>v. 使成蜂窝状 (honeycomb的过去式和过去分词)<br>a. 蜂窝状的</td></tr>
-<tr><td>honeymooner</td><td>hônėymoone̊r</td><td>honey-moon-er</td><td>hônėy-moon-e̊r</td><td>n. 度蜜月的人</td></tr>
-<tr><td>honeysuckle</td><td>hônėysûckle</td><td>honey-suck-le</td><td>hônėy-sûck-le</td><td>n. 忍冬, 金银花</td></tr>
 <tr><td>honk</td><td>honk</td><td>honk</td><td>honk</td><td>n. 雁叫声, 汽车喇叭声<br>v. 按喇叭</td></tr>
 <tr><td>honked</td><td>honk𝕖ḋ</td><td>honk-ed</td><td>honk-𝕖ḋ</td><td></td></tr>
 <tr><td>honker</td><td>honke̊r</td><td>honk-er</td><td>honk-e̊r</td><td>n. 按喇叭者, 加拿大雁</td></tr>
 <tr><td>honking</td><td>honking</td><td>honk-ing</td><td>honk-ing</td><td>vi. 鸣喇叭, 按喇叭</td></tr>
 <tr><td>honks</td><td>honks</td><td>honk-s</td><td>honk-s</td><td></td></tr>
 <tr><td>honky</td><td>honkẏ</td><td>honk-y</td><td>honk-ẏ</td><td>n. (俚语, 蔑称)白人</td></tr>
-<tr><td>honor</td><td>𝕙ono̊r</td><td>honor</td><td>𝕙ono̊r</td><td>n. 荣誉, 尊敬, 名誉<br>vt. 尊敬, 授予荣誉</td></tr>
-<tr><td>honorable</td><td>𝕙ono̊råble</td><td>honor-able</td><td>𝕙ono̊r-åble</td><td>a. 值得尊敬的, 荣誉的, 高尚的</td></tr>
-<tr><td>honorary</td><td>𝕙ono̊rårẏ</td><td>honor-ary</td><td>𝕙ono̊r-årẏ</td><td>a. 荣誉的, 名誉的</td></tr>
-<tr><td>honored</td><td>𝕙ono̊r𝕖d</td><td>honor-ed</td><td>𝕙ono̊r-𝕖d</td><td>a. 受尊敬的, 荣幸的</td></tr>
-<tr><td>honoree</td><td>𝕙ono̊rēe</td><td>honor-ee</td><td>𝕙ono̊r-ēe</td><td>n. 领奖人, 主宾</td></tr>
-<tr><td>honoring</td><td>𝕙ono̊ring</td><td>honor-ing</td><td>𝕙ono̊r-ing</td><td>v. 尊敬, 给以荣誉( honor的现在分词 )</td></tr>
-<tr><td>honors</td><td>𝕙ono̊rṡ</td><td>honor-s</td><td>𝕙ono̊r-ṡ</td><td></td></tr>
-<tr><td>honorific</td><td>𝕙ono̊rific</td><td>honor-if-ic</td><td>𝕙ono̊r-if-ic</td><td>a. 尊敬的, 敬称的<br>n. 敬语</td></tr>
-<tr><td>honorably</td><td>𝕙ono̊råblẏ</td><td>honor-ab-ly</td><td>𝕙ono̊r-åb-lẏ</td><td>adv. 体面地, 光荣地</td></tr>
-<tr><td>honorarium</td><td>𝕙ono̊rāriům</td><td>honor-ar-i-um</td><td>𝕙ono̊r-ār-i-ům</td><td>n. 酬金, 谢礼</td></tr>
 <tr><td>whoo-hoo</td><td>w𝕙oo-hoo</td><td>whoo-hoo</td><td>w𝕙oo-hoo</td><td></td></tr>
 <tr><td>hooch</td><td>hooch</td><td>hooch</td><td>hooch</td><td>n. 私酒, 烈酒</td></tr>
+<tr><td>hootch</td><td>hootch</td><td>hootch</td><td>hootch</td><td>n. 私酒, 私运入的酒</td></tr>
 <tr><td>hood</td><td>hood</td><td>hood</td><td>hood</td><td>n. 兜帽, 引擎盖, 车盖</td></tr>
 <tr><td>hooded</td><td>hoodėd</td><td>hood-ed</td><td>hood-ėd</td><td>a. 有罩盖的, 戴头巾的</td></tr>
 <tr><td>hoodie</td><td>hoodie</td><td>hood-ie</td><td>hood-ie</td><td>n. 连帽衫, 帽衫</td></tr>
@@ -1517,12 +1520,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hooliganism</td><td>hooligåniṡm</td><td>hooligan-ism</td><td>hooligån-iṡm</td><td>n. 流氓行为</td></tr>
 <tr><td>hoop</td><td>hoop</td><td>hoop</td><td>hoop</td><td>n. 箍, 铁环<br>vt. 加箍于</td></tr>
 <tr><td>hoops</td><td>hoops</td><td>hoop-s</td><td>hoop-s</td><td></td></tr>
-<tr><td>hoopster</td><td>hoopste̊r</td><td>hoop-ster</td><td>hoop-ste̊r</td><td>n. 篮球运动员</td></tr>
-<tr><td>hoopla</td><td>hooplå</td><td>hoopla</td><td>hooplå</td><td>n. 喧闹, 大吹大擂的宣传</td></tr>
-<tr><td>hooray</td><td>hōorāy</td><td>hooray</td><td>hōorāy</td><td>int. 好哇, 万岁</td></tr>
+<tr><td>hoopster</td><td>hoopste̊r</td><td>hoop-st-er</td><td>hoop-st-e̊r</td><td>n. 篮球运动员</td></tr>
+<tr><td>hoopla</td><td>hooplå</td><td>hoop-la</td><td>hoop-lå</td><td>n. 喧闹, 大吹大擂的宣传</td></tr>
 <tr><td>hoot</td><td>hoot</td><td>hoot</td><td>hoot</td><td>n. 叫嚣, 嘲骂声, 鸣响<br>vi. 大声叫嚣, 鸣响, 猫头鹰叫<br>vt. 呵斥, 轰赶</td></tr>
 <tr><td>hooting</td><td>hooting</td><td>hoot-ing</td><td>hoot-ing</td><td>v. 喊叫；鸣响；摄制（hoot的ing形式）</td></tr>
-<tr><td>hootch</td><td>hootch</td><td>hootch</td><td>hootch</td><td>n. 私酒, 私运入的酒</td></tr>
 <tr><td>hoover</td><td>hoove̊r</td><td>hoov-er</td><td>hoov-e̊r</td><td>n. 吸尘器<br>vt. 用吸尘器打扫</td></tr>
 <tr><td>behoove</td><td>bėhoove</td><td>be-hoove</td><td>bė-hoove</td><td>vt. 理应, 应该<br>vi. 理所当然</td></tr>
 <tr><td>hop</td><td>hop</td><td>hop</td><td>hop</td><td>n. 单脚跳, 跳跃<br>v. 跳跃, 跳过</td></tr>
@@ -1534,7 +1535,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hoping</td><td>hōping</td><td>hop-ing</td><td>hōp-ing</td><td></td></tr>
 <tr><td>hopping</td><td>hopping</td><td>hopp-ing</td><td>hopp-ing</td><td>v. 跳跃, 蹦跳</td></tr>
 <tr><td>hopeless</td><td>hōp𝕖lėss</td><td>hope-less</td><td>hōp𝕖-lėss</td><td>a. 无希望的, 绝望的</td></tr>
-<tr><td>hoplite</td><td>hoplīte</td><td>hop-lite</td><td>hop-līte</td><td>n. (古希腊)重甲步兵</td></tr>
 <tr><td>hopes</td><td>hōp𝕖s</td><td>hope-s</td><td>hōp𝕖-s</td><td></td></tr>
 <tr><td>hops</td><td>hops</td><td>hop-s</td><td>hop-s</td><td></td></tr>
 <tr><td>hopscotch</td><td>hopscotch</td><td>hop-scotch</td><td>hop-scotch</td><td>n. &quot;跳房子&quot;游戏</td></tr>
@@ -1543,19 +1543,23 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hopelessly</td><td>hōp𝕖lėsslẏ</td><td>hope-less-ly</td><td>hōp𝕖-lėss-lẏ</td><td>adv. 绝望地, 无望地</td></tr>
 <tr><td>hopefulness</td><td>hōp𝕖fůlnėss</td><td>hope-ful-ness</td><td>hōp𝕖-fůl-nėss</td><td>n. 充满希望, 乐观</td></tr>
 <tr><td>hopelessness</td><td>hōp𝕖lėssnėss</td><td>hope-less-ness</td><td>hōp𝕖-lėss-nėss</td><td>n. 绝望, 无望</td></tr>
-<tr><td>hopewell</td><td>hōp𝕖well</td><td>hopewell</td><td>hōp𝕖well</td><td>n. 霍普韦尔</td></tr>
+<tr><td>hopewell</td><td>hōp𝕖well</td><td>hope-well</td><td>hōp𝕖-well</td><td>n. 霍普韦尔</td></tr>
 <tr><td>hopi</td><td>hōpi</td><td>hopi</td><td>hōpi</td><td>n. 霍皮人（美国亚利桑那州的印第安人）</td></tr>
+<tr><td>hoplite</td><td>hoplīte</td><td>hopl-ite</td><td>hopl-īte</td><td>n. (古希腊)重甲步兵</td></tr>
+<tr><td>hora</td><td>horå</td><td>hor-a</td><td>hor-å</td><td>n. 霍拉舞 (一种圈舞)</td></tr>
 <tr><td>horizon</td><td>ho̊rīzo̊n</td><td>hor-iz-on</td><td>ho̊r-īz-o̊n</td><td>n. 地平线, 眼界, (知识等的)范围</td></tr>
 <tr><td>horizontal</td><td>horizontål</td><td>hor-iz-on-tal</td><td>hor-iz-on-tål</td><td>a. 水平的, 平坦的</td></tr>
-<tr><td>horizontally</td><td>horizontållẏ</td><td>hor-iz-on-tal-ly</td><td>hor-iz-on-tål-lẏ</td><td>adv. 水平地</td></tr>
-<tr><td>hora</td><td>horå</td><td>hora</td><td>horå</td><td>n. 霍拉舞 (一种圈舞)</td></tr>
-<tr><td>horatian</td><td>horātiån</td><td>hora-tian</td><td>horā-tiån</td><td>a. 贺拉斯的, 贺拉斯诗风的</td></tr>
-<tr><td>Horace</td><td>Horåce</td><td>Horace</td><td>Horåce</td><td>n. 霍勒斯(男名)</td></tr>
-<tr><td>horde</td><td>horde</td><td>horde</td><td>horde</td><td>n. 一大群, 游牧部落</td></tr>
+<tr><td>horology</td><td>horolo̊gẏ</td><td>hor-o-log-y</td><td>hor-o-lo̊g-ẏ</td><td>n. 钟表学</td></tr>
 <tr><td>horizontality</td><td>horizontalitẏ</td><td>hor-iz-on-tal-ity</td><td>hor-iz-on-tal-itẏ</td><td>n. 水平状态(或位置、性质)</td></tr>
-<tr><td>hormonal</td><td>hormōnål</td><td>hormon-al</td><td>hormōn-ål</td><td>a. 荷尔蒙的, 激素的</td></tr>
-<tr><td>hormone</td><td>hormōne</td><td>hormone</td><td>hormōne</td><td>n. 荷尔蒙, 激素</td></tr>
-<tr><td>hormones</td><td>hormōn𝕖ṡ</td><td>hormone-s</td><td>hormōn𝕖-ṡ</td><td></td></tr>
+<tr><td>horizontally</td><td>horizontållẏ</td><td>hor-iz-on-tal-ly</td><td>hor-iz-on-tål-lẏ</td><td>adv. 水平地</td></tr>
+<tr><td>aphorism</td><td>apho̊riṡm</td><td>ap-hor-ism</td><td>ap-ho̊r-iṡm</td><td>n. 格言, 警语</td></tr>
+<tr><td>aphoristic</td><td>aphoristic</td><td>ap-hor-ist-ic</td><td>ap-hor-ist-ic</td><td>a. 格言式的, 警句性的</td></tr>
+<tr><td>Horace</td><td>Horåce</td><td>Horace</td><td>Horåce</td><td>n. 霍勒斯(男名)</td></tr>
+<tr><td>horatian</td><td>horātiån</td><td>horat-ian</td><td>horāt-iån</td><td>a. 贺拉斯的, 贺拉斯诗风的</td></tr>
+<tr><td>horde</td><td>horde</td><td>horde</td><td>horde</td><td>n. 一大群, 游牧部落</td></tr>
+<tr><td>hormone</td><td>hormōne</td><td>horm-one</td><td>horm-ōne</td><td>n. 荷尔蒙, 激素</td></tr>
+<tr><td>hormonal</td><td>hormōnål</td><td>horm-on-al</td><td>horm-ōn-ål</td><td>a. 荷尔蒙的, 激素的</td></tr>
+<tr><td>hormones</td><td>hormōn𝕖ṡ</td><td>horm-one-s</td><td>horm-ōn𝕖-ṡ</td><td></td></tr>
 <tr><td>horn</td><td>horn</td><td>horn</td><td>horn</td><td>n. 角, 号角, 喇叭</td></tr>
 <tr><td>hornbeam</td><td>hornbēam</td><td>horn-beam</td><td>horn-bēam</td><td>n. 鹅耳枥</td></tr>
 <tr><td>hornbill</td><td>hornbill</td><td>horn-bill</td><td>horn-bill</td><td>n. 犀鸟</td></tr>
@@ -1567,25 +1571,23 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hornier</td><td>hornie̊r</td><td>horn-i-er</td><td>horn-i-e̊r</td><td></td></tr>
 <tr><td>horniest</td><td>horniėst</td><td>horn-i-est</td><td>horn-i-ėst</td><td></td></tr>
 <tr><td>bighorn</td><td>bighorn</td><td>big-horn</td><td>big-horn</td><td>n. 大角羊</td></tr>
-<tr><td>leghorn</td><td>leghorn</td><td>leg-horn</td><td>leg-horn</td><td>n. 草帽<br>n. 来航鸡</td></tr>
 <tr><td>pronghorn</td><td>pronghorn</td><td>prong-horn</td><td>prong-horn</td><td>n. 叉角羚</td></tr>
-<tr><td>horology</td><td>horolo̊gẏ</td><td>horol-og-y</td><td>horol-o̊g-ẏ</td><td>n. 钟表学</td></tr>
 <tr><td>horrible</td><td>horrible</td><td>horr-ible</td><td>horr-ible</td><td>a. 可怕的, 令人讨厌的, 极糟糕的</td></tr>
 <tr><td>horrid</td><td>horrid</td><td>horr-id</td><td>horr-id</td><td>a. 可怕的, 极讨厌的</td></tr>
 <tr><td>horrify</td><td>horrifȳ</td><td>horr-ify</td><td>horr-ifȳ</td><td>vt. 使恐惧, 使震惊</td></tr>
-<tr><td>horrendous</td><td>horrendo̊us</td><td>horrend-ous</td><td>horrend-o̊us</td><td>a. 可怕的, 骇人的</td></tr>
 <tr><td>horror</td><td>horro̊r</td><td>horr-or</td><td>horr-o̊r</td><td>n. 恐惧, 恐怖, 惨状</td></tr>
+<tr><td>horrific</td><td>horrific</td><td>horr-if-ic</td><td>horr-if-ic</td><td>a. 可怕的, 令人恐惧的</td></tr>
 <tr><td>horrifying</td><td>horrifȳing</td><td>horr-ify-ing</td><td>horr-ifȳ-ing</td><td>a. 令人恐惧的, 令人惊骇的</td></tr>
 <tr><td>horribly</td><td>horriblẏ</td><td>horr-ib-ly</td><td>horr-ib-lẏ</td><td>adv. 可怕地, 非常地</td></tr>
-<tr><td>horrendously</td><td>horrendo̊uslẏ</td><td>horrend-ous-ly</td><td>horrend-o̊us-lẏ</td><td>adv. 骇人听闻地, 可怕地</td></tr>
+<tr><td>horrendous</td><td>horrendo̊us</td><td>horr-end-ous</td><td>horr-end-o̊us</td><td>a. 可怕的, 骇人的</td></tr>
 <tr><td>horrors</td><td>horro̊rṡ</td><td>horr-or-s</td><td>horr-o̊r-ṡ</td><td></td></tr>
 <tr><td>horrified</td><td>horrifī𝕖d</td><td>horr-i-fi-ed</td><td>horr-i-fī-𝕖d</td><td>a. 惊骇的, 带有恐怖感的</td></tr>
 <tr><td>horrifyingly</td><td>horrifȳinglẏ</td><td>horr-ify-ing-ly</td><td>horr-ifȳ-ing-lẏ</td><td>adv. 令人恐惧地, 毛骨悚然地</td></tr>
+<tr><td>horrendously</td><td>horrendo̊uslẏ</td><td>horr-end-ous-ly</td><td>horr-end-o̊us-lẏ</td><td>adv. 骇人听闻地, 可怕地</td></tr>
+<tr><td>horrifically</td><td>horrificållẏ</td><td>horr-if-ic-al-ly</td><td>horr-if-ic-ål-lẏ</td><td>adv. 可怕地, 恐怖地</td></tr>
 <tr><td>abhor</td><td>åbhor</td><td>ab-hor</td><td>åb-hor</td><td>vt. 憎恶, 痛恨, 回避, 拒绝</td></tr>
 <tr><td>abhorrence</td><td>åbhorre̊nce</td><td>ab-horr-ence</td><td>åb-horr-e̊nce</td><td>n. 厌恶, 痛恨</td></tr>
 <tr><td>abhorrent</td><td>åbhorre̊nt</td><td>ab-horr-ent</td><td>åb-horr-e̊nt</td><td>a. 令人憎恶的, 可恶的</td></tr>
-<tr><td>horrific</td><td>horrific</td><td>horrif-ic</td><td>horrif-ic</td><td>a. 可怕的, 令人恐惧的</td></tr>
-<tr><td>horrifically</td><td>horrificållẏ</td><td>horrif-ic-al-ly</td><td>horrif-ic-ål-lẏ</td><td>adv. 可怕地, 恐怖地</td></tr>
 <tr><td>horse</td><td>horse</td><td>horse</td><td>horse</td><td>n. 马</td></tr>
 <tr><td>horseback</td><td>hors𝕖back</td><td>horse-back</td><td>hors𝕖-back</td><td>n. 马背<br>adv. 在马背上</td></tr>
 <tr><td>horseflesh</td><td>hors𝕖flesh</td><td>horse-flesh</td><td>hors𝕖-flesh</td><td>n. 马肉<br>n. 马(总称)</td></tr>
@@ -1612,43 +1614,43 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>racehorse</td><td>rāc𝕖horse</td><td>race-horse</td><td>rāc𝕖-horse</td><td>n. (赛马用的)马</td></tr>
 <tr><td>hortative</td><td>hortåtive</td><td>hort-at-ive</td><td>hort-åt-ive</td><td>a. 劝告的, 鼓励的</td></tr>
 <tr><td>hortatory</td><td>hortåto̊rẏ</td><td>hort-at-ory</td><td>hort-åt-o̊rẏ</td><td>a. 激励的, 劝告的</td></tr>
-<tr><td>horticulture</td><td>horticûltůre</td><td>horti-cul-ture</td><td>horti-cûl-tůre</td><td>n. 园艺, 园艺学</td></tr>
-<tr><td>horticultural</td><td>horticûltůrål</td><td>horti-cul-tur-al</td><td>horti-cûl-tůr-ål</td><td>a. 园艺的</td></tr>
-<tr><td>horticulturist</td><td>horticûltůrist</td><td>horti-cul-tur-ist</td><td>horti-cûl-tůr-ist</td><td>n. 园艺家</td></tr>
-<tr><td>horticulturalist</td><td>horticûltůrålist</td><td>horti-cul-tur-al-ist</td><td>horti-cûl-tůr-ål-ist</td><td>n. 园艺家</td></tr>
+<tr><td>horticulture</td><td>horticûltůre</td><td>hort-i-cult-ure</td><td>hort-i-cûlt-ůre</td><td>n. 园艺, 园艺学</td></tr>
+<tr><td>horticultural</td><td>horticûltůrål</td><td>hort-i-cult-ur-al</td><td>hort-i-cûlt-ůr-ål</td><td>a. 园艺的</td></tr>
+<tr><td>horticulturist</td><td>horticûltůrist</td><td>hort-i-cult-ur-ist</td><td>hort-i-cûlt-ůr-ist</td><td>n. 园艺家</td></tr>
+<tr><td>horticulturalist</td><td>horticûltůrålist</td><td>hort-i-cult-ur-al-ist</td><td>hort-i-cûlt-ůr-ål-ist</td><td>n. 园艺家</td></tr>
 <tr><td>exhort</td><td>eẋ𝕙ort</td><td>ex-hort</td><td>eẋ-𝕙ort</td><td>v. 劝诫, 忠告</td></tr>
 <tr><td>exhortation</td><td>eẋ𝕙ortātio̊n</td><td>ex-hort-at-ion</td><td>eẋ-𝕙ort-āt-io̊n</td><td>n. 劝告, 训词, 讲道词</td></tr>
 <tr><td>hose</td><td>hōṡe</td><td>hose</td><td>hōṡe</td><td>n. 软管, 水管, 长筒袜<br>vt. 用水管浇</td></tr>
 <tr><td>hosepipe</td><td>hōṡ𝕖pīpe</td><td>hose-pipe</td><td>hōṡ𝕖-pīpe</td><td>n. 软管</td></tr>
 <tr><td>hoses</td><td>hōṡėṡ</td><td>hose-s</td><td>hōṡė-ṡ</td><td></td></tr>
-<tr><td>hosanna</td><td>hōṡannå</td><td>hosanna</td><td>hōṡannå</td><td>n. 和散那（赞美上帝之语）</td></tr>
+<tr><td>hosiery</td><td>hōs̃ie̊rẏ</td><td>hos-i-er-y</td><td>hōs̃-i-e̊r-ẏ</td><td>n. 针织品, 袜类</td></tr>
+<tr><td>hosanna</td><td>hōṡannå</td><td>hosa-nna</td><td>hōṡa-nnå</td><td>n. 和散那（赞美上帝之语）</td></tr>
 <tr><td>hosel</td><td>hōṡe̊l</td><td>hosel</td><td>hōṡe̊l</td><td>n. (高尔夫球杆的)杆颈</td></tr>
-<tr><td>hosiery</td><td>hōs̃ie̊rẏ</td><td>hosi-ery</td><td>hōs̃i-e̊rẏ</td><td>n. 针织品, 袜类</td></tr>
 <tr><td>hospice</td><td>hospice</td><td>hosp-ice</td><td>hosp-ice</td><td>n. 临终关怀院, 收容所</td></tr>
 <tr><td>hospitable</td><td>hospitåble</td><td>hosp-it-able</td><td>hosp-it-åble</td><td>a. 好客的, 殷勤的</td></tr>
 <tr><td>hospital</td><td>hospitål</td><td>hosp-it-al</td><td>hosp-it-ål</td><td>n. 医院</td></tr>
 <tr><td>hospitality</td><td>hospitalitẏ</td><td>hosp-it-al-ity</td><td>hosp-it-al-itẏ</td><td>n. 款待, 殷勤, 好客</td></tr>
+<tr><td>hospitalize</td><td>hospitålīze</td><td>hosp-it-al-ize</td><td>hosp-it-ål-īze</td><td>vt. 送...进医院治疗</td></tr>
+<tr><td>hospitably</td><td>hospitåblẏ</td><td>hosp-it-ab-ly</td><td>hosp-it-åb-lẏ</td><td>adv. 亲切地, 款待周到地</td></tr>
 <tr><td>hospitals</td><td>hospitålṡ</td><td>hosp-it-al-s</td><td>hosp-it-ål-ṡ</td><td></td></tr>
+<tr><td>hospitalized</td><td>hospitålīz𝕖d</td><td>hosp-it-al-iz-ed</td><td>hosp-it-ål-īz-𝕖d</td><td>v. 使…住院 (hospitalize的过去式和过去分词)</td></tr>
+<tr><td>hospitalization</td><td>hospitålīzātio̊n</td><td>hosp-it-al-iz-at-ion</td><td>hosp-it-ål-īz-āt-io̊n</td><td>n. 住院治疗</td></tr>
+<tr><td>inhospitable</td><td>inhospitåble</td><td>in-hosp-it-able</td><td>in-hosp-it-åble</td><td>a. 冷淡的, 不适于居住的</td></tr>
 <tr><td>multihospital</td><td>mûltihospitål</td><td>multi-hosp-it-al</td><td>mûlti-hosp-it-ål</td><td>a. 多医院的, 跨医院的</td></tr>
-<tr><td>hospitalize</td><td>hospitålīze</td><td>hospit-al-ize</td><td>hospit-ål-īze</td><td>vt. 送...进医院治疗</td></tr>
-<tr><td>hospitably</td><td>hospitåblẏ</td><td>hospit-ab-ly</td><td>hospit-åb-lẏ</td><td>adv. 亲切地, 款待周到地</td></tr>
-<tr><td>hospitalized</td><td>hospitålīz𝕖d</td><td>hospit-al-iz-ed</td><td>hospit-ål-īz-𝕖d</td><td>v. 使…住院 (hospitalize的过去式和过去分词)</td></tr>
-<tr><td>hospitalization</td><td>hospitålīzātio̊n</td><td>hospit-al-iz-at-ion</td><td>hospit-ål-īz-āt-io̊n</td><td>n. 住院治疗</td></tr>
-<tr><td>inhospitable</td><td>inhospitåble</td><td>in-hospit-able</td><td>in-hospit-åble</td><td>a. 冷淡的, 不适于居住的</td></tr>
 <tr><td>host</td><td>hōst</td><td>host</td><td>hōst</td><td>n. 主人, 主持人, 大量<br>vt. 主持, 招待</td></tr>
+<tr><td>hosta</td><td>hostå</td><td>host-a</td><td>host-å</td><td>n. 玉簪属草本植物</td></tr>
 <tr><td>hostage</td><td>hostȧge</td><td>host-age</td><td>host-ȧge</td><td>n. 人质, 抵押品</td></tr>
 <tr><td>hosted</td><td>hōstėd</td><td>host-ed</td><td>hōst-ėd</td><td></td></tr>
 <tr><td>hostel</td><td>hoste̊l</td><td>host-el</td><td>host-e̊l</td><td>n. 青年招待所, 宿舍, 旅店</td></tr>
 <tr><td>hostess</td><td>hōstėss</td><td>host-ess</td><td>hōst-ėss</td><td>n. 女主人, 女主持人</td></tr>
 <tr><td>hostile</td><td>hostīle</td><td>host-ile</td><td>host-īle</td><td>a. 敌对的, 怀有敌意的<br>n. 敌对者</td></tr>
-<tr><td>hostility</td><td>hostilitẏ</td><td>hostil-ity</td><td>hostil-itẏ</td><td>n. 敌意, 敌对</td></tr>
 <tr><td>hosting</td><td>hōsting</td><td>host-ing</td><td>hōst-ing</td><td>v. 主办, 主持</td></tr>
 <tr><td>hosts</td><td>hōsts</td><td>host-s</td><td>hōst-s</td><td></td></tr>
 <tr><td>hostesses</td><td>hōstėssėṡ</td><td>host-ess-es</td><td>hōst-ėss-ėṡ</td><td></td></tr>
+<tr><td>hostility</td><td>hostilitẏ</td><td>host-il-ity</td><td>host-il-itẏ</td><td>n. 敌意, 敌对</td></tr>
+<tr><td>hostelry</td><td>hoste̊lrẏ</td><td>host-el-ry</td><td>host-e̊l-rẏ</td><td>n. 客栈, 旅店</td></tr>
 <tr><td>hostages</td><td>hostågėṡ</td><td>host-age-s</td><td>host-ågė-ṡ</td><td></td></tr>
 <tr><td>airhostess</td><td>āirhōstėss</td><td>air-host-ess</td><td>āir-hōst-ėss</td><td>n. 空姐</td></tr>
-<tr><td>hosta</td><td>hostå</td><td>hosta</td><td>hostå</td><td>n. 玉簪属草本植物</td></tr>
-<tr><td>hostelry</td><td>hoste̊lrẏ</td><td>hostel-ry</td><td>hoste̊l-rẏ</td><td>n. 客栈, 旅店</td></tr>
 <tr><td>hot</td><td>hot</td><td>hot</td><td>hot</td><td>a. 热的, 辣的, 热情的, 激动的</td></tr>
 <tr><td>hotbed</td><td>hotbed</td><td>hot-bed</td><td>hot-bed</td><td>n. 温床</td></tr>
 <tr><td>hotdog</td><td>hotdog</td><td>hot-dog</td><td>hot-dog</td><td>n. 热狗<br>v. 卖弄</td></tr>
@@ -1667,22 +1669,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hotshot</td><td>hotshot</td><td>hot-shot</td><td>hot-shot</td><td>n. 能手, 艺高自负的人</td></tr>
 <tr><td>hotspot</td><td>hotspot</td><td>hot-spot</td><td>hot-spot</td><td>n. 热点, 热区</td></tr>
 <tr><td>hot-blooded</td><td></td><td>hot-blood-ed</td><td></td><td>a. 热情的, 易激动的</td></tr>
-<tr><td>hot-tempered</td><td></td><td>hot-temper-ed</td><td></td><td>a. 脾气急躁的, 易怒的</td></tr>
 <tr><td>hotels</td><td>hōtelṡ</td><td>hot-el-s</td><td>hōt-el-ṡ</td><td></td></tr>
 <tr><td>hotties</td><td>hotti𝕖ṡ</td><td>hott-ie-s</td><td>hott-i𝕖-ṡ</td><td></td></tr>
+<tr><td>hot-tempered</td><td></td><td>hot-temp-er-ed</td><td></td><td>a. 脾气急躁的, 易怒的</td></tr>
+<tr><td>hotelier</td><td>hōtelie̊r</td><td>hot-el-i-er</td><td>hōt-el-i-e̊r</td><td>n. 旅馆老板</td></tr>
 <tr><td>hotelkeeper</td><td>hōtelkēepe̊r</td><td>hot-el-keep-er</td><td>hōt-el-kēep-e̊r</td><td>n. 旅馆老板</td></tr>
+<tr><td>hodgepodge</td><td>hodg𝕖podge</td><td>hodge-podge</td><td>hodg𝕖-podge</td><td>n. 杂烩, 混杂物</td></tr>
 <tr><td>hotchpotch</td><td>hotchpotch</td><td>hotch-potch</td><td>hotch-potch</td><td>n. 杂烩, 混合物</td></tr>
-<tr><td>hotelier</td><td>hōtelie̊r</td><td>hotel-ier</td><td>hōtel-ie̊r</td><td>n. 旅馆老板</td></tr>
+<tr><td>Houston</td><td>Hoūsto̊n</td><td>Hou-s-ton</td><td>Hoū-s-to̊n</td><td>n. 休斯敦(美国城市)</td></tr>
 <tr><td>hound</td><td>hòund</td><td>hound</td><td>hòund</td><td>n. 猎犬<br>vt. 追捕, 纠缠</td></tr>
-<tr><td>horehound</td><td>hor𝕖hòund</td><td>hore-hound</td><td>hor𝕖-hòund</td><td>n. 夏至草, 苦薄荷</td></tr>
+<tr><td>greyhound</td><td>grèyhòund</td><td>grey-hound</td><td>grèy-hòund</td><td>n. 灵缇犬, 灰狗</td></tr>
 <tr><td>newshound</td><td>new̄ṡhòund</td><td>new-s-hound</td><td>new̄-ṡ-hòund</td><td>n. 新闻记者</td></tr>
 <tr><td>hour</td><td>𝕙òur</td><td>hour</td><td>𝕙òur</td><td>n. 小时, 钟头, 时间</td></tr>
 <tr><td>hourglass</td><td>𝕙òurglàss</td><td>hour-glass</td><td>𝕙òur-glàss</td><td>n. 沙漏, 沙漏形</td></tr>
+<tr><td>houri</td><td>𝕙òuri</td><td>hour-i</td><td>𝕙òur-i</td><td>n. 天堂女神, 迷人的美女</td></tr>
 <tr><td>hourly</td><td>𝕙òurlẏ</td><td>hour-ly</td><td>𝕙òur-lẏ</td><td>a. 每小时的<br>adv. 每小时地</td></tr>
 <tr><td>hours</td><td>𝕙òurṡ</td><td>hour-s</td><td>𝕙òur-ṡ</td><td></td></tr>
-<tr><td>half-hour</td><td>hà𝕝f-𝕙òur</td><td>half-hour</td><td>hà𝕝f-𝕙òur</td><td></td></tr>
-<tr><td>half-hours</td><td>hà𝕝f-𝕙òurṡ</td><td>half-hour-s</td><td>hà𝕝f-𝕙òur-ṡ</td><td></td></tr>
-<tr><td>houri</td><td>𝕙òuri</td><td>houri</td><td>𝕙òuri</td><td>n. 天堂女神, 迷人的美女</td></tr>
 <tr><td>house</td><td>hòuse</td><td>house</td><td>hòuse</td><td>n. 房子, 住宅, 议院, 家庭<br>vt. 给...房子住</td></tr>
 <tr><td>houseboat</td><td>hòus𝕖bōat</td><td>house-boat</td><td>hòus𝕖-bōat</td><td>n. 居住船, 水上住宅</td></tr>
 <tr><td>housebound</td><td>hòus𝕖bòund</td><td>house-bound</td><td>hòus𝕖-bòund</td><td>a. 闭门不出的, 困居家中的</td></tr>
@@ -1721,27 +1723,25 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>housekeepers</td><td>hòus𝕖kēepe̊rṡ</td><td>house-keep-er-s</td><td>hòus𝕖-kēep-e̊r-ṡ</td><td></td></tr>
 <tr><td>housewifery</td><td>hòus𝕖wīfe̊rẏ</td><td>house-wif-er-y</td><td>hòus𝕖-wīf-e̊r-ẏ</td><td>n. 家政, 家务</td></tr>
 <tr><td>bunkhouse</td><td>bûnkhòuse</td><td>bunk-house</td><td>bûnk-hòuse</td><td>n. 简易住处, 工棚</td></tr>
+<tr><td>cathouse</td><td>cathòuse</td><td>cat-house</td><td>cat-hòuse</td><td>n. 妓院</td></tr>
 <tr><td>doghouse</td><td>doghòuse</td><td>dog-house</td><td>dog-hòuse</td><td>n. 狗窝</td></tr>
 <tr><td>dollhouse</td><td>dollhòuse</td><td>doll-house</td><td>doll-hòuse</td><td>n. 玩具小屋</td></tr>
 <tr><td>jailhouse</td><td>jāilhòuse</td><td>jail-house</td><td>jāil-hòuse</td><td>n. 监狱</td></tr>
 <tr><td>lighthouse</td><td>lī𝕘𝕙thòuse</td><td>light-house</td><td>lī𝕘𝕙t-hòuse</td><td>n. 灯塔</td></tr>
+<tr><td>longhouse</td><td>longhòuse</td><td>long-house</td><td>long-hòuse</td><td>n. 长屋, 共居长屋</td></tr>
+<tr><td>madhouse</td><td>madhòuse</td><td>mad-house</td><td>mad-hòuse</td><td>n. 精神病院, 极为吵闹的场所</td></tr>
 <tr><td>penthouse</td><td>penthòuse</td><td>pent-house</td><td>pent-hòuse</td><td>n. 顶层公寓, 阁楼</td></tr>
 <tr><td>rehouse</td><td>rēhòuṡe</td><td>re-house</td><td>rē-hòuṡe</td><td>vt. 提供新住房</td></tr>
-<tr><td>storehouses</td><td>stor𝕖hòuṡėṡ</td><td>store-house-s</td><td>stor𝕖-hòuṡė-ṡ</td><td>n. 仓库(storehouse的复数)</td></tr>
 <tr><td>whorehouse</td><td>𝕨hor𝕖hòuse</td><td>whore-house</td><td>𝕨hor𝕖-hòuse</td><td>n. 妓院</td></tr>
 <tr><td>coffeehouse</td><td>coffēehòuse</td><td>coff-ee-house</td><td>coff-ēe-hòuse</td><td>n. 咖啡馆</td></tr>
 <tr><td>meetinghouse</td><td>mēetinghòuse</td><td>meet-ing-house</td><td>mēet-ing-hòuse</td><td>n. 礼拜堂, 聚会场所</td></tr>
-<tr><td>cathouse</td><td>cathòuse</td><td>cat-house</td><td>cat-hòuse</td><td>n. 妓院</td></tr>
-<tr><td>longhouse</td><td>longhòuse</td><td>long-house</td><td>long-hòuse</td><td>n. 长屋, 共居长屋</td></tr>
-<tr><td>madhouse</td><td>madhòuse</td><td>mad-house</td><td>mad-hòuse</td><td>n. 精神病院, 极为吵闹的场所</td></tr>
-<tr><td>Houston</td><td>Hoūsto̊n</td><td>Houston</td><td>Hoūsto̊n</td><td>n. 休斯敦(美国城市)</td></tr>
+<tr><td>hovel</td><td>hove̊l</td><td>hov-el</td><td>hov-e̊l</td><td>n. 简陋小屋</td></tr>
 <tr><td>hover</td><td>hove̊r</td><td>hov-er</td><td>hov-e̊r</td><td>vi. 盘旋, 悬停, 徘徊</td></tr>
 <tr><td>hovercraft</td><td>hove̊rcràft</td><td>hov-er-craft</td><td>hov-e̊r-cràft</td><td>n. 气垫船</td></tr>
 <tr><td>hovering</td><td>hove̊ring</td><td>hov-er-ing</td><td>hov-e̊r-ing</td><td>v. 悬停, 盘旋 (hover的现在分词)<br>n. 悬停, 徘徊</td></tr>
-<tr><td>hovel</td><td>hove̊l</td><td>hovel</td><td>hove̊l</td><td>n. 简陋小屋</td></tr>
 <tr><td>how</td><td>hòw</td><td>how</td><td>hòw</td><td>adv. 如何, 怎样, 多少</td></tr>
 <tr><td>however</td><td>hòweve̊r</td><td>how-ev-er</td><td>hòw-ev-e̊r</td><td>adv. 然而, 无论如何, 究竟怎样<br>conj. 然而, 可是</td></tr>
-<tr><td>howdy</td><td>hòwdẏ</td><td>howd-y</td><td>hòwd-ẏ</td><td>interj. 您好！</td></tr>
+<tr><td>howdy</td><td>hòwdẏ</td><td>how-d-y</td><td>hòw-d-ẏ</td><td>interj. 您好！</td></tr>
 <tr><td>howdah</td><td>hòwdå𝕙</td><td>howdah</td><td>hòwdå𝕙</td><td>n. 象轿(象背上设置有篷盖的座席), 象舆</td></tr>
 <tr><td>howitzer</td><td>hòwitze̊r</td><td>howitz-er</td><td>hòwitz-e̊r</td><td>n. 榴弹炮</td></tr>
 <tr><td>howl</td><td>hòwl</td><td>howl</td><td>hòwl</td><td>n. 嚎叫, 吠声<br>vi. 嚎叫, 咆哮</td></tr>
@@ -1753,15 +1753,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>HR</td><td>HR</td><td>HR</td><td>HR</td><td></td></tr>
 <tr><td>hub</td><td>hûb</td><td>hub</td><td>hûb</td><td>n. 轮毂, 中心, 枢纽</td></tr>
 <tr><td>hubcap</td><td>hûbcap</td><td>hub-cap</td><td>hûb-cap</td><td>n. 轮毂盖</td></tr>
-<tr><td>hubby</td><td>hûbbẏ</td><td>hubb-y</td><td>hûbb-ẏ</td><td>n. 丈夫</td></tr>
 <tr><td>hubbub</td><td>hûbbûb</td><td>hubbub</td><td>hûbbûb</td><td>n. 吵闹声, 叫嚷声, 混乱</td></tr>
 <tr><td>hubris</td><td>hūbris</td><td>hubris</td><td>hūbris</td><td>n. 傲慢, 狂妄野心</td></tr>
-<tr><td>hubristic</td><td>hûbristic</td><td>hubris-tic</td><td>hûbris-tic</td><td>a. 傲慢的, 自以为是的</td></tr>
+<tr><td>hubristic</td><td>hûbristic</td><td>hubr-ist-ic</td><td>hûbr-ist-ic</td><td>a. 傲慢的, 自以为是的</td></tr>
 <tr><td>huck</td><td>hûck</td><td>huck</td><td>hûck</td><td>n. 一种粗麻布</td></tr>
-<tr><td>huckster</td><td>hûckste̊r</td><td>huck-ster</td><td>hûck-ste̊r</td><td>n. 小贩, 叫卖小贩, 广告撰写人<br>v. 叫卖, 兜售</td></tr>
+<tr><td>huckster</td><td>hûckste̊r</td><td>huck-st-er</td><td>hûck-st-e̊r</td><td>n. 小贩, 叫卖小贩, 广告撰写人<br>v. 叫卖, 兜售</td></tr>
 <tr><td>huckleberry</td><td>hûckl𝕖berrẏ</td><td>huckle-berr-y</td><td>hûckl𝕖-berr-ẏ</td><td>n. 越橘类植物</td></tr>
 <tr><td>huddle</td><td>hûddle</td><td>hudd-le</td><td>hûdd-le</td><td>n. 挤作一团, 会议<br>vi. 挤作一团, 蜷缩<br>vt. 使挤在一起</td></tr>
-<tr><td>huddled</td><td>hûddl𝕖d</td><td>huddl-ed</td><td>hûddl-𝕖d</td><td>v. 挤在一起 (huddle的过去式)<br>a. 挤作一团的</td></tr>
+<tr><td>huddled</td><td>hûddl𝕖d</td><td>hudd-l-ed</td><td>hûdd-l-𝕖d</td><td>v. 挤在一起 (huddle的过去式)<br>a. 挤作一团的</td></tr>
 <tr><td>hue</td><td>hūe</td><td>hue</td><td>hūe</td><td>n. 色彩, 色调</td></tr>
 <tr><td>hued</td><td>hū𝕖d</td><td>hu-ed</td><td>hū-𝕖d</td><td>a. 有某种色调的</td></tr>
 <tr><td>huff</td><td>hûff</td><td>huff</td><td>hûff</td><td>n. 发怒, 气恼<br>v. 喷气, 发怒</td></tr>
@@ -1789,17 +1788,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hull</td><td>hûll</td><td>hull</td><td>hûll</td><td>n. 壳, 皮, 船体<br>vt. 去壳</td></tr>
 <tr><td>hulled</td><td>hûll𝕖d</td><td>hull-ed</td><td>hûll-𝕖d</td><td>v. 去壳<br>a. 去了壳的</td></tr>
 <tr><td>hullabaloo</td><td>hûllåbåloo</td><td>hullabaloo</td><td>hûllåbåloo</td><td>n. 喧嚣, 喧哗, 吵闹</td></tr>
-<tr><td>hullo</td><td>hûllō</td><td>hullo</td><td>hûllō</td><td>int. 喂, 哈啰（等于hello）</td></tr>
 <tr><td>hum</td><td>hûm</td><td>hum</td><td>hûm</td><td>n. 嗡嗡声, 哼声<br>vi. 发嗡嗡声<br>vt. 哼曲子</td></tr>
 <tr><td>humbug</td><td>hûmbûg</td><td>hum-bug</td><td>hûm-bûg</td><td>n. 骗子, 欺骗<br>vt. 哄骗</td></tr>
 <tr><td>humdrum</td><td>hûmdrûm</td><td>hum-drum</td><td>hûm-drûm</td><td>a. 平凡的, 乏味的, 单调的<br>n. 平凡, 单调, 无聊</td></tr>
-<tr><td>humbled</td><td>hûmbl𝕖d</td><td>humbl-ed</td><td>hûmbl-𝕖d</td><td>v. 使谦卑, 轻松打败 (humble的过去式和过去分词)</td></tr>
 <tr><td>hummer</td><td>hûmme̊r</td><td>humm-er</td><td>hûmm-e̊r</td><td>n. 哼唱者, 蜂鸟</td></tr>
 <tr><td>humic</td><td>hūmic</td><td>hum-ic</td><td>hūm-ic</td><td>a. 腐殖的</td></tr>
 <tr><td>humid</td><td>hūmid</td><td>hum-id</td><td>hūm-id</td><td>a. 潮湿的, 湿润的</td></tr>
 <tr><td>humming</td><td>hûmming</td><td>humm-ing</td><td>hûmm-ing</td><td>n. 嗡嗡声, 哼唱</td></tr>
 <tr><td>humble</td><td>hûmble</td><td>humb-le</td><td>hûmb-le</td><td>a. 谦虚的, 卑微的<br>vt. 使谦恭, 贬低</td></tr>
-<tr><td>humbling</td><td>hûmbling</td><td>humb-ling</td><td>hûmb-ling</td><td>a. 令人羞辱的</td></tr>
 <tr><td>humbly</td><td>hûmblẏ</td><td>humb-ly</td><td>hûmb-lẏ</td><td>adv. 谦逊地, 恭顺地</td></tr>
 <tr><td>humor</td><td>hūmo̊r</td><td>hum-or</td><td>hūm-o̊r</td><td>n. 幽默, 诙谐, 心情<br>vt. 迎合, 牵就, 顺应</td></tr>
 <tr><td>humour</td><td>hūmo̊ur</td><td>hum-our</td><td>hūm-o̊ur</td><td>n. 幽默, 诙谐</td></tr>
@@ -1807,56 +1803,75 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>humoral</td><td>hūmo̊rål</td><td>hum-or-al</td><td>hūm-o̊r-ål</td><td>a. 体液的</td></tr>
 <tr><td>humming-bird</td><td></td><td>humm-ing-bird</td><td></td><td>n. 蜂鸟</td></tr>
 <tr><td>hummingbird</td><td>hûmmingbi̊rd</td><td>humm-ing-bird</td><td>hûmm-ing-bi̊rd</td><td>n. 蜂鸟</td></tr>
+<tr><td>humdinger</td><td>hûmdinge̊r</td><td>hum-ding-er</td><td>hûm-ding-e̊r</td><td>n. 极出色的人</td></tr>
+<tr><td>humbled</td><td>hûmbl𝕖d</td><td>humb-l-ed</td><td>hûmb-l-𝕖d</td><td>v. 使谦卑, 轻松打败 (humble的过去式和过去分词)</td></tr>
 <tr><td>humbler</td><td>hûmble̊r</td><td>humb-l-er</td><td>hûmb-l-e̊r</td><td></td></tr>
 <tr><td>humblest</td><td>hûmblėst</td><td>humb-l-est</td><td>hûmb-l-ėst</td><td></td></tr>
 <tr><td>humidify</td><td>hūmidifȳ</td><td>hum-id-ify</td><td>hūm-id-ifȳ</td><td>vt. 使潮湿</td></tr>
 <tr><td>humidity</td><td>hūmiditẏ</td><td>hum-id-ity</td><td>hūm-id-itẏ</td><td>n. 湿气, 潮湿, 湿度</td></tr>
+<tr><td>humbling</td><td>hûmbling</td><td>humb-l-ing</td><td>hûmb-l-ing</td><td>a. 令人羞辱的</td></tr>
 <tr><td>humorist</td><td>hūmo̊rist</td><td>hum-or-ist</td><td>hūm-o̊r-ist</td><td>n. 幽默家, 幽默作家</td></tr>
+<tr><td>humorless</td><td>hūmo̊rlėss</td><td>hum-or-less</td><td>hūm-o̊r-lėss</td><td>a. 缺乏幽默感的, 非常严肃的, 一本正经的</td></tr>
 <tr><td>humbleness</td><td>hûmbl𝕖nėss</td><td>humb-le-ness</td><td>hûmb-l𝕖-nėss</td><td>n. 谦逊, 谦卑</td></tr>
 <tr><td>humidor</td><td>hūmidor</td><td>hum-id-or</td><td>hūm-id-or</td><td>n. 保湿盒</td></tr>
 <tr><td>humorous</td><td>hūmo̊ro̊us</td><td>hum-or-ous</td><td>hūm-o̊r-o̊us</td><td>a. 幽默的, 滑稽的</td></tr>
 <tr><td>humourous</td><td>hūmo̊uro̊us</td><td>hum-our-ous</td><td>hūm-o̊ur-o̊us</td><td>a. 幽默的, 诙谐的</td></tr>
 <tr><td>humors</td><td>hūmo̊rṡ</td><td>hum-or-s</td><td>hūm-o̊r-ṡ</td><td></td></tr>
+<tr><td>humorlessly</td><td>hūmo̊rlėsslẏ</td><td>hum-or-less-ly</td><td>hūm-o̊r-lėss-lẏ</td><td>adv. 缺乏幽默感地, 严肃地</td></tr>
 <tr><td>humorously</td><td>hūmo̊ro̊uslẏ</td><td>hum-or-ous-ly</td><td>hūm-o̊r-o̊us-lẏ</td><td>adv. 幽默地, 诙谐地</td></tr>
 <tr><td>humidifier</td><td>hūmidifīe̊r</td><td>hum-id-i-fi-er</td><td>hūm-id-i-fī-e̊r</td><td>n. 加湿器</td></tr>
 <tr><td>dehumidifier</td><td>dēhūmidifīe̊r</td><td>de-hum-id-i-fi-er</td><td>dē-hūm-id-i-fī-e̊r</td><td>n. 除湿器, 干燥器</td></tr>
 <tr><td>exhume</td><td>eẋ𝕙ūme</td><td>ex-hume</td><td>eẋ-𝕙ūme</td><td>vt. 掘出, 发掘</td></tr>
 <tr><td>exhumed</td><td>eẋ𝕙ūm𝕖d</td><td>ex-hum-ed</td><td>eẋ-𝕙ūm-𝕖d</td><td>v. 挖出, 发掘</td></tr>
 <tr><td>exhumation</td><td>eẋ𝕙ūmātio̊n</td><td>ex-hum-at-ion</td><td>eẋ-𝕙ūm-āt-io̊n</td><td>n. 发掘, 掘尸</td></tr>
-<tr><td>inhume</td><td>inhūme</td><td>in-hum-e</td><td>in-hūm-e</td><td>vt. 埋葬</td></tr>
-<tr><td>nonhuman</td><td>nonhūmån</td><td>non-hum-an</td><td>non-hūm-ån</td><td>a. 非人类的</td></tr>
+<tr><td>inhume</td><td>inhūme</td><td>in-hume</td><td>in-hūme</td><td>vt. 埋葬</td></tr>
 <tr><td>human</td><td>hūmån</td><td>hu-man</td><td>hū-mån</td><td>n. 人, 人类<br>a. 人类的, 有人性的</td></tr>
-<tr><td>humanities</td><td>hūmaniti𝕖ṡ</td><td>humanit-i-es</td><td>hūmanit-i-𝕖ṡ</td><td>n. 人文学科</td></tr>
+<tr><td>humane</td><td>hūmāne</td><td>hu-mane</td><td>hū-māne</td><td>a. 人道的, 仁慈的</td></tr>
+<tr><td>humanism</td><td>hūmåniṡm</td><td>hu-man-ism</td><td>hū-mån-iṡm</td><td>n. 人文主义, 人道主义</td></tr>
+<tr><td>humanist</td><td>hūmånist</td><td>hu-man-ist</td><td>hū-mån-ist</td><td>n. 人道主义者, 人文学者</td></tr>
 <tr><td>humanity</td><td>hūmanitẏ</td><td>hu-man-ity</td><td>hū-man-itẏ</td><td>n. 人性, 仁慈, 人类</td></tr>
+<tr><td>humanize</td><td>hūmånīze</td><td>hu-man-ize</td><td>hū-mån-īze</td><td>vt. 使人性化, 使通人情</td></tr>
+<tr><td>humanely</td><td>hūmān𝕖lẏ</td><td>hu-mane-ly</td><td>hū-mān𝕖-lẏ</td><td>adv. 人道地, 仁慈地</td></tr>
 <tr><td>humanlike</td><td>hūmånlīke</td><td>hu-man-like</td><td>hū-mån-līke</td><td>a. 似人类的</td></tr>
+<tr><td>humanly</td><td>hūmånlẏ</td><td>hu-man-ly</td><td>hū-mån-lẏ</td><td>adv. 从人的角度, 在人力所及范围</td></tr>
+<tr><td>humaneness</td><td>hūmān𝕖nėss</td><td>hu-mane-ness</td><td>hū-mān𝕖-nėss</td><td>n. 仁慈, 慈悲</td></tr>
+<tr><td>humanness</td><td>hūmånnėss</td><td>hu-man-ness</td><td>hū-mån-nėss</td><td>n. 人性, 为人</td></tr>
+<tr><td>humanoid</td><td>hūmånoid</td><td>hu-man-oid</td><td>hū-mån-oid</td><td>n. 类人动物, 人形机器人<br>a. 有人类特点的</td></tr>
 <tr><td>humans</td><td>hūmånṡ</td><td>hu-man-s</td><td>hū-mån-ṡ</td><td></td></tr>
-<tr><td>humanization</td><td>hūmånīzātio̊n</td><td>human-iz-at-ion</td><td>hūmån-īz-āt-io̊n</td><td>n. 人类化, 教化</td></tr>
+<tr><td>humanized</td><td>hūmånīz𝕖d</td><td>hu-man-iz-ed</td><td>hū-mån-īz-𝕖d</td><td>v. 使人性化, 赋予人性</td></tr>
+<tr><td>humanistic</td><td>hūmånistic</td><td>hu-man-ist-ic</td><td>hū-mån-ist-ic</td><td>a. 人文主义的, 人道主义的</td></tr>
+<tr><td>humanities</td><td>hūmaniti𝕖ṡ</td><td>hu-man-it-ies</td><td>hū-man-it-i𝕖ṡ</td><td>n. 人文学科</td></tr>
+<tr><td>humanizing</td><td>hūmånīzing</td><td>hu-man-iz-ing</td><td>hū-mån-īz-ing</td><td>v. 使人性化, 使仁慈</td></tr>
 <tr><td>humanitarian</td><td>hūmanitāriån</td><td>hu-man-it-ar-ian</td><td>hū-man-it-ār-iån</td><td>n. 人道主义者, 博爱者<br>a. 人道主义的, 博爱的</td></tr>
-<tr><td>dehumanized</td><td>dēhūmånīz𝕖d</td><td>de-humaniz-ed</td><td>dē-hūmånīz-𝕖d</td><td>v. 使失去人性 (dehumanize的过去式和过去分词)<br>a. 非人化的</td></tr>
-<tr><td>dehumanize</td><td>dēhūmånīze</td><td>de-human-ize</td><td>dē-hūmån-īze</td><td>vt. 使失人性, 使非人化</td></tr>
-<tr><td>dehumanizing</td><td>dēhūmånīzing</td><td>de-humaniz-ing</td><td>dē-hūmånīz-ing</td><td>v. 使失去人性, 使非人化( dehumanize的现在分词 )</td></tr>
-<tr><td>dehumanization</td><td>dēhūmånīzātio̊n</td><td>de-humaniz-at-ion</td><td>dē-hūmånīz-āt-io̊n</td><td>n. 非人化, 灭绝人性</td></tr>
-<tr><td>humdinger</td><td>hûmdinge̊r</td><td>humding-er</td><td>hûmding-e̊r</td><td>n. 极出色的人</td></tr>
+<tr><td>humanization</td><td>hūmånīzātio̊n</td><td>hu-man-iz-at-ion</td><td>hū-mån-īz-āt-io̊n</td><td>n. 人类化, 教化</td></tr>
+<tr><td>humanitarianism</td><td>hūmånitāriåniṡm</td><td>hu-man-it-ar-ian-ism</td><td>hū-mån-it-ār-iån-iṡm</td><td>n. 人道主义, 博爱主义</td></tr>
+<tr><td>dehumanize</td><td>dēhūmånīze</td><td>de-hu-man-ize</td><td>dē-hū-mån-īze</td><td>vt. 使失人性, 使非人化</td></tr>
+<tr><td>dehumanized</td><td>dēhūmånīz𝕖d</td><td>de-hu-man-iz-ed</td><td>dē-hū-mån-īz-𝕖d</td><td>v. 使失去人性 (dehumanize的过去式和过去分词)<br>a. 非人化的</td></tr>
+<tr><td>dehumanizing</td><td>dēhūmånīzing</td><td>de-hu-man-iz-ing</td><td>dē-hū-mån-īz-ing</td><td>v. 使失去人性, 使非人化( dehumanize的现在分词 )</td></tr>
+<tr><td>dehumanization</td><td>dēhūmånīzātio̊n</td><td>de-hu-man-iz-at-ion</td><td>dē-hū-mån-īz-āt-io̊n</td><td>n. 非人化, 灭绝人性</td></tr>
+<tr><td>inhuman</td><td>inhūmån</td><td>in-hu-man</td><td>in-hū-mån</td><td>a. 残忍的, 无人性的</td></tr>
+<tr><td>inhumane</td><td>inhūmāne</td><td>in-hu-mane</td><td>in-hū-māne</td><td>a. 残忍的, 无人情的</td></tr>
+<tr><td>inhumanity</td><td>inhūmanitẏ</td><td>in-hu-man-ity</td><td>in-hū-man-itẏ</td><td>n. 不人道, 残暴</td></tr>
+<tr><td>nonhuman</td><td>nonhūmån</td><td>non-hu-man</td><td>non-hū-mån</td><td>a. 非人类的</td></tr>
+<tr><td>superhuman</td><td>sūpe̊rhūmån</td><td>super-hu-man</td><td>sūpe̊r-hū-mån</td><td>a. 超人的, 超越常人的</td></tr>
 <tr><td>humerus</td><td>hūme̊růs</td><td>humer-us</td><td>hūme̊r-ůs</td><td>n. 肱骨</td></tr>
 <tr><td>humility</td><td>hūmilitẏ</td><td>humil-ity</td><td>hūmil-itẏ</td><td>n. 谦逊, 谦虚</td></tr>
-<tr><td>humiliate</td><td>hūmiliāte</td><td>humili-ate</td><td>hūmili-āte</td><td>vt. 使丢脸, 使蒙羞, 羞辱</td></tr>
-<tr><td>humiliated</td><td>hūmiliātėd</td><td>humili-at-ed</td><td>hūmili-āt-ėd</td><td>a. 感到羞辱的<br>v. 使蒙羞, 羞辱(humiliate的过去式和过去分词)</td></tr>
-<tr><td>humiliating</td><td>hūmiliāting</td><td>humili-at-ing</td><td>hūmili-āt-ing</td><td>a. 丢脸的, 令人屈辱的</td></tr>
-<tr><td>humiliation</td><td>hūmiliātio̊n</td><td>humili-at-ion</td><td>hūmili-āt-io̊n</td><td>n. 耻辱, 丢脸</td></tr>
-<tr><td>humiliates</td><td>hūmiliāt𝕖s</td><td>humili-ate-s</td><td>hūmili-āt𝕖-s</td><td></td></tr>
-<tr><td>humiliatingly</td><td>hūmiliātinglẏ</td><td>humili-at-ing-ly</td><td>hūmili-āt-ing-lẏ</td><td>adv. 丢脸地, 屈辱地</td></tr>
-<tr><td>hummock</td><td>hûmmo̊ck</td><td>hummock</td><td>hûmmo̊ck</td><td>n. 小丘, 圆丘</td></tr>
+<tr><td>humiliate</td><td>hūmiliāte</td><td>humil-i-ate</td><td>hūmil-i-āte</td><td>vt. 使丢脸, 使蒙羞, 羞辱</td></tr>
+<tr><td>humiliated</td><td>hūmiliātėd</td><td>humil-i-at-ed</td><td>hūmil-i-āt-ėd</td><td>a. 感到羞辱的<br>v. 使蒙羞, 羞辱(humiliate的过去式和过去分词)</td></tr>
+<tr><td>humiliating</td><td>hūmiliāting</td><td>humil-i-at-ing</td><td>hūmil-i-āt-ing</td><td>a. 丢脸的, 令人屈辱的</td></tr>
+<tr><td>humiliation</td><td>hūmiliātio̊n</td><td>humil-i-at-ion</td><td>hūmil-i-āt-io̊n</td><td>n. 耻辱, 丢脸</td></tr>
+<tr><td>humiliates</td><td>hūmiliāt𝕖s</td><td>humil-i-ate-s</td><td>hūmil-i-āt𝕖-s</td><td></td></tr>
+<tr><td>humiliatingly</td><td>hūmiliātinglẏ</td><td>humil-i-at-ing-ly</td><td>hūmil-i-āt-ing-lẏ</td><td>adv. 丢脸地, 屈辱地</td></tr>
+<tr><td>hummock</td><td>hûmmo̊ck</td><td>humm-ock</td><td>hûmm-o̊ck</td><td>n. 小丘, 圆丘</td></tr>
 <tr><td>hummus</td><td>hûmmůs</td><td>hummus</td><td>hûmmůs</td><td>n. 鹰嘴豆泥, 鹰嘴豆沙</td></tr>
 <tr><td>humongous</td><td>hūmôngo̊us</td><td>humong-ous</td><td>hūmông-o̊us</td><td>a. &lt;俚&gt;极大的,其大无比的</td></tr>
-<tr><td>humorless</td><td>hūmo̊rlėss</td><td>humor-less</td><td>hūmo̊r-lėss</td><td>a. 缺乏幽默感的, 非常严肃的, 一本正经的</td></tr>
-<tr><td>humorlessly</td><td>hūmo̊rlėsslẏ</td><td>humor-less-ly</td><td>hūmo̊r-lėss-lẏ</td><td>adv. 缺乏幽默感地, 严肃地</td></tr>
 <tr><td>hump</td><td>hûmp</td><td>hump</td><td>hûmp</td><td>n. 驼峰, 隆起物<br>v. 背负, 隆起</td></tr>
 <tr><td>humpback</td><td>hûmpback</td><td>hump-back</td><td>hûmp-back</td><td>n. 驼背<br>n. 座头鲸</td></tr>
 <tr><td>humped</td><td>hûmp𝕖ḋ</td><td>hump-ed</td><td>hûmp-𝕖ḋ</td><td>a. 有隆肉的, 驼背的</td></tr>
 <tr><td>humping</td><td>hûmping</td><td>hump-ing</td><td>hûmp-ing</td><td></td></tr>
 <tr><td>humps</td><td>hûmps</td><td>hump-s</td><td>hûmp-s</td><td></td></tr>
 <tr><td>humpbacked</td><td>hûmpback𝕖ḋ</td><td>hump-back-ed</td><td>hûmp-back-𝕖ḋ</td><td>a. 驼背的, 弓起的</td></tr>
-<tr><td>humvee</td><td>hûmvēe</td><td>humvee</td><td>hûmvēe</td><td>n. 悍马 (军用车辆)</td></tr>
+<tr><td>humvee</td><td>hûmvēe</td><td>hum-vee</td><td>hûm-vēe</td><td>n. 悍马 (军用车辆)</td></tr>
 <tr><td>hunch</td><td>hûnch</td><td>hunch</td><td>hûnch</td><td>n. 预感, 直觉<br>vt. 弓起背, 耸肩</td></tr>
 <tr><td>hunchback</td><td>hûnchback</td><td>hunch-back</td><td>hûnch-back</td><td>n. 驼背, 驼背者</td></tr>
 <tr><td>hunched</td><td>hûnch𝕖ḋ</td><td>hunch-ed</td><td>hûnch-𝕖ḋ</td><td>a. 弓身的, 佝偻的</td></tr>
@@ -1865,11 +1880,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hundredfold</td><td>hûndrėdfōld</td><td>hun-dred-fold</td><td>hûn-drėd-fōld</td><td>a. 百倍的<br>adv. 百倍地</td></tr>
 <tr><td>hundreds</td><td>hûndre̊dṡ</td><td>hun-dred-s</td><td>hûn-dre̊d-ṡ</td><td></td></tr>
 <tr><td>hundredth</td><td>hûndre̊dth</td><td>hun-dred-th</td><td>hûn-dre̊d-th</td><td>n. 第一百<br>a. 第一百的</td></tr>
-<tr><td>hundredths</td><td>hûndre̊dths</td><td>hun-dred-ths</td><td>hûn-dre̊d-ths</td><td>n. 百分之一, 第一百</td></tr>
 <tr><td>hundredweight</td><td>hûndre̊dwèi𝕘𝕙t</td><td>hun-dred-weight</td><td>hûn-dre̊d-wèi𝕘𝕙t</td><td>n. 英担(重量单位)</td></tr>
-<tr><td>hung</td><td>hûng</td><td>hung</td><td>hûng</td><td>v. 悬挂, 吊起(hang的过去式和过去分词)<br>vt. 绞死</td></tr>
+<tr><td>hundredths</td><td>hûndre̊dths</td><td>hun-dred-th-s</td><td>hûn-dre̊d-th-s</td><td>n. 百分之一, 第一百</td></tr>
 <tr><td>hunger</td><td>hûnge̊r</td><td>hung-er</td><td>hûng-e̊r</td><td>n. 饥饿, 渴望<br>vi. 渴望</td></tr>
-<tr><td>hungover</td><td>hûngōve̊r</td><td>hung-over</td><td>hûng-ōve̊r</td><td>a. 因宿醉而感到不适的</td></tr>
 <tr><td>hungry</td><td>hûngrẏ</td><td>hungr-y</td><td>hûngr-ẏ</td><td>a. 饥饿的, 渴望的</td></tr>
 <tr><td>hungrier</td><td>hûngrie̊r</td><td>hungr-i-er</td><td>hûngr-i-e̊r</td><td></td></tr>
 <tr><td>hungriest</td><td>hûngriėst</td><td>hungr-i-est</td><td>hûngr-i-ėst</td><td></td></tr>
@@ -1885,17 +1898,18 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>huntress</td><td>hûntre̊ss</td><td>huntr-ess</td><td>hûntr-e̊ss</td><td>n. 女猎人</td></tr>
 <tr><td>hunting</td><td>hûnting</td><td>hunt-ing</td><td>hûnt-ing</td><td>n. 打猎, 搜索, 追逐</td></tr>
 <tr><td>hunts</td><td>hûnts</td><td>hunt-s</td><td>hûnt-s</td><td></td></tr>
-<tr><td>huntsman</td><td>hûntsmån</td><td>hunt-sman</td><td>hûnt-smån</td><td>n. 猎人, 管猎犬者</td></tr>
+<tr><td>huntsman</td><td>hûntsmån</td><td>hunt-s-man</td><td>hûnt-s-mån</td><td>n. 猎人, 管猎犬者</td></tr>
 <tr><td>hunters</td><td>hûnte̊rṡ</td><td>hunt-er-s</td><td>hûnt-e̊r-ṡ</td><td></td></tr>
 <tr><td>manhunt</td><td>manhûnt</td><td>man-hunt</td><td>man-hûnt</td><td>n. 搜捕</td></tr>
 <tr><td>hur</td><td>hůr</td><td>hur</td><td>hůr</td><td>n. 飓风(hurricane的缩写)</td></tr>
 <tr><td>hurdle</td><td>hůrdle</td><td>hurd-le</td><td>hůrd-le</td><td>n. 障碍, 跨栏<br>vt. 跨越, 克服</td></tr>
-<tr><td>hurdles</td><td>hůrdl𝕖ṡ</td><td>hurd-les</td><td>hůrd-l𝕖ṡ</td><td>n. 跨栏赛跑</td></tr>
-<tr><td>hurdler</td><td>hůrdle̊r</td><td>hurdl-er</td><td>hůrdl-e̊r</td><td>n. 跳栏比赛选手, 制造竹篱笆者</td></tr>
-<tr><td>hurdling</td><td>hůrdling</td><td>hurd-ling</td><td>hůrd-ling</td><td>n. 跨栏运动</td></tr>
+<tr><td>hurdler</td><td>hůrdle̊r</td><td>hurd-l-er</td><td>hůrd-l-e̊r</td><td>n. 跳栏比赛选手, 制造竹篱笆者</td></tr>
+<tr><td>hurdling</td><td>hůrdling</td><td>hurd-l-ing</td><td>hůrd-l-ing</td><td>n. 跨栏运动</td></tr>
+<tr><td>hurdles</td><td>hůrdl𝕖ṡ</td><td>hurd-le-s</td><td>hůrd-l𝕖-ṡ</td><td>n. 跨栏赛跑</td></tr>
 <tr><td>hurl</td><td>hůrl</td><td>hurl</td><td>hůrl</td><td>n. 用力的投掷<br>vt. 用力投掷, 大声叫骂</td></tr>
 <tr><td>hurler</td><td>hůrle̊r</td><td>hurl-er</td><td>hůrl-e̊r</td><td>n. 投掷者, 投手</td></tr>
 <tr><td>hurrah</td><td>hùrràh</td><td>hurr-ah</td><td>hùrr-àh</td><td>n. 欢呼声, 叫好声, 喧闹<br>interj. 好哇, 万岁</td></tr>
+<tr><td>hurray</td><td>hůrrāy</td><td>hurr-ay</td><td>hůrr-āy</td><td>int. 好哇! 万岁!</td></tr>
 <tr><td>hurries</td><td>hûrri𝕖ṡ</td><td>hurr-ies</td><td>hûrr-i𝕖ṡ</td><td></td></tr>
 <tr><td>hurry</td><td>hûrrẏ</td><td>hurr-y</td><td>hûrr-ẏ</td><td>n. 匆忙, 急忙, 仓促<br>vt. 催促, 赶快<br>vi. 赶紧, 快点</td></tr>
 <tr><td>hurricane</td><td>hûrricåne</td><td>hurr-i-cane</td><td>hûrr-i-cåne</td><td>n. 飓风, 暴风雨</td></tr>
@@ -1904,17 +1918,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hurriedly</td><td>hûrri𝕖dlẏ</td><td>hurr-i-ed-ly</td><td>hûrr-i-𝕖d-lẏ</td><td>adv. 匆忙地, 慌忙地</td></tr>
 <tr><td>hurricanes</td><td>hûrricån𝕖ṡ</td><td>hurr-i-cane-s</td><td>hûrr-i-cån𝕖-ṡ</td><td></td></tr>
 <tr><td>unhurried</td><td>ûnhûrri𝕖d</td><td>un-hurr-i-ed</td><td>ûn-hûrr-i-𝕖d</td><td>a. 从容不迫的, 不慌忙的</td></tr>
-<tr><td>unhurriedly</td><td>ûnhûrri𝕖dlẏ</td><td>un-hurri-ed-ly</td><td>ûn-hûrri-𝕖d-lẏ</td><td>adv. 不慌不忙地, 从容不迫地</td></tr>
-<tr><td>hurray</td><td>hůrrāy</td><td>hurray</td><td>hůrrāy</td><td>int. 好哇! 万岁!</td></tr>
+<tr><td>unhurriedly</td><td>ûnhûrri𝕖dlẏ</td><td>un-hurr-i-ed-ly</td><td>ûn-hûrr-i-𝕖d-lẏ</td><td>adv. 不慌不忙地, 从容不迫地</td></tr>
+<tr><td>hooray</td><td>hōorāy</td><td>hoor-ay</td><td>hōor-āy</td><td>int. 好哇, 万岁</td></tr>
 <tr><td>hurt</td><td>hůrt</td><td>hurt</td><td>hůrt</td><td>n. 伤害, 疼痛<br>vt. 使受伤, 伤害</td></tr>
 <tr><td>hurtful</td><td>hůrtfůl</td><td>hurt-ful</td><td>hůrt-fůl</td><td>a. 造成损害的, 伤感情的, 伤害的</td></tr>
 <tr><td>hurting</td><td>hůrting</td><td>hurt-ing</td><td>hůrt-ing</td><td>n. 疼痛, 受伤</td></tr>
 <tr><td>hurtle</td><td>hůrtle</td><td>hurt-le</td><td>hůrt-le</td><td>v. 猛冲, 飞驰</td></tr>
-<tr><td>hurtling</td><td>hůrtling</td><td>hurt-ling</td><td>hůrt-ling</td><td>v. 猛冲, 飞奔</td></tr>
 <tr><td>hurts</td><td>hůrts</td><td>hurt-s</td><td>hůrt-s</td><td></td></tr>
+<tr><td>hurtling</td><td>hůrtling</td><td>hurt-l-ing</td><td>hůrt-l-ing</td><td>v. 猛冲, 飞奔</td></tr>
 <tr><td>unhurt</td><td>ûnhůrt</td><td>un-hurt</td><td>ûn-hůrt</td><td>a. 没有受伤的, 没有损害的</td></tr>
-<tr><td>ex-husband</td><td>ex-hûṡbånd</td><td>ex-husband</td><td>ex-hûṡbånd</td><td>n. 前夫</td></tr>
-<tr><td>ex-husbands</td><td>ex-hûṡbåndṡ</td><td>ex-husband-s</td><td>ex-hûṡbånd-ṡ</td><td></td></tr>
 <tr><td>hush</td><td>hûsh</td><td>hush</td><td>hûsh</td><td>n. 寂静, 安静<br>v. 使安静, 使沉默<br>int. 嘘</td></tr>
 <tr><td>hushed</td><td>hûsh𝕖ḋ</td><td>hush-ed</td><td>hûsh-𝕖ḋ</td><td>a. （地方）异常安静的, 寂静的; （声音、谈话）小声的, 低声的</td></tr>
 <tr><td>husk</td><td>hûsk</td><td>husk</td><td>hûsk</td><td>n. 壳, 皮, 外果皮<br>vt. 剥…的壳, 去皮</td></tr>
@@ -1924,135 +1936,99 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>Hussey</td><td>Hûssėy</td><td>Huss-ey</td><td>Hûss-ėy</td><td>n. 赫西(姓)</td></tr>
 <tr><td>hussar</td><td>hùsṡàr</td><td>hus-sar</td><td>hùs-ṡàr</td><td>n. 轻骑兵</td></tr>
 <tr><td>hussy</td><td>hûssẏ</td><td>huss-y</td><td>hûss-ẏ</td><td>n. 粗野女子, 轻佻女子</td></tr>
-<tr><td>hustling</td><td>hûs𝕥ling</td><td>hust-ling</td><td>hûs𝕥-ling</td><td>v. 奔忙, 推销</td></tr>
-<tr><td>hustings</td><td>hûstingṡ</td><td>hust-ing-s</td><td>hûst-ing-ṡ</td><td>n. 竞选演说台, 选举</td></tr>
-<tr><td>hustle</td><td>hûs𝕥le</td><td>hustl-e</td><td>hûs𝕥l-e</td><td>vt. 催促, 推挤<br>vi. 赶紧, 忙碌<br>n. 忙碌, 奔忙</td></tr>
-<tr><td>hustler</td><td>hûs𝕥le̊r</td><td>hustl-er</td><td>hûs𝕥l-e̊r</td><td>n. 催促者, 骗子</td></tr>
+<tr><td>hustle</td><td>hûs𝕥le</td><td>hust-le</td><td>hûs𝕥-le</td><td>vt. 催促, 推挤<br>vi. 赶紧, 忙碌<br>n. 忙碌, 奔忙</td></tr>
+<tr><td>hustler</td><td>hûs𝕥le̊r</td><td>hust-l-er</td><td>hûs𝕥-l-e̊r</td><td>n. 催促者, 骗子</td></tr>
+<tr><td>hustling</td><td>hûs𝕥ling</td><td>hust-l-ing</td><td>hûs𝕥-l-ing</td><td>v. 奔忙, 推销</td></tr>
 <tr><td>hut</td><td>hût</td><td>hut</td><td>hût</td><td>n. 小屋, 茅舍</td></tr>
 <tr><td>hutch</td><td>hûtch</td><td>hutch</td><td>hûtch</td><td>n. 笼子, 小屋</td></tr>
-<tr><td>hutong</td><td>hūtong</td><td>hutong</td><td>hūtong</td><td>n. 胡同(北京传统街巷)</td></tr>
+<tr><td>hutong</td><td>hūtong</td><td>hu-tong</td><td>hū-tong</td><td>n. 胡同(北京传统街巷)</td></tr>
 <tr><td>hyacinth</td><td>hȳåcinth</td><td>hyacinth</td><td>hȳåcinth</td><td>n. 风信子</td></tr>
-<tr><td>hyaline</td><td>hȳålīne</td><td>hy-al-ine</td><td>hȳ-ål-īne</td><td>a. 透明的</td></tr>
+<tr><td>hyaline</td><td>hȳålīne</td><td>hyal-ine</td><td>hȳål-īne</td><td>a. 透明的</td></tr>
 <tr><td>hybrid</td><td>hȳbrid</td><td>hybrid</td><td>hȳbrid</td><td>n. 混血儿, 混合物, 杂交种<br>a. 杂交的, 混合的</td></tr>
 <tr><td>hybridity</td><td>hȳbriditẏ</td><td>hybrid-ity</td><td>hȳbrid-itẏ</td><td>n. 杂种状态, 混合性</td></tr>
 <tr><td>hybridize</td><td>hȳbridīze</td><td>hybrid-ize</td><td>hȳbrid-īze</td><td>v. (使)杂交</td></tr>
 <tr><td>hybrids</td><td>hȳbridṡ</td><td>hybrid-s</td><td>hȳbrid-ṡ</td><td></td></tr>
 <tr><td>hybridized</td><td>hȳbridīz𝕖d</td><td>hybrid-iz-ed</td><td>hȳbrid-īz-𝕖d</td><td>v. （使）杂交( hybridize的过去式和过去分词 )</td></tr>
 <tr><td>hybridization</td><td>hȳbridīzātio̊n</td><td>hybrid-iz-at-ion</td><td>hȳbrid-īz-āt-io̊n</td><td>n. 杂交</td></tr>
+<tr><td>hydra</td><td>hȳdrå</td><td>hydr-a</td><td>hȳdr-å</td><td>n. 难以根除之祸害, 水螅</td></tr>
 <tr><td>hydrant</td><td>hȳdrånt</td><td>hydr-ant</td><td>hȳdr-ånt</td><td>n. 消火栓, 给水栓</td></tr>
 <tr><td>hydrate</td><td>hȳdrāte</td><td>hydr-ate</td><td>hȳdr-āte</td><td>n. 水合物<br>vt. 使水合, 补水</td></tr>
-<tr><td>hydrocortisone</td><td>hȳdro̊cortisōne</td><td>hydro-cortisone</td><td>hȳdro̊-cortisōne</td><td>n. 氢化可的松, 皮质醇</td></tr>
-<tr><td>hydrated</td><td>hȳdrātėd</td><td>hydrat-ed</td><td>hȳdrāt-ėd</td><td>v. 补充水分(hydrate的过去式和过去分词)<br>a. 含水的</td></tr>
-<tr><td>hydrating</td><td>hȳdrāting</td><td>hydrat-ing</td><td>hȳdrāt-ing</td><td>v. 补水, 水合</td></tr>
 <tr><td>hydric</td><td>hȳdric</td><td>hydr-ic</td><td>hȳdr-ic</td><td>a. 湿润的, 多水的</td></tr>
 <tr><td>hydride</td><td>hȳdrīde</td><td>hydr-ide</td><td>hȳdr-īde</td><td>n. 氢化物</td></tr>
-<tr><td>hydrolysis</td><td>hȳdrolẙsis</td><td>hydro-lysis</td><td>hȳdro-lẙsis</td><td>n. 水解(作用)</td></tr>
-<tr><td>hydrophone</td><td>hȳdro̊phōne</td><td>hydro-phone</td><td>hȳdro̊-phōne</td><td>n. 水听器</td></tr>
-<tr><td>hydroplane</td><td>hȳdro̊plāne</td><td>hydro-plane</td><td>hȳdro̊-plāne</td><td>n. 水上飞机, 水上滑艇<br>v. 水上滑行</td></tr>
-<tr><td>hydrosphere</td><td>hȳdro̊sphēre</td><td>hydro-sphere</td><td>hȳdro̊-sphēre</td><td>n. 水圈</td></tr>
-<tr><td>hydrothermal</td><td>hȳdrōthe̊rmål</td><td>hydro-therm-al</td><td>hȳdrō-the̊rm-ål</td><td>a. 热液的, 热水的</td></tr>
+<tr><td>hydrilla</td><td>hȳdrillå</td><td>hydr-illa</td><td>hȳdr-illå</td><td>n. 水蕴草</td></tr>
+<tr><td>hydrangea</td><td>hȳdrāng𝕖å</td><td>hydr-ange-a</td><td>hȳdr-āng𝕖-å</td><td>n. 绣球花</td></tr>
 <tr><td>hydrocarbon</td><td>hȳdrōcàrbo̊n</td><td>hy-dro-carbon</td><td>hȳ-drō-càrbo̊n</td><td>n. 碳氢化合物, 烃</td></tr>
-<tr><td>hydrolyzed</td><td>hȳdro̊lȳz𝕖d</td><td>hydro-lyz-ed</td><td>hȳdro̊-lȳz-𝕖d</td><td>v. 水解</td></tr>
-<tr><td>hydropower</td><td>hȳdro̊pòwe̊r</td><td>hydro-pow-er</td><td>hȳdro̊-pòw-e̊r</td><td>n. 水力发电</td></tr>
+<tr><td>hydrated</td><td>hȳdrātėd</td><td>hydr-at-ed</td><td>hȳdr-āt-ėd</td><td>v. 补充水分(hydrate的过去式和过去分词)<br>a. 含水的</td></tr>
+<tr><td>hydrofoil</td><td>hȳdro̊foil</td><td>hydr-o-foil</td><td>hȳdr-o̊-foil</td><td>n. 水翼, 水翼船</td></tr>
 <tr><td>hydrogen</td><td>hȳdro̊ge̊n</td><td>hy-dro-gen</td><td>hȳ-dro̊-ge̊n</td><td>n. 氢</td></tr>
+<tr><td>hydrogel</td><td>hȳdrōgel</td><td>hydr-o-gel</td><td>hȳdr-ō-gel</td><td>n. 水凝胶</td></tr>
+<tr><td>hydrating</td><td>hȳdrāting</td><td>hydr-at-ing</td><td>hȳdr-āt-ing</td><td>v. 补水, 水合</td></tr>
 <tr><td>hydration</td><td>hȳdrātio̊n</td><td>hydr-at-ion</td><td>hȳdr-āt-io̊n</td><td>n. 水合, 水化</td></tr>
-<tr><td>hydrochloric</td><td>hȳdrōc𝕙loric</td><td>hydro-chlor-ic</td><td>hȳdrō-c𝕙lor-ic</td><td>a. 盐酸的</td></tr>
-<tr><td>hydrochloride</td><td>hȳdro̊c𝕙lorīde</td><td>hydro-chlor-ide</td><td>hȳdro̊-c𝕙lor-īde</td><td>n. 盐酸盐</td></tr>
+<tr><td>hydrazine</td><td>hȳdråzĩne</td><td>hydr-az-ine</td><td>hȳdr-åz-ĩne</td><td>n. 肼, 联氨</td></tr>
 <tr><td>hydraulic</td><td>hȳdrãulic</td><td>hy-draul-ic</td><td>hȳ-drãul-ic</td><td>a. 水力的, 液压的</td></tr>
-<tr><td>hydrographic</td><td>hȳdro̊graphic</td><td>hydro-graph-ic</td><td>hȳdro̊-graph-ic</td><td>a. 水文的, 水道测量数的</td></tr>
-<tr><td>hydrologic</td><td>hȳdro̊logic</td><td>hydro-log-ic</td><td>hȳdro̊-log-ic</td><td>a. 水文的</td></tr>
-<tr><td>hydrophilic</td><td>hȳdro̊philic</td><td>hydro-phil-ic</td><td>hȳdro̊-phil-ic</td><td>a. 亲水的, 吸水的</td></tr>
-<tr><td>hydrophobic</td><td>hȳdro̊phōbic</td><td>hydro-phob-ic</td><td>hȳdro̊-phōb-ic</td><td>a. 疏水的, 恐水的</td></tr>
-<tr><td>hydrostatic</td><td>hȳdro̊static</td><td>hydro-stat-ic</td><td>hȳdro̊-stat-ic</td><td>a. 流体静力学的</td></tr>
-<tr><td>hydroquinone</td><td>hȳdro̊quinōne</td><td>hydr-o-quinone</td><td>hȳdr-o̊-quinōne</td><td>n. 对苯二酚, 氢醌</td></tr>
-<tr><td>hydrological</td><td>hȳdro̊logicål</td><td>hydro-log-ic-al</td><td>hȳdro̊-log-ic-ål</td><td>a. 水文学的</td></tr>
-<tr><td>hydrogenated</td><td>hȳdroge̊nātėd</td><td>hydro-gen-at-ed</td><td>hȳdro-ge̊n-āt-ėd</td><td>vt. 使氢化</td></tr>
-<tr><td>hydrodynamic</td><td>hȳdro̊dȳnamic</td><td>hydro-dyn-am-ic</td><td>hȳdro̊-dȳn-am-ic</td><td>a. 水动力学, 水力的, 水压的</td></tr>
-<tr><td>hydrodynamics</td><td>hȳdro̊dȳnamics</td><td>hydro-dyn-am-ics</td><td>hȳdro̊-dȳn-am-ics</td><td>n. 流体力学</td></tr>
-<tr><td>hydrogenation</td><td>hȳdroge̊nātio̊n</td><td>hydro-gen-at-ion</td><td>hȳdro-ge̊n-āt-io̊n</td><td>n. 氢化, 加氢</td></tr>
-<tr><td>hydroelectric</td><td>hȳdrōėlectric</td><td>hydro-e-lectr-ic</td><td>hȳdrō-ė-lectr-ic</td><td>a. 水力发电的</td></tr>
+<tr><td>hydroplane</td><td>hȳdro̊plāne</td><td>hydr-o-plane</td><td>hȳdr-o̊-plāne</td><td>n. 水上飞机, 水上滑艇<br>v. 水上滑行</td></tr>
+<tr><td>hydrothermal</td><td>hȳdrōthe̊rmål</td><td>hydr-o-therm-al</td><td>hȳdr-ō-the̊rm-ål</td><td>a. 热液的, 热水的</td></tr>
+<tr><td>hydropower</td><td>hȳdro̊pòwe̊r</td><td>hydr-o-pow-er</td><td>hȳdr-o̊-pòw-e̊r</td><td>n. 水力发电</td></tr>
+<tr><td>hydrographic</td><td>hȳdro̊graphic</td><td>hydr-o-graph-ic</td><td>hȳdr-o̊-graph-ic</td><td>a. 水文的, 水道测量数的</td></tr>
+<tr><td>hydrologic</td><td>hȳdro̊logic</td><td>hydr-o-log-ic</td><td>hȳdr-o̊-log-ic</td><td>a. 水文的</td></tr>
 <tr><td>hydrologist</td><td>hȳdrolo̊gist</td><td>hydr-o-log-ist</td><td>hȳdr-o-lo̊g-ist</td><td>n. 水文学家</td></tr>
+<tr><td>hydrophilic</td><td>hȳdro̊philic</td><td>hydr-o-phil-ic</td><td>hȳdr-o̊-phil-ic</td><td>a. 亲水的, 吸水的</td></tr>
+<tr><td>hydrophobic</td><td>hȳdro̊phōbic</td><td>hydr-o-phob-ic</td><td>hȳdr-o̊-phōb-ic</td><td>a. 疏水的, 恐水的</td></tr>
+<tr><td>hydroponic</td><td>hȳdro̊ponic</td><td>hydr-o-pon-ic</td><td>hȳdr-o̊-pon-ic</td><td>a. 水培的, 水耕法的</td></tr>
 <tr><td>hydraulics</td><td>hȳdrãulics</td><td>hy-draul-ic-s</td><td>hȳ-drãul-ic-s</td><td>n. 水力学</td></tr>
-<tr><td>hydrostatics</td><td>hȳdro̊statics</td><td>hydro-stat-ic-s</td><td>hȳdro̊-stat-ic-s</td><td>n. 流体静力学</td></tr>
 <tr><td>hydrology</td><td>hȳdrolo̊gẏ</td><td>hydr-o-log-y</td><td>hȳdr-o-lo̊g-ẏ</td><td>n. 水文学</td></tr>
-<tr><td>hydroelectricity</td><td>hȳdrōėlectricitẏ</td><td>hydro-e-lectr-ic-ity</td><td>hȳdrō-ė-lectr-ic-itẏ</td><td>n. 水力发电</td></tr>
-<tr><td>hydrogeologic</td><td>hȳdrōgėo̊logic</td><td>hydro-ge-o-log-ic</td><td>hȳdrō-gė-o̊-log-ic</td><td>a. 水文地质学的</td></tr>
+<tr><td>hydrological</td><td>hȳdro̊logicål</td><td>hydr-o-log-ic-al</td><td>hȳdr-o̊-log-ic-ål</td><td>a. 水文学的</td></tr>
+<tr><td>hydrogenated</td><td>hȳdroge̊nātėd</td><td>hy-dro-gen-at-ed</td><td>hȳ-dro-ge̊n-āt-ėd</td><td>vt. 使氢化</td></tr>
+<tr><td>hydrogenation</td><td>hȳdroge̊nātio̊n</td><td>hy-dro-gen-at-ion</td><td>hȳ-dro-ge̊n-āt-io̊n</td><td>n. 氢化, 加氢</td></tr>
 <tr><td>hydraulically</td><td>hȳdrãulicållẏ</td><td>hy-draul-ic-al-ly</td><td>hȳ-drãul-ic-ål-lẏ</td><td>adv. 液压地, 水力地</td></tr>
+<tr><td>hydroponics</td><td>hȳdro̊ponics</td><td>hydr-o-pon-ic-s</td><td>hȳdr-o̊-pon-ic-s</td><td>n. 水耕法, 水栽培</td></tr>
+<tr><td>hydrogeologic</td><td>hȳdrōgėo̊logic</td><td>hydr-o-ge-o-log-ic</td><td>hȳdr-ō-gė-o̊-log-ic</td><td>a. 水文地质学的</td></tr>
+<tr><td>hydroponically</td><td>hȳdro̊ponicållẏ</td><td>hydr-o-pon-ic-al-ly</td><td>hȳdr-o̊-pon-ic-ål-lẏ</td><td>adv. 水培地, 用水耕法地</td></tr>
 <tr><td>anhydride</td><td>anhȳdrīde</td><td>an-hydr-ide</td><td>an-hȳdr-īde</td><td>n. 酸酐</td></tr>
 <tr><td>anhydrous</td><td>anhȳdro̊us</td><td>an-hydr-ous</td><td>an-hȳdr-o̊us</td><td>a. 无水的</td></tr>
 <tr><td>antihydrogen</td><td>antihȳdro̊ge̊n</td><td>anti-hy-dro-gen</td><td>anti-hȳ-dro̊-ge̊n</td><td>n. 反氢</td></tr>
+<tr><td>dehydrate</td><td>dēhȳdrāte</td><td>de-hydr-ate</td><td>dē-hȳdr-āte</td><td>vt. 使脱水</td></tr>
+<tr><td>dehydrated</td><td>dēhȳdrātėd</td><td>de-hydr-at-ed</td><td>dē-hȳdr-āt-ėd</td><td>a. 脱水的</td></tr>
+<tr><td>dehydration</td><td>dēhȳdrātio̊n</td><td>de-hydr-at-ion</td><td>dē-hȳdr-āt-io̊n</td><td>n. 脱水</td></tr>
 <tr><td>dehydrator</td><td>dēhȳdrāto̊r</td><td>de-hydr-at-or</td><td>dē-hȳdr-āt-o̊r</td><td>n. 脱水机, 脱水器</td></tr>
-<tr><td>dehydrogenase</td><td>dēhȳdro̊ge̊nāse</td><td>de-hydr-o-gen-ase</td><td>dē-hȳdr-o̊-ge̊n-āse</td><td>n. 脱氢酶</td></tr>
+<tr><td>dehydrogenase</td><td>dēhȳdro̊ge̊nāse</td><td>de-hy-dro-gen-ase</td><td>dē-hȳ-dro̊-ge̊n-āse</td><td>n. 脱氢酶</td></tr>
 <tr><td>rehydrate</td><td>rėhȳdrāte</td><td>re-hydr-ate</td><td>rė-hȳdr-āte</td><td>v. 再水化, 补充水分</td></tr>
 <tr><td>rehydrated</td><td>rėhȳdrātėd</td><td>re-hydr-at-ed</td><td>rė-hȳdr-āt-ėd</td><td>v. 再水化, 补充水分</td></tr>
-<tr><td>hydra</td><td>hȳdrå</td><td>hydra</td><td>hȳdrå</td><td>n. 难以根除之祸害, 水螅</td></tr>
-<tr><td>hydrazine</td><td>hȳdråzĩne</td><td>hydra-zine</td><td>hȳdrå-zĩne</td><td>n. 肼, 联氨</td></tr>
-<tr><td>hydrangea</td><td>hȳdrāng𝕖å</td><td>hydrangea</td><td>hȳdrāng𝕖å</td><td>n. 绣球花</td></tr>
-<tr><td>dehydrated</td><td>dēhȳdrātėd</td><td>de-hydr-at-ed</td><td>dē-hȳdr-āt-ėd</td><td>a. 脱水的</td></tr>
-<tr><td>hydrilla</td><td>hȳdrillå</td><td>hydrilla</td><td>hȳdrillå</td><td>n. 水蕴草</td></tr>
 <tr><td>hydro</td><td>hȳdrō</td><td>hydro</td><td>hȳdrō</td><td>n. 水电站, 水力发电</td></tr>
-<tr><td>hydrofoil</td><td>hȳdro̊foil</td><td>hydro-foil</td><td>hȳdro̊-foil</td><td>n. 水翼, 水翼船</td></tr>
-<tr><td>hydrogel</td><td>hȳdrōgel</td><td>hydro-gel</td><td>hȳdrō-gel</td><td>n. 水凝胶</td></tr>
-<tr><td>hydroponic</td><td>hȳdro̊ponic</td><td>hydropon-ic</td><td>hȳdro̊pon-ic</td><td>a. 水培的, 水耕法的</td></tr>
-<tr><td>hydroponics</td><td>hȳdro̊ponics</td><td>hydropon-ic-s</td><td>hȳdro̊pon-ic-s</td><td>n. 水耕法, 水栽培</td></tr>
-<tr><td>hydroponically</td><td>hȳdro̊ponicållẏ</td><td>hydropon-ic-al-ly</td><td>hȳdro̊pon-ic-ål-lẏ</td><td>adv. 水培地, 用水耕法地</td></tr>
-<tr><td>hydrops</td><td>hȳdrops</td><td>hydrops</td><td>hȳdrops</td><td>n. 积水, 水肿</td></tr>
-<tr><td>hydroxide</td><td>hȳdroxīde</td><td>hydroxide</td><td>hȳdroxīde</td><td>n. 氢氧化物</td></tr>
-<tr><td>hydroxyl</td><td>hȳdroxẏl</td><td>hydroxyl</td><td>hȳdroxẏl</td><td>n. 羟基, 氢氧基</td></tr>
+<tr><td>hydrops</td><td>hȳdrops</td><td>hydr-ops</td><td>hȳdr-ops</td><td>n. 积水, 水肿</td></tr>
+<tr><td>dropsy</td><td>dropsẏ</td><td>drops-y</td><td>drops-ẏ</td><td>n. 水肿, 浮肿</td></tr>
+<tr><td>hydroxide</td><td>hȳdroxīde</td><td>hydr-ox-ide</td><td>hȳdr-ox-īde</td><td>n. 氢氧化物</td></tr>
+<tr><td>hydroxyl</td><td>hȳdroxẏl</td><td>hydr-ox-yl</td><td>hȳdr-ox-ẏl</td><td>n. 羟基, 氢氧基</td></tr>
 <tr><td>hyena</td><td>hȳēnå</td><td>hyena</td><td>hȳēnå</td><td>n. 鬣狗</td></tr>
-<tr><td>unhygienic</td><td>ûnhȳgiēnic</td><td>un-hygien-ic</td><td>ûn-hȳgiēn-ic</td><td>a. 不卫生的</td></tr>
+<tr><td>hygiene</td><td>hȳgiēne</td><td>hygiene</td><td>hȳgiēne</td><td>n. 卫生, 卫生学</td></tr>
 <tr><td>hygienic</td><td>hȳgiēnic</td><td>hygien-ic</td><td>hȳgiēn-ic</td><td>a. 卫生的, 清洁的, 促进健康的</td></tr>
 <tr><td>hygienist</td><td>hȳgiēnist</td><td>hygien-ist</td><td>hȳgiēn-ist</td><td>n. 卫生学者</td></tr>
-<tr><td>hygiene</td><td>hȳgiēne</td><td>hygiene</td><td>hȳgiēne</td><td>n. 卫生, 卫生学</td></tr>
-<tr><td>hygrometer</td><td>hȳgromėte̊r</td><td>hygrom-et-er</td><td>hȳgrom-ėt-e̊r</td><td>n. 湿度计</td></tr>
+<tr><td>unhygienic</td><td>ûnhȳgiēnic</td><td>un-hygien-ic</td><td>ûn-hȳgiēn-ic</td><td>a. 不卫生的</td></tr>
+<tr><td>hygrometer</td><td>hȳgromėte̊r</td><td>hygr-o-met-er</td><td>hȳgr-o-mėt-e̊r</td><td>n. 湿度计</td></tr>
 <tr><td>hyksos</td><td>hẏksōṡ</td><td>hyksos</td><td>hẏksōṡ</td><td>n. 喜克索斯王朝</td></tr>
 <tr><td>hymen</td><td>hȳme̊n</td><td>hymen</td><td>hȳme̊n</td><td>n. 处女膜</td></tr>
 <tr><td>hymn</td><td>hẏmn</td><td>hymn</td><td>hẏmn</td><td>n. 赞美诗, 圣歌<br>v. 唱赞美歌</td></tr>
 <tr><td>hymnal</td><td>hẏmnål</td><td>hymn-al</td><td>hẏmn-ål</td><td>n. 赞美诗集<br>a. 赞美诗的, 圣歌的</td></tr>
 <tr><td>hymnbook</td><td>hẏm𝕟book</td><td>hymn-book</td><td>hẏm𝕟-book</td><td>n. 赞美诗集</td></tr>
-<tr><td>hyoid</td><td>hȳoid</td><td>hyoid</td><td>hȳoid</td><td>n. 舌骨<br>a. 舌骨的</td></tr>
-<tr><td>hyped</td><td>hȳp𝕖ḋ</td><td>hyp-ed</td><td>hȳp-𝕖ḋ</td><td>a. 被炒作的, 被夸大宣传的</td></tr>
-<tr><td>hyper</td><td>hȳpe̊r</td><td>hyp-er</td><td>hȳp-e̊r</td><td>a. 亢奋的, 高度紧张的</td></tr>
+<tr><td>hyoid</td><td>hȳoid</td><td>hy-oid</td><td>hȳ-oid</td><td>n. 舌骨<br>a. 舌骨的</td></tr>
 <tr><td>hype</td><td>hȳpe</td><td>hype</td><td>hȳpe</td><td>n. 大肆宣传, 炒作<br>vt. 炒作, 夸大宣传</td></tr>
-<tr><td>overhyped</td><td>ōve̊rhȳp𝕖ḋ</td><td>over-hyped</td><td>ōve̊r-hȳp𝕖ḋ</td><td>a. 吹捧过度的; 吹嘘过度的</td></tr>
-<tr><td>hyperacusis</td><td>hȳpe̊råcūsis</td><td>hyper-acusis</td><td>hȳpe̊r-åcūsis</td><td>n. 听觉过敏</td></tr>
-<tr><td>hyperbole</td><td>hȳpe̊rbo̊lė</td><td>hyper-bole</td><td>hȳpe̊r-bo̊lė</td><td>n. 夸张法</td></tr>
-<tr><td>hyperbola</td><td>hȳpe̊rbo̊lå</td><td>hyper-bol-a</td><td>hȳpe̊r-bo̊l-å</td><td>n. 双曲线</td></tr>
-<tr><td>hyperbaric</td><td>hȳpe̊rbaric</td><td>hyper-bar-ic</td><td>hȳpe̊r-bar-ic</td><td>a. 高气压的</td></tr>
-<tr><td>hyperbolic</td><td>hȳpe̊rbolic</td><td>hyper-bol-ic</td><td>hȳpe̊r-bol-ic</td><td>a. 双曲线的, 夸张的</td></tr>
-<tr><td>hypermedia</td><td>hȳpe̊rmēdiå</td><td>hyper-med-ia</td><td>hȳpe̊r-mēd-iå</td><td>n. 超媒体</td></tr>
-<tr><td>hypersonic</td><td>hȳpe̊rsonic</td><td>hyper-son-ic</td><td>hȳpe̊r-son-ic</td><td>a. 极超音速的, 高超声速的</td></tr>
-<tr><td>hypertensive</td><td>hȳpe̊rtensive</td><td>hyper-tens-ive</td><td>hȳpe̊r-tens-ive</td><td>n. 高血压患者<br>a. 高血压的</td></tr>
-<tr><td>hypertonic</td><td>hȳpe̊rtonic</td><td>hyper-ton-ic</td><td>hȳpe̊r-ton-ic</td><td>a. 高渗的, 高张的</td></tr>
-<tr><td>hyperinflation</td><td>hȳpe̊rinflātio̊n</td><td>hyper-in-fl-at-ion</td><td>hȳpe̊r-in-fl-āt-io̊n</td><td>n. 恶性通货膨胀</td></tr>
-<tr><td>hyperpigmentation</td><td>hȳpe̊rpigme̊ntātio̊n</td><td>hyper-pig-ment-at-ion</td><td>hȳpe̊r-pig-me̊nt-āt-io̊n</td><td>n. 色素沉着过度</td></tr>
-<tr><td>hyperbolically</td><td>hȳpe̊rbolicållẏ</td><td>hyper-bol-ic-al-ly</td><td>hȳpe̊r-bol-ic-ål-lẏ</td><td>adv. 夸张地</td></tr>
-<tr><td>hyperinflationary</td><td>hȳpe̊rinflātio̊nårẏ</td><td>hyper-in-fl-at-ion-ary</td><td>hȳpe̊r-in-fl-āt-io̊n-årẏ</td><td>a. 恶性通货膨胀的</td></tr>
-<tr><td>antihypertensive</td><td>antihȳpe̊rtensive</td><td>anti-hyper-tens-ive</td><td>anti-hȳpe̊r-tens-ive</td><td>n. 抗高血压药<br>a. 抗高血压的</td></tr>
-<tr><td>hypericum</td><td>hȳpericům</td><td>hypericum</td><td>hȳpericům</td><td>n. 金丝桃属植物</td></tr>
-<tr><td>hyperplasia</td><td>hȳpe̊rplāṡiå</td><td>hyperplasia</td><td>hȳpe̊rplāṡiå</td><td>n. 增生, 增殖</td></tr>
+<tr><td>hyped</td><td>hȳp𝕖ḋ</td><td>hyp-ed</td><td>hȳp-𝕖ḋ</td><td>a. 被炒作的, 被夸大宣传的</td></tr>
+<tr><td>overhyped</td><td>ōve̊rhȳp𝕖ḋ</td><td>over-hyp-ed</td><td>ōve̊r-hȳp-𝕖ḋ</td><td>a. 吹捧过度的; 吹嘘过度的</td></tr>
+<tr><td>hyper</td><td>hȳpe̊r</td><td>hyper</td><td>hȳpe̊r</td><td>a. 亢奋的, 高度紧张的</td></tr>
+<tr><td>hypericum</td><td>hȳpericům</td><td>hyperic-um</td><td>hȳperic-ům</td><td>n. 金丝桃属植物</td></tr>
 <tr><td>hypha</td><td>hȳphå</td><td>hyph-a</td><td>hȳph-å</td><td>n. 菌丝</td></tr>
-<tr><td>hyphen</td><td>hȳphe̊n</td><td>hyphen</td><td>hȳphe̊n</td><td>n. 连字符<br>vt. 加连字符连接</td></tr>
-<tr><td>hyphenate</td><td>hȳphe̊nāte</td><td>hyphen-ate</td><td>hȳphe̊n-āte</td><td>vt. 用连字号连接</td></tr>
-<tr><td>hyphenated</td><td>hȳphe̊nātėd</td><td>hyphen-at-ed</td><td>hȳphe̊n-āt-ėd</td><td>v. 加连字符 (hyphenate的过去式)<br>a. 带连字符的</td></tr>
-<tr><td>hyphenation</td><td>hȳphe̊nātio̊n</td><td>hyphen-at-ion</td><td>hȳphe̊n-āt-io̊n</td><td>n. 连字符连接, 断字</td></tr>
-<tr><td>hypnotism</td><td>hẏpno̊tiṡm</td><td>hypnot-ism</td><td>hẏpno̊t-iṡm</td><td>n. 催眠术</td></tr>
-<tr><td>hypnotist</td><td>hẏpno̊tist</td><td>hypnot-ist</td><td>hẏpno̊t-ist</td><td>n. 催眠术士</td></tr>
+<tr><td>hyphen</td><td>hȳphe̊n</td><td>hyph-en</td><td>hȳph-e̊n</td><td>n. 连字符<br>vt. 加连字符连接</td></tr>
+<tr><td>hyphenate</td><td>hȳphe̊nāte</td><td>hyph-en-ate</td><td>hȳph-e̊n-āte</td><td>vt. 用连字号连接</td></tr>
+<tr><td>hyphenated</td><td>hȳphe̊nātėd</td><td>hyph-en-at-ed</td><td>hȳph-e̊n-āt-ėd</td><td>v. 加连字符 (hyphenate的过去式)<br>a. 带连字符的</td></tr>
+<tr><td>hyphenation</td><td>hȳphe̊nātio̊n</td><td>hyph-en-at-ion</td><td>hȳph-e̊n-āt-io̊n</td><td>n. 连字符连接, 断字</td></tr>
 <tr><td>hypnosis</td><td>hẏpnōsis</td><td>hypn-osis</td><td>hẏpn-ōsis</td><td>n. 催眠, 催眠状态</td></tr>
-<tr><td>hypnotic</td><td>hẏpnotic</td><td>hypnot-ic</td><td>hẏpnot-ic</td><td>a. 催眠的, 催眠术的<br>n. 催眠药, 安眠药</td></tr>
-<tr><td>hypnotize</td><td>hẏpno̊tīze</td><td>hypnot-ize</td><td>hẏpno̊t-īze</td><td>vt. 对...施催眠术, 使着迷</td></tr>
-<tr><td>hypnotized</td><td>hẏpno̊tīz𝕖d</td><td>hypnot-iz-ed</td><td>hẏpno̊t-īz-𝕖d</td><td>v. 对...施催眠术<br>a. 着迷的, 出神的</td></tr>
-<tr><td>hypnotically</td><td>hẏpnoticållẏ</td><td>hypnot-ic-al-ly</td><td>hẏpnot-ic-ål-lẏ</td><td>adv. 催眠地</td></tr>
+<tr><td>hypnotic</td><td>hẏpnotic</td><td>hypn-ot-ic</td><td>hẏpn-ot-ic</td><td>a. 催眠的, 催眠术的<br>n. 催眠药, 安眠药</td></tr>
+<tr><td>hypnotism</td><td>hẏpno̊tiṡm</td><td>hypn-ot-ism</td><td>hẏpn-o̊t-iṡm</td><td>n. 催眠术</td></tr>
+<tr><td>hypnotist</td><td>hẏpno̊tist</td><td>hypn-ot-ist</td><td>hẏpn-o̊t-ist</td><td>n. 催眠术士</td></tr>
+<tr><td>hypnotize</td><td>hẏpno̊tīze</td><td>hypn-ot-ize</td><td>hẏpn-o̊t-īze</td><td>vt. 对...施催眠术, 使着迷</td></tr>
+<tr><td>hypnotized</td><td>hẏpno̊tīz𝕖d</td><td>hypn-ot-iz-ed</td><td>hẏpn-o̊t-īz-𝕖d</td><td>v. 对...施催眠术<br>a. 着迷的, 出神的</td></tr>
+<tr><td>hypnotically</td><td>hẏpnoticållẏ</td><td>hypn-ot-ic-al-ly</td><td>hẏpn-ot-ic-ål-lẏ</td><td>adv. 催眠地</td></tr>
 <tr><td>hypo</td><td>hȳpō</td><td>hypo</td><td>hȳpō</td><td>n. 海波(硫代硫酸钠)<br>n. 疑病症</td></tr>
-<tr><td>hypochondria</td><td>hȳpōc𝕙ondriå</td><td>hypochondria</td><td>hȳpōc𝕙ondriå</td><td>n. 疑病症</td></tr>
-<tr><td>hypochondriac</td><td>hȳpōc𝕙ondriac</td><td>hypochondriac</td><td>hȳpōc𝕙ondriac</td><td>n. 疑病症患者<br>a. 患疑病症的</td></tr>
-<tr><td>hypochondriacal</td><td>hȳpōc𝕙ondrīåcål</td><td>hypochondriac-al</td><td>hȳpōc𝕙ondrīåc-ål</td><td>a. 疑病的, 忧郁症的</td></tr>
-<tr><td>hypoglycemia</td><td>hȳpōglȳcēmiå</td><td>hypoglycemia</td><td>hȳpōglȳcēmiå</td><td>n. 低血糖, 低血糖症</td></tr>
-<tr><td>hypoplasia</td><td>hȳpōplāṡiå</td><td>hypoplasia</td><td>hȳpōplāṡiå</td><td>n. 发育不全</td></tr>
-<tr><td>hypotenuse</td><td>hȳpote̊nūse</td><td>hypotenuse</td><td>hȳpote̊nūse</td><td>n. (直角三角形之)斜边</td></tr>
-<tr><td>hypothermia</td><td>hȳpōthe̊rmiå</td><td>hypothermia</td><td>hȳpōthe̊rmiå</td><td>n. 低温症, 失温</td></tr>
-<tr><td>hypoxic</td><td>hȳpoxic</td><td>hypox-ic</td><td>hȳpox-ic</td><td>a. 缺氧的, 低氧的</td></tr>
-<tr><td>hypoxia</td><td>hȳpoxiå</td><td>hypoxia</td><td>hȳpoxiå</td><td>n. 低氧, 缺氧</td></tr>
 <tr><td>hyrax</td><td>hȳrax</td><td>hyrax</td><td>hȳrax</td><td>n. 蹄兔</td></tr>
 <tr><td>hyssop</td><td>hẏsso̊p</td><td>hyssop</td><td>hẏsso̊p</td><td>n. 海索草</td></tr>
 <tr><td>hysteria</td><td>hẏstēriå</td><td>hyster-ia</td><td>hẏstēr-iå</td><td>n. 歇斯底里, 癔病</td></tr>
@@ -2060,8 +2036,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>hysterical</td><td>hẏstericål</td><td>hyster-ic-al</td><td>hẏster-ic-ål</td><td>a. 歇斯底里的, 异常兴奋的</td></tr>
 <tr><td>hysterics</td><td>hẏsterics</td><td>hyster-ic-s</td><td>hẏster-ic-s</td><td>n. 歇斯底里发作</td></tr>
 <tr><td>hysterically</td><td>hẏstericållẏ</td><td>hyster-ic-al-ly</td><td>hẏster-ic-ål-lẏ</td><td>adv. 歇斯底里地</td></tr>
-<tr><td>hysterectomy</td><td>hẏste̊recto̊mẏ</td><td>hysterectom-y</td><td>hẏste̊recto̊m-ẏ</td><td>n. 子宫切除术</td></tr>
-<tr><td>hysteresis</td><td>hẏste̊rēsis</td><td>hysteresis</td><td>hẏste̊rēsis</td><td>n. 滞后（现象）</td></tr>
+<tr><td>hysterectomy</td><td>hẏste̊recto̊mẏ</td><td>hyster-ec-tom-y</td><td>hẏste̊r-ec-to̊m-ẏ</td><td>n. 子宫切除术</td></tr>
+<tr><td>hysteresis</td><td>hẏste̊rēsis</td><td>hyster-esis</td><td>hẏste̊r-ēsis</td><td>n. 滞后（现象）</td></tr>
 </tbody>
 </table>
 </div>

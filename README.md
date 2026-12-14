@@ -58,7 +58,7 @@ IPSM 把通常分开教学的三个角度统一在一起：
 
 ## 更新 Words / Search 词库
 
-安装 Python `lingose==0.4.0` 后，在网站目录运行：
+安装 Python `lingose==1.0.0` 后，在网站目录运行：
 
 ```powershell
 python scripts/generate_lexicon.py

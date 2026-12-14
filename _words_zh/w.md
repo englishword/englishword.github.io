@@ -2,8 +2,8 @@
 title: "W 开头的单词"
 letter: w
 lang: zh
-count: 1411
-description: "1411 个 W 开头的英语单词,含 IPS 音形标注、ISM 词素划分与 IPSM 记忆符号。"
+count: 1382
+description: "1382 个 W 开头的英语单词,含 IPS 音形标注、ISM 词素划分与 IPSM 记忆符号。"
 back_label: "← 返回词库索引"
 hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 ---
@@ -11,7 +11,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <nav class="az-nav" aria-label="A-Z">
 <a href="/zh/words/a/">A</a> <a href="/zh/words/b/">B</a> <a href="/zh/words/c/">C</a> <a href="/zh/words/d/">D</a> <a href="/zh/words/e/">E</a> <a href="/zh/words/f/">F</a> <a href="/zh/words/g/">G</a> <a href="/zh/words/h/">H</a> <a href="/zh/words/i/">I</a> <a href="/zh/words/j/">J</a> <a href="/zh/words/k/">K</a> <a href="/zh/words/l/">L</a> <a href="/zh/words/m/">M</a> <a href="/zh/words/n/">N</a> <a href="/zh/words/o/">O</a> <a href="/zh/words/p/">P</a> <a href="/zh/words/q/">Q</a> <a href="/zh/words/r/">R</a> <a href="/zh/words/s/">S</a> <a href="/zh/words/t/">T</a> <a href="/zh/words/u/">U</a> <a href="/zh/words/v/">V</a> <strong>W</strong> <a href="/zh/words/x/">X</a> <a href="/zh/words/y/">Y</a> <a href="/zh/words/z/">Z</a>
 </nav>
-<p>1411 个单词</p>
+<p>1382 个单词</p>
 
 <div class="word-table-scroll" tabindex="0" role="region" aria-label="W 开头的单词">
 <table>
@@ -20,6 +20,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 </thead>
 <tbody>
 <tr><td>wack</td><td>wack</td><td>wack</td><td>wack</td><td>n. 古怪的人, 怪人</td></tr>
+<tr><td>wacko</td><td>wackō</td><td>wack-o</td><td>wack-ō</td><td>n. 怪人, 疯子<br>a. 古怪的, 发疯的</td></tr>
 <tr><td>wacky</td><td>wackẏ</td><td>wack-y</td><td>wack-ẏ</td><td>a. 古怪的</td></tr>
 <tr><td>wackier</td><td>wackie̊r</td><td>wack-i-er</td><td>wack-i-e̊r</td><td></td></tr>
 <tr><td>wackiest</td><td>wackiėst</td><td>wack-i-est</td><td>wack-i-ėst</td><td></td></tr>
@@ -27,7 +28,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>whackier</td><td>w𝕙ackie̊r</td><td>whack-i-er</td><td>w𝕙ack-i-e̊r</td><td></td></tr>
 <tr><td>whackiest</td><td>w𝕙ackiėst</td><td>whack-i-est</td><td>w𝕙ack-i-ėst</td><td></td></tr>
 <tr><td>whacky</td><td>w𝕙ackẏ</td><td>whack-y</td><td>w𝕙ack-ẏ</td><td></td></tr>
-<tr><td>wacko</td><td>wackō</td><td>wacko</td><td>wackō</td><td>n. 怪人, 疯子<br>a. 古怪的, 发疯的</td></tr>
 <tr><td>wad</td><td>wàd</td><td>wad</td><td>wàd</td><td>n. 软团, 一卷, 填料<br>vt. 填塞, 揉成一团</td></tr>
 <tr><td>wadded</td><td>wàddėd</td><td>wadd-ed</td><td>wàdd-ėd</td><td>vt. 使成一团（wad的过去式与过去分词形式）</td></tr>
 <tr><td>wadding</td><td>wãdding</td><td>wadd-ing</td><td>wãdd-ing</td><td>n. 软填料, 填絮</td></tr>
@@ -37,25 +37,26 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wading</td><td>wāding</td><td>wad-ing</td><td>wād-ing</td><td>n. 涉水, 趟水</td></tr>
 <tr><td>wadi</td><td>wãdi</td><td>wadi</td><td>wãdi</td><td>n. 干河床, 河道, 干谷, 流经干谷的溪流</td></tr>
 <tr><td>wafer</td><td>wāfe̊r</td><td>waf-er</td><td>wāf-e̊r</td><td>n. 威化饼, 晶片, 圣饼</td></tr>
-<tr><td>waffle</td><td>wàffle</td><td>waffle</td><td>wàffle</td><td>n. 华夫饼<br>v. 含糊其辞, 闪烁其词</td></tr>
-<tr><td>waffling</td><td>wàffling</td><td>waffl-ing</td><td>wàffl-ing</td><td>v. 讲或写冗长而无意义的话, 唠叨( waffle的现在分词 )</td></tr>
-<tr><td>waffles</td><td>wãffl𝕖ṡ</td><td>waffle-s</td><td>wãffl𝕖-ṡ</td><td></td></tr>
+<tr><td>waffle</td><td>wàffle</td><td>waff-le</td><td>wàff-le</td><td>n. 华夫饼<br>v. 含糊其辞, 闪烁其词</td></tr>
+<tr><td>waffling</td><td>wàffling</td><td>waff-l-ing</td><td>wàff-l-ing</td><td>v. 讲或写冗长而无意义的话, 唠叨( waffle的现在分词 )</td></tr>
+<tr><td>waffles</td><td>wãffl𝕖ṡ</td><td>waff-le-s</td><td>wãff-l𝕖-ṡ</td><td></td></tr>
 <tr><td>waft</td><td>waft</td><td>waft</td><td>waft</td><td>vt. 随风传送, 使飘荡<br>vi. 飘荡<br>n. 吹拂</td></tr>
 <tr><td>wag</td><td>wag</td><td>wag</td><td>wag</td><td>v. 摇摆, 摇动<br>n. 爱说笑的人</td></tr>
-<tr><td>wager</td><td>wāge̊r</td><td>wag-er</td><td>wāg-e̊r</td><td>n. 赌注, 赌博, 赌物<br>vt. 下赌注, 向...保证<br>vi. 打赌</td></tr>
 <tr><td>wagging</td><td>wagging</td><td>wagg-ing</td><td>wagg-ing</td><td>v. 摇摆, 摇动 (wag的现在分词)</td></tr>
+<tr><td>waggish</td><td>waggish</td><td>wagg-ish</td><td>wagg-ish</td><td>a. 爱开玩笑的, 诙谐的</td></tr>
 <tr><td>waggle</td><td>waggle</td><td>wagg-le</td><td>wagg-le</td><td>v. (使)不停地来回摇动, 摇摆<br>n. 摇动, 摇摆</td></tr>
+<tr><td>wigwag</td><td>wigwag</td><td>wig-wag</td><td>wig-wag</td><td>v. 摇动, 摆动</td></tr>
+<tr><td>wage</td><td>wāge</td><td>wage</td><td>wāge</td><td>n. 工资, 报应, 报酬<br>vt. 开展, 发动<br>vi. 进行</td></tr>
+<tr><td>wager</td><td>wāge̊r</td><td>wag-er</td><td>wāg-e̊r</td><td>n. 赌注, 赌博, 赌物<br>vt. 下赌注, 向...保证<br>vi. 打赌</td></tr>
+<tr><td>wagering</td><td>wāge̊ring</td><td>wag-er-ing</td><td>wāg-e̊r-ing</td><td>v. 打赌, 下注</td></tr>
+<tr><td>waggon</td><td>waggo̊n</td><td>wagg-on</td><td>wagg-o̊n</td><td>n. 货车, 四轮车</td></tr>
+<tr><td>wagnerian</td><td>wagnēriån</td><td>wagner-ian</td><td>wagnēr-iån</td><td>a. 瓦格纳的, 瓦格纳风格的</td></tr>
 <tr><td>wagon</td><td>wago̊n</td><td>wag-on</td><td>wag-o̊n</td><td>n. 四轮马车, 货车</td></tr>
 <tr><td>wagons</td><td>wago̊nṡ</td><td>wag-on-s</td><td>wag-o̊n-ṡ</td><td></td></tr>
-<tr><td>wage</td><td>wāge</td><td>wage</td><td>wāge</td><td>n. 工资, 报应, 报酬<br>vt. 开展, 发动<br>vi. 进行</td></tr>
-<tr><td>wagering</td><td>wāge̊ring</td><td>wag-er-ing</td><td>wāg-e̊r-ing</td><td>v. 打赌, 下注</td></tr>
-<tr><td>waggish</td><td>waggish</td><td>wagg-ish</td><td>wagg-ish</td><td>a. 爱开玩笑的, 诙谐的</td></tr>
-<tr><td>waggon</td><td>waggo̊n</td><td>wagg-on</td><td>wagg-o̊n</td><td>n. 货车, 四轮车</td></tr>
-<tr><td>wagnerian</td><td>wagnēriån</td><td>wagnerian</td><td>wagnēriån</td><td>a. 瓦格纳的, 瓦格纳风格的</td></tr>
 <tr><td>chuckwagon</td><td>chûckwago̊n</td><td>chuck-wagon</td><td>chûck-wago̊n</td><td>n. 流动炊事车</td></tr>
 <tr><td>wah</td><td>wà𝕙</td><td>wah</td><td>wà𝕙</td><td></td></tr>
-<tr><td>wahabi</td><td>wahàbi</td><td>wahabi</td><td>wahàbi</td><td>n. 瓦哈比教派信徒</td></tr>
-<tr><td>wahhabi</td><td>wàhhàbi</td><td>wahhabi</td><td>wàhhàbi</td><td>n. 瓦哈比教派信徒</td></tr>
+<tr><td>wahabi</td><td>wahàbi</td><td>wahab-i</td><td>wahàb-i</td><td>n. 瓦哈比教派信徒</td></tr>
+<tr><td>wahhabi</td><td>wàhhàbi</td><td>wahhab-i</td><td>wàhhàb-i</td><td>n. 瓦哈比教派信徒</td></tr>
 <tr><td>wahoo</td><td>wahoo</td><td>wahoo</td><td>wahoo</td><td>n. 瓦胡鱼（一种食用鱼）<br>n. 卫矛（一种植物）</td></tr>
 <tr><td>waif</td><td>wāif</td><td>waif</td><td>wāif</td><td>n. 流浪者, 无家可归者</td></tr>
 <tr><td>waiflike</td><td>wāiflīke</td><td>waif-like</td><td>wāif-līke</td><td>a. 瘦弱的, 纤弱的</td></tr>
@@ -84,8 +85,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>awaited</td><td>åwāitėd</td><td>a-wait-ed</td><td>å-wāit-ėd</td><td>v. 等候( await的过去式和过去分词 ); 等待; 期待; 将发生在</td></tr>
 <tr><td>awaiting</td><td>åwāiting</td><td>a-wait-ing</td><td>å-wāit-ing</td><td>v. 等候, 期待</td></tr>
 <tr><td>awaits</td><td>åwāits</td><td>a-wait-s</td><td>å-wāit-s</td><td></td></tr>
-<tr><td>waiver</td><td>wāive̊r</td><td>waiv-er</td><td>wāiv-e̊r</td><td>n. 弃权, 放弃, 弃权声明</td></tr>
 <tr><td>waive</td><td>wāive</td><td>waive</td><td>wāive</td><td>vt. 放弃, 不坚持（权利）</td></tr>
+<tr><td>waiver</td><td>wāive̊r</td><td>waiv-er</td><td>wāiv-e̊r</td><td>n. 弃权, 放弃, 弃权声明</td></tr>
 <tr><td>wake</td><td>wāke</td><td>wake</td><td>wāke</td><td>v. 醒来, 唤醒, 觉醒<br>n. 守夜, 尾迹</td></tr>
 <tr><td>wakeboard</td><td>wāk𝕖bōard</td><td>wake-board</td><td>wāk𝕖-bōard</td><td>n. 花式滑水板</td></tr>
 <tr><td>waked</td><td>wāk𝕖ḋ</td><td>wak-ed</td><td>wāk-𝕖ḋ</td><td></td></tr>
@@ -97,15 +98,18 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wakefulness</td><td>wāk𝕖fůlnėss</td><td>wake-ful-ness</td><td>wāk𝕖-fůl-nėss</td><td>n. 不眠, 清醒</td></tr>
 <tr><td>wake-ups</td><td>wāke-ûps</td><td>wake-up-s</td><td>wāke-ûp-s</td><td></td></tr>
 <tr><td>awake</td><td>åwāke</td><td>a-wake</td><td>å-wāke</td><td>a. 醒着的<br>vt. 唤醒, 唤起<br>vi. 醒来, 觉醒</td></tr>
-<tr><td>awaken</td><td>åwāke̊n</td><td>a-waken</td><td>å-wāke̊n</td><td>vt. 唤醒, 唤起, 使意识到<br>vi. 觉醒, 意识到</td></tr>
-<tr><td>awakened</td><td>åwāke̊n𝕖d</td><td>a-waken-ed</td><td>å-wāke̊n-𝕖d</td><td>v. 唤醒, 觉醒<br>a. 被唤醒的</td></tr>
-<tr><td>awakening</td><td>åwāke̊ning</td><td>a-waken-ing</td><td>å-wāke̊n-ing</td><td>n. 觉醒, 唤醒<br>a. 觉醒中的</td></tr>
+<tr><td>awaken</td><td>åwāke̊n</td><td>a-wak-en</td><td>å-wāk-e̊n</td><td>vt. 唤醒, 唤起, 使意识到<br>vi. 觉醒, 意识到</td></tr>
+<tr><td>awakened</td><td>åwāke̊n𝕖d</td><td>a-wak-en-ed</td><td>å-wāk-e̊n-𝕖d</td><td>v. 唤醒, 觉醒<br>a. 被唤醒的</td></tr>
+<tr><td>awakening</td><td>åwāke̊ning</td><td>a-wak-en-ing</td><td>å-wāk-e̊n-ing</td><td>n. 觉醒, 唤醒<br>a. 觉醒中的</td></tr>
+<tr><td>reawaken</td><td>rēåwāke̊n</td><td>re-a-wak-en</td><td>rē-å-wāk-e̊n</td><td>v. 再次唤醒, 重燃</td></tr>
 <tr><td>reawakening</td><td>rēåwāke̊ning</td><td>re-a-wak-en-ing</td><td>rē-å-wāk-e̊n-ing</td><td>v. 再次觉醒, 重振<br>n. 复苏</td></tr>
 <tr><td>woke</td><td>wōke</td><td>woke</td><td>wōke</td><td>v. 醒来(wake的过去式)</td></tr>
-<tr><td>woken</td><td>wōke̊n</td><td>woken</td><td>wōke̊n</td><td></td></tr>
-<tr><td>waling</td><td>wāling</td><td>wal-ing</td><td>wāl-ing</td><td>n. 横撑, 横档</td></tr>
+<tr><td>woken</td><td>wōke̊n</td><td>wok-en</td><td>wōk-e̊n</td><td></td></tr>
+<tr><td>Oswald</td><td>Oswåld</td><td>Os-wald</td><td>Os-wåld</td><td>n. 奥斯瓦尔德(男名)</td></tr>
 <tr><td>wale</td><td>wāle</td><td>wale</td><td>wāle</td><td>n. 条痕, 凸纹</td></tr>
-<tr><td>Wales</td><td>Wāl𝕖ṡ</td><td>Wale-s</td><td>Wāl𝕖-ṡ</td><td>n. 威尔士(英国)</td></tr>
+<tr><td>waling</td><td>wāling</td><td>wal-ing</td><td>wāl-ing</td><td>n. 横撑, 横档</td></tr>
+<tr><td>gunwale</td><td>gûn𝕨åle</td><td>gun-wale</td><td>gûn-𝕨åle</td><td>n. 船舷上缘</td></tr>
+<tr><td>Wales</td><td>Wāl𝕖ṡ</td><td>Wales</td><td>Wāl𝕖ṡ</td><td>n. 威尔士(英国)</td></tr>
 <tr><td>walk</td><td>wãlk</td><td>walk</td><td>wãlk</td><td>vi. 走, 步行, 散步<br>vt. 走过, 遛, 护送<br>n. 步行, 散步</td></tr>
 <tr><td>walkable</td><td>wãlkåble</td><td>walk-able</td><td>wãlk-åble</td><td>a. 适于步行的, 可以走去的</td></tr>
 <tr><td>walked</td><td>wãlk𝕖ḋ</td><td>walk-ed</td><td>wãlk-𝕖ḋ</td><td></td></tr>
@@ -125,21 +129,20 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>walled</td><td>wãll𝕖d</td><td>wall-ed</td><td>wãll-𝕖d</td><td>a. 有城墙的</td></tr>
 <tr><td>wallet</td><td>wãllėt</td><td>wall-et</td><td>wãll-ėt</td><td>n. 钱包, 皮夹</td></tr>
 <tr><td>walleye</td><td>wãlleȳe</td><td>wall-eye</td><td>wãll-eȳe</td><td>n. 大眼鲈, 白内障</td></tr>
-<tr><td>wallop</td><td>wàllo̊p</td><td>wall-op</td><td>wàll-o̊p</td><td>n. 重击, 冲击力<br>vt. 猛击, 击溃</td></tr>
-<tr><td>wallow</td><td>wàllōw</td><td>wall-ow</td><td>wàll-ōw</td><td>v. 打滚, 沉迷<br>n. 打滚</td></tr>
 <tr><td>walls</td><td>wãllṡ</td><td>wall-s</td><td>wãll-ṡ</td><td></td></tr>
-<tr><td>wallaby</td><td>wàllåbẏ</td><td>wallab-y</td><td>wàllåb-ẏ</td><td>n. 沙袋鼠, 澳大利亚人</td></tr>
 <tr><td>wallflower</td><td>wãllflòwe̊r</td><td>wall-flow-er</td><td>wãll-flòw-e̊r</td><td>n. 壁花(舞会中无人邀请的女孩), 桂竹香</td></tr>
 <tr><td>wallpaper</td><td>wãllpāpe̊r</td><td>wall-pap-er</td><td>wãll-pāp-e̊r</td><td>n. 壁纸, 墙纸<br>v. 贴墙纸</td></tr>
-<tr><td>walloping</td><td>wãllo̊ping</td><td>wall-op-ing</td><td>wãll-o̊p-ing</td><td>v. 痛打, 彻底击败<br>a. 巨大的</td></tr>
 <tr><td>wallets</td><td>wãllėts</td><td>wall-et-s</td><td>wãll-ėt-s</td><td></td></tr>
 <tr><td>drywall</td><td>drȳwãll</td><td>dry-wall</td><td>drȳ-wãll</td><td>n. 干式墙, 石膏板</td></tr>
+<tr><td>wallaby</td><td>wàllåbẏ</td><td>wallaby</td><td>wàllåbẏ</td><td>n. 沙袋鼠, 澳大利亚人</td></tr>
+<tr><td>wallop</td><td>wàllo̊p</td><td>wallop</td><td>wàllo̊p</td><td>n. 重击, 冲击力<br>vt. 猛击, 击溃</td></tr>
+<tr><td>walloping</td><td>wãllo̊ping</td><td>wallop-ing</td><td>wãllo̊p-ing</td><td>v. 痛打, 彻底击败<br>a. 巨大的</td></tr>
+<tr><td>wallow</td><td>wàllōw</td><td>wallow</td><td>wàllōw</td><td>v. 打滚, 沉迷<br>n. 打滚</td></tr>
 <tr><td>walnut</td><td>wãlnût</td><td>wal-nut</td><td>wãl-nût</td><td>n. 核桃, 胡桃</td></tr>
 <tr><td>walrus</td><td>wãlrůs</td><td>walrus</td><td>wãlrůs</td><td>n. 海象</td></tr>
 <tr><td>waltz</td><td>wãltz</td><td>waltz</td><td>wãltz</td><td>n. 华尔兹<br>vi. 跳华尔兹</td></tr>
 <tr><td>wampum</td><td>wampům</td><td>wampum</td><td>wampům</td><td>n. 贝壳念珠, 贝壳钱币(北美印第安人用作货币)</td></tr>
 <tr><td>wan</td><td>wan</td><td>wan</td><td>wan</td><td>a. 苍白的, 病态的, 疲倦的</td></tr>
-<tr><td>waning</td><td>wāning</td><td>wan-ing</td><td>wān-ing</td><td>n. 减弱；月亏</td></tr>
 <tr><td>wanly</td><td>wanlẏ</td><td>wan-ly</td><td>wan-lẏ</td><td>adv. 苍白地, 衰弱地</td></tr>
 <tr><td>wand</td><td>wànd</td><td>wand</td><td>wànd</td><td>n. 魔杖, 棒, 杖</td></tr>
 <tr><td>wander</td><td>wãnder</td><td>wand-er</td><td>wãnd-er</td><td>vi. 漫游, 闲逛, 迷路, 离题</td></tr>
@@ -151,25 +154,26 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wanders</td><td>wãnde̊rṡ</td><td>wand-er-s</td><td>wãnd-e̊r-ṡ</td><td></td></tr>
 <tr><td>wanderings</td><td>wãnde̊ringṡ</td><td>wand-er-ing-s</td><td>wãnd-e̊r-ing-ṡ</td><td>n. 漫游, 流浪</td></tr>
 <tr><td>wane</td><td>wāne</td><td>wane</td><td>wāne</td><td>v. 减少, 衰落<br>n. 月亏, 衰退</td></tr>
+<tr><td>waning</td><td>wāning</td><td>wan-ing</td><td>wān-ing</td><td>n. 减弱；月亏</td></tr>
 <tr><td>wangle</td><td>wangle</td><td>wangle</td><td>wangle</td><td>v. 用计获得, 哄骗<br>n. 欺诈行为, 诡计</td></tr>
 <tr><td>wanker</td><td>wanke̊r</td><td>wank-er</td><td>wank-e̊r</td><td>n. 手淫者, 卑鄙的人</td></tr>
-<tr><td>wannabe</td><td>wànnåbē</td><td>wannabe</td><td>wànnåbē</td><td>n. 模仿者, 想成为...的人</td></tr>
 <tr><td>wanna</td><td>wãnnå</td><td>wanna</td><td>wãnnå</td><td>v. 想要(want to的口语)</td></tr>
 <tr><td>want</td><td>wãnt</td><td>want</td><td>wãnt</td><td>vt. 要, 希望, 缺少<br>vi. 需要, 缺少<br>n. 缺乏, 需要</td></tr>
-<tr><td>wanton</td><td>wãnto̊n</td><td>wanton</td><td>wãnto̊n</td><td>a. 恶意的, 放纵的<br>vi. 嬉戏, 闲荡</td></tr>
+<tr><td>wannabe</td><td>wànnåbē</td><td>wanna-be</td><td>wànnå-bē</td><td>n. 模仿者, 想成为...的人</td></tr>
 <tr><td>wanted</td><td>wãntėd</td><td>want-ed</td><td>wãnt-ėd</td><td>a. 被通缉的, 被需要的</td></tr>
 <tr><td>wanting</td><td>wãnting</td><td>want-ing</td><td>wãnt-ing</td><td>a. 缺乏的, 不足的<br>prep. 没有, 缺少</td></tr>
-<tr><td>wantonly</td><td>wãnto̊nlẏ</td><td>wanton-ly</td><td>wãnto̊n-lẏ</td><td>adv. 放纵地, 肆意地</td></tr>
-<tr><td>wantonness</td><td>wãnto̊nnėss</td><td>wanton-ness</td><td>wãnto̊n-nėss</td><td>n. 放纵, 肆无忌惮</td></tr>
 <tr><td>wants</td><td>wãnts</td><td>want-s</td><td>wãnt-s</td><td></td></tr>
 <tr><td>unwanted</td><td>ûnwãntėd</td><td>un-want-ed</td><td>ûn-wãnt-ėd</td><td>a. 不必要的, 不需要的, 有害的</td></tr>
+<tr><td>wanton</td><td>wãnto̊n</td><td>wanton</td><td>wãnto̊n</td><td>a. 恶意的, 放纵的<br>vi. 嬉戏, 闲荡</td></tr>
+<tr><td>wantonly</td><td>wãnto̊nlẏ</td><td>wanton-ly</td><td>wãnto̊n-lẏ</td><td>adv. 放纵地, 肆意地</td></tr>
+<tr><td>wantonness</td><td>wãnto̊nnėss</td><td>wanton-ness</td><td>wãnto̊n-nėss</td><td>n. 放纵, 肆无忌惮</td></tr>
 <tr><td>wapiti</td><td>wapĩti</td><td>wapiti</td><td>wapĩti</td><td>n. 美洲赤鹿, 马鹿</td></tr>
 <tr><td>war</td><td>wãr</td><td>war</td><td>wãr</td><td>n. 战争, 冲突, 斗争<br>vi. 作战, 战斗</td></tr>
-<tr><td>warden</td><td>wãrde̊n</td><td>war-den</td><td>wãr-de̊n</td><td>n. 看守人, 管理员</td></tr>
 <tr><td>warfare</td><td>wãrfāre</td><td>war-fare</td><td>wãr-fāre</td><td>n. 战争, 冲突, 作战</td></tr>
 <tr><td>warhead</td><td>wãrhèad</td><td>war-head</td><td>wãr-hèad</td><td>n. 弹头</td></tr>
 <tr><td>warhorse</td><td>wãrhorse</td><td>war-horse</td><td>wãr-horse</td><td>n. 军马, 老练的人</td></tr>
 <tr><td>warring</td><td>wãrring</td><td>warr-ing</td><td>wãrr-ing</td><td>a. 交战的, 敌对的</td></tr>
+<tr><td>warrior</td><td>wãrrio̊r</td><td>warr-ior</td><td>wãrr-io̊r</td><td>n. 战士, 武士, 勇士</td></tr>
 <tr><td>warlike</td><td>wãrlīke</td><td>war-like</td><td>wãr-līke</td><td>a. 好战的, 尚武的</td></tr>
 <tr><td>warlord</td><td>wãrlord</td><td>war-lord</td><td>wãr-lord</td><td>n. 军阀</td></tr>
 <tr><td>warpath</td><td>wãrpàth</td><td>war-path</td><td>wãr-pàth</td><td>n. 征途, 敌对行动, 敌对情绪</td></tr>
@@ -177,18 +181,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wars</td><td>wãrṡ</td><td>war-s</td><td>wãr-ṡ</td><td></td></tr>
 <tr><td>warship</td><td>wãrship</td><td>war-ship</td><td>wãr-ship</td><td>n. 军舰, 战舰</td></tr>
 <tr><td>wartime</td><td>wãrtīme</td><td>war-time</td><td>wãr-tīme</td><td>n. 战时</td></tr>
-<tr><td>wary</td><td>wārẏ</td><td>war-y</td><td>wār-ẏ</td><td>a. 警惕的, 小心谨慎的</td></tr>
-<tr><td>warrior</td><td>wãrrio̊r</td><td>war-r-ior</td><td>wãr-r-io̊r</td><td>n. 战士, 武士, 勇士</td></tr>
-<tr><td>warily</td><td>wārilẏ</td><td>war-i-ly</td><td>wār-i-lẏ</td><td>adv. 警惕地, 小心地, 谨慎地</td></tr>
-<tr><td>wariness</td><td>wārinėss</td><td>war-i-ness</td><td>wār-i-nėss</td><td>n. 谨慎, 小心</td></tr>
-<tr><td>warriors</td><td>wãrrio̊rṡ</td><td>war-r-ior-s</td><td>wãr-r-io̊r-ṡ</td><td></td></tr>
+<tr><td>warriors</td><td>wãrrio̊rṡ</td><td>warr-ior-s</td><td>wãrr-io̊r-ṡ</td><td></td></tr>
 <tr><td>biowarfare</td><td>bīōwãrfāre</td><td>bio-war-fare</td><td>bīō-wãr-fāre</td><td>n. 生物战, 细菌战</td></tr>
 <tr><td>post-war</td><td>pōst-wãr</td><td>post-war</td><td>pōst-wãr</td><td>a. 战后的</td></tr>
-<tr><td>unwary</td><td>ûnwārẏ</td><td>un-war-y</td><td>ûn-wār-ẏ</td><td>a. 不谨慎的, 粗心的</td></tr>
+<tr><td>postwar</td><td>pōstwãr</td><td>post-war</td><td>pōst-wãr</td><td>a. 战后的</td></tr>
 <tr><td>warble</td><td>wãrble</td><td>warble</td><td>wãrble</td><td>v. 用颤音唱, 鸣啭<br>n. 颤音, 鸟鸣</td></tr>
 <tr><td>warbler</td><td>wãrble̊r</td><td>warbl-er</td><td>wãrbl-e̊r</td><td>n. 莺, 鸣禽</td></tr>
 <tr><td>warbling</td><td>wãrbling</td><td>warbl-ing</td><td>wãrbl-ing</td><td>v. 鸟鸣, 用颤声唱</td></tr>
 <tr><td>ward</td><td>wãrd</td><td>ward</td><td>wãrd</td><td>n. 病房, 行政区, 受监护人</td></tr>
+<tr><td>warden</td><td>wãrde̊n</td><td>ward-en</td><td>wãrd-e̊n</td><td>n. 看守人, 管理员</td></tr>
 <tr><td>warder</td><td>wãrde̊r</td><td>ward-er</td><td>wãrd-e̊r</td><td>n. 狱吏, 看守, 守卫</td></tr>
 <tr><td>wardrobe</td><td>wãrdrōbe</td><td>ward-robe</td><td>wãrd-rōbe</td><td>n. 衣橱, 全部衣服</td></tr>
 <tr><td>wardroom</td><td>wãrdroom</td><td>ward-room</td><td>wãrd-room</td><td>n. 军官公共生活室, 全体军官</td></tr>
@@ -222,23 +223,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unrewarded</td><td>ûnrėwãrdėd</td><td>un-re-ward-ed</td><td>ûn-rė-wãrd-ėd</td><td>a. 未获报答(或报偿、报酬、奖赏)的</td></tr>
 <tr><td>unrewarding</td><td>ûnrėwãrding</td><td>un-re-ward-ing</td><td>ûn-rė-wãrd-ing</td><td>a. 无报酬的, 不值得做的</td></tr>
 <tr><td>untoward</td><td>ûnto̊wãrd</td><td>un-to-ward</td><td>ûn-to̊-wãrd</td><td>a. 不幸的, 麻烦的</td></tr>
+<tr><td>innards</td><td>innårdṡ</td><td>inn-ard-s</td><td>inn-ård-ṡ</td><td>n. 内脏, 内部结构</td></tr>
 <tr><td>ware</td><td>wāre</td><td>ware</td><td>wāre</td><td>n. 器皿, 陶器</td></tr>
 <tr><td>warehouse</td><td>wār𝕖hòuse</td><td>ware-house</td><td>wār𝕖-hòuse</td><td>n. 仓库<br>vt. 存入仓库</td></tr>
 <tr><td>wares</td><td>wār𝕖ṡ</td><td>ware-s</td><td>wār𝕖-ṡ</td><td>n. 货物, 商品</td></tr>
+<tr><td>wary</td><td>wārẏ</td><td>war-y</td><td>wār-ẏ</td><td>a. 警惕的, 小心谨慎的</td></tr>
 <tr><td>warehousing</td><td>wār𝕖hòuṡing</td><td>ware-hous-ing</td><td>wār𝕖-hòuṡ-ing</td><td>n. 仓储, 入库</td></tr>
+<tr><td>warily</td><td>wārilẏ</td><td>war-i-ly</td><td>wār-i-lẏ</td><td>adv. 警惕地, 小心地, 谨慎地</td></tr>
+<tr><td>wariness</td><td>wārinėss</td><td>war-i-ness</td><td>wār-i-nėss</td><td>n. 谨慎, 小心</td></tr>
 <tr><td>warehouses</td><td>wārehòusėṡ</td><td>ware-house-s</td><td>wāre-hòusė-ṡ</td><td></td></tr>
 <tr><td>aware</td><td>åwāre</td><td>a-ware</td><td>å-wāre</td><td>a. 意识到的, 知道的</td></tr>
 <tr><td>awarer</td><td>åwāre̊r</td><td>a-war-er</td><td>å-wār-e̊r</td><td></td></tr>
 <tr><td>awarest</td><td>åwārėst</td><td>a-war-est</td><td>å-wār-ėst</td><td></td></tr>
 <tr><td>awareness</td><td>åwār𝕖nėss</td><td>a-ware-ness</td><td>å-wār𝕖-nėss</td><td>n. 意识, 认识</td></tr>
 <tr><td>beware</td><td>bėwāre</td><td>be-ware</td><td>bė-wāre</td><td>v. 小心, 谨防</td></tr>
-<tr><td>delftware</td><td>delftwāre</td><td>delft-ware</td><td>delft-wāre</td><td>n. 代夫特（荷兰城市）陶器</td></tr>
-<tr><td>enamelware</td><td>ėnamėlwāre</td><td>enamel-ware</td><td>ėnamėl-wāre</td><td>n. 搪瓷器</td></tr>
-<tr><td>kitchenware</td><td>kitche̊nwāre</td><td>kitchen-ware</td><td>kitche̊n-wāre</td><td>n. 厨房用具</td></tr>
 <tr><td>malware</td><td>malwāre</td><td>mal-ware</td><td>mal-wāre</td><td>n. 恶意软件</td></tr>
-<tr><td>redware</td><td>redwāre</td><td>red-ware</td><td>red-wāre</td><td>n. 红陶, 紫砂</td></tr>
-<tr><td>wetware</td><td>wetwāre</td><td>wet-ware</td><td>wet-wāre</td><td>n. 湿件, 人脑</td></tr>
-<tr><td>dinnerware</td><td>dinne̊rwāre</td><td>dinn-er-ware</td><td>dinn-e̊r-wāre</td><td>n. 整套餐具</td></tr>
+<tr><td>unwary</td><td>ûnwārẏ</td><td>un-war-y</td><td>ûn-wār-ẏ</td><td>a. 不谨慎的, 粗心的</td></tr>
 <tr><td>unaware</td><td>ûnåwāre</td><td>un-a-ware</td><td>ûn-å-wāre</td><td>a. 未意识到的, 不知道的</td></tr>
 <tr><td>unawareness</td><td>ûnåwār𝕖nėss</td><td>un-a-ware-ness</td><td>ûn-å-wār𝕖-nėss</td><td>n. 不察觉, 无意识</td></tr>
 <tr><td>unawares</td><td>ûnåwār𝕖ṡ</td><td>un-a-ware-s</td><td>ûn-å-wār𝕖-ṡ</td><td>adv. 不知不觉地, 出其不意地</td></tr>
@@ -291,13 +291,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>washstand</td><td>wãshstand</td><td>wash-stand</td><td>wãsh-stand</td><td>n. 盥洗盆, 脸盆架</td></tr>
 <tr><td>washtub</td><td>wãshtûb</td><td>wash-tub</td><td>wãsh-tûb</td><td>n. 洗衣盆</td></tr>
 <tr><td>washbasin</td><td>wãshbāsi̊n</td><td>wash-bas-in</td><td>wãsh-bās-i̊n</td><td>n. 脸盆</td></tr>
-<tr><td>Washington</td><td>Wãshingto̊n</td><td>Wash-ing-ton</td><td>Wãsh-ing-to̊n</td><td>n. 华盛顿(美国首都)</td></tr>
-<tr><td>washingtonian</td><td>wãshingtōniån</td><td>wash-ing-ton-ian</td><td>wãsh-ing-tōn-iån</td><td>n. 华盛顿人<br>a. 华盛顿的, 华盛顿人的</td></tr>
+<tr><td>washerman</td><td>wãshe̊rmån</td><td>wash-er-man</td><td>wãsh-e̊r-mån</td><td>n. 男洗衣工</td></tr>
+<tr><td>washerwoman</td><td>wãshe̊rwõmån</td><td>wash-er-wo-man</td><td>wãsh-e̊r-wõ-mån</td><td>n. 洗衣女工</td></tr>
 <tr><td>awash</td><td>åwãsh</td><td>a-wash</td><td>å-wãsh</td><td>a. 被水淹没的, 充斥的</td></tr>
 <tr><td>carwash</td><td>càrwãsh</td><td>car-wash</td><td>càr-wãsh</td><td>n. 洗车处, 洗车房</td></tr>
 <tr><td>outwash</td><td>òutwãsh</td><td>out-wash</td><td>òut-wãsh</td><td>n. 冰水沉积</td></tr>
 <tr><td>prewashed</td><td>prėwãsh𝕖ḋ</td><td>pre-wash-ed</td><td>prė-wãsh-𝕖ḋ</td><td>a. 预洗过的</td></tr>
 <tr><td>unwashed</td><td>ûnwãsh𝕖ḋ</td><td>un-wash-ed</td><td>ûn-wãsh-𝕖ḋ</td><td>a. 未洗的, 不洁的</td></tr>
+<tr><td>Washington</td><td>Wãshingto̊n</td><td>Wash-ing-ton</td><td>Wãsh-ing-to̊n</td><td>n. 华盛顿(美国首都)</td></tr>
+<tr><td>washingtonian</td><td>wãshingtōniån</td><td>wash-ing-ton-ian</td><td>wãsh-ing-tōn-iån</td><td>n. 华盛顿人<br>a. 华盛顿的, 华盛顿人的</td></tr>
 <tr><td>wasp</td><td>wasp</td><td>wasp</td><td>wasp</td><td>n. 黄蜂, 胡蜂</td></tr>
 <tr><td>waspish</td><td>waspish</td><td>wasp-ish</td><td>wasp-ish</td><td>a. 易怒的, 尖刻的</td></tr>
 <tr><td>waspy</td><td>waspẏ</td><td>wasp-y</td><td>wasp-ẏ</td><td>a. 白人盎格鲁-撒克逊新教徒的</td></tr>
@@ -308,16 +310,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wasteful</td><td>wāst𝕖fůl</td><td>waste-ful</td><td>wāst𝕖-fůl</td><td>a. 浪费的, 挥霍的</td></tr>
 <tr><td>wasting</td><td>wāsting</td><td>wast-ing</td><td>wāst-ing</td><td>n. 消耗, 消瘦<br>a. 消耗性的</td></tr>
 <tr><td>wasteland</td><td>wāst𝕖lånd</td><td>waste-land</td><td>wāst𝕖-lånd</td><td>n. 荒地, 未开垦的荒野</td></tr>
+<tr><td>wastrel</td><td>wāstre̊l</td><td>wast-rel</td><td>wāst-re̊l</td><td>n. 浪费者, 废物</td></tr>
 <tr><td>wastes</td><td>wāst𝕖s</td><td>waste-s</td><td>wāst𝕖-s</td><td></td></tr>
+<tr><td>wastewater</td><td>wāst𝕖wãte̊r</td><td>waste-water</td><td>wāst𝕖-wãte̊r</td><td>n. 污水</td></tr>
 <tr><td>wastebasket</td><td>wāst𝕖bàskėt</td><td>waste-bask-et</td><td>wāst𝕖-bàsk-ėt</td><td>n. 废纸篓</td></tr>
 <tr><td>wastepaper</td><td>wāst𝕖pāpe̊r</td><td>waste-pap-er</td><td>wāst𝕖-pāp-e̊r</td><td>n. 废纸</td></tr>
 <tr><td>wastefully</td><td>wāst𝕖fůllẏ</td><td>waste-ful-ly</td><td>wāst𝕖-fůl-lẏ</td><td>adv. 挥霍地, 浪费地</td></tr>
 <tr><td>wastefulness</td><td>wāst𝕖fůlnėss</td><td>waste-ful-ness</td><td>wāst𝕖-fůl-nėss</td><td>n. 浪费, 挥霍, 耗费</td></tr>
-<tr><td>wastrel</td><td>wāstre̊l</td><td>wastrel</td><td>wāstre̊l</td><td>n. 浪费者, 废物</td></tr>
 <tr><td>wat</td><td>wãt</td><td>wat</td><td>wãt</td><td>n. 泰国佛寺</td></tr>
-<tr><td>water-borne</td><td></td><td>water-borne</td><td></td><td>a. 水运的, 水传播的</td></tr>
-<tr><td>waterpower</td><td>wãte̊rpòwe̊r</td><td>water-power</td><td>wãte̊r-pòwe̊r</td><td>n. 水力, 水力发电</td></tr>
-<tr><td>watercourses</td><td>wãte̊rcōursėṡ</td><td>water-course-s</td><td>wãte̊r-cōursė-ṡ</td><td>n. 水道, 河道</td></tr>
 <tr><td>watch</td><td>wãtch</td><td>watch</td><td>wãtch</td><td>n. 手表, 观察, 值班<br>vt. 注视, 看守<br>vi. 观看, 守候</td></tr>
 <tr><td>watchable</td><td>wãtchåble</td><td>watch-able</td><td>wãtch-åble</td><td>a. 值得看的, 值得注意的</td></tr>
 <tr><td>watchband</td><td>wãtchband</td><td>watch-band</td><td>wãtch-band</td><td>n. 表带</td></tr>
@@ -335,12 +335,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>watchfulness</td><td>wãtchfůlnėss</td><td>watch-ful-ness</td><td>wãtch-fůl-nėss</td><td>n. 警惕, 戒备, 不眠</td></tr>
 <tr><td>unwatchable</td><td>ûnwãtchåble</td><td>un-watch-able</td><td>ûn-wãtch-åble</td><td>a. 不堪入目的, 无法观看的</td></tr>
 <tr><td>unwatched</td><td>ûnwãtch𝕖ḋ</td><td>un-watch-ed</td><td>ûn-wãtch-𝕖ḋ</td><td>a. 无人看管的, 未被观察的</td></tr>
+<tr><td>water-borne</td><td></td><td>water-borne</td><td></td><td>a. 水运的, 水传播的</td></tr>
 <tr><td>waterbed</td><td>wãte̊rbed</td><td>water-bed</td><td>wãte̊r-bed</td><td>n. 水床</td></tr>
 <tr><td>waterbird</td><td>wãte̊rbi̊rd</td><td>water-bird</td><td>wãte̊r-bi̊rd</td><td>n. 水鸟, 水禽</td></tr>
 <tr><td>waterborne</td><td>wãte̊rborne</td><td>water-borne</td><td>wãte̊r-borne</td><td>a. 浮起的, 水传播的, 水运的</td></tr>
 <tr><td>watercolor</td><td>wãte̊rcôlo̊r</td><td>water-color</td><td>wãte̊r-côlo̊r</td><td>n. 水彩颜料, 水彩画</td></tr>
-<tr><td>watercolorist</td><td>wãte̊rcôlo̊rist</td><td>water-colorist</td><td>wãte̊r-côlo̊rist</td><td>n. 水彩画家</td></tr>
-<tr><td>watercooler</td><td>wãte̊rcoole̊r</td><td>water-cooler</td><td>wãte̊r-coole̊r</td><td>n. 饮水机, 冷水器</td></tr>
 <tr><td>watercourse</td><td>wãte̊rcōurse</td><td>water-course</td><td>wãte̊r-cōurse</td><td>n. 水道, 河道</td></tr>
 <tr><td>watercraft</td><td>wãte̊rcràft</td><td>water-craft</td><td>wãte̊r-cràft</td><td>n. 船舶, 驾船技术</td></tr>
 <tr><td>watercress</td><td>wãte̊rcress</td><td>water-cress</td><td>wãte̊r-cress</td><td>n. 水芹, 豆瓣菜</td></tr>
@@ -363,29 +362,29 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>watertight</td><td>wãte̊rtī𝕘𝕙t</td><td>water-tight</td><td>wãte̊r-tī𝕘𝕙t</td><td>a. 不透水的, 严密的</td></tr>
 <tr><td>waterway</td><td>wãte̊rwāy</td><td>water-way</td><td>wãte̊r-wāy</td><td>n. 航道, 水路</td></tr>
 <tr><td>waterwheel</td><td>wãte̊rw𝕙ēel</td><td>water-wheel</td><td>wãte̊r-w𝕙ēel</td><td>n. 水轮, 水车, 辘轳</td></tr>
-<tr><td>waterworks</td><td>wãte̊rwo̊rks</td><td>water-works</td><td>wãte̊r-wo̊rks</td><td>n. 供水系统, 自来水厂, 泉, 哭泣</td></tr>
 <tr><td>watery</td><td>wãte̊rẏ</td><td>water-y</td><td>wãte̊r-ẏ</td><td>a. 含水的, 湿的<br>a. 淡而无味的</td></tr>
+<tr><td>watercooler</td><td>wãte̊rcoole̊r</td><td>water-cool-er</td><td>wãte̊r-cool-e̊r</td><td>n. 饮水机, 冷水器</td></tr>
 <tr><td>waterfowler</td><td>wãte̊rfòwle̊r</td><td>water-fowl-er</td><td>wãte̊r-fòwl-e̊r</td><td>n. 水禽猎人</td></tr>
 <tr><td>waterlogged</td><td>wãte̊rlogg𝕖d</td><td>water-logg-ed</td><td>wãte̊r-logg-𝕖d</td><td>a. 浸满水的, 涝的</td></tr>
+<tr><td>waterpower</td><td>wãte̊rpòwe̊r</td><td>water-pow-er</td><td>wãte̊r-pòw-e̊r</td><td>n. 水力, 水力发电</td></tr>
+<tr><td>watercolorist</td><td>wãte̊rcôlo̊rist</td><td>water-color-ist</td><td>wãte̊r-côlo̊r-ist</td><td>n. 水彩画家</td></tr>
 <tr><td>waterproofing</td><td>wãte̊rproofing</td><td>water-proof-ing</td><td>wãte̊r-proof-ing</td><td>n. 防水处理, 防水材料</td></tr>
 <tr><td>waterproofness</td><td>wãte̊rproofnėss</td><td>water-proof-ness</td><td>wãte̊r-proof-nėss</td><td>n. 防水性</td></tr>
 <tr><td>watermelon</td><td>wãte̊rmelo̊n</td><td>water-mel-on</td><td>wãte̊r-mel-o̊n</td><td>n. 西瓜</td></tr>
+<tr><td>watercourses</td><td>wãte̊rcōursėṡ</td><td>water-course-s</td><td>wãte̊r-cōursė-ṡ</td><td>n. 水道, 河道</td></tr>
 <tr><td>waters</td><td>wãte̊rṡ</td><td>wat-er-s</td><td>wãt-e̊r-ṡ</td><td></td></tr>
+<tr><td>waterworks</td><td>wãte̊rwo̊rks</td><td>water-work-s</td><td>wãte̊r-wo̊rk-s</td><td>n. 供水系统, 自来水厂, 泉, 哭泣</td></tr>
 <tr><td>dewatered</td><td>dēwãte̊r𝕖d</td><td>de-water-ed</td><td>dē-wãte̊r-𝕖d</td><td>v. 脱水, 去水 (dewater的过去式和过去分词)<br>a. 脱水的</td></tr>
 <tr><td>dewatering</td><td>dēwãte̊ring</td><td>de-water-ing</td><td>dē-wãte̊r-ing</td><td>n. 脱水</td></tr>
 <tr><td>overwater</td><td>ōve̊rwãte̊r</td><td>over-water</td><td>ōve̊r-wãte̊r</td><td>a. 水上的, 越过水域的</td></tr>
 <tr><td>underwater</td><td>ûnde̊rwãte̊r</td><td>under-water</td><td>ûnde̊r-wãte̊r</td><td>a. 水下的<br>adv. 在水下</td></tr>
-<tr><td>wastewater</td><td>wāst𝕖wãte̊r</td><td>waste-water</td><td>wāst𝕖-wãte̊r</td><td>n. 污水</td></tr>
 <tr><td>watt</td><td>wãtt</td><td>watt</td><td>wãtt</td><td>n. 瓦特(功率单位)</td></tr>
-<tr><td>wattle</td><td>wàttle</td><td>wattle</td><td>wàttle</td><td>n. 肉垂, 枝条编织物, 编篱<br>vt. 用编条编织</td></tr>
 <tr><td>wattage</td><td>wàttȧge</td><td>watt-age</td><td>wàtt-ȧge</td><td>n. 瓦数, 瓦特数</td></tr>
 <tr><td>gigawatt</td><td>gigåwãtt</td><td>giga-watt</td><td>gigå-wãtt</td><td>n. 吉瓦, 十亿瓦</td></tr>
-<tr><td>unwavering</td><td>ûnwāve̊ring</td><td>un-wav-er-ing</td><td>ûn-wāv-e̊r-ing</td><td>a. 不动摇的, 坚定的</td></tr>
-<tr><td>unwaveringly</td><td>ûnwāve̊ringlẏ</td><td>un-wav-er-ing-ly</td><td>ûn-wāv-e̊r-ing-lẏ</td><td>adv. 坚定不移地, 毫不动摇地</td></tr>
+<tr><td>wattle</td><td>wàttle</td><td>watt-le</td><td>wàtt-le</td><td>n. 肉垂, 枝条编织物, 编篱<br>vt. 用编条编织</td></tr>
 <tr><td>wave</td><td>wāve</td><td>wave</td><td>wāve</td><td>n. 波浪, 波动, 挥手<br>v. 挥手, 飘动, 波动</td></tr>
 <tr><td>waved</td><td>wāv𝕖d</td><td>wav-ed</td><td>wāv-𝕖d</td><td></td></tr>
 <tr><td>waver</td><td>wāve̊r</td><td>wav-er</td><td>wāv-e̊r</td><td>vi. 摇摆, 犹豫, 动摇</td></tr>
-<tr><td>wavery</td><td>wāve̊rẏ</td><td>wav-ery</td><td>wāv-e̊rẏ</td><td>a. 波动的, 摇摆的</td></tr>
 <tr><td>waveform</td><td>wāv𝕖form</td><td>wave-form</td><td>wāv𝕖-form</td><td>n. 波形</td></tr>
 <tr><td>wavefront</td><td>wāv𝕖frônt</td><td>wave-front</td><td>wāv𝕖-frônt</td><td>n. 波前, 波阵面</td></tr>
 <tr><td>waveguide</td><td>wāv𝕖guīde</td><td>wave-guide</td><td>wāv𝕖-guīde</td><td>n. 波导, 波导管</td></tr>
@@ -398,31 +397,29 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wavering</td><td>wāve̊ring</td><td>wav-er-ing</td><td>wāv-e̊r-ing</td><td>v. 摇摆, 犹豫 (waver的现在分词)<br>a. 摇摆的, 犹豫不决的</td></tr>
 <tr><td>wavefunction</td><td>wāv𝕖fûnctio̊n</td><td>wave-funct-ion</td><td>wāv𝕖-fûnct-io̊n</td><td>n. 波函数</td></tr>
 <tr><td>wavevector</td><td>wāv𝕖vecto̊r</td><td>wave-vect-or</td><td>wāv𝕖-vect-o̊r</td><td>n. 波矢</td></tr>
+<tr><td>wavery</td><td>wāve̊rẏ</td><td>wav-er-y</td><td>wāv-e̊r-ẏ</td><td>a. 波动的, 摇摆的</td></tr>
 <tr><td>microwave</td><td>mīcrōwāve</td><td>micro-wave</td><td>mīcrō-wāve</td><td>n. 微波, 微波炉<br>v. 用微波炉加热</td></tr>
 <tr><td>microwavable</td><td>mīcrōwāvåble</td><td>micro-wav-able</td><td>mīcrō-wāv-åble</td><td>a. 可微波加热的</td></tr>
 <tr><td>microwaveable</td><td>mīcrōwāv𝕖åble</td><td>micro-wave-able</td><td>mīcrō-wāv𝕖-åble</td><td>a. 可微波加热的</td></tr>
 <tr><td>microwaved</td><td>mīcrōwāv𝕖d</td><td>micro-wav-ed</td><td>mīcrō-wāv-𝕖d</td><td>v. 用微波炉加热</td></tr>
+<tr><td>unwavering</td><td>ûnwāve̊ring</td><td>un-wav-er-ing</td><td>ûn-wāv-e̊r-ing</td><td>a. 不动摇的, 坚定的</td></tr>
+<tr><td>unwaveringly</td><td>ûnwāve̊ringlẏ</td><td>un-wav-er-ing-ly</td><td>ûn-wāv-e̊r-ing-lẏ</td><td>adv. 坚定不移地, 毫不动摇地</td></tr>
 <tr><td>wax</td><td>wax</td><td>wax</td><td>wax</td><td>n. 蜡, 蜡状物<br>vi. 变大, 增加<br>vt. 给...上蜡</td></tr>
 <tr><td>waxed</td><td>wax𝕖ḋ</td><td>wax-ed</td><td>wax-𝕖ḋ</td><td>a. 上过蜡的, 防水的</td></tr>
 <tr><td>waxen</td><td>waxe̊n</td><td>wax-en</td><td>wax-e̊n</td><td>a. 蜡制的, 苍白的</td></tr>
 <tr><td>waxes</td><td>waxėṡ</td><td>wax-es</td><td>wax-ėṡ</td><td>n. 蜡(wax的复数)  vt. 给...上蜡</td></tr>
 <tr><td>waxing</td><td>waxing</td><td>wax-ing</td><td>wax-ing</td><td>n. 增大<br>a. (月亮)渐圆的</td></tr>
+<tr><td>waxwork</td><td>waxwo̊rk</td><td>wax-work</td><td>wax-wo̊rk</td><td>n. 蜡制品, 蜡像</td></tr>
 <tr><td>waxy</td><td>waxẏ</td><td>wax-y</td><td>wax-ẏ</td><td>a. 蜡制的, 苍白的</td></tr>
 <tr><td>way</td><td>wāy</td><td>way</td><td>wāy</td><td>n. 路, 方法, 方面, 习惯<br>adv. 远远地</td></tr>
 <tr><td>waylay</td><td>wāylāy</td><td>way-lay</td><td>wāy-lāy</td><td>vt. 埋伏, 伏击</td></tr>
 <tr><td>ways</td><td>wāyṡ</td><td>way-s</td><td>wāy-ṡ</td><td></td></tr>
-<tr><td>archway</td><td>àrchwāy</td><td>arch-way</td><td>àrch-wāy</td><td>n. 拱门, 拱道</td></tr>
 <tr><td>away</td><td>åwāy</td><td>a-way</td><td>å-wāy</td><td>adv. 离去, 在远处</td></tr>
 <tr><td>always</td><td>ãlwāyṡ</td><td>al-way-s</td><td>ãl-wāy-ṡ</td><td>adv. 总是, 始终</td></tr>
 <tr><td>byway</td><td>bȳwāy</td><td>by-way</td><td>bȳ-wāy</td><td>n. 旁道, 偏僻小路</td></tr>
-<tr><td>Norway</td><td>Norwāy</td><td>Nor-way</td><td>Nor-wāy</td><td>n. 挪威</td></tr>
 <tr><td>subway</td><td>sûbwāy</td><td>sub-way</td><td>sûb-wāy</td><td>n. 地铁</td></tr>
 <tr><td>subways</td><td>sûbwāyṡ</td><td>sub-way-s</td><td>sûb-wāy-ṡ</td><td></td></tr>
-<tr><td>three-way</td><td>thrēe-wāy</td><td>three-way</td><td>thrēe-wāy</td><td></td></tr>
-<tr><td>tollway</td><td>tōllwāy</td><td>toll-way</td><td>tōll-wāy</td><td>n. &lt;美&gt;收费公路</td></tr>
-<tr><td>three-ways</td><td>thrēe-wāyṡ</td><td>three-way-s</td><td>thrēe-wāy-ṡ</td><td></td></tr>
 <tr><td>underway</td><td>ûnde̊rwāy</td><td>under-way</td><td>ûnde̊r-wāy</td><td>a. 进行中的, 航行中的, 起步的</td></tr>
-<tr><td>carriageway</td><td>carriȧg𝕖wāy</td><td>carr-i-age-way</td><td>carr-i-ȧg𝕖-wāy</td><td>n. 车行道, 车道</td></tr>
 <tr><td>we</td><td>wē</td><td>we</td><td>wē</td><td>pron. 我们</td></tr>
 <tr><td>weak</td><td>wēak</td><td>weak</td><td>wēak</td><td>a. 弱的, 虚弱的, 无力的</td></tr>
 <tr><td>weaken</td><td>wēake̊n</td><td>weak-en</td><td>wēak-e̊n</td><td>vt. 削弱, 减弱<br>vi. 变弱</td></tr>
@@ -450,7 +447,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>weapons</td><td>wèapo̊nṡ</td><td>weap-on-s</td><td>wèap-o̊n-ṡ</td><td></td></tr>
 <tr><td>weaponized</td><td>wèapo̊nīz𝕖d</td><td>weap-on-iz-ed</td><td>wèap-o̊n-īz-𝕖d</td><td>v. 武器化</td></tr>
 <tr><td>weaponization</td><td>wèapo̊nīzātio̊n</td><td>weap-on-iz-at-ion</td><td>wèap-o̊n-īz-āt-io̊n</td><td>n. 武器化, 武器利用</td></tr>
-<tr><td>bioweapon</td><td>bīōwèapo̊n</td><td>bio-weapon</td><td>bīō-wèapo̊n</td><td>n. 生物武器</td></tr>
+<tr><td>bioweapon</td><td>bīōwèapo̊n</td><td>bio-weap-on</td><td>bīō-wèap-o̊n</td><td>n. 生物武器</td></tr>
 <tr><td>wear</td><td>weār</td><td>wear</td><td>weār</td><td>vt. 穿, 戴, 磨损<br>vi. 磨损, 耐用<br>n. 穿着, 磨损</td></tr>
 <tr><td>wearable</td><td>weāråble</td><td>wear-able</td><td>weār-åble</td><td>a. 可穿戴的<br>n. 可穿戴设备</td></tr>
 <tr><td>wearer</td><td>weāre̊r</td><td>wear-er</td><td>weār-e̊r</td><td>n. 穿用者</td></tr>
@@ -466,19 +463,20 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wore</td><td>wore</td><td>wore</td><td>wore</td><td></td></tr>
 <tr><td>worn</td><td>worn</td><td>worn</td><td>worn</td><td>a. 用旧的, 磨损的</td></tr>
 <tr><td>worn-out</td><td>worn-òut</td><td>worn-out</td><td>worn-òut</td><td>a. 磨破的, 穿旧的</td></tr>
-<tr><td>weasel</td><td>wēaṡe̊l</td><td>weasel</td><td>wēaṡe̊l</td><td>n. 鼬鼠, 狡猾的人, 告密者, 狡辩之辞<br>vi. 躲避, 告密</td></tr>
-<tr><td>weasely</td><td>wēaṡe̊lẏ</td><td>weasel-y</td><td>wēaṡe̊l-ẏ</td><td>a. 狡猾的, 黄鼠狼似的</td></tr>
+<tr><td>weasel</td><td>wēaṡe̊l</td><td>weas-el</td><td>wēaṡ-e̊l</td><td>n. 鼬鼠, 狡猾的人, 告密者, 狡辩之辞<br>vi. 躲避, 告密</td></tr>
+<tr><td>weasely</td><td>wēaṡe̊lẏ</td><td>weas-el-y</td><td>wēaṡ-e̊l-ẏ</td><td>a. 狡猾的, 黄鼠狼似的</td></tr>
 <tr><td>weather</td><td>wèaṫhe̊r</td><td>weath-er</td><td>wèaṫh-e̊r</td><td>n. 天气, 气象<br>vt. 经受住, 风化<br>vi. 风化, 受侵蚀</td></tr>
 <tr><td>weathered</td><td>wèaṫhe̊r𝕖d</td><td>weath-er-ed</td><td>wèaṫh-e̊r-𝕖d</td><td>a. 风化的, 受侵蚀的</td></tr>
 <tr><td>weathering</td><td>wèaṫhe̊ring</td><td>weath-er-ing</td><td>wèaṫh-e̊r-ing</td><td>n. 风化</td></tr>
+<tr><td>weatherman</td><td>wèaṫhe̊rman</td><td>weath-er-man</td><td>wèaṫh-e̊r-man</td><td>n. 气象员, 天气预报员</td></tr>
 <tr><td>weatherproof</td><td>wèaṫhe̊rproof</td><td>weath-er-proof</td><td>wèaṫh-e̊r-proof</td><td>a. 防风雨的<br>vt. 使防风雨</td></tr>
 <tr><td>weathers</td><td>wèaṫhe̊rṡ</td><td>weath-er-s</td><td>wèaṫh-e̊r-ṡ</td><td></td></tr>
 <tr><td>weathervane</td><td>wèaṫhe̊rvāne</td><td>weath-er-vane</td><td>wèaṫh-e̊r-vāne</td><td>n. 风向标</td></tr>
-<tr><td>interweaving</td><td>inte̊rwēaving</td><td>inter-weav-ing</td><td>inte̊r-wēav-ing</td><td>v. 交织, 编织</td></tr>
 <tr><td>weave</td><td>wēave</td><td>weave</td><td>wēave</td><td>vt. 编织, 交织<br>vi. 迂回行进<br>n. 编织式样</td></tr>
 <tr><td>weaver</td><td>wēave̊r</td><td>weav-er</td><td>wēav-e̊r</td><td>n. 织工</td></tr>
 <tr><td>weaving</td><td>wēaving</td><td>weav-ing</td><td>wēav-ing</td><td>n. 编织</td></tr>
 <tr><td>interweave</td><td>inte̊rwēave</td><td>inter-weave</td><td>inte̊r-wēave</td><td>v. 交织, 混杂</td></tr>
+<tr><td>interweaving</td><td>inte̊rwēaving</td><td>inter-weav-ing</td><td>inte̊r-wēav-ing</td><td>v. 交织, 编织</td></tr>
 <tr><td>interwoven</td><td>inte̊rwōve̊n</td><td>inter-wov-en</td><td>inte̊r-wōv-e̊n</td><td>a. 交织的, 混合的</td></tr>
 <tr><td>woven</td><td>wōve̊n</td><td>wov-en</td><td>wōv-e̊n</td><td>a. 编织的</td></tr>
 <tr><td>web</td><td>web</td><td>web</td><td>web</td><td>n. 网, 网络, 蛛网</td></tr>
@@ -504,8 +502,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>weddings</td><td>weddingṡ</td><td>wedd-ing-s</td><td>wedd-ing-ṡ</td><td></td></tr>
 <tr><td>unwed</td><td>ûnwed</td><td>un-wed</td><td>ûn-wed</td><td>a. 未婚的</td></tr>
 <tr><td>wedge</td><td>wedge</td><td>wedge</td><td>wedge</td><td>n. 楔子<br>vt. 楔入, 挤入</td></tr>
+<tr><td>wedgie</td><td>wedgie</td><td>wedg-ie</td><td>wedg-ie</td><td>n. 楔形后跟的女鞋</td></tr>
 <tr><td>wedge-shaped</td><td>wedge-shāp𝕖ḋ</td><td>wedge-shap-ed</td><td>wedge-shāp-𝕖ḋ</td><td>a. 楔形的</td></tr>
-<tr><td>wedgie</td><td>wedgie</td><td>wedgie</td><td>wedgie</td><td>n. 楔形后跟的女鞋</td></tr>
 <tr><td>wednesday</td><td>we𝕕n𝕖ṡdāy</td><td></td><td></td><td>n. 星期三</td></tr>
 <tr><td>wee</td><td>wēe</td><td>wee</td><td>wēe</td><td>a. 很小的, 微小的<br>n. 一点点</td></tr>
 <tr><td>weed</td><td>wēed</td><td>weed</td><td>wēed</td><td>n. 杂草, 野草<br>v. 除草</td></tr>
@@ -514,9 +512,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>weedless</td><td>wēedlėss</td><td>weed-less</td><td>wēed-lėss</td><td>a. 无杂草的</td></tr>
 <tr><td>weeds</td><td>wēedṡ</td><td>weed-s</td><td>wēed-ṡ</td><td></td></tr>
 <tr><td>weedy</td><td>wēedẏ</td><td>weed-y</td><td>wēed-ẏ</td><td>a. 杂草丛生的, 瘦弱的</td></tr>
-<tr><td>knapweed</td><td>𝕜napwēed</td><td>knap-weed</td><td>𝕜nap-wēed</td><td>n. 黑矢车菊</td></tr>
-<tr><td>ragweed</td><td>ragwēed</td><td>rag-weed</td><td>rag-wēed</td><td>n. 豚草</td></tr>
-<tr><td>jewelweed</td><td>jew̄e̊lwēed</td><td>jew-el-weed</td><td>jew̄-e̊l-wēed</td><td>n. 凤仙花</td></tr>
 <tr><td>week</td><td>wēek</td><td>week</td><td>wēek</td><td>n. 星期, 周</td></tr>
 <tr><td>weekday</td><td>wēekdāy</td><td>week-day</td><td>wēek-dāy</td><td>n. 工作日, 平日</td></tr>
 <tr><td>weekend</td><td>wēekend</td><td>week-end</td><td>wēek-end</td><td>n. 周末<br>vi. 度周末</td></tr>
@@ -534,9 +529,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>weeping</td><td>wēeping</td><td>weep-ing</td><td>wēep-ing</td><td>n. 哭泣<br>a. 哭泣的, 垂枝的</td></tr>
 <tr><td>weeps</td><td>wēeps</td><td>weep-s</td><td>wēep-s</td><td></td></tr>
 <tr><td>weepy</td><td>wēepẏ</td><td>weep-y</td><td>wēep-ẏ</td><td>a. 爱哭的, 伤感的</td></tr>
-<tr><td>weevil</td><td>wēevi̊l</td><td>weevil</td><td>wēevi̊l</td><td>n. 象鼻虫</td></tr>
+<tr><td>weevil</td><td>wēevi̊l</td><td>weev-il</td><td>wēev-i̊l</td><td>n. 象鼻虫</td></tr>
 <tr><td>weft</td><td>weft</td><td>weft</td><td>weft</td><td>n. 纬线, 纬纱</td></tr>
-<tr><td>wehrmacht</td><td>wè𝕙rmàc𝕙t</td><td>wehrmacht</td><td>wè𝕙rmàc𝕙t</td><td>n. 德国国防军（纳粹时期）</td></tr>
+<tr><td>wehrmacht</td><td>wè𝕙rmàc𝕙t</td><td>wehr-macht</td><td>wè𝕙r-màc𝕙t</td><td>n. 德国国防军（纳粹时期）</td></tr>
 <tr><td>weigh</td><td>wèi𝕘𝕙</td><td>weigh</td><td>wèi𝕘𝕙</td><td>vt. 称…重量, 衡量, 把…压下去, 考虑, 权衡, 锚住<br>vi. 有分量, 有意义, 称重量</td></tr>
 <tr><td>weight</td><td>wèi𝕘𝕙t</td><td>weight</td><td>wèi𝕘𝕙t</td><td>n. 重量, 体重, 重要性<br>vt. 加重量于</td></tr>
 <tr><td>weighed</td><td>wèi𝕘𝕙𝕖d</td><td>weigh-ed</td><td>wèi𝕘𝕙-𝕖d</td><td></td></tr>
@@ -552,16 +547,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>weightlessly</td><td>wèi𝕘𝕙tlėsslẏ</td><td>weight-less-ly</td><td>wèi𝕘𝕙t-lėss-lẏ</td><td>adv. 失重地</td></tr>
 <tr><td>weightiness</td><td>wèi𝕘𝕙tinėss</td><td>weight-i-ness</td><td>wèi𝕘𝕙t-i-nėss</td><td>n. 重, 沉重, 重要性</td></tr>
 <tr><td>weightlessness</td><td>wèi𝕘𝕙tlėssnėss</td><td>weight-less-ness</td><td>wèi𝕘𝕙t-lėss-nėss</td><td>n. 失重</td></tr>
-<tr><td>bantamweight</td><td>bantåmwèi𝕘𝕙t</td><td>bantam-weight</td><td>bantåm-wèi𝕘𝕙t</td><td>n. 最轻量级拳击手</td></tr>
-<tr><td>cruiserweight</td><td>crūiṡe̊rwèi𝕘𝕙t</td><td>cruiser-weight</td><td>crūiṡe̊r-wèi𝕘𝕙t</td><td>n. 轻重量级, 轻重量级拳击手</td></tr>
-<tr><td>deadweight</td><td>dèadwèi𝕘𝕙t</td><td>dead-weight</td><td>dèad-wèi𝕘𝕙t</td><td>n. 死重, 重负</td></tr>
-<tr><td>lightweight</td><td>lī𝕘𝕙twèi𝕘𝕙t</td><td>light-weight</td><td>lī𝕘𝕙t-wèi𝕘𝕙t</td><td>n. 轻量级, 无足轻重的人<br>a. 轻量的</td></tr>
+<tr><td>counterweight</td><td>còunte̊rwèi𝕘𝕙t</td><td>counter-weight</td><td>còunte̊r-wèi𝕘𝕙t</td><td>n. 平衡物, 配重</td></tr>
 <tr><td>overweight</td><td>ōve̊rwèi𝕘𝕙t</td><td>over-weight</td><td>ōve̊r-wèi𝕘𝕙t</td><td>a. 超重的, 过重的<br>n. 超重</td></tr>
 <tr><td>underweight</td><td>ûnde̊rwèi𝕘𝕙t</td><td>under-weight</td><td>ûnde̊r-wèi𝕘𝕙t</td><td>a. 重量不足的, 偏瘦的<br>n. 重量不足</td></tr>
 <tr><td>unweighted</td><td>ûnwèi𝕘𝕙tėd</td><td>un-weight-ed</td><td>ûn-wèi𝕘𝕙t-ėd</td><td>a. 未加权的, 无加权的</td></tr>
-<tr><td>welterweight</td><td>welte̊rwèi𝕘𝕙t</td><td>welter-weight</td><td>welte̊r-wèi𝕘𝕙t</td><td>n. 次中量级拳击手, 次中量级摔跤运动员</td></tr>
-<tr><td>counterweight</td><td>còunte̊rwèi𝕘𝕙t</td><td>count-er-weight</td><td>còunt-e̊r-wèi𝕘𝕙t</td><td>n. 平衡物, 配重</td></tr>
-<tr><td>middleweight</td><td>middl𝕖wèi𝕘𝕙t</td><td>midd-le-weight</td><td>midd-l𝕖-wèi𝕘𝕙t</td><td>n. 中量级拳击选手</td></tr>
 <tr><td>weird</td><td>wēird</td><td>weird</td><td>wēird</td><td>a. 奇怪的, 诡异的, 不寻常的</td></tr>
 <tr><td>weirder</td><td>weirde̊r</td><td>weird-er</td><td>weird-e̊r</td><td></td></tr>
 <tr><td>weirdest</td><td>weirdėst</td><td>weird-est</td><td>weird-ėst</td><td></td></tr>
@@ -590,10 +579,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>welsh</td><td>welsh</td><td>welsh</td><td>welsh</td><td>a. 威尔士的<br>n. 威尔士人</td></tr>
 <tr><td>welt</td><td>welt</td><td>welt</td><td>welt</td><td>n. 贴边, 鞭痕<br>vt. 加贴边, 鞭打</td></tr>
 <tr><td>welter</td><td>welte̊r</td><td>welt-er</td><td>welt-e̊r</td><td>vi. 翻滚, 沉溺<br>n. 混乱, 翻滚</td></tr>
+<tr><td>welterweight</td><td>welte̊rwèi𝕘𝕙t</td><td>welt-er-weight</td><td>welt-e̊r-wèi𝕘𝕙t</td><td>n. 次中量级拳击手, 次中量级摔跤运动员</td></tr>
 <tr><td>wen</td><td>wen</td><td>wen</td><td>wen</td><td>n. 粉瘤, 皮脂囊肿</td></tr>
 <tr><td>wench</td><td>wench</td><td>wench</td><td>wench</td><td>n. 少女, 乡下姑娘, 妓女<br>vi. 嫖妓</td></tr>
 <tr><td>wend</td><td>wend</td><td>wend</td><td>wend</td><td>vi. 行, 走, 前往</td></tr>
-<tr><td>werewolf</td><td>wèrewõlf</td><td>were-wolf</td><td>wère-wõlf</td><td>n. 狼人, 豺狼般的人</td></tr>
 <tr><td>wesleyan</td><td>weṡlėyån</td><td>wesley-an</td><td>weṡlėy-ån</td><td>a. 卫斯理宗的<br>n. 卫斯理宗信徒</td></tr>
 <tr><td>west</td><td>west</td><td>west</td><td>west</td><td>n. 西方, 西部<br>a. 西方的, 向西的<br>adv. 向西方</td></tr>
 <tr><td>western</td><td>weste̊rn</td><td>west-ern</td><td>west-e̊rn</td><td>n. 西部片, 西方人<br>a. 西方的, 西部的</td></tr>
@@ -614,6 +603,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wetting</td><td>wetting</td><td>wett-ing</td><td>wett-ing</td><td>n. 弄湿, 润湿</td></tr>
 <tr><td>wetly</td><td>wetlẏ</td><td>wet-ly</td><td>wet-lẏ</td><td>adv. 潮湿地, 有湿气地</td></tr>
 <tr><td>wetness</td><td>wetnėss</td><td>wet-ness</td><td>wet-nėss</td><td>n. 湿润, 潮湿</td></tr>
+<tr><td>wetware</td><td>wetwāre</td><td>wet-ware</td><td>wet-wāre</td><td>n. 湿件, 人脑</td></tr>
 <tr><td>bellwether</td><td>bellweṫhe̊r</td><td>bell-wether</td><td>bell-weṫhe̊r</td><td>n. 领头羊, 领导者</td></tr>
 <tr><td>whack</td><td>w𝕙ack</td><td>whack</td><td>w𝕙ack</td><td>n. 重击<br>vt. 猛击, 重打</td></tr>
 <tr><td>whacked</td><td>w𝕙ack𝕖ḋ</td><td>whack-ed</td><td>w𝕙ack-𝕖ḋ</td><td>v. 重击 (whack的过去式)<br>a. 疲惫不堪的</td></tr>
@@ -625,6 +615,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>whaler</td><td>w𝕙āle̊r</td><td>whal-er</td><td>w𝕙āl-e̊r</td><td>n. 捕鲸者, 捕鲸船</td></tr>
 <tr><td>whaling</td><td>w𝕙āling</td><td>whal-ing</td><td>w𝕙āl-ing</td><td>n. 捕鲸</td></tr>
 <tr><td>whales</td><td>w𝕙āl𝕖ṡ</td><td>whale-s</td><td>w𝕙āl𝕖-ṡ</td><td></td></tr>
+<tr><td>narwhal</td><td>nàrw𝕙ål</td><td>nar-whal</td><td>nàr-w𝕙ål</td><td>n. 独角鲸, 一角鲸</td></tr>
 <tr><td>wham</td><td>w𝕙am</td><td>wham</td><td>w𝕙am</td><td>n. 重击声<br>v. 重打</td></tr>
 <tr><td>whammy</td><td>w𝕙ammẏ</td><td>whamm-y</td><td>w𝕙amm-ẏ</td><td>n. 晦气, 打击</td></tr>
 <tr><td>whap</td><td>whap</td><td>whap</td><td>whap</td><td>v. 重击, 打<br>n. 重击</td></tr>
@@ -638,7 +629,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wheatgrass</td><td>w𝕙ēatgràss</td><td>wheat-grass</td><td>w𝕙ēat-gràss</td><td>n. 麦草, 冰草</td></tr>
 <tr><td>whee</td><td>whēe</td><td>whee</td><td>whēe</td><td>int. (表示兴奋)嘿, 哇</td></tr>
 <tr><td>wheedle</td><td>whēedle</td><td>wheed-le</td><td>whēed-le</td><td>vt. 以甜言蜜语诱惑<br>vi. 哄骗</td></tr>
-<tr><td>wheedling</td><td>whēedling</td><td>wheed-ling</td><td>whēed-ling</td><td>v. 骗取（某物）, 哄骗（某人干某事）( wheedle的现在分词 )</td></tr>
+<tr><td>wheedling</td><td>whēedling</td><td>wheed-l-ing</td><td>whēed-l-ing</td><td>v. 骗取（某物）, 哄骗（某人干某事）( wheedle的现在分词 )</td></tr>
 <tr><td>wheel</td><td>whēel</td><td>wheel</td><td>whēel</td><td>n. 轮子, 车轮, 方向盘<br>v. 旋转, 转弯</td></tr>
 <tr><td>wheelbarrow</td><td>w𝕙ēelbarrōw</td><td>wheel-barrow</td><td>w𝕙ēel-barrōw</td><td>n. 手推车, 独轮车</td></tr>
 <tr><td>wheelbase</td><td>w𝕙ēelbāse</td><td>wheel-base</td><td>w𝕙ēel-bāse</td><td>n. 轴距</td></tr>
@@ -651,7 +642,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wheelset</td><td>w𝕙ēelset</td><td>wheel-set</td><td>w𝕙ēel-set</td><td>n. 轮对, 轮组</td></tr>
 <tr><td>wheelwright</td><td>whēel𝕨rī𝕘𝕙t</td><td>wheel-wright</td><td>whēel-𝕨rī𝕘𝕙t</td><td>n. 车轮修造人, 车匠</td></tr>
 <tr><td>wheelchairs</td><td>w𝕙ēelchāirṡ</td><td>wheel-chair-s</td><td>w𝕙ēel-chāir-ṡ</td><td></td></tr>
-<tr><td>cartwheel</td><td>càrtw𝕙ēel</td><td>cart-wheel</td><td>càrt-w𝕙ēel</td><td>n. 侧翻筋斗, 车轮</td></tr>
 <tr><td>wheeze</td><td>w𝕙ēeze</td><td>wheeze</td><td>w𝕙ēeze</td><td>vi. 喘息, 哮鸣<br>n. 喘息声, 哮喘</td></tr>
 <tr><td>wheezing</td><td>w𝕙ēezing</td><td>wheez-ing</td><td>w𝕙ēez-ing</td><td>a. 喘息的, 气喘的</td></tr>
 <tr><td>wheezy</td><td>whēezẏ</td><td>wheez-y</td><td>whēez-ẏ</td><td>a. 气喘的, 喘息的</td></tr>
@@ -674,7 +664,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>whereupon</td><td>w𝕙èr𝕖ůpon</td><td>where-up-on</td><td>w𝕙èr𝕖-ůp-on</td><td>conj. 因此, 于是</td></tr>
 <tr><td>whereabouts</td><td>w𝕙èr𝕖åbòuts</td><td>where-ab-out-s</td><td>w𝕙èr𝕖-åb-òut-s</td><td>n. 下落, 所在之处<br>adv. 在何处</td></tr>
 <tr><td>nowhere</td><td>nōw𝕙ère</td><td>no-where</td><td>nō-w𝕙ère</td><td>adv. 无处, 到处都无</td></tr>
-<tr><td>wherry</td><td>wherrẏ</td><td>wherry</td><td>wherrẏ</td><td>n. 小划艇, 摆渡船</td></tr>
+<tr><td>wherry</td><td>wherrẏ</td><td>wherr-y</td><td>wherr-ẏ</td><td>n. 小划艇, 摆渡船</td></tr>
 <tr><td>whet</td><td>w𝕙et</td><td>whet</td><td>w𝕙et</td><td>vt. 磨快, 刺激</td></tr>
 <tr><td>whetstone</td><td>w𝕙etstōne</td><td>whet-stone</td><td>w𝕙et-stōne</td><td>n. 磨石</td></tr>
 <tr><td>whether</td><td>w𝕙eṫhe̊r</td><td>wheth-er</td><td>w𝕙eṫh-e̊r</td><td>conj. 是否, 不论</td></tr>
@@ -694,8 +684,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>whimsy</td><td>w𝕙imṡẏ</td><td>whim-s-y</td><td>w𝕙im-ṡ-ẏ</td><td>n. 怪念头, 反复无常</td></tr>
 <tr><td>whimsical</td><td>w𝕙imṡicål</td><td>whim-s-ic-al</td><td>w𝕙im-ṡ-ic-ål</td><td>a. 异想天开的, 古怪的</td></tr>
 <tr><td>whimsically</td><td>w𝕙imṡicållẏ</td><td>whim-s-ic-al-ly</td><td>w𝕙im-ṡ-ic-ål-lẏ</td><td>adv. 异想天开地, 古怪地</td></tr>
-<tr><td>whimper</td><td>w𝕙impe̊r</td><td>whimper</td><td>w𝕙impe̊r</td><td>v. 呜咽, 抽泣<br>n. 呜咽声, 抱怨</td></tr>
-<tr><td>whimpering</td><td>w𝕙impe̊ring</td><td>whimper-ing</td><td>w𝕙impe̊r-ing</td><td>v. 啜泣, 呜咽</td></tr>
+<tr><td>whimper</td><td>w𝕙impe̊r</td><td>whimp-er</td><td>w𝕙imp-e̊r</td><td>v. 呜咽, 抽泣<br>n. 呜咽声, 抱怨</td></tr>
+<tr><td>whimpering</td><td>w𝕙impe̊ring</td><td>whimp-er-ing</td><td>w𝕙imp-e̊r-ing</td><td>v. 啜泣, 呜咽</td></tr>
 <tr><td>whine</td><td>w𝕙īne</td><td>whine</td><td>w𝕙īne</td><td>n. 哀鸣, 抱怨<br>vi. 哀诉, 发呜呜声</td></tr>
 <tr><td>whined</td><td>w𝕙īn𝕖d</td><td>whin-ed</td><td>w𝕙īn-𝕖d</td><td></td></tr>
 <tr><td>whiner</td><td>w𝕙īne̊r</td><td>whin-er</td><td>w𝕙īn-e̊r</td><td>n. 爱抱怨的人</td></tr>
@@ -705,10 +695,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>whiny</td><td>w𝕙īnẏ</td><td>whin-y</td><td>w𝕙īn-ẏ</td><td>a. 爱抱怨的, 好发牢骚的</td></tr>
 <tr><td>whinny</td><td>whinnẏ</td><td>whinn-y</td><td>whinn-ẏ</td><td>n. 马嘶声<br>vi. 嘶鸣</td></tr>
 <tr><td>whip</td><td>whip</td><td>whip</td><td>whip</td><td>n. 鞭子<br>vt. 鞭打, 搅拌</td></tr>
+<tr><td>whup</td><td>w𝕙ûp</td><td>whup</td><td>w𝕙ûp</td><td>v. 痛打, 大胜</td></tr>
 <tr><td>whipped</td><td>w𝕙ipp𝕖ḋ</td><td>whipp-ed</td><td>w𝕙ipp-𝕖ḋ</td><td>a. 遭鞭打的, 被击败的</td></tr>
 <tr><td>whipper</td><td>w𝕙ippe̊r</td><td>whipp-er</td><td>w𝕙ipp-e̊r</td><td>n. 鞭打者；抽打者；似用鞭子抽打者</td></tr>
 <tr><td>whippet</td><td>w𝕙ippėt</td><td>whipp-et</td><td>w𝕙ipp-ėt</td><td>n. 惠比特犬（赛跑用小狗）</td></tr>
-<tr><td>whooped</td><td>w𝕙oop𝕖ḋ</td><td>whoop-ed</td><td>w𝕙oop-𝕖ḋ</td><td></td></tr>
 <tr><td>whupped</td><td>w𝕙ûpp𝕖ḋ</td><td>whupp-ed</td><td>w𝕙ûpp-𝕖ḋ</td><td></td></tr>
 <tr><td>whipping</td><td>w𝕙ipping</td><td>whipp-ing</td><td>w𝕙ipp-ing</td><td>n. 鞭打, 笞刑</td></tr>
 <tr><td>whupping</td><td>w𝕙ûpping</td><td>whupp-ing</td><td>w𝕙ûpp-ing</td><td></td></tr>
@@ -719,6 +709,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>whups</td><td>w𝕙ûps</td><td>whup-s</td><td>w𝕙ûp-s</td><td></td></tr>
 <tr><td>whippy</td><td>whippẏ</td><td>whipp-y</td><td>whipp-ẏ</td><td>a. 柔韧的, 有弹性的</td></tr>
 <tr><td>whippersnapper</td><td>whippe̊rsnappe̊r</td><td>whipp-er-snapp-er</td><td>whipp-e̊r-snapp-e̊r</td><td>n. 傲慢的家伙, 妄自尊大的小人物</td></tr>
+<tr><td>whippoorwill</td><td>whippoorwill</td><td>whip-poor-will</td><td>whip-poor-will</td><td>n. 北美夜鹰</td></tr>
 <tr><td>whir</td><td>whi̊r</td><td>whir</td><td>whi̊r</td><td>n. 呼呼声, 飕飕声<br>vi. 作呼呼声</td></tr>
 <tr><td>whirr</td><td>whi̊rr</td><td>whirr</td><td>whi̊rr</td><td>n. 呼呼声, 嗡嗡声<br>v. 呼呼作响</td></tr>
 <tr><td>whirring</td><td>whi̊rring</td><td>whirr-ing</td><td>whi̊rr-ing</td><td>v. 呼呼作声(whir的现在分词)<br>a. 呼呼作响的</td></tr>
@@ -743,9 +734,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>whispery</td><td>whispe̊rẏ</td><td>whisp-er-y</td><td>whisp-e̊r-ẏ</td><td>a. 轻声的, 细语的</td></tr>
 <tr><td>whist</td><td>whist</td><td>whist</td><td>whist</td><td>n. 惠斯特牌戏</td></tr>
 <tr><td>whistle</td><td>whis𝕥le</td><td>whist-le</td><td>whis𝕥-le</td><td>v. 吹口哨, 鸣笛<br>n. 口哨, 汽笛</td></tr>
-<tr><td>whistling</td><td>w𝕙is𝕥ling</td><td>whist-ling</td><td>w𝕙is𝕥-ling</td><td>n. 吹口哨, 鸣笛</td></tr>
 <tr><td>whistled</td><td>w𝕙is𝕥l𝕖d</td><td>whist-l-ed</td><td>w𝕙is𝕥-l-𝕖d</td><td></td></tr>
-<tr><td>whistler</td><td>w𝕙is𝕥le̊r</td><td>whist-le-r</td><td>w𝕙is𝕥-le̊-r</td><td>n. 吹口哨的人, 啸声器</td></tr>
+<tr><td>whistler</td><td>w𝕙is𝕥le̊r</td><td>whist-l-er</td><td>w𝕙is𝕥-l-e̊r</td><td>n. 吹口哨的人, 啸声器</td></tr>
+<tr><td>whistling</td><td>w𝕙is𝕥ling</td><td>whist-l-ing</td><td>w𝕙is𝕥-l-ing</td><td>n. 吹口哨, 鸣笛</td></tr>
 <tr><td>whistles</td><td>w𝕙is𝕥l𝕖ṡ</td><td>whist-le-s</td><td>w𝕙is𝕥-l𝕖-ṡ</td><td></td></tr>
 <tr><td>whistleblower</td><td>whis𝕥l𝕖blōwe̊r</td><td>whist-le-blow-er</td><td>whis𝕥-l𝕖-blōw-e̊r</td><td>n. 告密者, 揭发者</td></tr>
 <tr><td>whit</td><td>w𝕙it</td><td>whit</td><td>w𝕙it</td><td>n. 一点点, 丝毫</td></tr>
@@ -784,9 +775,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>whomsoever</td><td>𝕨hõmsōeve̊r</td><td>whom-so-ever</td><td>𝕨hõm-sō-eve̊r</td><td>pron. 无论谁(宾格)</td></tr>
 <tr><td>whosoever</td><td>𝕨hõsōeve̊r</td><td>who-so-ever</td><td>𝕨hõ-sō-eve̊r</td><td>pron. 不管是谁, 无论是谁</td></tr>
 <tr><td>whodunit</td><td>𝕨hõdûnit</td><td>who-dun-it</td><td>𝕨hõ-dûn-it</td><td>n. 侦探小说, 推理作品</td></tr>
-<tr><td>whoops</td><td>w𝕙oops</td><td>who-op-s</td><td>w𝕙o-op-s</td><td>int. 哎呀(表示小错误或意外)</td></tr>
 <tr><td>whoa</td><td>w𝕙ōa</td><td>whoa</td><td>w𝕙ōa</td><td>int. 惊叹声, 停止</td></tr>
-<tr><td>wholistic</td><td>𝕨ho̊listic</td><td>whol-ist-ic</td><td>𝕨ho̊l-ist-ic</td><td>a. 整体的, 全盘的</td></tr>
 <tr><td>whole</td><td>𝕨hōle</td><td>whole</td><td>𝕨hōle</td><td>a. 完整的, 全部的, 整体的<br>n. 全部, 整体</td></tr>
 <tr><td>wholly</td><td>𝕨hōllẏ</td><td>whol-ly</td><td>𝕨hōl-lẏ</td><td>adv. 完全地, 全部, 统统</td></tr>
 <tr><td>wholeness</td><td>𝕨hōl𝕖nėss</td><td>whole-ness</td><td>𝕨hōl𝕖-nėss</td><td>n. 全体, 一切, 完全</td></tr>
@@ -794,14 +783,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wholesome</td><td>𝕨hōl𝕖so̊me</td><td>whole-some</td><td>𝕨hōl𝕖-so̊me</td><td>a. 有益健康的, 健全的</td></tr>
 <tr><td>wholehearted</td><td>𝕨hōl𝕖h𝕖àrtėd</td><td>whole-heart-ed</td><td>𝕨hōl𝕖-h𝕖àrt-ėd</td><td>a. 一心一意的, 诚恳的</td></tr>
 <tr><td>wholesaler</td><td>𝕨hōl𝕖sāle̊r</td><td>whole-sal-er</td><td>𝕨hōl𝕖-sāl-e̊r</td><td>n. 批发商</td></tr>
+<tr><td>wholistic</td><td>𝕨ho̊listic</td><td>whol-ist-ic</td><td>𝕨ho̊l-ist-ic</td><td>a. 整体的, 全盘的</td></tr>
 <tr><td>wholesomeness</td><td>𝕨hōl𝕖sôm𝕖nėss</td><td>whole-some-ness</td><td>𝕨hōl𝕖-sôm𝕖-nėss</td><td>n. 有益健康, 卫生</td></tr>
 <tr><td>wholly-owned</td><td></td><td>whol-ly-own-ed</td><td></td><td>a. 全资的</td></tr>
 <tr><td>wholeheartedly</td><td>𝕨hōl𝕖h𝕖àrtėdlẏ</td><td>whole-heart-ed-ly</td><td>𝕨hōl𝕖-h𝕖àrt-ėd-lẏ</td><td>adv. 全心全意地, 全神贯注地</td></tr>
 <tr><td>unwholesome</td><td>ûn𝕨hōl𝕖sôme</td><td>un-whole-some</td><td>ûn-𝕨hōl𝕖-sôme</td><td>a. 不卫生的, 有害的</td></tr>
 <tr><td>whoo</td><td>w𝕙oo</td><td>whoo</td><td>w𝕙oo</td><td>int. 呼, 喔</td></tr>
 <tr><td>whoop</td><td>w𝕙oop</td><td>whoop</td><td>w𝕙oop</td><td>n. 大叫, 呐喊<br>v. 叫喊, 高呼</td></tr>
+<tr><td>whooped</td><td>w𝕙oop𝕖ḋ</td><td>whoop-ed</td><td>w𝕙oop-𝕖ḋ</td><td></td></tr>
 <tr><td>whoopee</td><td>w𝕙oopēe</td><td>whoop-ee</td><td>w𝕙oop-ēe</td><td>int. 哈哈!<br>n. 喧闹, 狂欢</td></tr>
 <tr><td>whooping</td><td>w𝕙ooping</td><td>whoop-ing</td><td>w𝕙oop-ing</td><td>v. 呼喊, 大叫<br>a. 带咳嗽声的</td></tr>
+<tr><td>whoops</td><td>w𝕙oops</td><td>whoops</td><td>w𝕙oops</td><td>int. 哎呀(表示小错误或意外)</td></tr>
 <tr><td>whoosh</td><td>w𝕙oosh</td><td>whoosh</td><td>w𝕙oosh</td><td>v. 嗖嗖地飞快移动<br>n. 飞快移动</td></tr>
 <tr><td>whooshing</td><td>w𝕙ooshing</td><td>whoosh-ing</td><td>w𝕙oosh-ing</td><td>v. 呼啸而过</td></tr>
 <tr><td>whop</td><td>w𝕙op</td><td>whop</td><td>w𝕙op</td><td>v. 重击, 打败</td></tr>
@@ -812,7 +804,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>whorl</td><td>w𝕙orl</td><td>whorl</td><td>w𝕙orl</td><td>n. 螺旋状物, 轮生体</td></tr>
 <tr><td>whorled</td><td>w𝕙orl𝕖d</td><td>whorl-ed</td><td>w𝕙orl-𝕖d</td><td>a. 螺旋的, 轮生的</td></tr>
 <tr><td>whump</td><td>w𝕙ûmp</td><td>whump</td><td>w𝕙ûmp</td><td>n. 砰的一声<br>v. 重击</td></tr>
-<tr><td>whup</td><td>w𝕙ûp</td><td>whup</td><td>w𝕙ûp</td><td>v. 痛打, 大胜</td></tr>
 <tr><td>why</td><td>w𝕙ȳ</td><td>why</td><td>w𝕙ȳ</td><td>adv. 为什么<br>n. 原因, 理由</td></tr>
 <tr><td>wick</td><td>wick</td><td>wick</td><td>wick</td><td>n. 灯芯</td></tr>
 <tr><td>wicked</td><td>wickėd</td><td>wick-ed</td><td>wick-ėd</td><td>a. 邪恶的, 坏的, 淘气的</td></tr>
@@ -836,9 +827,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>width</td><td>width</td><td>wid-th</td><td>wid-th</td><td>n. 宽度, 广度, 幅</td></tr>
 <tr><td>widened</td><td>wīde̊n𝕖d</td><td>wid-en-ed</td><td>wīd-e̊n-𝕖d</td><td>v. 加宽, 变宽</td></tr>
 <tr><td>widening</td><td>wīde̊ning</td><td>wid-en-ing</td><td>wīd-e̊n-ing</td><td>n. 加宽, 扩展</td></tr>
-<tr><td>metrowide</td><td>metrōwīde</td><td>metro-wide</td><td>metrō-wīde</td><td>a. 全都市区的</td></tr>
-<tr><td>countrywide</td><td>côuntrẏwīde</td><td>countr-y-wide</td><td>côuntr-ẏ-wīde</td><td>a. 全国范围的</td></tr>
-<tr><td>nationwide</td><td>nātio̊nwīde</td><td>nat-ion-wide</td><td>nāt-io̊n-wīde</td><td>a. 全国性的<br>adv. 在全国范围内</td></tr>
 <tr><td>widget</td><td>widgėt</td><td>widget</td><td>widgėt</td><td>n. 小器具, 小部件</td></tr>
 <tr><td>wield</td><td>wiēld</td><td>wield</td><td>wiēld</td><td>vt. 挥舞, 运用</td></tr>
 <tr><td>wielder</td><td>wiēlde̊r</td><td>wield-er</td><td>wiēld-e̊r</td><td>n. 行使者</td></tr>
@@ -851,19 +839,19 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>ex-wife</td><td>ex-wīfe</td><td>ex-wife</td><td>ex-wīfe</td><td></td></tr>
 <tr><td>ex-wives</td><td>ex-wīv𝕖ṡ</td><td>ex-wiv-es</td><td>ex-wīv-𝕖ṡ</td><td></td></tr>
 <tr><td>midwife</td><td>midwīfe</td><td>mid-wife</td><td>mid-wīfe</td><td>n. 助产士, 接生婆</td></tr>
+<tr><td>midwifery</td><td>midwife̊rẏ</td><td>mid-wif-ery</td><td>mid-wif-e̊rẏ</td><td>n. 助产术, 产科学</td></tr>
 <tr><td>wiffle</td><td>wiffle</td><td>wiff-le</td><td>wiff-le</td><td>v. 轻轻吹气<br>n. 一丝, 一缕</td></tr>
 <tr><td>wig</td><td>wig</td><td>wig</td><td>wig</td><td>n. 假发</td></tr>
-<tr><td>wiggler</td><td>wiggle̊r</td><td>wiggl-er</td><td>wiggl-e̊r</td><td>n. 蠕动者, 孑孓(蚊子幼虫)</td></tr>
-<tr><td>wiggle</td><td>wiggle</td><td>wigg-le</td><td>wigg-le</td><td>v. 摆动, 扭动<br>n. 摆动</td></tr>
-<tr><td>wiggling</td><td>wiggling</td><td>wigg-ling</td><td>wigg-ling</td><td>v. 扭动, 摆动 (wiggle的现在分词)</td></tr>
-<tr><td>wiggly</td><td>wigglẏ</td><td>wigg-ly</td><td>wigg-lẏ</td><td>a. 左右摇摆的, 蠕动的, 起伏的</td></tr>
 <tr><td>wigs</td><td>wigṡ</td><td>wig-s</td><td>wig-ṡ</td><td></td></tr>
-<tr><td>wigwag</td><td>wigwag</td><td>wig-wag</td><td>wig-wag</td><td>v. 摇动, 摆动</td></tr>
-<tr><td>wigwam</td><td>wigwam</td><td>wig-wam</td><td>wig-wam</td><td>n. 活动棚屋, 简陋小屋</td></tr>
 <tr><td>wiggy</td><td>wiggẏ</td><td>wigg-y</td><td>wigg-ẏ</td><td>a. 疯疯癫癫的, 古怪的</td></tr>
 <tr><td>bigwig</td><td>bigwig</td><td>big-wig</td><td>big-wig</td><td>n. 要人, 大亨</td></tr>
 <tr><td>widgeon</td><td>widg𝕖o̊n</td><td>widge-on</td><td>widg𝕖-o̊n</td><td>n. 野鸭, 赤颈凫</td></tr>
 <tr><td>wigeon</td><td>wig𝕖o̊n</td><td>wige-on</td><td>wig𝕖-o̊n</td><td>n. 赤颈鸭, 野鸭</td></tr>
+<tr><td>wiggle</td><td>wiggle</td><td>wigg-le</td><td>wigg-le</td><td>v. 摆动, 扭动<br>n. 摆动</td></tr>
+<tr><td>wiggler</td><td>wiggle̊r</td><td>wigg-l-er</td><td>wigg-l-e̊r</td><td>n. 蠕动者, 孑孓(蚊子幼虫)</td></tr>
+<tr><td>wiggling</td><td>wiggling</td><td>wigg-l-ing</td><td>wigg-l-ing</td><td>v. 扭动, 摆动 (wiggle的现在分词)</td></tr>
+<tr><td>wiggly</td><td>wigglẏ</td><td>wigg-l-y</td><td>wigg-l-ẏ</td><td>a. 左右摇摆的, 蠕动的, 起伏的</td></tr>
+<tr><td>wigwam</td><td>wigwam</td><td>wigwam</td><td>wigwam</td><td>n. 活动棚屋, 简陋小屋</td></tr>
 <tr><td>wiki</td><td>wiki</td><td>wiki</td><td>wiki</td><td>n. 维基, 百科网站</td></tr>
 <tr><td>wild</td><td>wīld</td><td>wild</td><td>wīld</td><td>a. 野生的, 野蛮的, 狂热的<br>n. 荒野</td></tr>
 <tr><td>WildAid</td><td></td><td>Wild-Aid</td><td></td><td>n. 野生救援(环保组织)</td></tr>
@@ -893,7 +881,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>willful</td><td>willfůl</td><td>will-ful</td><td>will-fůl</td><td>a. 故意的, 任性的, 固执的</td></tr>
 <tr><td>willing</td><td>willing</td><td>will-ing</td><td>will-ing</td><td>a. 乐意的, 自愿的</td></tr>
 <tr><td>willy-nilly</td><td>willẏ-nillẏ</td><td>willy-nilly</td><td>willẏ-nillẏ</td><td>a. 不可避免的, 不管愿不愿意的</td></tr>
-<tr><td>willow</td><td>willōw</td><td>will-ow</td><td>will-ōw</td><td>n. 柳树</td></tr>
 <tr><td>wills</td><td>willṡ</td><td>will-s</td><td>will-ṡ</td><td></td></tr>
 <tr><td>willpower</td><td>willpòwe̊r</td><td>will-pow-er</td><td>will-pòw-e̊r</td><td>n. 毅力, 意志力</td></tr>
 <tr><td>wilfully</td><td>wilfůllẏ</td><td>wil-ful-ly</td><td>wil-fůl-lẏ</td><td>adv. 任性固执地; 蓄意地</td></tr>
@@ -901,12 +888,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>willingly</td><td>willinglẏ</td><td>will-ing-ly</td><td>will-ing-lẏ</td><td>adv. 自愿地, 欣然地</td></tr>
 <tr><td>willfulness</td><td>willfůlnėss</td><td>will-ful-ness</td><td>will-fůl-nėss</td><td>n. 任性；故意</td></tr>
 <tr><td>willingness</td><td>willingnėss</td><td>will-ing-ness</td><td>will-ing-nėss</td><td>n. 乐意, 愿意</td></tr>
-<tr><td>willowy</td><td>willōwẏ</td><td>will-ow-y</td><td>will-ōw-ẏ</td><td>a. 像柳树的, 苗条的, 柔软的, 优雅的</td></tr>
 <tr><td>unwilling</td><td>ûnwilling</td><td>un-will-ing</td><td>ûn-will-ing</td><td>a. 不愿意的, 勉强的</td></tr>
 <tr><td>unwillingly</td><td>ûnwillinglẏ</td><td>un-will-ing-ly</td><td>ûn-will-ing-lẏ</td><td>adv. 不愿意地, 勉强地</td></tr>
 <tr><td>unwillingness</td><td>ûnwillingnėss</td><td>un-will-ing-ness</td><td>ûn-will-ing-nėss</td><td>n. 不情愿, 不愿意</td></tr>
-<tr><td>whippoorwill</td><td>whippoorwill</td><td>whip-poor-will</td><td>whip-poor-will</td><td>n. 北美夜鹰</td></tr>
 <tr><td>would</td><td>woū𝕝d</td><td>would</td><td>woū𝕝d</td><td>aux. 将, 愿意</td></tr>
+<tr><td>willow</td><td>willōw</td><td>willow</td><td>willōw</td><td>n. 柳树</td></tr>
+<tr><td>willowy</td><td>willōwẏ</td><td>willow-y</td><td>willōw-ẏ</td><td>a. 像柳树的, 苗条的, 柔软的, 优雅的</td></tr>
 <tr><td>wilsonian</td><td>wilsōniån</td><td>wilson-ian</td><td>wilsōn-iån</td><td>a. 威尔逊的, 威尔逊主义的</td></tr>
 <tr><td>wilt</td><td>wilt</td><td>wilt</td><td>wilt</td><td>v. 枯萎, 衰弱<br>n. 枯萎</td></tr>
 <tr><td>wilted</td><td>wiltėd</td><td>wilt-ed</td><td>wilt-ėd</td><td>v. 枯萎, 萎缩 (wilt的过去式)<br>a. 枯萎的, 萎缩的</td></tr>
@@ -968,13 +955,13 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unwind</td><td>ûnwīnd</td><td>un-wind</td><td>ûn-wīnd</td><td>v. 解开, 放松</td></tr>
 <tr><td>unwinding</td><td>ûnwīnding</td><td>un-wind-ing</td><td>ûn-wīnd-ing</td><td>v. 展开, 放松</td></tr>
 <tr><td>wine</td><td>wīne</td><td>wine</td><td>wīne</td><td>n. 葡萄酒, 果酒<br>v. 请...喝酒</td></tr>
-<tr><td>winery</td><td>wīne̊rẏ</td><td>win-ery</td><td>wīn-e̊rẏ</td><td>n. 葡萄酒厂, 酿酒厂</td></tr>
 <tr><td>wineglass</td><td>wīn𝕖glàss</td><td>wine-glass</td><td>wīn𝕖-glàss</td><td>n. 酒杯</td></tr>
 <tr><td>wino</td><td>wīnō</td><td>win-o</td><td>wīn-ō</td><td>n. 醉鬼, 酒鬼</td></tr>
 <tr><td>wines</td><td>wīn𝕖ṡ</td><td>wine-s</td><td>wīn𝕖-ṡ</td><td></td></tr>
 <tr><td>wineshop</td><td>wīn𝕖shop</td><td>wine-shop</td><td>wīn𝕖-shop</td><td>n. 酒馆</td></tr>
 <tr><td>wineskin</td><td>wīn𝕖skin</td><td>wine-skin</td><td>wīn𝕖-skin</td><td>n. 酒囊</td></tr>
 <tr><td>winemaker</td><td>wīn𝕖māke̊r</td><td>wine-mak-er</td><td>wīn𝕖-māk-e̊r</td><td>n. 酿酒师</td></tr>
+<tr><td>winery</td><td>wīne̊rẏ</td><td>win-er-y</td><td>wīn-e̊r-ẏ</td><td>n. 葡萄酒厂, 酿酒厂</td></tr>
 <tr><td>wing</td><td>wing</td><td>wing</td><td>wing</td><td>n. 翅膀, 机翼, 侧翼<br>vt. 飞过, 空运</td></tr>
 <tr><td>wingback</td><td>wingback</td><td>wing-back</td><td>wing-back</td><td>n. 边卫, 翼卫</td></tr>
 <tr><td>winged</td><td>wing𝕖d</td><td>wing-ed</td><td>wing-𝕖d</td><td>a. 有翼的, 飞速的</td></tr>
@@ -997,8 +984,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>winking</td><td>winking</td><td>wink-ing</td><td>wink-ing</td><td>n. 眨眼<br>v. 眨眼, 闪烁</td></tr>
 <tr><td>winkle</td><td>winkle</td><td>wink-le</td><td>wink-le</td><td>n. 滨螺, 食用螺<br>vt. 剔出, 逐出<br>vi. 闪耀</td></tr>
 <tr><td>winks</td><td>winks</td><td>wink-s</td><td>wink-s</td><td></td></tr>
-<tr><td>winnow</td><td>winnōw</td><td>winnow</td><td>winnōw</td><td>vt. 簸扬, 精选<br>n. 簸扬</td></tr>
-<tr><td>winnowing</td><td>winnōwing</td><td>winnow-ing</td><td>winnōw-ing</td><td>n. 扬谷, 筛选<br>v. 扬(谷), 挑选</td></tr>
+<tr><td>winnow</td><td>winnōw</td><td>winn-ow</td><td>winn-ōw</td><td>vt. 簸扬, 精选<br>n. 簸扬</td></tr>
+<tr><td>winnowing</td><td>winnōwing</td><td>winn-ow-ing</td><td>winn-ōw-ing</td><td>n. 扬谷, 筛选<br>v. 扬(谷), 挑选</td></tr>
 <tr><td>winter</td><td>winte̊r</td><td>wint-er</td><td>wint-e̊r</td><td>n. 冬天, 冬季<br>vi. 过冬</td></tr>
 <tr><td>wintry</td><td>wintrẏ</td><td>wint-ry</td><td>wint-rẏ</td><td>a. 冬天的, 寒冷的</td></tr>
 <tr><td>wintergreen</td><td>winte̊rgrēen</td><td>wint-er-green</td><td>wint-e̊r-grēen</td><td>n. 冬青, 鹿蹄草</td></tr>
@@ -1026,12 +1013,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wiretapped</td><td>wīr𝕖tapp𝕖ḋ</td><td>wire-tapp-ed</td><td>wīr𝕖-tapp-𝕖ḋ</td><td>v. 搭线窃听</td></tr>
 <tr><td>wiretapping</td><td>wīr𝕖tapping</td><td>wire-tapp-ing</td><td>wīr𝕖-tapp-ing</td><td>n. 窃听电话</td></tr>
 <tr><td>wirephoto</td><td>wīr𝕖phōtō</td><td>wire-phot-o</td><td>wīr𝕖-phōt-ō</td><td>n. 有线传真照片</td></tr>
-<tr><td>barbwire</td><td>bàrbwīre</td><td>barb-wire</td><td>bàrb-wīre</td><td>n. 带刺铁丝</td></tr>
 <tr><td>nanowire</td><td>nanōwīre</td><td>nano-wire</td><td>nanō-wīre</td><td>n. 纳米线</td></tr>
 <tr><td>rewire</td><td>rėwīre</td><td>re-wire</td><td>rė-wīre</td><td>vt. 重接电线, 再配线</td></tr>
 <tr><td>underwire</td><td>ûnde̊rwīre</td><td>under-wire</td><td>ûnde̊r-wīre</td><td>n. 托圈, 底圈 (内衣支撑钢丝)</td></tr>
 <tr><td>unwired</td><td>ûnwīr𝕖d</td><td>un-wir-ed</td><td>ûn-wīr-𝕖d</td><td>v. 拆除线路 (unwire的过去式和过去分词)<br>a. 无线的</td></tr>
-<tr><td>newswire</td><td>new̄ṡwīre</td><td>new-s-wire</td><td>new̄-ṡ-wīre</td><td>n. 新闻专线</td></tr>
 <tr><td>wise</td><td>wīse</td><td>wise</td><td>wīse</td><td>a. 聪明的, 明智的, 英明的</td></tr>
 <tr><td>wiseacre</td><td>wīṡ𝕖ācre</td><td>wise-acre</td><td>wīṡ𝕖-ācre</td><td>n. 自以为聪明者, 自以为无所不知的人</td></tr>
 <tr><td>wiseass</td><td>wīṡ𝕖ass</td><td>wise-ass</td><td>wīṡ𝕖-ass</td><td>n. 自作聪明的人</td></tr>
@@ -1058,9 +1043,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wisp</td><td>wisp</td><td>wisp</td><td>wisp</td><td>n. 一缕, 一小束</td></tr>
 <tr><td>wispy</td><td>wispẏ</td><td>wisp-y</td><td>wisp-ẏ</td><td>a. 细微的, 飘渺的</td></tr>
 <tr><td>wistful</td><td>wistfůl</td><td>wist-ful</td><td>wist-fůl</td><td>a. 渴望的, 想望的</td></tr>
-<tr><td>wisteria</td><td>wistēriå</td><td>wist-er-ia</td><td>wist-ēr-iå</td><td>n. 紫藤</td></tr>
 <tr><td>wistfully</td><td>wistfůllẏ</td><td>wist-ful-ly</td><td>wist-fůl-lẏ</td><td>adv. 惆怅地, 渴望地</td></tr>
 <tr><td>wistfulness</td><td>wistfůlnėss</td><td>wist-ful-ness</td><td>wist-fůl-nėss</td><td>n. 惆怅, 渴望, 思念</td></tr>
+<tr><td>wisteria</td><td>wistēriå</td><td>wister-ia</td><td>wistēr-iå</td><td>n. 紫藤</td></tr>
 <tr><td>wit</td><td>wit</td><td>wit</td><td>wit</td><td>n. 智力, 才智, 机智, 风趣</td></tr>
 <tr><td>witless</td><td>witlėss</td><td>wit-less</td><td>wit-lėss</td><td>a. 愚蠢的, 无知的</td></tr>
 <tr><td>witling</td><td>witling</td><td>wit-ling</td><td>wit-ling</td><td>n. 自作聪明的人</td></tr>
@@ -1078,10 +1063,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unwitting</td><td>ûnwitting</td><td>un-witt-ing</td><td>ûn-witt-ing</td><td>a. 不知情的, 无意的</td></tr>
 <tr><td>unwittingly</td><td>ûnwittinglẏ</td><td>un-witt-ing-ly</td><td>ûn-witt-ing-lẏ</td><td>adv. 不知不觉地, 无意地</td></tr>
 <tr><td>witch</td><td>witch</td><td>witch</td><td>witch</td><td>n. 巫婆, 女巫<br>vt. 施巫术, 迷惑</td></tr>
-<tr><td>witchery</td><td>witche̊rẏ</td><td>witch-ery</td><td>witch-e̊rẏ</td><td>n. 巫术, 魅力</td></tr>
 <tr><td>witches</td><td>witchėṡ</td><td>witch-es</td><td>witch-ėṡ</td><td></td></tr>
 <tr><td>witching</td><td>witching</td><td>witch-ing</td><td>witch-ing</td><td>a. 有魔力的, 迷人的</td></tr>
 <tr><td>witchy</td><td>witchẏ</td><td>witch-y</td><td>witch-ẏ</td><td>a. 像巫师的；与巫师有关的</td></tr>
+<tr><td>witchery</td><td>witche̊rẏ</td><td>witch-er-y</td><td>witch-e̊r-ẏ</td><td>n. 巫术, 魅力</td></tr>
 <tr><td>bewitch</td><td>bėwitch</td><td>be-witch</td><td>bė-witch</td><td>vt. 施魔法于, 蛊惑, 使着迷</td></tr>
 <tr><td>bewitched</td><td>bėwitch𝕖ḋ</td><td>be-witch-ed</td><td>bė-witch-𝕖ḋ</td><td>v. 对...施魔法, 使着迷(bewitch的过去式和过去分词)<br>a. 中了魔法的</td></tr>
 <tr><td>bewitching</td><td>bėwitching</td><td>be-witch-ing</td><td>bė-witch-ing</td><td>a. 迷人的, 令人销魂的</td></tr>
@@ -1089,26 +1074,27 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>with</td><td>wiṫh</td><td>with</td><td>wiṫh</td><td>prep. 和...在一起, 以, 由于</td></tr>
 <tr><td>withal</td><td>wiṫhãl</td><td>with-al</td><td>wiṫh-ãl</td><td>adv. 此外, 而且</td></tr>
 <tr><td>withdraw</td><td>wiṫhdrãw</td><td>with-draw</td><td>wiṫh-drãw</td><td>vt. 收回, 取消, 撤回, 使退出, 撤离, 拉开<br>vi. 撤退, 离开</td></tr>
-<tr><td>wither</td><td>wiṫhe̊r</td><td>with-er</td><td>wiṫh-e̊r</td><td>v. 枯萎, 衰退</td></tr>
+<tr><td>withdrawn</td><td>withdrãwn</td><td>with-drawn</td><td>with-drãwn</td><td>a. 内向的, 孤僻的</td></tr>
 <tr><td>withheld</td><td>wiṫhheld</td><td>with-held</td><td>wiṫh-held</td><td>v. 保留, 扣留 (withhold的过去式和过去分词)</td></tr>
 <tr><td>withhold</td><td>wiṫhhōld</td><td>with-hold</td><td>wiṫh-hōld</td><td>vt. 扣留, 保留, 拒给</td></tr>
 <tr><td>within</td><td>wiṫhin</td><td>with-in</td><td>wiṫh-in</td><td>prep. 在...之内, 在...内部<br>adv. 在内部</td></tr>
 <tr><td>without</td><td>wiṫhòut</td><td>with-out</td><td>wiṫh-òut</td><td>prep. 没有, 不, 在...之外<br>adv. 在外面</td></tr>
 <tr><td>withstand</td><td>wiṫhstand</td><td>with-stand</td><td>wiṫh-stand</td><td>vt. 抵挡, 经得住, 经得起</td></tr>
 <tr><td>withdrawal</td><td>withdrãwål</td><td>with-draw-al</td><td>with-drãw-ål</td><td>n. 撤退, 提款, 取消</td></tr>
-<tr><td>withered</td><td>wiṫhe̊r𝕖d</td><td>with-er-ed</td><td>wiṫh-e̊r-𝕖d</td><td>a. 枯萎的, 干瘪的</td></tr>
-<tr><td>withering</td><td>wiṫhe̊ring</td><td>with-er-ing</td><td>wiṫh-e̊r-ing</td><td>a. 使干枯的, 使萎缩的, 令人难堪的</td></tr>
 <tr><td>withholding</td><td>wiṫhhōlding</td><td>with-hold-ing</td><td>wiṫh-hōld-ing</td><td>n. 扣缴税款</td></tr>
-<tr><td>withers</td><td>wiṫhe̊rṡ</td><td>with-er-s</td><td>wiṫh-e̊r-ṡ</td><td>n. 马肩隆(马肩骨间的隆起部)</td></tr>
-<tr><td>witheringly</td><td>wiṫhe̊ringlẏ</td><td>with-er-ing-ly</td><td>wiṫh-e̊r-ing-lẏ</td><td>adv. 令人难堪地, 使人窘迫地</td></tr>
+<tr><td>wither</td><td>wiṫhe̊r</td><td>wither</td><td>wiṫhe̊r</td><td>v. 枯萎, 衰退</td></tr>
+<tr><td>withered</td><td>wiṫhe̊r𝕖d</td><td>wither-ed</td><td>wiṫhe̊r-𝕖d</td><td>a. 枯萎的, 干瘪的</td></tr>
+<tr><td>withering</td><td>wiṫhe̊ring</td><td>wither-ing</td><td>wiṫhe̊r-ing</td><td>a. 使干枯的, 使萎缩的, 令人难堪的</td></tr>
+<tr><td>withers</td><td>wiṫhe̊rṡ</td><td>wither-s</td><td>wiṫhe̊r-ṡ</td><td>n. 马肩隆(马肩骨间的隆起部)</td></tr>
+<tr><td>witheringly</td><td>wiṫhe̊ringlẏ</td><td>wither-ing-ly</td><td>wiṫhe̊r-ing-lẏ</td><td>adv. 令人难堪地, 使人窘迫地</td></tr>
 <tr><td>wittgensteinian</td><td>wittge̊nsteīniån</td><td>witt-gen-stein-ian</td><td>witt-ge̊n-steīn-iån</td><td>a. 维特根斯坦的, 维特根斯坦哲学的</td></tr>
 <tr><td>wiz</td><td>wiz</td><td>wiz</td><td>wiz</td><td>n. 奇才, 专家, 行家</td></tr>
 <tr><td>wizen</td><td>wize̊n</td><td>wiz-en</td><td>wiz-e̊n</td><td>a. 枯萎的, 皱缩的</td></tr>
 <tr><td>wizened</td><td>wize̊n𝕖d</td><td>wiz-en-ed</td><td>wiz-e̊n-𝕖d</td><td>a. 干瘪的, 枯萎的, 干枯的</td></tr>
 <tr><td>woad</td><td>wōad</td><td>woad</td><td>wōad</td><td>n. 菘蓝(植物)</td></tr>
-<tr><td>wobble</td><td>wobble</td><td>wob-ble</td><td>wob-ble</td><td>n. 摇晃, 不稳定<br>v. 摇晃, 摇摆</td></tr>
-<tr><td>wobbling</td><td>wobbling</td><td>wob-bl-ing</td><td>wob-bl-ing</td><td>a. 摇摆的, 颤动的</td></tr>
-<tr><td>wobbly</td><td>wobblẏ</td><td>wob-bl-y</td><td>wob-bl-ẏ</td><td>a. 摇晃的, 不稳定的</td></tr>
+<tr><td>wobble</td><td>wobble</td><td>wobb-le</td><td>wobb-le</td><td>n. 摇晃, 不稳定<br>v. 摇晃, 摇摆</td></tr>
+<tr><td>wobbling</td><td>wobbling</td><td>wobb-l-ing</td><td>wobb-l-ing</td><td>a. 摇摆的, 颤动的</td></tr>
+<tr><td>wobbly</td><td>wobblẏ</td><td>wobb-l-y</td><td>wobb-l-ẏ</td><td>a. 摇晃的, 不稳定的</td></tr>
 <tr><td>woe</td><td>wōe</td><td>woe</td><td>wōe</td><td>n. 悲哀, 悲痛, 苦恼</td></tr>
 <tr><td>woeful</td><td>wōefůl</td><td>woe-ful</td><td>wōe-fůl</td><td>a. 悲伤的, 可怜的</td></tr>
 <tr><td>woebegone</td><td>wōebėgone</td><td>woe-be-gone</td><td>wōe-bė-gone</td><td>a. 愁眉苦脸的, 悲伤的</td></tr>
@@ -1121,6 +1107,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wolfhound</td><td>wõlfhòund</td><td>wolf-hound</td><td>wõlf-hòund</td><td>n. 猎狼狗</td></tr>
 <tr><td>wolfish</td><td>wõlfish</td><td>wolf-ish</td><td>wõlf-ish</td><td>a. 狼似的, 贪得无厌的, 残暴的</td></tr>
 <tr><td>wolfman</td><td>wõlfmån</td><td>wolf-man</td><td>wõlf-mån</td><td>n. 狼人</td></tr>
+<tr><td>werewolf</td><td>wèrewõlf</td><td>were-wolf</td><td>wère-wõlf</td><td>n. 狼人, 豺狼般的人</td></tr>
 <tr><td>womb</td><td>wõm𝕓</td><td>womb</td><td>wõm𝕓</td><td>n. 子宫, 发源地</td></tr>
 <tr><td>wombs</td><td>wõm𝕓ṡ</td><td>womb-s</td><td>wõm𝕓-ṡ</td><td></td></tr>
 <tr><td>wombat</td><td>wombat</td><td>wombat</td><td>wombat</td><td>n. 袋熊</td></tr>
@@ -1138,8 +1125,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wonk</td><td>wonk</td><td>wonk</td><td>wonk</td><td>n. 书呆子, 用功过度的学生</td></tr>
 <tr><td>wonky</td><td>wonkẏ</td><td>wonk-y</td><td>wonk-ẏ</td><td>a. 不稳的, 摇晃的, 靠不住的</td></tr>
 <tr><td>wont</td><td>wont</td><td>wont</td><td>wont</td><td>n. 习惯<br>a. 惯于...的</td></tr>
-<tr><td>wonton</td><td>wonto̊n</td><td>wont-on</td><td>wont-o̊n</td><td>n. 馄饨</td></tr>
 <tr><td>unwonted</td><td>ûnwontėd</td><td>un-wont-ed</td><td>ûn-wont-ėd</td><td>a. 不习惯的, 不寻常的</td></tr>
+<tr><td>wonton</td><td>wonto̊n</td><td>wonton</td><td>wonto̊n</td><td>n. 馄饨</td></tr>
 <tr><td>woo</td><td>woo</td><td>woo</td><td>woo</td><td>vt. 追求, 恳求</td></tr>
 <tr><td>wooing</td><td>wooing</td><td>woo-ing</td><td>woo-ing</td><td>v. （向女子）求爱, 求婚( woo的现在分词 ); （尤用于报纸）争取得到…的支持</td></tr>
 <tr><td>wood</td><td>wood</td><td>wood</td><td>wood</td><td>n. 木头, 木材, 树林</td></tr>
@@ -1172,16 +1159,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>woodenly</td><td>woode̊nlẏ</td><td>wood-en-ly</td><td>wood-e̊n-lẏ</td><td>adv. 笨拙地, 呆板地</td></tr>
 <tr><td>woodsman</td><td>woodṡmån</td><td>wood-s-man</td><td>wood-ṡ-mån</td><td>n. 樵夫, 伐木工</td></tr>
 <tr><td>woodsy</td><td>woodsẏ</td><td>wood-s-y</td><td>wood-s-ẏ</td><td>a. 森林的, 多树木的</td></tr>
-<tr><td>basswood</td><td>basswood</td><td>bass-wood</td><td>bass-wood</td><td>n. 椴木</td></tr>
-<tr><td>bentwood</td><td>bentwood</td><td>bent-wood</td><td>bent-wood</td><td>a. 弯木制的</td></tr>
-<tr><td>boxwood</td><td>boxwood</td><td>box-wood</td><td>box-wood</td><td>n. 黄杨木</td></tr>
-<tr><td>dogwood</td><td>dogwood</td><td>dog-wood</td><td>dog-wood</td><td>n. 山茱萸</td></tr>
-<tr><td>Dollywood</td><td></td><td>Dolly-wood</td><td></td><td>n. 多莱坞(美国主题公园)</td></tr>
-<tr><td>logwood</td><td>logwood</td><td>log-wood</td><td>log-wood</td><td>n. 洋苏木</td></tr>
-<tr><td>pulpwood</td><td>pûlpwood</td><td>pulp-wood</td><td>pûlp-wood</td><td>n. 纸浆用木材</td></tr>
-<tr><td>redwood</td><td>redwood</td><td>red-wood</td><td>red-wood</td><td>n. 红杉, 红木</td></tr>
-<tr><td>cottonwood</td><td>cotto̊nwood</td><td>cott-on-wood</td><td>cott-o̊n-wood</td><td>n. 三角叶杨</td></tr>
-<tr><td>peckerwood</td><td>pecke̊rwood</td><td>peck-er-wood</td><td>peck-e̊r-wood</td><td>n. 啄木鸟</td></tr>
 <tr><td>woof</td><td>woof</td><td>woof</td><td>woof</td><td>n. 纬线, 织物</td></tr>
 <tr><td>woofer</td><td>woofe̊r</td><td>woof-er</td><td>woof-e̊r</td><td>n. 低音扬声器</td></tr>
 <tr><td>subwoofer</td><td>sûbwoofe̊r</td><td>sub-woof-er</td><td>sûb-woof-e̊r</td><td>n. 低音炮, 低音扬声器</td></tr>
@@ -1203,11 +1180,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wordsmith</td><td>wo̊rdsmith</td><td>word-smith</td><td>wo̊rd-smith</td><td>n. 擅长文字的人, 舞文弄墨者；作家</td></tr>
 <tr><td>wordy</td><td>wo̊rdẏ</td><td>word-y</td><td>wo̊rd-ẏ</td><td>a. 啰嗦的, 多言的</td></tr>
 <tr><td>wordlessly</td><td>wo̊rdlėsslẏ</td><td>word-less-ly</td><td>wo̊rd-lėss-lẏ</td><td>adv. 默默无言地, 沉默地</td></tr>
-<tr><td>wordsworthian</td><td>wo̊rdṡwo̊rthiån</td><td>word-s-worth-ian</td><td>wo̊rd-ṡ-wo̊rth-iån</td><td>a. 华兹华斯式的, 华兹华斯的</td></tr>
 <tr><td>byword</td><td>bȳwo̊rd</td><td>by-word</td><td>bȳ-wo̊rd</td><td>n. 谚语, 俗话, 代名词</td></tr>
 <tr><td>foreword</td><td>for𝕖wo̊rd</td><td>fore-word</td><td>for𝕖-wo̊rd</td><td>n. 前言, 序</td></tr>
 <tr><td>keyword</td><td>kēywo̊rd</td><td>key-word</td><td>kēy-wo̊rd</td><td>n. 关键字, 关键词</td></tr>
 <tr><td>reword</td><td>rėwo̊rd</td><td>re-word</td><td>rė-wo̊rd</td><td>vt. 重述, 改说</td></tr>
+<tr><td>wordsworthian</td><td>wo̊rdṡwo̊rthiån</td><td>word-s-worth-ian</td><td>wo̊rd-ṡ-wo̊rth-iån</td><td>a. 华兹华斯式的, 华兹华斯的</td></tr>
 <tr><td>work</td><td>wo̊rk</td><td>work</td><td>wo̊rk</td><td>n. 工作, 劳动, 职业, 作品<br>vi. 工作, 运转<br>vt. 使工作, 经营</td></tr>
 <tr><td>workable</td><td>wo̊rkåble</td><td>work-able</td><td>wo̊rk-åble</td><td>a. 可行的, 可使用的</td></tr>
 <tr><td>workbench</td><td>wo̊rkbench</td><td>work-bench</td><td>wo̊rk-bench</td><td>n. 工作台</td></tr>
@@ -1247,11 +1224,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>workmanship</td><td>wo̊rkmånship</td><td>work-man-ship</td><td>wo̊rk-mån-ship</td><td>n. 手艺, 技巧</td></tr>
 <tr><td>workouts</td><td>wo̊rkòuts</td><td>work-out-s</td><td>wo̊rk-òut-s</td><td></td></tr>
 <tr><td>workplaces</td><td>wo̊rkplācėṡ</td><td>work-place-s</td><td>wo̊rk-plācė-ṡ</td><td></td></tr>
-<tr><td>artwork</td><td>àrtwo̊rk</td><td>art-work</td><td>àrt-wo̊rk</td><td>n. 插图, 艺术作品</td></tr>
-<tr><td>cutwork</td><td>cûtwo̊rk</td><td>cut-work</td><td>cût-wo̊rk</td><td>n. 空花绣</td></tr>
-<tr><td>ductwork</td><td>dûctwo̊rk</td><td>duct-work</td><td>dûct-wo̊rk</td><td>n. 管道系统</td></tr>
-<tr><td>legwork</td><td>legwo̊rk</td><td>leg-work</td><td>leg-wo̊rk</td><td>n. 跑腿工作, 外勤工作</td></tr>
-<tr><td>networker</td><td>netwo̊rke̊r</td><td>net-work-er</td><td>net-wo̊rk-e̊r</td><td>n. 善于建立人脉关系的人</td></tr>
 <tr><td>nonworker</td><td>nonwo̊rke̊r</td><td>non-work-er</td><td>non-wo̊rk-e̊r</td><td>n. 非工作者, 不工作的人</td></tr>
 <tr><td>overwork</td><td>ōve̊rwo̊rk</td><td>over-work</td><td>ōve̊r-wo̊rk</td><td>n. 过度操劳的工作, 额外工作<br>v. 使过度工作, 工作过度</td></tr>
 <tr><td>overworked</td><td>ōve̊rwo̊rk𝕖ḋ</td><td>over-work-ed</td><td>ōve̊r-wo̊rk-𝕖ḋ</td><td>a. 工作过度的, 过分劳累的</td></tr>
@@ -1261,11 +1233,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>teleworking</td><td>telėwo̊rking</td><td>tele-work-ing</td><td>telė-wo̊rk-ing</td><td>n. 远程工作, 远程办公</td></tr>
 <tr><td>unworkable</td><td>ûnwo̊rkåble</td><td>un-work-able</td><td>ûn-wo̊rk-åble</td><td>a. 不可行的, 行不通的</td></tr>
 <tr><td>unworked</td><td>ûnwo̊rk𝕖ḋ</td><td>un-work-ed</td><td>ûn-wo̊rk-𝕖ḋ</td><td>a. 未制成形的, 粗糙的, 未使用的</td></tr>
-<tr><td>waxwork</td><td>waxwo̊rk</td><td>wax-work</td><td>wax-wo̊rk</td><td>n. 蜡制品, 蜡像</td></tr>
-<tr><td>basketwork</td><td>bàskėtwo̊rk</td><td>bask-et-work</td><td>bàsk-ėt-wo̊rk</td><td>n. 编织物</td></tr>
-<tr><td>busywork</td><td>bu̇ṡẏwo̊rk</td><td>bus-y-work</td><td>bu̇ṡ-ẏ-wo̊rk</td><td>n. 为免学生空闲而布置的作业</td></tr>
-<tr><td>masterwork</td><td>màste̊rwo̊rk</td><td>mast-er-work</td><td>màst-e̊r-wo̊rk</td><td>n. 杰作, 名作</td></tr>
-<tr><td>camerawork</td><td>came̊råwo̊rk</td><td>cam-er-a-work</td><td>cam-e̊r-å-wo̊rk</td><td>n. 摄影技巧</td></tr>
+<tr><td>bulwark</td><td>bùlwãrk</td><td>bul-wark</td><td>bùl-wãrk</td><td>n. 壁垒, 保障</td></tr>
 <tr><td>overwrought</td><td>ōve̊r𝕨rōu𝕘𝕙t</td><td>over-wrought</td><td>ōve̊r-𝕨rōu𝕘𝕙t</td><td>a. 过度紧张的, 神经质的</td></tr>
 <tr><td>wrought</td><td>𝕨rōu𝕘𝕙t</td><td>wrought</td><td>𝕨rōu𝕘𝕙t</td><td>a. 精制的, 锻造的</td></tr>
 <tr><td>world</td><td>wo̊rld</td><td>world</td><td>wo̊rld</td><td>n. 世界, 地球, 世人, 领域</td></tr>
@@ -1278,11 +1246,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>world-beater</td><td></td><td>world-beat-er</td><td></td><td>n. 举世无双的人</td></tr>
 <tr><td>worldliness</td><td>wo̊rldlinėss</td><td>world-li-ness</td><td>wo̊rld-li-nėss</td><td>n. 世俗, 世故</td></tr>
 <tr><td>world-famous</td><td></td><td>world-fam-ous</td><td></td><td>a. 举世闻名的</td></tr>
+<tr><td>cyberworld</td><td>cȳbe̊rwo̊rld</td><td>cyber-world</td><td>cȳbe̊r-wo̊rld</td><td> 指利用计算机网络建立的世界</td></tr>
 <tr><td>lifeworld</td><td>līf𝕖wo̊rld</td><td>life-world</td><td>līf𝕖-wo̊rld</td><td>n. 生活世界</td></tr>
 <tr><td>microworld</td><td>mīcrōwo̊rld</td><td>micro-world</td><td>mīcrō-wo̊rld</td><td>n. 微观世界</td></tr>
-<tr><td>netherworld</td><td>neṫhe̊rwo̊rld</td><td>nether-world</td><td>neṫhe̊r-wo̊rld</td><td>n. 阴间, 下层社会</td></tr>
 <tr><td>underworld</td><td>ûnde̊rwo̊rld</td><td>under-world</td><td>ûnde̊r-wo̊rld</td><td>n. 黑社会, 阴间</td></tr>
 <tr><td>unworldly</td><td>ûnwo̊rldlẏ</td><td>un-world-ly</td><td>ûn-wo̊rld-lẏ</td><td>a. 超凡的, 天真的</td></tr>
+<tr><td>netherworld</td><td>neṫhe̊rwo̊rld</td><td>neth-er-world</td><td>neṫh-e̊r-wo̊rld</td><td>n. 阴间, 下层社会</td></tr>
 <tr><td>worm</td><td>wo̊rm</td><td>worm</td><td>wo̊rm</td><td>n. 虫, 蚯蚓, 可怜虫<br>vi. 蠕动, 慢慢探得</td></tr>
 <tr><td>wormhole</td><td>wo̊rmhōle</td><td>worm-hole</td><td>wo̊rm-hōle</td><td>n. 蛀孔, 蛀洞</td></tr>
 <tr><td>wormlike</td><td>wo̊rmlīke</td><td>worm-like</td><td>wo̊rm-līke</td><td>a. 虫状的, 蠕虫似的</td></tr>
@@ -1321,7 +1290,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unworthy</td><td>ûnwo̊rṫhẏ</td><td>un-worth-y</td><td>ûn-wo̊rṫh-ẏ</td><td>a. 不值得的, 无价值的</td></tr>
 <tr><td>unworthiness</td><td>ûnwo̊rṫhinėss</td><td>un-worth-i-ness</td><td>ûn-wo̊rṫh-i-nėss</td><td>n. 无价值, 不配得到, 不值得尊敬</td></tr>
 <tr><td>creditworthy</td><td>creditwo̊rṫhẏ</td><td>cred-it-worth-y</td><td>cred-it-wo̊rṫh-ẏ</td><td>a. 信用可靠的</td></tr>
+<tr><td>creditworthiness</td><td>creditwo̊rṫhinėss</td><td>cred-it-worth-i-ness</td><td>cred-it-wo̊rṫh-i-nėss</td><td>n. 信用度, 信誉</td></tr>
 <tr><td>newsworthy</td><td>new̄ṡwo̊rṫhẏ</td><td>new-s-worth-y</td><td>new̄-ṡ-wo̊rṫh-ẏ</td><td>a. 有新闻价值的</td></tr>
+<tr><td>newsworthiness</td><td>new̄ṡwo̊rṫhinėss</td><td>new-s-worth-i-ness</td><td>new̄-ṡ-wo̊rṫh-i-nėss</td><td>n. 新闻价值</td></tr>
+<tr><td>unnoteworthy</td><td>ûnnōt𝕖wo̊rṫhẏ</td><td>un-note-worth-y</td><td>ûn-nōt𝕖-wo̊rṫh-ẏ</td><td>a. 不值得注意的</td></tr>
 <tr><td>wot</td><td>wot</td><td>wot</td><td>wot</td><td>v. 知道（古语）</td></tr>
 <tr><td>wound</td><td>woūnd</td><td>wound</td><td>woūnd</td><td>n. 伤口, 创伤, 伤害<br>vt. 使受伤, 伤害</td></tr>
 <tr><td>wounded</td><td>woūndėd</td><td>wound-ed</td><td>woūnd-ėd</td><td>a. 受伤的<br>n. 伤员</td></tr>
@@ -1331,9 +1303,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wrack</td><td>𝕨rack</td><td>wrack</td><td>𝕨rack</td><td>n. 破坏, 失事船只</td></tr>
 <tr><td>wraith</td><td>𝕨rāith</td><td>wraith</td><td>𝕨rāith</td><td>n. 幽灵, 幻影</td></tr>
 <tr><td>wraithlike</td><td>𝕨rāithlīke</td><td>wraith-like</td><td>𝕨rāith-līke</td><td>a. 幽灵般的, 飘渺的</td></tr>
-<tr><td>wrangler</td><td>𝕨rangle̊r</td><td>wrangl-er</td><td>𝕨rangl-e̊r</td><td>n. 争论者, 牧人</td></tr>
 <tr><td>wrangle</td><td>𝕨rangle</td><td>wrang-le</td><td>𝕨rang-le</td><td>vi. 争论, 口角<br>vt. 辩驳, 放牧<br>n. 口角, 吵嘴</td></tr>
-<tr><td>wrangling</td><td>𝕨rangling</td><td>wrang-ling</td><td>𝕨rang-ling</td><td>n. 争吵, 争论</td></tr>
+<tr><td>wrangler</td><td>𝕨rangle̊r</td><td>wrang-l-er</td><td>𝕨rang-l-e̊r</td><td>n. 争论者, 牧人</td></tr>
+<tr><td>wrangling</td><td>𝕨rangling</td><td>wrang-l-ing</td><td>𝕨rang-l-ing</td><td>n. 争吵, 争论</td></tr>
 <tr><td>wrap</td><td>𝕨rap</td><td>wrap</td><td>𝕨rap</td><td>v. 包, 裹, 缠绕, 包装<br>n. 包裹物, 围巾</td></tr>
 <tr><td>wrapped</td><td>𝕨rapp𝕖ḋ</td><td>wrapp-ed</td><td>𝕨rapp-𝕖ḋ</td><td>a. 有包装的, 包裹的</td></tr>
 <tr><td>wrapper</td><td>𝕨rappe̊r</td><td>wrapp-er</td><td>𝕨rapp-e̊r</td><td>n. 包装纸, 包装材料</td></tr>
@@ -1351,7 +1323,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>bewray</td><td>bė𝕨rāy</td><td>be-wray</td><td>bė-𝕨rāy</td><td>vt. 泄露, 暴露</td></tr>
 <tr><td>wreak</td><td>𝕨rēak</td><td>wreak</td><td>𝕨rēak</td><td>vt. 发泄, 造成(破坏等)</td></tr>
 <tr><td>wreath</td><td>𝕨rēath</td><td>wreath</td><td>𝕨rēath</td><td>n. 花圈, 花环</td></tr>
-<tr><td>wreathe</td><td>𝕨rēaṫhe</td><td>wreath-e</td><td>𝕨rēaṫh-e</td><td>vt. 编成花圈, 环绕, 盘绕<br>vi. 扭曲, 盘旋, 缭绕</td></tr>
+<tr><td>wreathe</td><td>𝕨rēaṫhe</td><td>wreathe</td><td>𝕨rēaṫhe</td><td>vt. 编成花圈, 环绕, 盘绕<br>vi. 扭曲, 盘旋, 缭绕</td></tr>
 <tr><td>wreck</td><td>𝕨reck</td><td>wreck</td><td>𝕨reck</td><td>n. 失事, 残骸, 破坏<br>vt. 使失事, 破坏</td></tr>
 <tr><td>wreckage</td><td>𝕨reckȧge</td><td>wreck-age</td><td>𝕨reck-ȧge</td><td>n. 残骸, 失事</td></tr>
 <tr><td>wrecked</td><td>𝕨reck𝕖ḋ</td><td>wreck-ed</td><td>𝕨reck-𝕖ḋ</td><td>a. 失事的, 毁坏的</td></tr>
@@ -1363,9 +1335,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wrenching</td><td>𝕨renching</td><td>wrench-ing</td><td>𝕨rench-ing</td><td>a. 令人痛苦的, 扭伤的</td></tr>
 <tr><td>wrest</td><td>𝕨rest</td><td>wrest</td><td>𝕨rest</td><td>vt. 夺取, 费力取得</td></tr>
 <tr><td>wrestle</td><td>𝕨restle</td><td>wrest-le</td><td>𝕨rest-le</td><td>vi. 摔跤, 斗争<br>n. 摔跤</td></tr>
-<tr><td>wrestling</td><td>𝕨res𝕥ling</td><td>wrest-ling</td><td>𝕨res𝕥-ling</td><td>n. 摔跤</td></tr>
 <tr><td>wrestled</td><td>𝕨res𝕥l𝕖d</td><td>wrest-l-ed</td><td>𝕨res𝕥-l-𝕖d</td><td></td></tr>
 <tr><td>wrestler</td><td>𝕨res𝕥le̊r</td><td>wrest-l-er</td><td>𝕨res𝕥-l-e̊r</td><td>n. 摔跤选手</td></tr>
+<tr><td>wrestling</td><td>𝕨res𝕥ling</td><td>wrest-l-ing</td><td>𝕨res𝕥-l-ing</td><td>n. 摔跤</td></tr>
 <tr><td>wrestles</td><td>𝕨res𝕥l𝕖ṡ</td><td>wrest-le-s</td><td>𝕨res𝕥-l𝕖-ṡ</td><td></td></tr>
 <tr><td>wrestlers</td><td>𝕨restle̊rṡ</td><td>wrest-l-er-s</td><td>𝕨rest-l-e̊r-ṡ</td><td></td></tr>
 <tr><td>wretch</td><td>𝕨retch</td><td>wretch</td><td>𝕨retch</td><td>n. 可怜的人, 坏人</td></tr>
@@ -1374,15 +1346,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wretchedness</td><td>𝕨retchėdnėss</td><td>wretch-ed-ness</td><td>𝕨retch-ėd-nėss</td><td>n. 可怜, 悲惨</td></tr>
 <tr><td>wrick</td><td>𝕨rick</td><td>wrick</td><td>𝕨rick</td><td>v. 扭伤</td></tr>
 <tr><td>wriggle</td><td>𝕨riggle</td><td>wrigg-le</td><td>𝕨rigg-le</td><td>v. 蠕动, 扭动<br>n. 蠕动, 扭动</td></tr>
-<tr><td>wriggling</td><td>𝕨riggling</td><td>wrigg-ling</td><td>𝕨rigg-ling</td><td>v. 扭动, 蠕动<br>a. 蠕动的, 扭动的</td></tr>
-<tr><td>millwright</td><td>mill𝕨rī𝕘𝕙t</td><td>mill-wright</td><td>mill-𝕨rī𝕘𝕙t</td><td>n. 机器安装工, 磨坊设计师</td></tr>
+<tr><td>wriggling</td><td>𝕨riggling</td><td>wrigg-l-ing</td><td>𝕨rigg-l-ing</td><td>v. 扭动, 蠕动<br>a. 蠕动的, 扭动的</td></tr>
 <tr><td>wring</td><td>𝕨ring</td><td>wring</td><td>𝕨ring</td><td>v. 拧, 绞<br>v. 勒索, 强求</td></tr>
 <tr><td>wringer</td><td>𝕨ringe̊r</td><td>wring-er</td><td>𝕨ring-e̊r</td><td>n. 绞拧机, 绞干机</td></tr>
 <tr><td>wringing</td><td>𝕨ringing</td><td>wring-ing</td><td>𝕨ring-ing</td><td>v. 拧, 绞</td></tr>
 <tr><td>wrinkle</td><td>𝕨rinkle</td><td>wrink-le</td><td>𝕨rink-le</td><td>n. 皱纹, 妙计<br>vi. 起皱<br>vt. 使起皱纹</td></tr>
-<tr><td>wrinkling</td><td>𝕨rinkling</td><td>wrink-ling</td><td>𝕨rink-ling</td><td>v. 起皱, 起褶</td></tr>
-<tr><td>wrinkly</td><td>𝕨rinklẏ</td><td>wrink-ly</td><td>𝕨rink-lẏ</td><td>a. 有皱纹的, 易生皱纹的</td></tr>
 <tr><td>wrinkled</td><td>𝕨rinkl𝕖d</td><td>wrink-l-ed</td><td>𝕨rink-l-𝕖d</td><td>a. 有皱纹的</td></tr>
+<tr><td>wrinkling</td><td>𝕨rinkling</td><td>wrink-l-ing</td><td>𝕨rink-l-ing</td><td>v. 起皱, 起褶</td></tr>
+<tr><td>wrinkly</td><td>𝕨rinklẏ</td><td>wrink-l-y</td><td>𝕨rink-l-ẏ</td><td>a. 有皱纹的, 易生皱纹的</td></tr>
 <tr><td>unwrinkled</td><td>ûn𝕨rinkl𝕖d</td><td>un-wrink-l-ed</td><td>ûn-𝕨rink-l-𝕖d</td><td>a. 无皱褶的, 平滑的</td></tr>
 <tr><td>wrist</td><td>𝕨rist</td><td>wrist</td><td>𝕨rist</td><td>n. 手腕, 腕关节</td></tr>
 <tr><td>wristband</td><td>𝕨ristband</td><td>wrist-band</td><td>𝕨rist-band</td><td>n. 腕带, 表带, 袖口</td></tr>
@@ -1423,7 +1394,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>wry</td><td>𝕨rȳ</td><td>wry</td><td>𝕨rȳ</td><td>a. 歪斜的, 苦笑的</td></tr>
 <tr><td>wryly</td><td>𝕨rȳlẏ</td><td>wry-ly</td><td>𝕨rȳ-lẏ</td><td>adv. （面部表情）做鬼脸地, 苦笑地, 嘲讽地</td></tr>
 <tr><td>awry</td><td>å𝕨rȳ</td><td>a-wry</td><td>å-𝕨rȳ</td><td>a. 歪的, 错的<br>adv. 歪斜地, 出错地</td></tr>
-<tr><td>wunderkind</td><td>wûnde̊rkīnd</td><td>wunderkind</td><td>wûnde̊rkīnd</td><td>n. 神童, 奇才</td></tr>
+<tr><td>wunderkind</td><td>wûnde̊rkīnd</td><td>wund-er-kind</td><td>wûnd-e̊r-kīnd</td><td>n. 神童, 奇才</td></tr>
 <tr><td>bratwurst</td><td>bratwůrst</td><td>brat-wurst</td><td>brat-wůrst</td><td>n. (供煎食的)德国式小香肠</td></tr>
 <tr><td>liverwurst</td><td>live̊rwůrst</td><td>liv-er-wurst</td><td>liv-e̊r-wůrst</td><td>n. 肝泥香肠</td></tr>
 <tr><td>wuss</td><td>wùss</td><td>wuss</td><td>wùss</td><td>n. &lt;俚&gt;懦弱的人, 无用的人</td></tr>

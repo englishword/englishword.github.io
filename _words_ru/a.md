@@ -2,8 +2,8 @@
 title: "Слова на букву A"
 letter: a
 lang: ru
-count: 1620
-description: "1620 английских слов на букву A, с произношением IPS, разбором морфем ISM и нотацией IPSM."
+count: 1556
+description: "1556 английских слов на букву A, с произношением IPS, разбором морфем ISM и нотацией IPSM."
 back_label: "← Назад к индексу слов"
 hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 ---
@@ -11,7 +11,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <nav class="az-nav" aria-label="A-Z">
 <strong>A</strong> <a href="/ru/words/b/">B</a> <a href="/ru/words/c/">C</a> <a href="/ru/words/d/">D</a> <a href="/ru/words/e/">E</a> <a href="/ru/words/f/">F</a> <a href="/ru/words/g/">G</a> <a href="/ru/words/h/">H</a> <a href="/ru/words/i/">I</a> <a href="/ru/words/j/">J</a> <a href="/ru/words/k/">K</a> <a href="/ru/words/l/">L</a> <a href="/ru/words/m/">M</a> <a href="/ru/words/n/">N</a> <a href="/ru/words/o/">O</a> <a href="/ru/words/p/">P</a> <a href="/ru/words/q/">Q</a> <a href="/ru/words/r/">R</a> <a href="/ru/words/s/">S</a> <a href="/ru/words/t/">T</a> <a href="/ru/words/u/">U</a> <a href="/ru/words/v/">V</a> <a href="/ru/words/w/">W</a> <a href="/ru/words/x/">X</a> <a href="/ru/words/y/">Y</a> <a href="/ru/words/z/">Z</a>
 </nav>
-<p>1620 слов</p>
+<p>1556 слов</p>
 
 <div class="word-table-scroll" tabindex="0" role="region" aria-label="Слова на букву A">
 <table>
@@ -21,9 +21,16 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tbody>
 <tr><td>a</td><td>å</td><td>a</td><td>å</td><td>art. used before nouns to indicate a single item or one unspecified member of a class</td></tr>
 <tr><td>an</td><td>ån</td><td>an</td><td>ån</td><td>art. the form of &quot;a&quot; used before words beginning with a vowel sound</td></tr>
+<tr><td>abs</td><td>abṡ</td><td>ab-s</td><td>ab-ṡ</td><td>n. abdominal muscles (informal)</td></tr>
+<tr><td>abacus</td><td>abåcůs</td><td>abac-us</td><td>abåc-ůs</td><td>n. a calculator that performs arithmetic functions by manually sliding counters on rods<br>n. a tablet placed horizontally on top of the capital of a column</td></tr>
+<tr><td>abalone</td><td>abålōnė</td><td>abalone</td><td>abålōnė</td><td>n. a large edible marine gastropod with an ear-shaped shell having a pearly interior</td></tr>
 <tr><td>abbe</td><td>abbè</td><td>abbe</td><td>abbè</td><td>n. a French abbot</td></tr>
-<tr><td>abbot</td><td>abbo̊t</td><td>abbot</td><td>abbo̊t</td><td>n. the superior of an abbey of monks</td></tr>
 <tr><td>abbess</td><td>abbess</td><td>abb-ess</td><td>abb-ess</td><td>n. the superior of a group of nuns</td></tr>
+<tr><td>abbey</td><td>abbėy</td><td>abb-ey</td><td>abb-ėy</td><td>n. a church associated with a monastery or convent</td></tr>
+<tr><td>abbot</td><td>abbo̊t</td><td>abb-ot</td><td>abb-o̊t</td><td>n. the superior of an abbey of monks</td></tr>
+<tr><td>abdomen</td><td>abdo̊me̊n</td><td>abdom-en</td><td>abdo̊m-e̊n</td><td>n. the region of the body between the thorax and the pelvis</td></tr>
+<tr><td>abdominal</td><td>abdominål</td><td>abdom-in-al</td><td>abdom-in-ål</td><td>a. of or relating to the abdomen</td></tr>
+<tr><td>abecedarian</td><td>ābēcēdāriån</td><td>abeced-ar-ian</td><td>ābēcēd-ār-iån</td><td>n. a person who is learning the alphabet or basic skills<br>a. relating to the alphabet</td></tr>
 <tr><td>able</td><td>āble</td><td>able</td><td>āble</td><td>a. having the necessary means, skill, or power to do something<br>a. having considerable skill or proficiency</td></tr>
 <tr><td>abler</td><td>āble̊r</td><td>abl-er</td><td>ābl-e̊r</td><td></td></tr>
 <tr><td>ablest</td><td>āblėst</td><td>abl-est</td><td>ābl-ėst</td><td></td></tr>
@@ -42,16 +49,19 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>inability</td><td>inåbili̊tẏ</td><td>in-abil-ity</td><td>in-åbil-i̊tẏ</td><td>n. the state of being unable to do something</td></tr>
 <tr><td>unable</td><td>ûnāble</td><td>un-able</td><td>ûn-āble</td><td>a. not having the skill, means, or ability to do something</td></tr>
 <tr><td>nondisabled</td><td>nondisābl𝕖d</td><td>non-dis-abl-ed</td><td>non-dis-ābl-𝕖d</td><td>a. not having a physical or mental disability</td></tr>
-<tr><td>abs</td><td>abṡ</td><td>abs</td><td>abṡ</td><td>n. abdominal muscles (informal)</td></tr>
+<tr><td>abrahamic</td><td>ābråhamic</td><td>abraham-ic</td><td>ābråham-ic</td><td>a. of or relating to Abraham or the religions derived from his teachings</td></tr>
+<tr><td>absinth</td><td>åbsinth</td><td>absinth</td><td>åbsinth</td><td>n. a strong green alcoholic drink made with wormwood</td></tr>
+<tr><td>absinthe</td><td>absinthe</td><td>absinthe</td><td>absinthe</td><td>n. a strong green liqueur flavored with wormwood and anise</td></tr>
 <tr><td>abyss</td><td>åbẏss</td><td>abyss</td><td>åbẏss</td><td>n. a deep or seemingly bottomless chasm</td></tr>
 <tr><td>abysmal</td><td>åbẏṡmål</td><td>abysm-al</td><td>åbẏṡm-ål</td><td>a. very great; resembling an abyss in depth</td></tr>
 <tr><td>abysmally</td><td>åbẏṡmållẏ</td><td>abysm-al-ly</td><td>åbẏṡm-ål-lẏ</td><td>adv. in a terrible manner</td></tr>
 <tr><td>abyssinian</td><td>åbẏssiniån</td><td>abyssin-ian</td><td>åbẏssin-iån</td><td>a. of or relating to Abyssinia (Ethiopia) or its people</td></tr>
 <tr><td>acacia</td><td>åcāciå</td><td>acac-ia</td><td>åcāc-iå</td><td>n. any of various spiny trees or shrubs of the genus Acacia</td></tr>
 <tr><td>acadian</td><td>åcādiån</td><td>acad-ian</td><td>åcād-iån</td><td>a. of or relating to Acadia or its people</td></tr>
+<tr><td>coelacanth</td><td>coēlåcanth</td><td>coel-acanth</td><td>coēl-åcanth</td><td>n. a fish thought extinct since the Cretaceous but found in 1938 off the coast of Africa</td></tr>
 <tr><td>ace</td><td>āce</td><td>ace</td><td>āce</td><td>n. a playing card with one pip; someone highly skilled<br>a. first-rate</td></tr>
-<tr><td>acedia</td><td>åcēdiå</td><td>aced-ia</td><td>åcēd-iå</td><td>n. spiritual sloth; listlessness and apathy</td></tr>
 <tr><td>acequia</td><td>åcequiå</td><td>acequ-ia</td><td>åcequ-iå</td><td>n. an irrigation canal, especially in the American Southwest</td></tr>
+<tr><td>acerbic</td><td>åce̊rbic</td><td>acerb-ic</td><td>åce̊rb-ic</td><td>a. sour or bitter in taste; harsh or corrosive in tone</td></tr>
 <tr><td>acerbity</td><td>åce̊rbitẏ</td><td>acerb-ity</td><td>åce̊rb-itẏ</td><td>n. sourness of taste; harshness of manner</td></tr>
 <tr><td>acerbically</td><td>åce̊rbicållẏ</td><td>acerb-ic-al-ly</td><td>åce̊rb-ic-ål-lẏ</td><td>adv. in a harsh or biting manner</td></tr>
 <tr><td>exacerbate</td><td>eẋace̊rbāte</td><td>ex-acerb-ate</td><td>eẋ-ace̊rb-āte</td><td>v. to make a problem or situation worse</td></tr>
@@ -73,23 +83,31 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>acidify</td><td>åcidifȳ</td><td>acid-ify</td><td>åcid-ifȳ</td><td>v. turn acidic</td></tr>
 <tr><td>acidity</td><td>aciditẏ</td><td>acid-ity</td><td>acid-itẏ</td><td>n. the taste experience when something acidic is taken into the mouth<br>n. pH values below 7</td></tr>
 <tr><td>acidly</td><td>acidlẏ</td><td>acid-ly</td><td>acid-lẏ</td><td>adv. in a sour or tart manner</td></tr>
-<tr><td>acidosis</td><td>åcidōsis</td><td>acid-osis</td><td>åcid-ōsis</td><td>n. abnormally high acidity of the blood and other body tissues</td></tr>
 <tr><td>acids</td><td>acidṡ</td><td>acid-s</td><td>acid-ṡ</td><td></td></tr>
 <tr><td>acidulous</td><td>åcidūlo̊us</td><td>acid-ul-ous</td><td>åcid-ūl-o̊us</td><td>a. slightly sour in taste; sharp in manner</td></tr>
-<tr><td>acidification</td><td>åcidificātio̊n</td><td>acid-i-fic-at-ion</td><td>åcid-i-fic-āt-io̊n</td><td>n. the process of becoming acid</td></tr>
+<tr><td>acidosis</td><td>åcidōsis</td><td>acid-o-sis</td><td>åcid-ō-sis</td><td>n. abnormally high acidity of the blood and other body tissues</td></tr>
+<tr><td>acidification</td><td>åcidificātio̊n</td><td>acid-if-ic-at-ion</td><td>åcid-if-ic-āt-io̊n</td><td>n. the process of becoming acid</td></tr>
 <tr><td>antacid</td><td>antacid</td><td>ant-acid</td><td>ant-acid</td><td>n. an agent that counteracts or neutralizes acidity (especially in the stomach)<br>a. acting to neutralize acid (especially in the stomach)</td></tr>
-<tr><td>ketoacidosis</td><td>kētōacidōsis</td><td>ket-o-acid-osis</td><td>kēt-ō-acid-ōsis</td><td>n. acidosis with an accumulation of ketone bodies; occurs primarily in diabetes mellitus</td></tr>
+<tr><td>ketoacidosis</td><td>kētōacidōsis</td><td>ket-o-acid-o-sis</td><td>kēt-ō-acid-ō-sis</td><td>n. acidosis with an accumulation of ketone bodies; occurs primarily in diabetes mellitus</td></tr>
 <tr><td>ackee</td><td>ackēe</td><td>ackee</td><td>ackēe</td><td>n. red pear-shaped tropical fruit; flesh poisonous when unripe or overripe</td></tr>
 <tr><td>acme</td><td>acmė</td><td>acme</td><td>acmė</td><td>n. the highest level or degree attainable; the highest stage of development</td></tr>
 <tr><td>acne</td><td>acnė</td><td>acne</td><td>acnė</td><td>n. a skin condition causing pimples on the face</td></tr>
 <tr><td>acolyte</td><td>aco̊lȳte</td><td>acolyte</td><td>aco̊lȳte</td><td>n. someone who assists a priest in a liturgical service; a follower</td></tr>
-<tr><td>aconite</td><td>aco̊nīte</td><td>aconite</td><td>aco̊nīte</td><td>n. any of various poisonous plants of genus Aconitum with tuberous roots and blue flowers</td></tr>
+<tr><td>aconite</td><td>aco̊nīte</td><td>acon-ite</td><td>aco̊n-īte</td><td>n. any of various poisonous plants of genus Aconitum with tuberous roots and blue flowers</td></tr>
+<tr><td>acoustic</td><td>åcoūstic</td><td>acoust-ic</td><td>åcoūst-ic</td><td>a. of or relating to the science of acoustics</td></tr>
+<tr><td>acoustical</td><td>åcoūsticål</td><td>acoust-ic-al</td><td>åcoūst-ic-ål</td><td>a. of or relating to the science of acoustics</td></tr>
 <tr><td>acoustician</td><td>åcoūsticiån</td><td>acoust-ic-ian</td><td>åcoūst-ic-iån</td><td>n. a physicist who specializes in acoustics</td></tr>
 <tr><td>acoustics</td><td>åcoūstics</td><td>acoust-ic-s</td><td>åcoūst-ic-s</td><td>n. the science of sound; the sound properties of a space</td></tr>
+<tr><td>acoustically</td><td>åcoūsticållẏ</td><td>acoust-ic-al-ly</td><td>åcoūst-ic-ål-lẏ</td><td>adv. with respect to acoustics</td></tr>
 <tr><td>acre</td><td>ācre</td><td>acre</td><td>ācre</td><td>n. a unit of land area equal to 4,840 square yards</td></tr>
 <tr><td>acreage</td><td>ācr𝕖ȧge</td><td>acre-age</td><td>ācr𝕖-ȧge</td><td>n. an area of ground used for some particular purpose</td></tr>
 <tr><td>acrid</td><td>acrid</td><td>acr-id</td><td>acr-id</td><td>a. strong and sharp; harsh or corrosive in tone</td></tr>
-<tr><td>acrylic</td><td>åcrẏlic</td><td>acryl-ic</td><td>åcrẏl-ic</td><td>n. a glassy thermoplastic; a synthetic fabric<br>a. made of acrylic</td></tr>
+<tr><td>acrobat</td><td>acro̊bat</td><td>acr-o-bat</td><td>acr-o̊-bat</td><td>n. an athlete who performs acts requiring skill and agility</td></tr>
+<tr><td>acrylic</td><td>åcrẏlic</td><td>acr-yl-ic</td><td>åcr-ẏl-ic</td><td>n. a glassy thermoplastic; a synthetic fabric<br>a. made of acrylic</td></tr>
+<tr><td>acrobatic</td><td>acro̊batic</td><td>acr-o-bat-ic</td><td>acr-o̊-bat-ic</td><td>a. relating to acrobatics</td></tr>
+<tr><td>acrimonious</td><td>acrimōnio̊us</td><td>acr-i-mon-ious</td><td>acr-i-mōn-io̊us</td><td>a. marked by strong resentment or cynicism</td></tr>
+<tr><td>acrimony</td><td>acrimo̊nẏ</td><td>acr-i-mon-y</td><td>acr-i-mo̊n-ẏ</td><td>n. a rough and bitter manner</td></tr>
+<tr><td>acrobatics</td><td>acro̊batics</td><td>acr-o-bat-ic-s</td><td>acr-o̊-bat-ic-s</td><td>n. the gymnastic moves of an acrobat</td></tr>
 <tr><td>act</td><td>act</td><td>act</td><td>act</td><td>n. something done; a deed; a law passed by parliament<br>v. to take action; to perform a part in a play</td></tr>
 <tr><td>acted</td><td>actėd</td><td>act-ed</td><td>act-ėd</td><td></td></tr>
 <tr><td>actin</td><td>actin</td><td>act-in</td><td>act-in</td><td>n. a protein found in muscle that interacts with myosin</td></tr>
@@ -104,15 +122,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>actuary</td><td>actūårẏ</td><td>act-u-ary</td><td>act-ū-årẏ</td><td>n. a person who uses statistics to calculate insurance premiums</td></tr>
 <tr><td>actuate</td><td>actūāte</td><td>act-u-ate</td><td>act-ū-āte</td><td>v. to put in motion or move to act</td></tr>
 <tr><td>actress</td><td>actrėss</td><td>act-r-ess</td><td>act-r-ėss</td><td>n. a female actor</td></tr>
-<tr><td>actinia</td><td>actiniå</td><td>act-in-ia</td><td>act-in-iå</td><td>n. a sea anemone</td></tr>
-<tr><td>actinic</td><td>actinic</td><td>act-in-ic</td><td>act-in-ic</td><td>a. relating to or exhibiting actinism</td></tr>
 <tr><td>activism</td><td>activiṡm</td><td>act-iv-ism</td><td>act-iv-iṡm</td><td>n. the policy of taking direct action to achieve a goal</td></tr>
 <tr><td>activist</td><td>activist</td><td>act-iv-ist</td><td>act-iv-ist</td><td>n. a militant reformer<br>a. advocating or engaged in activism</td></tr>
 <tr><td>activity</td><td>activitẏ</td><td>act-iv-ity</td><td>act-iv-itẏ</td><td>n. a thing that a person or group does; an action or movement<br>n. a state of being active or energetic</td></tr>
 <tr><td>actively</td><td>activ𝕖lẏ</td><td>act-ive-ly</td><td>act-iv𝕖-lẏ</td><td>adv. in an energetic and involved manner</td></tr>
 <tr><td>actions</td><td>actio̊nṡ</td><td>act-ion-s</td><td>act-io̊n-ṡ</td><td></td></tr>
 <tr><td>actors</td><td>acto̊rṡ</td><td>act-or-s</td><td>act-o̊r-ṡ</td><td></td></tr>
-<tr><td>actuarial</td><td>actūāriål</td><td>act-u-ari-al</td><td>act-ū-āri-ål</td><td>a. of or relating to the work of an actuary</td></tr>
 <tr><td>activated</td><td>activātėd</td><td>act-iv-at-ed</td><td>act-iv-āt-ėd</td><td>a. made reactive or more reactive<br>a. rendered radioactive, luminescent, or conductive</td></tr>
 <tr><td>actresses</td><td>actrėssėṡ</td><td>act-r-ess-es</td><td>act-r-ėss-ėṡ</td><td></td></tr>
 <tr><td>activating</td><td>activāting</td><td>act-iv-at-ing</td><td>act-iv-āt-ing</td><td>a. causing motion or action or change</td></tr>
@@ -126,14 +141,16 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>actuator</td><td>actūāto̊r</td><td>act-u-at-or</td><td>act-ū-āt-o̊r</td><td>n. a mechanism that puts something into automatic action</td></tr>
 <tr><td>activates</td><td>activāt𝕖s</td><td>act-iv-ate-s</td><td>act-iv-āt𝕖-s</td><td></td></tr>
 <tr><td>actuals</td><td>actūålṡ</td><td>act-u-al-s</td><td>act-ū-ål-ṡ</td><td>n. real goods as opposed to futures contracts</td></tr>
+<tr><td>actuarial</td><td>actūāriål</td><td>act-u-ar-i-al</td><td>act-ū-ār-i-ål</td><td>a. of or relating to the work of an actuary</td></tr>
 <tr><td>actualized</td><td>actūålīz𝕖d</td><td>act-u-al-iz-ed</td><td>act-ū-ål-īz-𝕖d</td><td>v. make real or concrete; give reality or substance to</td></tr>
 <tr><td>actualization</td><td>actūålīzātio̊n</td><td>act-u-al-iz-at-ion</td><td>act-ū-ål-īz-āt-io̊n</td><td>n. making real or giving the appearance of reality</td></tr>
 <tr><td>bioactive</td><td>bīōactive</td><td>bio-act-ive</td><td>bīō-act-ive</td><td>a. having a biological effect</td></tr>
+<tr><td>counteract</td><td>còunte̊ract</td><td>counter-act</td><td>còunte̊r-act</td><td>v. oppose and mitigate the effects of by contrary actions</td></tr>
+<tr><td>counteraction</td><td>còunte̊ractio̊n</td><td>counter-act-ion</td><td>còunte̊r-act-io̊n</td><td>n. action intended to nullify the effects of some previous action</td></tr>
 <tr><td>deactivate</td><td>dēactivāte</td><td>de-act-iv-ate</td><td>dē-act-iv-āte</td><td>v. remove from active military status or reassign</td></tr>
 <tr><td>deactivation</td><td>dēactivātio̊n</td><td>de-act-iv-at-ion</td><td>dē-act-iv-āt-io̊n</td><td>n. the act of deactivating or making ineffective</td></tr>
 <tr><td>enact</td><td>enact</td><td>en-act</td><td>en-act</td><td>v. to make into law<br>v. to perform or act out</td></tr>
 <tr><td>exact</td><td>ėxact</td><td>ex-act</td><td>ėx-act</td><td>a. correct in every detail; precise<br>vt. to demand and obtain something by force</td></tr>
-<tr><td>electroactive</td><td>ėlectrōactive</td><td>electro-act-ive</td><td>ėlectrō-act-ive</td><td>a. having electrical activity or responsive to electricity</td></tr>
 <tr><td>exacting</td><td>eẋacting</td><td>ex-act-ing</td><td>eẋ-act-ing</td><td>a. making great demands on skill or endurance</td></tr>
 <tr><td>exaction</td><td>eẋactio̊n</td><td>ex-act-ion</td><td>eẋ-act-io̊n</td><td>n. act of demanding or levying by force or authority</td></tr>
 <tr><td>exactitude</td><td>eẋactitūde</td><td>ex-act-itude</td><td>eẋ-act-itūde</td><td>n. the quality of being exact</td></tr>
@@ -160,7 +177,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>practice</td><td>practice</td><td>pr-act-ice</td><td>pr-act-ice</td><td>n. the actual application or use of an idea or method<br>n. repeated exercise to improve one&#x27;s skill</td></tr>
 <tr><td>practise</td><td>practise</td><td>pr-act-ise</td><td>pr-act-ise</td><td>v. to carry out or perform repeatedly; to engage in a profession</td></tr>
 <tr><td>proactive</td><td>prōactive</td><td>pro-act-ive</td><td>prō-act-ive</td><td>a. causing something to happen rather than responding after it happens</td></tr>
-<tr><td>psychoactive</td><td>𝕡sȳc𝕙ōactive</td><td>psycho-act-ive</td><td>𝕡sȳc𝕙ō-act-ive</td><td>a. affecting the mind or mood or other mental processes</td></tr>
 <tr><td>practicable</td><td>practicåble</td><td>pr-act-ic-able</td><td>pr-act-ic-åble</td><td>a. usable for a specific purpose; capable of being done</td></tr>
 <tr><td>practical</td><td>practicål</td><td>pr-act-ic-al</td><td>pr-act-ic-ål</td><td>a. relating to practice rather than theory<br>a. likely to be effective</td></tr>
 <tr><td>practiced</td><td>practic𝕖ḋ</td><td>pr-act-ic-ed</td><td>pr-act-ic-𝕖ḋ</td><td>a. skillful after much practice</td></tr>
@@ -177,9 +193,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>reactance</td><td>rėactånce</td><td>re-act-ance</td><td>rė-act-ånce</td><td>n. opposition to electric current flow from inductance and capacitance (not resistance)</td></tr>
 <tr><td>reactant</td><td>rėactånt</td><td>re-act-ant</td><td>rė-act-ånt</td><td>n. a chemical substance that is present at the start of a chemical reaction</td></tr>
 <tr><td>reacted</td><td>rėactėd</td><td>re-act-ed</td><td>rė-act-ėd</td><td></td></tr>
+<tr><td>redacted</td><td>rėdactėd</td><td>red-act-ed</td><td>rėd-act-ėd</td><td>a. having had sensitive information removed or obscured<br>v. censor or edit (text) before publication</td></tr>
 <tr><td>reacting</td><td>rėacting</td><td>re-act-ing</td><td>rė-act-ing</td><td></td></tr>
 <tr><td>reaction</td><td>rėactio̊n</td><td>re-act-ion</td><td>rė-act-io̊n</td><td>n. something done or felt in response to a situation or event<br>n. a chemical change that occurs when substances are mixed</td></tr>
 <tr><td>reactive</td><td>rėactive</td><td>re-act-ive</td><td>rė-act-ive</td><td>a. reacting to a stimulus; participating readily in reactions</td></tr>
+<tr><td>redaction</td><td>rėdactio̊n</td><td>red-act-ion</td><td>rėd-act-io̊n</td><td>n. the act of putting something in writing<br>n. the act of editing or censoring</td></tr>
 <tr><td>retroactive</td><td>retrōactive</td><td>retro-act-ive</td><td>retrō-act-ive</td><td>a. having effect on things that happened in the past</td></tr>
 <tr><td>reactor</td><td>rėacto̊r</td><td>re-act-or</td><td>rė-act-o̊r</td><td>n. a device for controlling a nuclear chain reaction<br>n. a vessel used in chemical reactions</td></tr>
 <tr><td>reacts</td><td>rėacts</td><td>re-act-s</td><td>rė-act-s</td><td></td></tr>
@@ -207,35 +225,43 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>overreacting</td><td>ōve̊rrėacting</td><td>over-re-act-ing</td><td>ōve̊r-rė-act-ing</td><td></td></tr>
 <tr><td>overreaction</td><td>ōve̊rrėactio̊n</td><td>over-re-act-ion</td><td>ōve̊r-rė-act-io̊n</td><td>n. an excessive reaction; a reaction with inappropriate emotional behavior</td></tr>
 <tr><td>overreacts</td><td>ōve̊rrėacts</td><td>over-re-act-s</td><td>ōve̊r-rė-act-s</td><td></td></tr>
+<tr><td>psychoactive</td><td>𝕡sȳc𝕙ōactive</td><td>psych-o-act-ive</td><td>𝕡sȳc𝕙-ō-act-ive</td><td>a. affecting the mind or mood or other mental processes</td></tr>
 <tr><td>reenact</td><td>rēenact</td><td>re-en-act</td><td>rē-en-act</td><td>vt. to enact again</td></tr>
 <tr><td>unpracticed</td><td>ûnpractic𝕖ḋ</td><td>un-pr-act-ic-ed</td><td>ûn-pr-act-ic-𝕖ḋ</td><td>a. not having had extensive practice</td></tr>
-<tr><td>nonradioactive</td><td>nonrādiōactive</td><td>non-radi-o-act-ive</td><td>non-rādi-ō-act-ive</td><td>a. not radioactive</td></tr>
+<tr><td>electroactive</td><td>ėlectrōactive</td><td>e-lectr-o-act-ive</td><td>ė-lectr-ō-act-ive</td><td>a. having electrical activity or responsive to electricity</td></tr>
+<tr><td>actinia</td><td>actiniå</td><td>actin-ia</td><td>actin-iå</td><td>n. a sea anemone</td></tr>
+<tr><td>actinic</td><td>actinic</td><td>actin-ic</td><td>actin-ic</td><td>a. relating to or exhibiting actinism</td></tr>
 <tr><td>acuity</td><td>åcūitẏ</td><td>acu-ity</td><td>åcū-itẏ</td><td>n. sharpness of perception or vision</td></tr>
 <tr><td>acumen</td><td>acūmen</td><td>acu-men</td><td>acū-men</td><td>n. the ability to make good judgments and quick decisions</td></tr>
+<tr><td>hyperacusis</td><td>hȳpe̊råcūsis</td><td>hyper-acus-is</td><td>hȳpe̊r-åcūs-is</td><td>n. abnormal acuteness of hearing; intolerance for ordinary sound levels</td></tr>
 <tr><td>ad</td><td>ad</td><td>ad</td><td>ad</td><td>n. an advertisement</td></tr>
 <tr><td>Adam</td><td>Adåm</td><td>Adam</td><td>Adåm</td><td></td></tr>
 <tr><td>add</td><td>add</td><td>add</td><td>add</td><td>v. to join or combine something to something else<br>v. to perform the mathematical operation of addition</td></tr>
 <tr><td>adult</td><td>adûlt</td><td>adult</td><td>adûlt</td><td>n. a fully grown person or animal<br>a. fully grown or developed</td></tr>
-<tr><td>addendum</td><td>åddendům</td><td>ad-dendum</td><td>åd-dendům</td><td>n. textual matter that is added onto a publication; usually at the end</td></tr>
 <tr><td>added</td><td>addėd</td><td>add-ed</td><td>add-ėd</td><td>a. extra; additional</td></tr>
 <tr><td>adder</td><td>adde̊r</td><td>add-er</td><td>add-e̊r</td><td>n. small terrestrial viper common in northern Eurasia<br>n. a machine that adds numbers</td></tr>
-<tr><td>addled</td><td>addl𝕖d</td><td>addl-ed</td><td>addl-𝕖d</td><td>a. confused and vague<br>a. (of eggs) no longer edible</td></tr>
+<tr><td>adulthood</td><td>ådûlthood</td><td>adult-hood</td><td>ådûlt-hood</td><td>n. the period of time when one is an adult</td></tr>
 <tr><td>adding</td><td>adding</td><td>add-ing</td><td>add-ing</td><td>v. make an addition to; join or combine or unite with others</td></tr>
-<tr><td>addle</td><td>addle</td><td>add-le</td><td>add-le</td><td>v. mix up or confuse<br>v. become rotten</td></tr>
+<tr><td>adman</td><td>admån</td><td>ad-man</td><td>ad-mån</td><td>n. someone whose business is advertising</td></tr>
 <tr><td>add-on</td><td></td><td>add-on</td><td></td><td>n. something added to something else as an extra feature</td></tr>
 <tr><td>adds</td><td>addṡ</td><td>add-s</td><td>add-ṡ</td><td></td></tr>
+<tr><td>ads</td><td>adṡ</td><td>ad-s</td><td>ad-ṡ</td><td></td></tr>
 <tr><td>adults</td><td>adûlts</td><td>adult-s</td><td>adûlt-s</td><td></td></tr>
 <tr><td>addition</td><td>ådditio̊n</td><td>ad-dit-ion</td><td>åd-dit-io̊n</td><td>n. the action of adding something<br>n. the process of adding numbers</td></tr>
 <tr><td>additive</td><td>additive</td><td>ad-dit-ive</td><td>ad-dit-ive</td><td>n. a substance added to food or other products to improve it<br>a. relating to addition</td></tr>
 <tr><td>additional</td><td>ådditio̊nål</td><td>ad-dit-ion-al</td><td>åd-dit-io̊n-ål</td><td>a. extra or added to what is already there</td></tr>
 <tr><td>additions</td><td>ådditio̊nṡ</td><td>ad-dit-ion-s</td><td>åd-dit-io̊n-ṡ</td><td></td></tr>
+<tr><td>addendum</td><td>åddendům</td><td>ad-d-end-um</td><td>åd-d-end-ům</td><td>n. textual matter that is added onto a publication; usually at the end</td></tr>
 <tr><td>additionally</td><td>ådditio̊nållẏ</td><td>ad-dit-ion-al-ly</td><td>åd-dit-io̊n-ål-lẏ</td><td>adv. in addition; furthermore</td></tr>
 <tr><td>adage</td><td>adȧge</td><td>adage</td><td>adȧge</td><td>n. a condensed memorable saying embodying an important fact of experience</td></tr>
+<tr><td>macadam</td><td>måcadåm</td><td>mac-adam</td><td>måc-adåm</td><td>n. broken stone used in macadamized roadways</td></tr>
+<tr><td>macadamia</td><td>macådāmiå</td><td>mac-adam-ia</td><td>mac-ådām-iå</td><td>n. any tree of the genus Macadamia</td></tr>
 <tr><td>adam</td><td>adåm</td><td></td><td></td><td></td></tr>
-<tr><td>maladaptive</td><td>malådaptive</td><td>mal-adapt-ive</td><td>mal-ådapt-ive</td><td>a. showing faulty adaptation</td></tr>
 <tr><td>adat</td><td>ådat</td><td>adat</td><td>ådat</td><td>n. (Indonesian) traditional customary law</td></tr>
+<tr><td>addle</td><td>addle</td><td>add-le</td><td>add-le</td><td>v. mix up or confuse<br>v. become rotten</td></tr>
+<tr><td>addled</td><td>addl𝕖d</td><td>add-l-ed</td><td>add-l-𝕖d</td><td>a. confused and vague<br>a. (of eggs) no longer edible</td></tr>
 <tr><td>ade</td><td>āde</td><td>ade</td><td>āde</td><td>n. a sweet drink made from fruit juice</td></tr>
-<tr><td>Adelaide</td><td>Ade̊lāide</td><td>Adelaide</td><td>Ade̊lāide</td><td>n. a city in southern Australia, capital of South Australia</td></tr>
+<tr><td>Adelaide</td><td>Ade̊lāide</td><td>Adel-aide</td><td>Ade̊l-āide</td><td>n. a city in southern Australia, capital of South Australia</td></tr>
 <tr><td>adelgid</td><td>ådelgid</td><td>adelg-id</td><td>ådelg-id</td><td>n. any of various insects that feed and form galls on conifers</td></tr>
 <tr><td>Philadelphia</td><td>Philådelphiå</td><td>Phil-adelph-ia</td><td>Phil-ådelph-iå</td><td>n. a city in Pennsylvania, US</td></tr>
 <tr><td>philadelphian</td><td>philådelphiån</td><td>phil-adelph-ian</td><td>phil-ådelph-iån</td><td>a. of or relating to Philadelphia<br>n. a native or inhabitant of Philadelphia</td></tr>
@@ -244,65 +270,41 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>adenoma</td><td>ade̊nōmå</td><td>aden-oma</td><td>ade̊n-ōmå</td><td>n. a benign tumor of glandular origin</td></tr>
 <tr><td>adenoidal</td><td>ade̊noidål</td><td>aden-oid-al</td><td>ade̊n-oid-ål</td><td>a. of or pertaining to the adenoids<br>a. sounding as if the nose were pinched</td></tr>
 <tr><td>adenosine</td><td>ådeno̊sĩne</td><td>aden-os-ine</td><td>åden-o̊s-ĩne</td><td>n. a nucleoside that is a structural component of nucleic acids</td></tr>
-<tr><td>lymphadenopathy</td><td>lẏmphåde̊nopåthẏ</td><td>lymph-aden-o-path-y</td><td>lẏmph-åde̊n-o-påth-ẏ</td><td>n. chronic abnormal enlargement of the lymph nodes</td></tr>
 <tr><td>adinkra</td><td>adinkrå</td><td>adinkra</td><td>adinkrå</td><td>n. a set of symbols from Ghana that represent concepts or aphorisms</td></tr>
-<tr><td>adios</td><td>adiōs</td><td>adios</td><td>adiōs</td><td>int. a farewell remark</td></tr>
 <tr><td>adipose</td><td>adipōṡe</td><td>adip-ose</td><td>adip-ōṡe</td><td>a. relating to or consisting of fat</td></tr>
-<tr><td>adit</td><td>adit</td><td>adit</td><td>adit</td><td>n. a nearly horizontal passage from the surface into a mine</td></tr>
-<tr><td>rear-admiral</td><td></td><td>rear-admiral</td><td></td><td>n. a naval rank above captain</td></tr>
-<tr><td>ado</td><td>ådõ</td><td>ado</td><td>ådõ</td><td>n. fuss, trouble, or difficulty</td></tr>
+<tr><td>admiral</td><td>admi̊rål</td><td>admir-al</td><td>admi̊r-ål</td><td>n. the supreme commander of a fleet; a naval officer of high rank</td></tr>
+<tr><td>admiralty</td><td>admi̊råltẏ</td><td>admir-al-ty</td><td>admi̊r-ål-tẏ</td><td>n. the department in charge of the navy in some nations</td></tr>
 <tr><td>adobe</td><td>ådōbē</td><td>adobe</td><td>ådōbē</td><td>n. a sun-dried brick made of clay and straw</td></tr>
-<tr><td>adobo</td><td>ådōbō</td><td>adobo</td><td>ådōbō</td><td>n. a dish of marinated vegetables and meat or fish; served with rice</td></tr>
-<tr><td>noradrenaline</td><td>norådrenåline</td><td>nor-ad-ren-al-ine</td><td>nor-åd-ren-ål-ine</td><td>n. a catecholamine precursor of epinephrine secreted by the adrenal medulla</td></tr>
-<tr><td>adulation</td><td>adūlātio̊n</td><td>adul-at-ion</td><td>adūl-āt-io̊n</td><td>n. servile flattery; exaggerated praise</td></tr>
-<tr><td>adultery</td><td>ådûlte̊rẏ</td><td>adult-ery</td><td>ådûlt-e̊rẏ</td><td>n. sexual relations between a married person and someone else</td></tr>
-<tr><td>adulthood</td><td>ådûlthood</td><td>adult-hood</td><td>ådûlt-hood</td><td>n. the period of time when one is an adult</td></tr>
-<tr><td>unadulterated</td><td>ûnådûlte̊rātėd</td><td>un-adult-er-at-ed</td><td>ûn-ådûlt-e̊r-āt-ėd</td><td>a. not mixed with impurities</td></tr>
+<tr><td>adobo</td><td>ådōbō</td><td>adob-o</td><td>ådōb-ō</td><td>n. a dish of marinated vegetables and meat or fish; served with rice</td></tr>
 <tr><td>adze</td><td>adze</td><td>adze</td><td>adze</td><td>n. an edge tool used to cut and shape wood</td></tr>
-<tr><td>aegis</td><td>aēgis</td><td>aegis</td><td>aēgis</td><td>n. protection; sponsorship</td></tr>
+<tr><td>aegis</td><td>aēgis</td><td>aeg-is</td><td>aēg-is</td><td>n. protection; sponsorship</td></tr>
 <tr><td>anaemia</td><td>ånaēmiå</td><td>an-aem-ia</td><td>ån-aēm-iå</td><td>n. a deficiency of red blood cells</td></tr>
 <tr><td>anaemic</td><td>ånaēmic</td><td>an-aem-ic</td><td>ån-aēm-ic</td><td>a. relating to anemia or suffering from anemia<br>a. lacking vigor or energy</td></tr>
 <tr><td>ischaemia</td><td>isc𝕙aēmiå</td><td>isch-aem-ia</td><td>isc𝕙-aēm-iå</td><td>n. local anemia in a given body part resulting from vasoconstriction or thrombosis</td></tr>
+<tr><td>ischaemic</td><td>isc𝕙aēmic</td><td>isch-aem-ic</td><td>isc𝕙-aēm-ic</td><td>a. relating to or affected by ischemia</td></tr>
+<tr><td>ischemia</td><td>isc𝕙ēmiå</td><td>isch-em-ia</td><td>isc𝕙-ēm-iå</td><td>n. local anemia in a body part, sometimes from vasoconstriction, thrombosis or embolism</td></tr>
+<tr><td>ischemic</td><td>isc𝕙ēmic</td><td>isch-em-ic</td><td>isc𝕙-ēm-ic</td><td>a. relating to or affected by ischemia</td></tr>
 <tr><td>aeolian</td><td>aēōliån</td><td>aeol-ian</td><td>aēōl-iån</td><td>a. relating to or caused by the wind<br>n. the ancient Greek inhabitants of Aeolia</td></tr>
 <tr><td>aeon</td><td>aēon</td><td>aeon</td><td>aēon</td><td>n. the longest division of geological time<br>n. an immeasurably long period of time</td></tr>
-<tr><td>aerie</td><td>āerie</td><td>aerie</td><td>āerie</td><td>n. the lofty nest of a bird of prey<br>n. any habitation at a high altitude</td></tr>
-<tr><td>aero</td><td>āerō</td><td>aer-o</td><td>āer-ō</td><td>a. relating to aircraft or aviation</td></tr>
-<tr><td>aerobic</td><td>āerōbic</td><td>aer-o-bic</td><td>āer-ō-bic</td><td>a. depending on free oxygen or air<br>a. based on or using the principles of aerobics</td></tr>
-<tr><td>aerodrome</td><td>āerōdrōme</td><td>aer-o-drome</td><td>āer-ō-drōme</td><td>n. an airfield with a control tower, hangars and accommodations for passengers and cargo</td></tr>
-<tr><td>aerated</td><td>āerātėd</td><td>aer-at-ed</td><td>āer-āt-ėd</td><td>a. (of a liquid) treated by having air passed or bubbled through it</td></tr>
-<tr><td>aerogel</td><td>āerōgel</td><td>aer-o-gel</td><td>āer-ō-gel</td><td>n. a solid material with extremely low density, derived from a gel</td></tr>
-<tr><td>aeration</td><td>āerātio̊n</td><td>aer-at-ion</td><td>āer-āt-io̊n</td><td>n. the process of exposing to air so as to purify</td></tr>
-<tr><td>aerator</td><td>āerāto̊r</td><td>aer-at-or</td><td>āer-āt-o̊r</td><td>n. an apparatus for exposing something to air</td></tr>
-<tr><td>aerosol</td><td>āero̊sol</td><td>aer-o-sol</td><td>āer-o̊-sol</td><td>n. a fine spray from a pressurized container</td></tr>
-<tr><td>aerostat</td><td>āerōstat</td><td>aer-o-stat</td><td>āer-ō-stat</td><td>n. a lighter-than-air aircraft such as a balloon or airship</td></tr>
-<tr><td>aerobatic</td><td>āerōbatic</td><td>aer-o-bat-ic</td><td>āer-ō-bat-ic</td><td>a. relating to or involving aerobatics</td></tr>
-<tr><td>aeronautic</td><td>āerōnãutic</td><td>aer-o-naut-ic</td><td>āer-ō-nãut-ic</td><td>a. of or pertaining to aeronautics</td></tr>
-<tr><td>aerobics</td><td>āerōbics</td><td>aer-o-bic-s</td><td>āer-ō-bic-s</td><td>n. exercise that increases the need for oxygen</td></tr>
-<tr><td>aeronautical</td><td>āerōnãuticål</td><td>aer-o-naut-ic-al</td><td>āer-ō-nãut-ic-ål</td><td>a. of or pertaining to aeronautics</td></tr>
-<tr><td>aerodynamic</td><td>āerōdȳnamic</td><td>aer-o-dyn-am-ic</td><td>āer-ō-dȳn-am-ic</td><td>a. of or relating to aerodynamics</td></tr>
-<tr><td>aerodigestive</td><td>āerōdīgestive</td><td>aer-o-di-gest-ive</td><td>āer-ō-dī-gest-ive</td><td>a. relating to the respiratory and digestive tracts</td></tr>
-<tr><td>aerobically</td><td>āerōbicållẏ</td><td>aer-o-bic-al-ly</td><td>āer-ō-bic-ål-lẏ</td><td>adv. in an aerobic manner; requiring oxygen</td></tr>
-<tr><td>aerobatics</td><td>āerōbatics</td><td>aer-o-bat-ic-s</td><td>āer-ō-bat-ic-s</td><td>n. the performance of stunts while in flight in an aircraft</td></tr>
-<tr><td>aeronautics</td><td>āerōnãutics</td><td>aer-o-naut-ic-s</td><td>āer-ō-nãut-ic-s</td><td>n. the theory and practice of navigation through air or space</td></tr>
-<tr><td>aerodynamics</td><td>āerōdȳnamics</td><td>aer-o-dyn-am-ic-s</td><td>āer-ō-dȳn-am-ic-s</td><td>n. the branch of mechanics dealing with the motion of air and its effects on bodies</td></tr>
-<tr><td>anaerobe</td><td>anāerōbe</td><td>an-aer-o-be</td><td>an-āer-ō-be</td><td>n. an organism that lives without oxygen</td></tr>
-<tr><td>anaerobic</td><td>anāerōbic</td><td>an-aer-o-bic</td><td>an-āer-ō-bic</td><td>a. living or active in the absence of free oxygen</td></tr>
-<tr><td>bioaerosol</td><td>bīōāero̊sol</td><td>bio-aer-o-sol</td><td>bīō-āer-o̊-sol</td><td>n. airborne particles that contain living organisms</td></tr>
-<tr><td>deaerate</td><td>dēāerāte</td><td>de-aer-ate</td><td>dē-āer-āte</td><td>vt. to remove air or gas from a liquid</td></tr>
-<tr><td>subaerial</td><td>sûbāeriål</td><td>sub-aer-i-al</td><td>sûb-āer-i-ål</td><td>a. occurring on the earth&#x27;s surface</td></tr>
+<tr><td>aerie</td><td>āerie</td><td>aer-ie</td><td>āer-ie</td><td>n. the lofty nest of a bird of prey<br>n. any habitation at a high altitude</td></tr>
+<tr><td>aesthete</td><td>aēsthēte</td><td>aesthete</td><td>aēsthēte</td><td>n. one who professes great sensitivity to the beauty of art and nature</td></tr>
+<tr><td>aesthetic</td><td>aēsthetic</td><td>aesthet-ic</td><td>aēsthet-ic</td><td>a. relating to beauty or the appreciation of beauty<br>n. a set of principles of beauty</td></tr>
 <tr><td>aesthetician</td><td>aēsthėticiån</td><td>aesthet-ic-ian</td><td>aēsthėt-ic-iån</td><td>n. a worker skilled in giving beauty treatments<br>n. a philosopher who specializes in the nature of beauty</td></tr>
+<tr><td>aestheticism</td><td>aēstheticiṡm</td><td>aesthet-ic-ism</td><td>aēsthet-ic-iṡm</td><td>n. devotion to the beautiful in nature and art</td></tr>
+<tr><td>aesthetics</td><td>aēsthetics</td><td>aesthet-ic-s</td><td>aēsthet-ic-s</td><td>n. the branch of philosophy dealing with beauty and taste</td></tr>
+<tr><td>aesthetically</td><td>aēstheticållẏ</td><td>aesthet-ic-al-ly</td><td>aēsthet-ic-ål-lẏ</td><td>adv. in a tasteful way</td></tr>
 <tr><td>aestheticization</td><td>aēstheticīzātio̊n</td><td>aesthet-ic-iz-at-ion</td><td>aēsthet-ic-īz-āt-io̊n</td><td>n. the process of making something aesthetic</td></tr>
 <tr><td>anaesthesia</td><td>anåesthēṡiå</td><td>an-aesthes-ia</td><td>an-åesthēṡ-iå</td><td>n. loss of bodily sensation with or without loss of consciousness</td></tr>
 <tr><td>anaesthetic</td><td>anåesthetic</td><td>an-aesthet-ic</td><td>an-åesthet-ic</td><td>a. relating to or producing insensibility</td></tr>
 <tr><td>anaesthetize</td><td>ånaēsthe̊tīze</td><td>an-aesthet-ize</td><td>ån-aēsthe̊t-īze</td><td>vt. to administer an anesthetic to</td></tr>
+<tr><td>unaesthetic</td><td>ûnaēsthetic</td><td>un-aesthet-ic</td><td>ûn-aēsthet-ic</td><td>a. not aesthetically pleasing</td></tr>
 <tr><td>aestival</td><td>aēstivål</td><td>aestiv-al</td><td>aēstiv-ål</td><td>a. relating to or occurring in summer</td></tr>
 <tr><td>aetiology</td><td>aētiolo̊gẏ</td><td>aeti-o-log-y</td><td>aēti-o-lo̊g-ẏ</td><td>n. the cause of a disease<br>n. the philosophical study of causation</td></tr>
-<tr><td>afarensis</td><td>åfårensis</td><td>afarensis</td><td>åfårensis</td><td>n. an extinct species of early hominin known from fossil remains found in Ethiopia</td></tr>
-<tr><td>afghan</td><td>afg𝕙an</td><td>afghan</td><td>afg𝕙an</td><td>n. a native or inhabitant of Afghanistan<br>n. a blanket or shawl made of knitted or crocheted wool</td></tr>
-<tr><td>afghani</td><td>afg𝕙àni</td><td>afghan-i</td><td>afg𝕙àn-i</td><td>n. the basic unit of money in Afghanistan<br>a. of or relating to or characteristic of Afghanistan or its people</td></tr>
-<tr><td>Afghanistan</td><td>Afg𝕙anistàn</td><td>Afghan-ist-an</td><td>Afg𝕙an-ist-àn</td><td>n. a landlocked country in South-Central Asia</td></tr>
-<tr><td>aficionado</td><td>åficio̊nàdō</td><td>aficionado</td><td>åficio̊nàdō</td><td>n. an enthusiastic fan or devotee of something</td></tr>
-<tr><td>aforesaid</td><td>åfor𝕖said</td><td>afore-said</td><td>åfor𝕖-said</td><td>a. being the one previously mentioned or spoken of</td></tr>
+<tr><td>afarensis</td><td>åfårensis</td><td>afar-ensis</td><td>åfår-ensis</td><td>n. an extinct species of early hominin known from fossil remains found in Ethiopia</td></tr>
+<tr><td>afghan</td><td>afg𝕙an</td><td>afgh-an</td><td>afg𝕙-an</td><td>n. a native or inhabitant of Afghanistan<br>n. a blanket or shawl made of knitted or crocheted wool</td></tr>
+<tr><td>afghani</td><td>afg𝕙àni</td><td>afgh-an-i</td><td>afg𝕙-àn-i</td><td>n. the basic unit of money in Afghanistan<br>a. of or relating to or characteristic of Afghanistan or its people</td></tr>
+<tr><td>Afghanistan</td><td>Afg𝕙anistàn</td><td>Afgh-an-istan</td><td>Afg𝕙-an-istàn</td><td>n. a landlocked country in South-Central Asia</td></tr>
+<tr><td>aficionado</td><td>åficio̊nàdō</td><td>afic-ion-ad-o</td><td>åfic-io̊n-àd-ō</td><td>n. an enthusiastic fan or devotee of something</td></tr>
 <tr><td>africa</td><td>africå</td><td></td><td></td><td>n. the second largest continent</td></tr>
 <tr><td>african</td><td>africån</td><td></td><td></td><td>a. relating to Africa or its people<br>n. a person from Africa</td></tr>
 <tr><td>afro</td><td>afrō</td><td>afro</td><td>afrō</td><td>n. a rounded thickly curled hairstyle</td></tr>
@@ -327,20 +329,33 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>afterimage</td><td>àfte̊rimȧge</td><td>after-i-mage</td><td>àfte̊r-i-mȧge</td><td>n. an image (usually a negative image) that persists after stimulation has ceased</td></tr>
 <tr><td>afternoons</td><td>àfte̊rnoonṡ</td><td>after-noon-s</td><td>àfte̊r-noon-ṡ</td><td></td></tr>
 <tr><td>afterwards</td><td>àfte̊rwårdṡ</td><td>after-ward-s</td><td>àfte̊r-wård-ṡ</td><td>adv. at a later time; after that</td></tr>
+<tr><td>agonal</td><td>ago̊nål</td><td>agon-al</td><td>ago̊n-ål</td><td>a. relating to the agony of death</td></tr>
 <tr><td>agency</td><td>āge̊ncẏ</td><td>ag-ency</td><td>āg-e̊ncẏ</td><td>n. a business or organization that provides a particular service<br>n. the action or intervention of a person or thing to produce a particular result</td></tr>
-<tr><td>agenda</td><td>ågendå</td><td>ag-enda</td><td>åg-endå</td><td>n. a list of items to be discussed at a meeting<br>n. an underlying plan or intention</td></tr>
 <tr><td>agent</td><td>āge̊nt</td><td>ag-ent</td><td>āg-e̊nt</td><td>n. a person who acts on behalf of another<br>n. a substance that produces an effect<br>n. a representative of a government</td></tr>
 <tr><td>agile</td><td>agīle</td><td>ag-ile</td><td>ag-īle</td><td>a. able to move quickly and easily<br>a. mentally quick and clever</td></tr>
+<tr><td>agonist</td><td>ago̊nist</td><td>agon-ist</td><td>ago̊n-ist</td><td>n. a muscle that contracts while another relaxes<br>n. (biochemistry) a drug combining with a cell receptor to produce a response</td></tr>
+<tr><td>agonize</td><td>ago̊nīze</td><td>agon-ize</td><td>ago̊n-īze</td><td>v. cause to agonize<br>v. suffer agony or anguish</td></tr>
 <tr><td>agony</td><td>ago̊nẏ</td><td>agon-y</td><td>ago̊n-ẏ</td><td>n. intense feelings of suffering; acute mental or physical pain<br>n. a state of acute pain</td></tr>
+<tr><td>agenda</td><td>ågendå</td><td>ag-end-a</td><td>åg-end-å</td><td>n. a list of items to be discussed at a meeting<br>n. an underlying plan or intention</td></tr>
 <tr><td>agitate</td><td>agitāte</td><td>ag-it-ate</td><td>ag-it-āte</td><td>v. try to stir up public opinion; cause to be excited or roused</td></tr>
+<tr><td>agonized</td><td>ago̊nīz𝕖d</td><td>agon-iz-ed</td><td>ago̊n-īz-𝕖d</td><td>a. expressing pain or agony</td></tr>
 <tr><td>agencies</td><td>āge̊nci𝕖ṡ</td><td>ag-enc-ies</td><td>āg-e̊nc-i𝕖ṡ</td><td></td></tr>
 <tr><td>agility</td><td>agilitẏ</td><td>ag-il-ity</td><td>ag-il-itẏ</td><td>n. the ability to move quickly and easily</td></tr>
+<tr><td>agonistic</td><td>ago̊nistic</td><td>agon-ist-ic</td><td>ago̊n-ist-ic</td><td>a. of or relating to athletic contests<br>a. striving to overcome in argument</td></tr>
+<tr><td>agonizing</td><td>ago̊nīzing</td><td>agon-iz-ing</td><td>ago̊n-īz-ing</td><td>a. extremely painful</td></tr>
+<tr><td>agitprop</td><td>agitprop</td><td>ag-it-prop</td><td>ag-it-prop</td><td>n. political propaganda (especially communist) communicated via art, literature and cinema</td></tr>
 <tr><td>agentry</td><td>āgentrẏ</td><td>ag-ent-ry</td><td>āg-ent-rẏ</td><td>n. the work or duties of an agent</td></tr>
-<tr><td>agendas</td><td>ågendåṡ</td><td>ag-enda-s</td><td>åg-endå-ṡ</td><td></td></tr>
 <tr><td>agents</td><td>āge̊nts</td><td>ag-ent-s</td><td>āg-e̊nt-s</td><td></td></tr>
 <tr><td>agitated</td><td>agitātėd</td><td>ag-it-at-ed</td><td>ag-it-āt-ėd</td><td>a. troubled emotionally and usually deeply</td></tr>
 <tr><td>agitation</td><td>agitātio̊n</td><td>ag-it-at-ion</td><td>ag-it-āt-io̊n</td><td>n. a state of anxiety or emotional disturbance</td></tr>
+<tr><td>agonizingly</td><td>ago̊nīzinglẏ</td><td>agon-iz-ing-ly</td><td>ago̊n-īz-ing-lẏ</td><td>adv. in a very painful manner</td></tr>
 <tr><td>agitator</td><td>agitāto̊r</td><td>ag-it-at-or</td><td>ag-it-āt-o̊r</td><td>n. one who agitates; a political troublemaker</td></tr>
+<tr><td>agendas</td><td>ågendåṡ</td><td>ag-end-a-s</td><td>åg-end-å-ṡ</td><td></td></tr>
+<tr><td>ambagious</td><td>ambagio̊us</td><td>amb-ag-ious</td><td>amb-ag-io̊us</td><td>a. roundabout; circuitous</td></tr>
+<tr><td>antagonism</td><td>antago̊niṡm</td><td>ant-agon-ism</td><td>ant-ago̊n-iṡm</td><td>n. hostility or opposition between people or forces</td></tr>
+<tr><td>antagonist</td><td>antago̊nist</td><td>ant-agon-ist</td><td>ant-ago̊n-ist</td><td>n. a person who opposes another; a substance that blocks another</td></tr>
+<tr><td>antagonize</td><td>antago̊nīze</td><td>ant-agon-ize</td><td>ant-ago̊n-īze</td><td>v. to cause to feel hostility</td></tr>
+<tr><td>antagonistic</td><td>antago̊nistic</td><td>ant-agon-ist-ic</td><td>ant-ago̊n-ist-ic</td><td>a. indicating opposition or resistance<br>a. characterized by antagonism or antipathy</td></tr>
 <tr><td>coagulant</td><td>cōagūlånt</td><td>co-ag-ul-ant</td><td>cō-ag-ūl-ånt</td><td>n. an agent that produces coagulation</td></tr>
 <tr><td>coagulate</td><td>cōagūlāte</td><td>co-ag-ul-ate</td><td>cō-ag-ūl-āte</td><td>v. to change from a liquid to a thickened or solid state</td></tr>
 <tr><td>coagulated</td><td>cōagūlātėd</td><td>co-ag-ul-at-ed</td><td>cō-ag-ūl-āt-ėd</td><td>v. change from a liquid to a thickened or solid state (coagulate的过去式和过去分词)<br>a. changed into a solid mass</td></tr>
@@ -352,10 +367,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>exaggerates</td><td>ėẋagge̊rāt𝕖s</td><td>ex-agg-er-ate-s</td><td>ėẋ-agg-e̊r-āt𝕖-s</td><td></td></tr>
 <tr><td>exaggeratedly</td><td>eẋagge̊rātėdlẏ</td><td>ex-agg-er-at-ed-ly</td><td>eẋ-agg-e̊r-āt-ėd-lẏ</td><td>adv. in an exaggerated manner</td></tr>
 <tr><td>interagency</td><td>inte̊rāge̊ncẏ</td><td>inter-ag-ency</td><td>inte̊r-āg-e̊ncẏ</td><td>a. involving or occurring between agencies</td></tr>
-<tr><td>newsagent</td><td>new̄ṡāge̊nt</td><td>news-ag-ent</td><td>new̄ṡ-āg-e̊nt</td><td>n. a person who sells newspapers and magazines</td></tr>
+<tr><td>protagonist</td><td>pro̊tago̊nist</td><td>prot-agon-ist</td><td>pro̊t-ago̊n-ist</td><td>n. the principal character in a work of fiction</td></tr>
 <tr><td>reagent</td><td>rėāge̊nt</td><td>re-ag-ent</td><td>rė-āg-e̊nt</td><td>n. a chemical agent for use in chemical reactions</td></tr>
 <tr><td>anticoagulant</td><td>anticōagūlånt</td><td>anti-co-ag-ul-ant</td><td>anti-cō-ag-ūl-ånt</td><td>n. medicine that prevents or retards the clotting of blood</td></tr>
 <tr><td>anticoagulation</td><td>anticōagūlātio̊n</td><td>anti-co-ag-ul-at-ion</td><td>anti-cō-ag-ūl-āt-io̊n</td><td>n. the administration of an anticoagulant drug to retard coagulation of the blood</td></tr>
+<tr><td>newsagent</td><td>new̄ṡāge̊nt</td><td>new-s-ag-ent</td><td>new̄-ṡ-āg-e̊nt</td><td>n. a person who sells newspapers and magazines</td></tr>
 <tr><td>agar</td><td>āgàr</td><td>agar</td><td>āgàr</td><td>n. a gelatinous substance obtained from algae, used in culture media and food</td></tr>
 <tr><td>agarose</td><td>agårōṡe</td><td>agar-ose</td><td>agår-ōṡe</td><td>n. a polysaccharide obtained from agar used in gel electrophoresis</td></tr>
 <tr><td>agate</td><td>agāte</td><td>agate</td><td>agāte</td><td>n. a hard banded variety of quartz used as a gemstone</td></tr>
@@ -367,49 +383,43 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>aging</td><td>āging</td><td>ag-ing</td><td>āg-ing</td><td>n. the process of growing old</td></tr>
 <tr><td>ageless</td><td>āg𝕖lėss</td><td>age-less</td><td>āg𝕖-lėss</td><td>a. continuing forever or indefinitely</td></tr>
 <tr><td>ages</td><td>āgėṡ</td><td>age-s</td><td>āgė-ṡ</td><td></td></tr>
+<tr><td>nonage</td><td>nonāge</td><td>non-age</td><td>non-āge</td><td>n. the period of being underage; immaturity</td></tr>
 <tr><td>underage</td><td>ûnde̊rāge</td><td>under-age</td><td>ûnde̊r-āge</td><td>a. below the legal age for certain activities</td></tr>
 <tr><td>underaged</td><td>ûnde̊rāg𝕖d</td><td>under-ag-ed</td><td>ûnde̊r-āg-𝕖d</td><td>a. below the legal age for certain activities</td></tr>
-<tr><td>nonagenarian</td><td>nonāge̊nāriån</td><td>non-agen-ar-ian</td><td>non-āge̊n-ār-iån</td><td>n. someone whose age is in the nineties<br>a. being from 90 to 99 years old</td></tr>
-<tr><td>ageratum</td><td>āge̊ràtům</td><td>agerat-um</td><td>āge̊ràt-ům</td><td>n. any plant of the genus Ageratum with opposite leaves and small blue or white flowers</td></tr>
-<tr><td>aggro</td><td>aggrō</td><td>aggro</td><td>aggrō</td><td>n. (informal British usage) aggravation or aggression</td></tr>
+<tr><td>aggro</td><td>aggrō</td><td>aggr-o</td><td>aggr-ō</td><td>n. (informal British usage) aggravation or aggression</td></tr>
+<tr><td>adagio</td><td>adàgiō</td><td>ad-agio</td><td>ad-àgiō</td><td>a. (of tempo) leisurely<br>adv. slowly<br>n. a composition played in adagio tempo</td></tr>
 <tr><td>agiotage</td><td>agiotȧge</td><td>agiot-age</td><td>agiot-ȧge</td><td>n. the business of exchanging currencies; stock speculation</td></tr>
-<tr><td>agitprop</td><td>agitprop</td><td>agit-prop</td><td>agit-prop</td><td>n. political propaganda (especially communist) communicated via art, literature and cinema</td></tr>
+<tr><td>anagogic</td><td>anågogic</td><td>an-agog-ic</td><td>an-ågog-ic</td><td>a. based on or exemplifying anagoge</td></tr>
 <tr><td>demagogue</td><td>demågog𝕦e</td><td>dem-agogue</td><td>dem-ågog𝕦e</td><td>n. a political leader who seeks support by appealing to popular passions and prejudices</td></tr>
+<tr><td>demagoguery</td><td>demågog𝕦e̊rẏ</td><td>dem-agogu-ery</td><td>dem-ågog𝕦-e̊rẏ</td><td>n. impassioned appeals to the prejudices and emotions of the populace</td></tr>
 <tr><td>demagogic</td><td>demågogic</td><td>dem-agog-ic</td><td>dem-ågog-ic</td><td>a. characteristic of or resembling a demagogue</td></tr>
 <tr><td>demagogy</td><td>demågogẏ</td><td>dem-agog-y</td><td>dem-ågog-ẏ</td><td>n impassioned appeals to the prejudices and emotions of the populace</td></tr>
-<tr><td>demagoguery</td><td>demågog𝕦e̊rẏ</td><td>dem-agog-u-ery</td><td>dem-ågog-𝕦-e̊rẏ</td><td>n. impassioned appeals to the prejudices and emotions of the populace</td></tr>
 <tr><td>pedagogue</td><td>pedågog𝕦e</td><td>ped-agogue</td><td>ped-ågog𝕦e</td><td>n. someone who educates young people</td></tr>
+<tr><td>pedagogic</td><td>pedågogic</td><td>ped-agog-ic</td><td>ped-ågog-ic</td><td>a. of or relating to teaching or pedagogy</td></tr>
+<tr><td>pedagogy</td><td>pedågogẏ</td><td>ped-agog-y</td><td>ped-ågog-ẏ</td><td>n. the principles and methods of instruction</td></tr>
+<tr><td>pedagogical</td><td>pedågogicål</td><td>ped-agog-ic-al</td><td>ped-ågog-ic-ål</td><td>a. relating to teaching</td></tr>
+<tr><td>pedagogically</td><td>pedågogicållẏ</td><td>ped-agog-ic-al-ly</td><td>ped-ågog-ic-ål-lẏ</td><td>adv. in a didactic manner</td></tr>
 <tr><td>synagogue</td><td>sẏnågog𝕦e</td><td>syn-agogue</td><td>sẏn-ågog𝕦e</td><td>n. the place of worship for a Jewish congregation</td></tr>
-<tr><td>agonal</td><td>ago̊nål</td><td>agon-al</td><td>ago̊n-ål</td><td>a. relating to the agony of death</td></tr>
-<tr><td>agonistic</td><td>ago̊nistic</td><td>agon-ist-ic</td><td>ago̊n-ist-ic</td><td>a. of or relating to athletic contests<br>a. striving to overcome in argument</td></tr>
-<tr><td>antagonism</td><td>antago̊niṡm</td><td>ant-agon-ism</td><td>ant-ago̊n-iṡm</td><td>n. hostility or opposition between people or forces</td></tr>
-<tr><td>antagonist</td><td>antago̊nist</td><td>ant-agon-ist</td><td>ant-ago̊n-ist</td><td>n. a person who opposes another; a substance that blocks another</td></tr>
-<tr><td>antagonize</td><td>antago̊nīze</td><td>ant-agon-ize</td><td>ant-ago̊n-īze</td><td>v. to cause to feel hostility</td></tr>
-<tr><td>antagonistic</td><td>antago̊nistic</td><td>ant-agon-ist-ic</td><td>ant-ago̊n-ist-ic</td><td>a. indicating opposition or resistance<br>a. characterized by antagonism or antipathy</td></tr>
-<tr><td>diagonal</td><td>dīago̊nål</td><td>di-agon-al</td><td>dī-ago̊n-ål</td><td>n. a straight line connecting two nonadjacent vertices of a polygon<br>a. slanting; connecting two nonadjacent corners</td></tr>
-<tr><td>diagonally</td><td>dīago̊nållẏ</td><td>di-agon-al-ly</td><td>dī-ago̊n-ål-lẏ</td><td>adv. in a diagonal manner</td></tr>
-<tr><td>nonagon</td><td>nonagon</td><td>non-agon</td><td>non-agon</td><td>n. a polygon with nine sides</td></tr>
-<tr><td>protagonist</td><td>pro̊tago̊nist</td><td>prot-agon-ist</td><td>pro̊t-ago̊n-ist</td><td>n. the principal character in a work of fiction</td></tr>
-<tr><td>agora</td><td>agorå</td><td>agora</td><td>agorå</td><td>n. the marketplace in ancient Greece<br>n. 100 agorot equal 1 shekel in Israel</td></tr>
+<tr><td>agora</td><td>agorå</td><td>agor-a</td><td>agor-å</td><td>n. the marketplace in ancient Greece<br>n. 100 agorot equal 1 shekel in Israel</td></tr>
 <tr><td>agouti</td><td>agòuti</td><td>agouti</td><td>agòuti</td><td>n. a long-legged rabbit-sized rodent of Central and South America; valued as food</td></tr>
 <tr><td>agrarian</td><td>agrāriån</td><td>agr-ar-ian</td><td>agr-ār-iån</td><td>a. relating to rural matters</td></tr>
-<tr><td>agribusiness</td><td>agribu̇ṡinėss</td><td>agri-busi-ness</td><td>agri-bu̇ṡi-nėss</td><td>n. a large-scale farming enterprise</td></tr>
 <tr><td>agrarianism</td><td>agrāriåniṡm</td><td>agr-ar-ian-ism</td><td>agr-ār-iån-iṡm</td><td>n. a social or political movement that seeks to redistribute agricultural land</td></tr>
-<tr><td>aguardiente</td><td>aguàrdientè</td><td>aguardiente</td><td>aguàrdientè</td><td>n. a strong alcoholic drink, especially a coarse brandy</td></tr>
+<tr><td>agribusiness</td><td>agribu̇ṡinėss</td><td>agr-i-bus-i-ness</td><td>agr-i-bu̇ṡ-i-nėss</td><td>n. a large-scale farming enterprise</td></tr>
+<tr><td>aguardiente</td><td>aguàrdientè</td><td>agu-ard-iente</td><td>agu-àrd-ientè</td><td>n. a strong alcoholic drink, especially a coarse brandy</td></tr>
 <tr><td>ague</td><td>āgūe</td><td>ague</td><td>āgūe</td><td>n. a fit of shivering or shaking<br>n. successive stages of chills and fever that is a symptom of malaria</td></tr>
 <tr><td>ah</td><td>à𝕙</td><td>ah</td><td>à𝕙</td><td>int. an exclamation expressing surprise, delight, or pity</td></tr>
+<tr><td>aha</td><td>àhà</td><td>aha</td><td>àhà</td><td>int. used to express satisfaction or surprise</td></tr>
 <tr><td>ahh</td><td>à𝕙𝕙</td><td>ahh</td><td>à𝕙𝕙</td><td>int. an exclamation of relief or understanding</td></tr>
 <tr><td>ahhh</td><td></td><td>ahhh</td><td></td><td>int. used to express pleasure, relief, or understanding</td></tr>
 <tr><td>ahhhh</td><td></td><td>ahhhh</td><td></td><td>int. an expression of relief, satisfaction, or realization</td></tr>
-<tr><td>aha</td><td>àhà</td><td>ah-a</td><td>àh-à</td><td>int. used to express satisfaction or surprise</td></tr>
 <tr><td>aah</td><td>àà𝕙</td><td>aah</td><td>àà𝕙</td><td>v. express admiration and pleasure by uttering &#x27;ooh&#x27; or &#x27;aah&#x27;</td></tr>
 <tr><td>ahem</td><td>åhe̊m</td><td>ahem</td><td>åhe̊m</td><td>int. a sound made to get attention, express hesitancy, or hide embarrassment</td></tr>
 <tr><td>ahoy</td><td>åhoẏ</td><td>ahoy</td><td>åhoẏ</td><td></td></tr>
 <tr><td>aid</td><td>āid</td><td>aid</td><td>āid</td><td>n. help or support<br>v. help or support someone or something</td></tr>
+<tr><td>aide</td><td>āide</td><td>aide</td><td>āide</td><td>n. someone who acts as assistant</td></tr>
 <tr><td>aided</td><td>āidėd</td><td>aid-ed</td><td>āid-ėd</td><td>v. give help or assistance; be of service<br>a. having help</td></tr>
 <tr><td>aids</td><td>āidṡ</td><td>aid-s</td><td>āid-ṡ</td><td>n. a serious disease that destroys the immune system</td></tr>
 <tr><td>unaided</td><td>ûnāidėd</td><td>un-aid-ed</td><td>ûn-āid-ėd</td><td>a. carried out without aid or assistance</td></tr>
-<tr><td>aide</td><td>āide</td><td>aide</td><td>āide</td><td>n. someone who acts as assistant</td></tr>
 <tr><td>AIDS</td><td>ĀIDṠ</td><td>AIDS</td><td>ĀIDṠ</td><td></td></tr>
 <tr><td>ail</td><td>āil</td><td>ail</td><td>āil</td><td>v. be ill or unwell</td></tr>
 <tr><td>ailing</td><td>āiling</td><td>ail-ing</td><td>āil-ing</td><td>a. in poor health</td></tr>
@@ -422,7 +432,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>aims</td><td>āimṡ</td><td>aim-s</td><td>āim-ṡ</td><td></td></tr>
 <tr><td>aimlessly</td><td>āimlėsslẏ</td><td>aim-less-ly</td><td>āim-lėss-lẏ</td><td>adv. without aim</td></tr>
 <tr><td>aimlessness</td><td>āimlėssnėss</td><td>aim-less-ness</td><td>āim-lėss-nėss</td><td>n. the quality of lacking any definite purpose</td></tr>
-<tr><td>aioli</td><td>āioli</td><td>aioli</td><td>āioli</td><td>n. garlic mayonnaise</td></tr>
 <tr><td>air</td><td>āir</td><td>air</td><td>āir</td><td>n. the mixture of gases that forms the earth&#x27;s atmosphere<br>n. an impression or appearance given by someone</td></tr>
 <tr><td>airbag</td><td>āirbag</td><td>air-bag</td><td>āir-bag</td><td>n. a safety restraint in a vehicle that inflates on impact</td></tr>
 <tr><td>airbase</td><td>āirbāse</td><td>air-base</td><td>āir-bāse</td><td>n. a base for military aircraft</td></tr>
@@ -480,11 +489,36 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>air-conditioned</td><td></td><td>air-con-dit-ion-ed</td><td></td><td>a. equipped with air conditioning</td></tr>
 <tr><td>air-conditioning</td><td></td><td>air-con-dit-ion-ing</td><td></td><td>n. a system that controls the temperature and humidity of air</td></tr>
 <tr><td>antiaircraft</td><td>antiāircraft</td><td>anti-air-craft</td><td>anti-āir-craft</td><td>a. designed for defense against air attack<br>n. anti-aircraft weapons</td></tr>
+<tr><td>debonair</td><td>debo̊nāir</td><td>de-bon-air</td><td>de-bo̊n-āir</td><td>a. having a sophisticated charm</td></tr>
 <tr><td>aerate</td><td>āerāte</td><td>aer-ate</td><td>āer-āte</td><td>v. expose to fresh air<br>v. impregnate, combine, or supply with oxygen</td></tr>
+<tr><td>aerated</td><td>āerātėd</td><td>aer-at-ed</td><td>āer-āt-ėd</td><td>a. (of a liquid) treated by having air passed or bubbled through it</td></tr>
+<tr><td>aeration</td><td>āerātio̊n</td><td>aer-at-ion</td><td>āer-āt-io̊n</td><td>n. the process of exposing to air so as to purify</td></tr>
+<tr><td>aerator</td><td>āerāto̊r</td><td>aer-at-or</td><td>āer-āt-o̊r</td><td>n. an apparatus for exposing something to air</td></tr>
 <tr><td>aerial</td><td>āeriål</td><td>aer-i-al</td><td>āer-i-ål</td><td>a. existing or operating in the air<br>n. an antenna</td></tr>
 <tr><td>aerialist</td><td>āeriålist</td><td>aer-i-al-ist</td><td>āer-i-ål-ist</td><td>n. an acrobat who performs in the air (as on a rope or trapeze)</td></tr>
+<tr><td>aero</td><td>āerō</td><td>aer-o</td><td>āer-ō</td><td>a. relating to aircraft or aviation</td></tr>
+<tr><td>aerobatic</td><td>āerōbatic</td><td>aer-o-bat-ic</td><td>āer-ō-bat-ic</td><td>a. relating to or involving aerobatics</td></tr>
+<tr><td>aerobatics</td><td>āerōbatics</td><td>aer-o-bat-ic-s</td><td>āer-ō-bat-ic-s</td><td>n. the performance of stunts while in flight in an aircraft</td></tr>
+<tr><td>aerobic</td><td>āerōbic</td><td>aer-o-b-ic</td><td>āer-ō-b-ic</td><td>a. depending on free oxygen or air<br>a. based on or using the principles of aerobics</td></tr>
+<tr><td>aerobically</td><td>āerōbicållẏ</td><td>aer-o-b-ic-al-ly</td><td>āer-ō-b-ic-ål-lẏ</td><td>adv. in an aerobic manner; requiring oxygen</td></tr>
+<tr><td>aerobics</td><td>āerōbics</td><td>aer-o-b-ic-s</td><td>āer-ō-b-ic-s</td><td>n. exercise that increases the need for oxygen</td></tr>
+<tr><td>aerodigestive</td><td>āerōdīgestive</td><td>aer-o-di-gest-ive</td><td>āer-ō-dī-gest-ive</td><td>a. relating to the respiratory and digestive tracts</td></tr>
+<tr><td>aerodrome</td><td>āerōdrōme</td><td>aer-o-drome</td><td>āer-ō-drōme</td><td>n. an airfield with a control tower, hangars and accommodations for passengers and cargo</td></tr>
+<tr><td>aerogel</td><td>āerōgel</td><td>aer-o-gel</td><td>āer-ō-gel</td><td>n. a solid material with extremely low density, derived from a gel</td></tr>
+<tr><td>aeronaut</td><td>āerōnãut</td><td>aer-o-naut</td><td>āer-ō-nãut</td><td>n. a person who operates a balloon or airship</td></tr>
+<tr><td>aeronautic</td><td>āerōnãutic</td><td>aer-o-naut-ic</td><td>āer-ō-nãut-ic</td><td>a. of or pertaining to aeronautics</td></tr>
+<tr><td>aeronautical</td><td>āerōnãuticål</td><td>aer-o-naut-ic-al</td><td>āer-ō-nãut-ic-ål</td><td>a. of or pertaining to aeronautics</td></tr>
+<tr><td>aeronautics</td><td>āerōnãutics</td><td>aer-o-naut-ic-s</td><td>āer-ō-nãut-ic-s</td><td>n. the theory and practice of navigation through air or space</td></tr>
 <tr><td>aeroplane</td><td>āero̊plāne</td><td>aer-o-plane</td><td>āer-o̊-plāne</td><td>n an aircraft that has a fixed wing and is powered by propellers or jets</td></tr>
+<tr><td>aerosol</td><td>āero̊sol</td><td>aer-o-sol</td><td>āer-o̊-sol</td><td>n. a fine spray from a pressurized container</td></tr>
+<tr><td>aerosolized</td><td>āero̊solīz𝕖d</td><td>aer-o-sol-iz-ed</td><td>āer-o̊-sol-īz-𝕖d</td><td>a. in the form of ultramicroscopic particles dispersed or suspended in air or gas</td></tr>
 <tr><td>aerospace</td><td>āero̊spāce</td><td>aer-o-space</td><td>āer-o̊-spāce</td><td>n. the atmosphere and outer space considered as a whole</td></tr>
+<tr><td>aerostat</td><td>āerōstat</td><td>aer-o-stat</td><td>āer-ō-stat</td><td>n. a lighter-than-air aircraft such as a balloon or airship</td></tr>
+<tr><td>anaerobe</td><td>anāerōbe</td><td>an-aer-o-be</td><td>an-āer-ō-be</td><td>n. an organism that lives without oxygen</td></tr>
+<tr><td>anaerobic</td><td>anāerōbic</td><td>an-aer-o-b-ic</td><td>an-āer-ō-b-ic</td><td>a. living or active in the absence of free oxygen</td></tr>
+<tr><td>bioaerosol</td><td>bīōāero̊sol</td><td>bio-aer-o-sol</td><td>bīō-āer-o̊-sol</td><td>n. airborne particles that contain living organisms</td></tr>
+<tr><td>deaerate</td><td>dēāerāte</td><td>de-aer-ate</td><td>dē-āer-āte</td><td>vt. to remove air or gas from a liquid</td></tr>
+<tr><td>subaerial</td><td>sûbāeriål</td><td>sub-aer-i-al</td><td>sûb-āer-i-ål</td><td>a. occurring on the earth&#x27;s surface</td></tr>
 <tr><td>aisle</td><td>aī𝕤le</td><td>aisle</td><td>aī𝕤le</td><td>n. a passage between rows of seats</td></tr>
 <tr><td>aisles</td><td>aī𝕤l𝕖ṡ</td><td>aisle-s</td><td>aī𝕤l𝕖-ṡ</td><td></td></tr>
 <tr><td>A.K.A.</td><td>Å.K.Ā.</td><td>A.K.A.</td><td>Å.K.Ā.</td><td></td></tr>
@@ -492,57 +526,48 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>AKA</td><td>AKÅ</td><td>AKA</td><td>AKÅ</td><td></td></tr>
 <tr><td>aka</td><td>akå</td><td>aka</td><td>akå</td><td></td></tr>
 <tr><td>akkadian</td><td>akkādiån</td><td>akkad-ian</td><td>akkād-iån</td><td>n. an inhabitant of ancient Akkad in Mesopotamia<br>a. of or relating to Akkad</td></tr>
+<tr><td>alumna</td><td>ålûmnå</td><td>al-umn-a</td><td>ål-ûmn-å</td><td>n a person who has received a degree from a school (high school or college or university)</td></tr>
+<tr><td>alumni</td><td>ålûmnī</td><td>al-umn-i</td><td>ål-ûmn-ī</td><td>n. former students of a school or college</td></tr>
+<tr><td>aliment</td><td>àlime̊nt</td><td>al-i-ment</td><td>àl-i-me̊nt</td><td>n. food; nourishment</td></tr>
+<tr><td>alumnus</td><td>ålûmnůs</td><td>al-umn-us</td><td>ål-ûmn-ůs</td><td>n. a person who has received a degree from a school (high school or college or university)</td></tr>
+<tr><td>alimentary</td><td>ålīmentårẏ</td><td>al-i-ment-ary</td><td>ål-ī-ment-årẏ</td><td>a. of or providing nourishment</td></tr>
+<tr><td>alimony</td><td>alimo̊nẏ</td><td>al-i-mon-y</td><td>al-i-mo̊n-ẏ</td><td>n. court-ordered support paid by one spouse to another after they are separated</td></tr>
+<tr><td>coalition</td><td>cōålitio̊n</td><td>co-al-it-ion</td><td>cō-ål-it-io̊n</td><td>n. an alliance for combined action</td></tr>
+<tr><td>coalesce</td><td>cōålesce</td><td>co-al-e-sce</td><td>cō-ål-e-sce</td><td>v. fuse or cause to grow together</td></tr>
+<tr><td>coalitional</td><td>cōålitio̊nål</td><td>co-al-it-ion-al</td><td>cō-ål-it-io̊n-ål</td><td>a. relating to or formed as a coalition</td></tr>
+<tr><td>coalescence</td><td>cōålesce̊nce</td><td>co-al-e-sc-ence</td><td>cō-ål-e-sc-e̊nce</td><td>n. the union of diverse things into one body or form or group</td></tr>
+<tr><td>coalescing</td><td>cōålescing</td><td>co-al-e-sc-ing</td><td>cō-ål-e-sc-ing</td><td>v. mix together different elements<br>v. fuse or cause to grow together</td></tr>
 <tr><td>ala</td><td>åla</td><td>ala</td><td>åla</td><td>n. a wing or winglike structure</td></tr>
+<tr><td>alar</td><td>ålàr</td><td>al-ar</td><td>ål-àr</td><td>a. having or resembling wings</td></tr>
 <tr><td>Alabama</td><td>Alåbamå</td><td>Alabama</td><td>Alåbamå</td><td>n. a state in the southeastern United States</td></tr>
 <tr><td>alacrity</td><td>ålacritẏ</td><td>alacr-ity</td><td>ålacr-itẏ</td><td>n. liveliness and eagerness</td></tr>
-<tr><td>phenylalanine</td><td>phenẏlalånĩne</td><td>phenyl-alan-ine</td><td>phenẏl-alån-ĩne</td><td>n. an essential amino acid found in proteins</td></tr>
-<tr><td>alar</td><td>ålàr</td><td>alar</td><td>ålàr</td><td>a. having or resembling wings</td></tr>
-<tr><td>alarmed</td><td>ålàrm𝕖d</td><td>alarm-ed</td><td>ålàrm-𝕖d</td><td>a. feeling sudden fear or anxiety</td></tr>
-<tr><td>alarming</td><td>ålàrming</td><td>alarm-ing</td><td>ålàrm-ing</td><td>a. frightening because of an awareness of danger</td></tr>
-<tr><td>alarmism</td><td>ålàrmiṡm</td><td>alarm-ism</td><td>ålàrm-iṡm</td><td>n. needless warnings</td></tr>
-<tr><td>alarmist</td><td>ålàrmist</td><td>alarm-ist</td><td>ålàrm-ist</td><td>n. a person who alarms others needlessly</td></tr>
-<tr><td>alarmingly</td><td>ålàrminglẏ</td><td>alarm-ing-ly</td><td>ålàrm-ing-lẏ</td><td>adv. in an alarming manner</td></tr>
+<tr><td>allegro</td><td>ållegrō</td><td>allegr-o</td><td>ållegr-ō</td><td>adv. in a brisk and lively manner<br>n. a musical composition to be performed quickly</td></tr>
+<tr><td>phenylalanine</td><td>phenẏlalånĩne</td><td>phen-yl-alan-ine</td><td>phen-ẏl-alån-ĩne</td><td>n. an essential amino acid found in proteins</td></tr>
 <tr><td>alas</td><td>ålas</td><td>alas</td><td>ålas</td><td>interj. an exclamation expressing sorrow or regret</td></tr>
-<tr><td>Alaska</td><td>Ålaskå</td><td>Alaska</td><td>Ålaskå</td><td>n. the largest state in the United States, in the northwest</td></tr>
+<tr><td>Alaska</td><td>Ålaskå</td><td>Alask-a</td><td>Ålask-å</td><td>n. the largest state in the United States, in the northwest</td></tr>
 <tr><td>alaskan</td><td>ålaskån</td><td>alask-an</td><td>ålask-ån</td><td>n. a native or resident of Alaska<br>a. relating to the state of Alaska</td></tr>
 <tr><td>album</td><td>albům</td><td>alb-um</td><td>alb-ům</td><td>n. a collection of songs issued as a single item<br>n. a book for storing photographs</td></tr>
 <tr><td>albinism</td><td>albiniṡm</td><td>alb-in-ism</td><td>alb-in-iṡm</td><td>n. the congenital absence of pigmentation in the eyes and skin and hair</td></tr>
 <tr><td>albumin</td><td>albūmin</td><td>alb-um-in</td><td>alb-ūm-in</td><td>n. a simple water-soluble protein found in many animal tissues</td></tr>
+<tr><td>albedo</td><td>albēdō</td><td>alb-ed-o</td><td>alb-ēd-ō</td><td>n. the ratio of reflected to incident light</td></tr>
 <tr><td>albino</td><td>albĩnō</td><td>alb-in-o</td><td>alb-ĩn-ō</td><td>n. a person with congenital albinism: white hair and milky skin; eyes are usually pink</td></tr>
 <tr><td>albums</td><td>albůmṡ</td><td>alb-um-s</td><td>alb-ům-ṡ</td><td></td></tr>
-<tr><td>albacore</td><td>albåcore</td><td>albacore</td><td>albåcore</td><td>n. a large pelagic tuna with long pectoral fins; source of most canned tuna</td></tr>
 <tr><td>albanian</td><td>albāniån</td><td>alban-ian</td><td>albān-iån</td><td>n. a native or inhabitant of Albania; the language spoken in Albania<br>a. of or relating to Albania or its people</td></tr>
 <tr><td>Albany</td><td>Ãlbånẏ</td><td>Alban-y</td><td>Ãlbån-ẏ</td><td>n. the capital city of New York State</td></tr>
-<tr><td>albatross</td><td>albåtross</td><td>albatross</td><td>albåtross</td><td>n. something that hinders or handicaps<br>n. large web-footed seabirds with long narrow wings, noted for gliding flight</td></tr>
-<tr><td>albedo</td><td>albēdō</td><td>albedo</td><td>albēdō</td><td>n. the ratio of reflected to incident light</td></tr>
-<tr><td>alcalde</td><td>alcalde̊</td><td>alcalde</td><td>alcalde̊</td><td>n. a mayor or chief magistrate of a Spanish town</td></tr>
-<tr><td>alchemist</td><td>alc𝕙ėmist</td><td>alchem-ist</td><td>alc𝕙ėm-ist</td><td>n. one who practiced alchemy, seeking the elixir of life and the philosopher&#x27;s stone</td></tr>
-<tr><td>alchemy</td><td>alc𝕙e̊mẏ</td><td>alchem-y</td><td>alc𝕙e̊m-ẏ</td><td>n. a pseudoscientific forerunner of chemistry in medieval times</td></tr>
-<tr><td>alchemical</td><td>alc𝕙emicål</td><td>alchem-ic-al</td><td>alc𝕙em-ic-ål</td><td>a. related to or concerned with alchemy</td></tr>
 <tr><td>alcohol</td><td>alco̊hol</td><td>alcohol</td><td>alco̊hol</td><td>n. a drink containing ethanol<br>n. the intoxicating agent in liquor</td></tr>
 <tr><td>alcoholic</td><td>alco̊holic</td><td>alcohol-ic</td><td>alco̊hol-ic</td><td>n. a person who drinks alcohol to excess habitually<br>a. characteristic of or containing alcohol</td></tr>
 <tr><td>alcoholism</td><td>alco̊hōliṡm</td><td>alcohol-ism</td><td>alco̊hōl-iṡm</td><td>n. an addiction to alcoholic beverages</td></tr>
 <tr><td>alcohols</td><td>alco̊holṡ</td><td>alcohol-s</td><td>alco̊hol-ṡ</td><td></td></tr>
 <tr><td>alcoholics</td><td>alco̊holics</td><td>alcohol-ic-s</td><td>alco̊hol-ic-s</td><td></td></tr>
 <tr><td>nonalcoholic</td><td>nonalco̊holic</td><td>non-alcohol-ic</td><td>non-alco̊hol-ic</td><td>a. characterized by the absence of alcohol</td></tr>
-<tr><td>alcove</td><td>alcōve</td><td>alcove</td><td>alcōve</td><td>n. a small recess opening off a larger room</td></tr>
-<tr><td>alderman</td><td>ãlde̊rmån</td><td>alder-man</td><td>ãlde̊r-mån</td><td>n. a member of a municipal legislative body</td></tr>
 <tr><td>aldehyde</td><td>aldėhȳde</td><td>aldehyde</td><td>aldėhȳde</td><td>n. any of a class of highly reactive chemical compounds</td></tr>
 <tr><td>acetaldehyde</td><td>acėtaldėhȳde</td><td>acet-aldehyde</td><td>acėt-aldėhȳde</td><td>n. a colorless volatile water-soluble liquid aldehyde used chiefly in manufacture</td></tr>
 <tr><td>alder</td><td>ãlde̊r</td><td>alder</td><td>ãlde̊r</td><td>n. a tree of the birch family with toothed leaves</td></tr>
-<tr><td>aldosterone</td><td>ãldoste̊rōne</td><td>aldo-sterone</td><td>ãldo-ste̊rōne</td><td>n. a steroid hormone that regulates salt balance</td></tr>
 <tr><td>ale</td><td>āle</td><td>ale</td><td>āle</td><td>n. a type of beer made with top-fermenting yeast</td></tr>
 <tr><td>alehouse</td><td>āl𝕖hòuse</td><td>ale-house</td><td>āl𝕖-hòuse</td><td>n. a tavern where ale is sold</td></tr>
 <tr><td>alewife</td><td>āl𝕖wīfe</td><td>ale-wife</td><td>āl𝕖-wīfe</td><td>n. a food fish of the herring family</td></tr>
 <tr><td>aleatory</td><td>ålēato̊rẏ</td><td>aleat-ory</td><td>ålēat-o̊rẏ</td><td>a. dependent on chance</td></tr>
-<tr><td>alendronate</td><td>ålendro̊nāte</td><td>alendronate</td><td>ålendro̊nāte</td><td>n. a tablet (trade name Fosamax) to prevent or treat osteoporosis in postmenopausal women</td></tr>
 <tr><td>aleph</td><td>aleph</td><td>aleph</td><td>aleph</td><td>n. the 1st letter of the Hebrew alphabet</td></tr>
-<tr><td>alerted</td><td>åle̊rtėd</td><td>alert-ed</td><td>åle̊rt-ėd</td><td>v. warn or arouse to a sense of danger</td></tr>
-<tr><td>alertly</td><td>åle̊rtlẏ</td><td>alert-ly</td><td>åle̊rt-lẏ</td><td>adv. in mentally perceptive and responsive way</td></tr>
-<tr><td>alertness</td><td>åle̊rtnėss</td><td>alert-ness</td><td>åle̊rt-nėss</td><td>n. a state of readiness to respond</td></tr>
-<tr><td>alfalfa</td><td>alfalfå</td><td>alfalfa</td><td>alfalfå</td><td>n. a leguminous forage plant with trifoliate leaves, grown widely as pasture and hay</td></tr>
-<tr><td>Alfred</td><td>Alfrėd</td><td>Alfred</td><td>Alfrėd</td><td>n. a male given name</td></tr>
-<tr><td>algal</td><td>algål</td><td>alg-al</td><td>alg-ål</td><td>a. of or relating to alga</td></tr>
 <tr><td>analgesia</td><td>anålgēṡiå</td><td>an-alges-ia</td><td>an-ålgēṡ-iå</td><td>n. absence of the sense of pain without loss of consciousness</td></tr>
 <tr><td>analgesic</td><td>anålgēṡic</td><td>an-alges-ic</td><td>an-ålgēṡ-ic</td><td>n. a medicine used to relieve pain<br>a. capable of relieving pain</td></tr>
 <tr><td>myalgia</td><td>mȳalgiå</td><td>my-alg-ia</td><td>mȳ-alg-iå</td><td>n. pain in a muscle or group of muscles</td></tr>
@@ -550,14 +575,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>neuralgic</td><td>neūralgic</td><td>neur-alg-ic</td><td>neūr-alg-ic</td><td>a. of or relating to or suffering from neuralgia</td></tr>
 <tr><td>otalgia</td><td>ōtalgiå</td><td>ot-alg-ia</td><td>ōt-alg-iå</td><td>n. an ache localized in the middle or inner ear</td></tr>
 <tr><td>fibromyalgia</td><td>fībro̊mȳalgiå</td><td>fibr-o-my-alg-ia</td><td>fībr-o̊-mȳ-alg-iå</td><td>n. a condition causing chronic widespread pain and heightened sensitivity to pressure</td></tr>
-<tr><td>alga</td><td>algå</td><td>alga</td><td>algå</td><td>n. a simple nonflowering plant that grows in water</td></tr>
-<tr><td>algae</td><td>algaē</td><td>algae</td><td>algaē</td><td>n. simple plants that grow in water</td></tr>
+<tr><td>alga</td><td>algå</td><td>alg-a</td><td>alg-å</td><td>n. a simple nonflowering plant that grows in water</td></tr>
+<tr><td>algae</td><td>algaē</td><td>alg-ae</td><td>alg-aē</td><td>n. simple plants that grow in water</td></tr>
+<tr><td>algal</td><td>algål</td><td>alg-al</td><td>alg-ål</td><td>a. of or relating to alga</td></tr>
 <tr><td>algebra</td><td>algėbrå</td><td>alge-bra</td><td>algė-brå</td><td>n. the mathematics of generalized arithmetical operations</td></tr>
 <tr><td>algebraic</td><td>algėbrāic</td><td>alge-bra-ic</td><td>algė-brā-ic</td><td>a. of or relating to algebra</td></tr>
-<tr><td>algerian</td><td>algēriån</td><td>alger-ian</td><td>algēr-iån</td><td>n. a native or inhabitant of Algeria<br>a. of or relating to Algeria</td></tr>
 <tr><td>algonquian</td><td>algonquiån</td><td>algonqu-ian</td><td>algonqu-iån</td><td>n. a member of any of the North American Indian peoples speaking Algonquian languages</td></tr>
-<tr><td>algorithm</td><td>algo̊riṫhm</td><td>algorithm</td><td>algo̊riṫhm</td><td>n. a precise rule (or set of rules) specifying how to solve some problem</td></tr>
-<tr><td>algorithmic</td><td>algo̊riṫhmic</td><td>algorithm-ic</td><td>algo̊riṫhm-ic</td><td>a. of or relating to or having the characteristics of an algorithm</td></tr>
+<tr><td>alias</td><td>āliås</td><td>ali-as</td><td>āli-ås</td><td>n. a false name used to conceal one&#x27;s identity<br>adv. otherwise known as</td></tr>
+<tr><td>alibi</td><td>alibī</td><td>ali-bi</td><td>ali-bī</td><td>n. a defense claiming one was elsewhere when a crime was committed</td></tr>
 <tr><td>alien</td><td>ālie̊n</td><td>ali-en</td><td>āli-e̊n</td><td>n. a foreigner who is not a naturalized citizen<br>a. belonging to a foreign country; unfamiliar</td></tr>
 <tr><td>alienable</td><td>ālie̊nåble</td><td>ali-en-able</td><td>āli-e̊n-åble</td><td>a. transferable to another owner</td></tr>
 <tr><td>alienate</td><td>ālie̊nāte</td><td>ali-en-ate</td><td>āli-e̊n-āte</td><td>v. make withdrawn or isolated or emotionally dissociated</td></tr>
@@ -569,17 +594,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>alienation</td><td>ālie̊nātio̊n</td><td>ali-en-at-ion</td><td>āli-e̊n-āt-io̊n</td><td>n. the feeling of being alienated from other people<br>n. the act of alienating; transfer of property</td></tr>
 <tr><td>inalienable</td><td>inālie̊nåble</td><td>in-ali-en-able</td><td>in-āli-e̊n-åble</td><td>a. incapable of being repudiated or transferred to another</td></tr>
 <tr><td>unalienable</td><td>ûnālie̊nåble</td><td>un-ali-en-able</td><td>ûn-āli-e̊n-åble</td><td>a. incapable of being repudiated or transferred to another</td></tr>
-<tr><td>alias</td><td>āliås</td><td>alias</td><td>āliås</td><td>n. a false name used to conceal one&#x27;s identity<br>adv. otherwise known as</td></tr>
-<tr><td>alibi</td><td>alibī</td><td>alibi</td><td>alibī</td><td>n. a defense claiming one was elsewhere when a crime was committed</td></tr>
-<tr><td>alimentary</td><td>ålīmentårẏ</td><td>aliment-ary</td><td>ålīment-årẏ</td><td>a. of or providing nourishment</td></tr>
-<tr><td>alimony</td><td>alimo̊nẏ</td><td>alimon-y</td><td>alimo̊n-ẏ</td><td>n. court-ordered support paid by one spouse to another after they are separated</td></tr>
-<tr><td>aliquot</td><td>aliquot</td><td>aliquot</td><td>aliquot</td><td>n. an integer that is an exact divisor of some quantity<br>a. signifying an exact divisor or factor of a quantity</td></tr>
-<tr><td>aliyah</td><td>aliyå𝕙</td><td>aliyah</td><td>aliyå𝕙</td><td>n. (Judaism) immigration of Jews to Israel</td></tr>
-<tr><td>alizarin</td><td>alizårin</td><td>alizarin</td><td>alizårin</td><td>n. an orange-red crystalline compound used in making red pigments and dyeing</td></tr>
-<tr><td>alkali</td><td>alkålī</td><td>alkali</td><td>alkålī</td><td>n. soluble salts found in arid soils and some bodies of water; detrimental to agriculture</td></tr>
-<tr><td>alkaline</td><td>alkålīne</td><td>alkal-ine</td><td>alkål-īne</td><td>a. relating to or containing an alkali</td></tr>
-<tr><td>alkalinity</td><td>alkålīnitẏ</td><td>alkalin-ity</td><td>alkålīn-itẏ</td><td>n. pH values above 7</td></tr>
-<tr><td>alkaloid</td><td>alkåloid</td><td>alkal-oid</td><td>alkål-oid</td><td>n. natural bases containing nitrogen found in plants</td></tr>
+<tr><td>aliyah</td><td>aliyå𝕙</td><td>aliy-ah</td><td>aliy-å𝕙</td><td>n. (Judaism) immigration of Jews to Israel</td></tr>
 <tr><td>alkyd</td><td>alkẏd</td><td>alkyd</td><td>alkẏd</td><td>n. a durable synthetic resin widely used in adhesives and paints</td></tr>
 <tr><td>all</td><td>ãll</td><td>all</td><td>ãll</td><td>a. the whole quantity or amount of; every one of<br>adv. completely<br>pron. everything</td></tr>
 <tr><td>ally</td><td>ållȳ</td><td>al-ly</td><td>ål-lȳ</td><td>n. a friendly nation<br>n. an associate who provides cooperation or assistance<br>v. become an ally or associate</td></tr>
@@ -587,33 +602,20 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>alliance</td><td>ållīånce</td><td>al-li-ance</td><td>ål-lī-ånce</td><td>n. a formal agreement or partnership between groups or countries</td></tr>
 <tr><td>allied</td><td>allī𝕖d</td><td>al-li-ed</td><td>al-lī-𝕖d</td><td>a. joined or connected; relating to the Allies in a war</td></tr>
 <tr><td>all-in-one</td><td>ãll-in-ône</td><td>all-in-one</td><td>ãll-in-ône</td><td>a. combining multiple functions in one unit</td></tr>
+<tr><td>also-ran</td><td>ãlsō-ran</td><td>al-so-ran</td><td>ãl-sō-ran</td><td>n. a person who loses in a contest; an also-ran</td></tr>
 <tr><td>all-inclusive</td><td>ãll-inclūsive</td><td>all-in-clus-ive</td><td>ãll-in-clūs-ive</td><td>a. including everything or everyone</td></tr>
 <tr><td>misalliance</td><td>misållīånce</td><td>mis-al-li-ance</td><td>mis-ål-lī-ånce</td><td>n. an unsuitable or inappropriate union</td></tr>
-<tr><td>parallelogram</td><td>parållelo̊gram</td><td>par-all-el-o-gram</td><td>par-åll-el-o̊-gram</td><td>n. a quadrilateral whose opposite sides are both parallel and equal in length</td></tr>
 <tr><td>carryall</td><td>carrẏãll</td><td>carr-y-all</td><td>carr-ẏ-ãll</td><td>n. a capacious bag or basket<br>n. a vehicle with room for many passengers</td></tr>
-<tr><td>Allah</td><td>Àllå𝕙</td><td>Allah</td><td>Àllå𝕙</td><td>n. the name of God in Islam</td></tr>
-<tr><td>allay</td><td>ållāy</td><td>allay</td><td>ållāy</td><td>v lessen the intensity of or calm<br>v satisfy (thirst)</td></tr>
-<tr><td>allegro</td><td>ållegrō</td><td>allegro</td><td>ållegrō</td><td>adv. in a brisk and lively manner<br>n. a musical composition to be performed quickly</td></tr>
-<tr><td>allelopathy</td><td>allelopåthẏ</td><td>allel-o-path-y</td><td>allel-o-påth-ẏ</td><td>n. suppression of growth of one plant species by another via toxic substance release</td></tr>
 <tr><td>allele</td><td>ållēle</td><td>allele</td><td>ållēle</td><td>n. either of a pair of alternative forms of a gene at the same chromosomal locus</td></tr>
-<tr><td>alleluia</td><td>allėlūiå</td><td>alleluia</td><td>allėlūiå</td><td>int. a shout or song of praise to God</td></tr>
+<tr><td>allelopathy</td><td>allelopåthẏ</td><td>allel-o-path-y</td><td>allel-o-påth-ẏ</td><td>n. suppression of growth of one plant species by another via toxic substance release</td></tr>
 <tr><td>allen</td><td>alle̊n</td><td>allen</td><td>alle̊n</td><td>n. a wrench with a hexagonal socket for turning Allen screws</td></tr>
-<tr><td>allende</td><td>ållende</td><td>allende</td><td>ållende</td><td>n. a city in Mexico</td></tr>
-<tr><td>allergen</td><td>alle̊rge̊n</td><td>allerg-en</td><td>alle̊rg-e̊n</td><td>n. any substance that can cause an allergy</td></tr>
-<tr><td>allergic</td><td>ålle̊rgic</td><td>allerg-ic</td><td>ålle̊rg-ic</td><td>a. having an allergy; having a strong dislike</td></tr>
-<tr><td>allergies</td><td>alle̊rgi𝕖ṡ</td><td>allerg-ies</td><td>alle̊rg-i𝕖ṡ</td><td></td></tr>
-<tr><td>allergist</td><td>alle̊rgist</td><td>allerg-ist</td><td>alle̊rg-ist</td><td>n. a physician skilled in the diagnosis and treatment of allergies</td></tr>
-<tr><td>allergy</td><td>alle̊rgẏ</td><td>allerg-y</td><td>alle̊rg-ẏ</td><td>n. a damaging immune response to a substance</td></tr>
-<tr><td>allergenic</td><td>alle̊rgenic</td><td>allerg-en-ic</td><td>alle̊rg-en-ic</td><td>a. relating to or having the effect of an allergen</td></tr>
-<tr><td>hypoallergenic</td><td>hȳpōalle̊rgenic</td><td>hypo-allerg-en-ic</td><td>hȳpō-alle̊rg-en-ic</td><td>a. having little likelihood of causing an allergic reaction</td></tr>
+<tr><td>allende</td><td>ållende</td><td>allen-de</td><td>ållen-de</td><td>n. a city in Mexico</td></tr>
 <tr><td>alley</td><td>allėy</td><td>alley</td><td>allėy</td><td>n. a narrow passage between buildings</td></tr>
 <tr><td>alleys</td><td>allėyṡ</td><td>alley-s</td><td>allėy-ṡ</td><td></td></tr>
 <tr><td>alleyway</td><td>allėywāy</td><td>alley-way</td><td>allėy-wāy</td><td>n a narrow street with walls on both sides</td></tr>
-<tr><td>alligator</td><td>alligāto̊r</td><td>alligator</td><td>alligāto̊r</td><td>n. a large reptile similar to a crocodile</td></tr>
 <tr><td>alloy</td><td>alloẏ</td><td>al-loy</td><td>al-loẏ</td><td>n. a mixture of two or more metals<br>v. to mix metals together</td></tr>
 <tr><td>superalloy</td><td>sūpe̊ralloẏ</td><td>super-al-loy</td><td>sūpe̊r-al-loẏ</td><td>n. an alloy that exhibits excellent mechanical strength and resistance to heat</td></tr>
-<tr><td>allottee</td><td>ållottēe</td><td>allott-ee</td><td>ållott-ēe</td><td>n. one to whom an allotment is made</td></tr>
-<tr><td>almanac</td><td>àlmånac</td><td>almanac</td><td>àlmånac</td><td>n. an annual publication including weather forecasts and other information</td></tr>
+<tr><td>unalloyed</td><td>ûnalloẏ𝕖d</td><td>un-al-loy-ed</td><td>ûn-al-loẏ-𝕖d</td><td>a. free from admixture; pure</td></tr>
 <tr><td>almond</td><td>à𝕝mo̊nd</td><td>almond</td><td>à𝕝mo̊nd</td><td>n. an oval-shaped edible nut<br>n. the tree that produces almonds</td></tr>
 <tr><td>alms</td><td>à𝕝mṡ</td><td>alms</td><td>à𝕝mṡ</td><td>n. money or goods contributed to the poor</td></tr>
 <tr><td>almshouse</td><td>à𝕝mshòuse</td><td>alms-house</td><td>à𝕝ms-hòuse</td><td>n. a house appropriated for the use of the poor; a poorhouse</td></tr>
@@ -622,37 +624,41 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>alopecia</td><td>alo̊pēciå</td><td>alopec-ia</td><td>alo̊pēc-iå</td><td>n. loss of hair (especially on the head)</td></tr>
 <tr><td>alp</td><td>alp</td><td>alp</td><td>alp</td><td>n. a high mountain, especially in the Alps</td></tr>
 <tr><td>alpine</td><td>alpīne</td><td>alp-ine</td><td>alp-īne</td><td>a. relating to or characteristic of high mountains</td></tr>
-<tr><td>alpinist</td><td>alpinist</td><td>alpin-ist</td><td>alpin-ist</td><td>n. a mountain climber who specializes in difficult climbs</td></tr>
+<tr><td>Alps</td><td>Alps</td><td>Alp-s</td><td>Alp-s</td><td>n. a major mountain range in Europe</td></tr>
+<tr><td>alpinist</td><td>alpinist</td><td>alp-in-ist</td><td>alp-in-ist</td><td>n. a mountain climber who specializes in difficult climbs</td></tr>
 <tr><td>alpaca</td><td>alpacå</td><td>alpaca</td><td>alpacå</td><td>n. domesticated llama with long silky fleece<br>n. wool of the alpaca</td></tr>
 <tr><td>alpha</td><td>alphå</td><td>alpha</td><td>alphå</td><td>n. the first letter of the Greek alphabet<br>a. first in order of importance</td></tr>
 <tr><td>alphabet</td><td>alphåbet</td><td>alpha-bet</td><td>alphå-bet</td><td>n. a set of letters used in writing a language</td></tr>
-<tr><td>alphanumeric</td><td>alphånūmeric</td><td>alpha-numeric</td><td>alphå-nūmeric</td><td>a. of or pertaining to alphanumeric characters (letters and numbers)</td></tr>
 <tr><td>alphabetic</td><td>alphåbetic</td><td>alpha-bet-ic</td><td>alphå-bet-ic</td><td>a. relating to or expressed by a writing system that uses an alphabet</td></tr>
 <tr><td>alphabetize</td><td>alphåbe̊tīze</td><td>alpha-bet-ize</td><td>alphå-be̊t-īze</td><td>v. arrange in alphabetical order<br>v. provide with an alphabet</td></tr>
+<tr><td>alphanumeric</td><td>alphånūmeric</td><td>alpha-numer-ic</td><td>alphå-nūmer-ic</td><td>a. of or pertaining to alphanumeric characters (letters and numbers)</td></tr>
 <tr><td>alphabetical</td><td>alphåbeticål</td><td>alpha-bet-ic-al</td><td>alphå-bet-ic-ål</td><td>a. arranged in order according to the alphabet</td></tr>
 <tr><td>alphabetized</td><td>alphåbe̊tīz𝕖d</td><td>alpha-bet-iz-ed</td><td>alphå-be̊t-īz-𝕖d</td><td>a. having been put in alphabetical order</td></tr>
 <tr><td>alphabetically</td><td>alphåbeticållẏ</td><td>alpha-bet-ic-al-ly</td><td>alphå-bet-ic-ål-lẏ</td><td>adv. in alphabetical order</td></tr>
-<tr><td>Alps</td><td>Alps</td><td>Alps</td><td>Alps</td><td>n. a major mountain range in Europe</td></tr>
 <tr><td>alsatian</td><td>alsātiån</td><td>alsat-ian</td><td>alsāt-iån</td><td>n. a breed of dog (German shepherd)<br>a. of or relating to Alsace</td></tr>
-<tr><td>also-ran</td><td>ãlsō-ran</td><td>also-ran</td><td>ãlsō-ran</td><td>n. a person who loses in a contest; an also-ran</td></tr>
 <tr><td>alter</td><td>ãlte̊r</td><td>alt-er</td><td>ãlt-e̊r</td><td>v. cause to change; make different; cause a transformation<br>v. insert words into texts</td></tr>
 <tr><td>altitude</td><td>altitūde</td><td>alt-itude</td><td>alt-itūde</td><td>n. the height of something above sea level</td></tr>
+<tr><td>altruism</td><td>ãltrūiṡm</td><td>altru-ism</td><td>ãltrū-iṡm</td><td>n. the quality of unselfish concern for the welfare of others</td></tr>
+<tr><td>altruist</td><td>ãltrūist</td><td>altru-ist</td><td>ãltrū-ist</td><td>n someone who makes charitable donations intended to increase human well-being</td></tr>
+<tr><td>alto</td><td>altō</td><td>alt-o</td><td>alt-ō</td><td>n. the pitch range of the lowest female voice</td></tr>
 <tr><td>alterable</td><td>ãlte̊råble</td><td>alt-er-able</td><td>ãlt-e̊r-åble</td><td>a. capable of being changed or altered</td></tr>
 <tr><td>alternate</td><td>ãlte̊rnāte</td><td>alt-ern-ate</td><td>ãlt-e̊rn-āte</td><td>a. occurring in turn repeatedly<br>v. happen or do by turns</td></tr>
 <tr><td>altitudinal</td><td>altitūdinål</td><td>alt-itudin-al</td><td>alt-itūdin-ål</td><td>a. pertaining to altitude</td></tr>
 <tr><td>altered</td><td>ãlte̊r𝕖d</td><td>alt-er-ed</td><td>ãlt-e̊r-𝕖d</td><td>a. changed in form or character without becoming something else</td></tr>
 <tr><td>altering</td><td>ãlte̊ring</td><td>alt-er-ing</td><td>ãlt-e̊r-ing</td><td>v. cause to change; make different<br>v. become different in some particular way</td></tr>
 <tr><td>alterity</td><td>ãlteritẏ</td><td>alt-er-ity</td><td>ãlt-er-itẏ</td><td>n. the state or quality of being other; otherness</td></tr>
-<tr><td>altiplano</td><td>altiplànō</td><td>alt-i-plano</td><td>alt-i-plànō</td><td>n. a high plain in the Andes mountains of South America</td></tr>
+<tr><td>altruistic</td><td>ãltrūistic</td><td>altru-ist-ic</td><td>ãltrū-ist-ic</td><td>a. showing unselfish concern for the welfare of others</td></tr>
 <tr><td>alters</td><td>ãlte̊rṡ</td><td>alt-er-s</td><td>ãlt-e̊r-ṡ</td><td></td></tr>
 <tr><td>altimeter</td><td>altimēte̊r</td><td>alt-i-met-er</td><td>alt-i-mēt-e̊r</td><td>n. an instrument that measures the height above ground</td></tr>
 <tr><td>alteration</td><td>ãlte̊rātio̊n</td><td>alt-er-at-ion</td><td>ãlt-e̊r-āt-io̊n</td><td>n. the act of making something different</td></tr>
 <tr><td>alternating</td><td>ãlte̊rnāting</td><td>alt-ern-at-ing</td><td>ãlt-e̊rn-āt-ing</td><td>a. occurring in turn repeatedly</td></tr>
 <tr><td>alternation</td><td>ãlte̊rnātio̊n</td><td>alt-ern-at-ion</td><td>ãlt-e̊rn-āt-io̊n</td><td>n. successive change from one thing or state to another and back again</td></tr>
 <tr><td>alternative</td><td>ãlte̊rnātive</td><td>alt-ern-at-ive</td><td>ãlt-e̊rn-āt-ive</td><td>a. available as another option<br>n. one of two or more available possibilities</td></tr>
-<tr><td>altercation</td><td>ãlte̊rcātio̊n</td><td>alt-er-cat-ion</td><td>ãlt-e̊r-cāt-io̊n</td><td>n. a noisy quarrel</td></tr>
 <tr><td>alternately</td><td>ãlte̊rnåt𝕖lẏ</td><td>alt-ern-ate-ly</td><td>ãlt-e̊rn-åt𝕖-lẏ</td><td>adv. in an alternating sequence</td></tr>
 <tr><td>alternator</td><td>ãlte̊rnāto̊r</td><td>alt-ern-at-or</td><td>ãlt-e̊rn-āt-o̊r</td><td>n. an electric generator that produces alternating current, especially in automobiles</td></tr>
+<tr><td>altiplano</td><td>altiplànō</td><td>alt-i-plan-o</td><td>alt-i-plàn-ō</td><td>n. a high plain in the Andes mountains of South America</td></tr>
+<tr><td>altercation</td><td>ãlte̊rcātio̊n</td><td>alt-er-c-at-ion</td><td>ãlt-e̊r-c-āt-io̊n</td><td>n. a noisy quarrel</td></tr>
+<tr><td>altruistically</td><td>ãltrūisticållẏ</td><td>altru-ist-ic-al-ly</td><td>ãltrū-ist-ic-ål-lẏ</td><td>adv. in an altruistic manner</td></tr>
 <tr><td>alternatively</td><td>ãlte̊rnåtiv𝕖lẏ</td><td>alt-ern-at-ive-ly</td><td>ãlt-e̊rn-åt-iv𝕖-lẏ</td><td>adv. as another option or possibility</td></tr>
 <tr><td>alternatives</td><td>ãlte̊rnåtiv𝕖ṡ</td><td>alt-ern-at-ive-s</td><td>ãlt-e̊rn-åt-iv𝕖-ṡ</td><td></td></tr>
 <tr><td>exalt</td><td>eẋãlt</td><td>ex-alt</td><td>eẋ-ãlt</td><td>v. raise in rank, character, or status</td></tr>
@@ -663,44 +669,49 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unalterable</td><td>ûnãlte̊råble</td><td>un-alt-er-able</td><td>ûn-ãlt-e̊r-åble</td><td>a. not capable of being changed or altered</td></tr>
 <tr><td>unaltered</td><td>ûnãlte̊r𝕖d</td><td>un-alt-er-ed</td><td>ûn-ãlt-e̊r-𝕖d</td><td>a. remaining in an original state</td></tr>
 <tr><td>unalterably</td><td>ûnãlte̊råblẏ</td><td>un-alt-er-ab-ly</td><td>ûn-ãlt-e̊r-åb-lẏ</td><td>adv. in an unalterable and unchangeable manner</td></tr>
+<tr><td>contralto</td><td>co̊ntraltō</td><td>con-tr-alt-o</td><td>co̊n-tr-alt-ō</td><td>n. a woman singer having a contralto voice<br>n. the lowest female singing voice</td></tr>
 <tr><td>altar</td><td>ãltår</td><td>altar</td><td>ãltår</td><td>n. a raised structure used for religious ceremonies</td></tr>
 <tr><td>altarpiece</td><td>ãltårpiēce</td><td>altar-piece</td><td>ãltår-piēce</td><td>n. a painted or carved screen placed above and behind an altar or communion table</td></tr>
 <tr><td>altars</td><td>ãltårṡ</td><td>altar-s</td><td>ãltår-ṡ</td><td></td></tr>
-<tr><td>alto</td><td>altō</td><td>alto</td><td>altō</td><td>n. the pitch range of the lowest female voice</td></tr>
-<tr><td>altruist</td><td>ãltrūist</td><td>altru-ist</td><td>ãltrū-ist</td><td>n someone who makes charitable donations intended to increase human well-being</td></tr>
-<tr><td>alum</td><td>alům</td><td>alum</td><td>alům</td><td>n. a chemical compound used in dyeing and medicine</td></tr>
-<tr><td>alumna</td><td>ålûmnå</td><td>alumn-a</td><td>ålûmn-å</td><td>n a person who has received a degree from a school (high school or college or university)</td></tr>
-<tr><td>alumni</td><td>ålûmnī</td><td>alumn-i</td><td>ålûmn-ī</td><td>n. former students of a school or college</td></tr>
-<tr><td>alumnus</td><td>ålûmnůs</td><td>alumn-us</td><td>ålûmn-ůs</td><td>n. a person who has received a degree from a school (high school or college or university)</td></tr>
-<tr><td>alveolar</td><td>alvėōlår</td><td>alveol-ar</td><td>alvėōl-år</td><td>a. pertaining to the tiny air sacs of the lungs<br>a. pertaining to the sockets of the teeth or that part of the upper jaw</td></tr>
-<tr><td>alveolus</td><td>alvėōlůs</td><td>alveol-us</td><td>alvėōl-ůs</td><td>n. a tiny air sac in the lungs, formed by terminal dilation of air passageways</td></tr>
-<tr><td>alyssum</td><td>alẏssům</td><td>alyssum</td><td>alẏssům</td><td>n. any garden plant of the genus Alyssum having clusters of small yellow or white flowers<br>n. a genus of the family Cruciferae</td></tr>
+<tr><td>alveolar</td><td>alvėōlår</td><td>alve-ol-ar</td><td>alvė-ōl-år</td><td>a. pertaining to the tiny air sacs of the lungs<br>a. pertaining to the sockets of the teeth or that part of the upper jaw</td></tr>
+<tr><td>alveolus</td><td>alvėōlůs</td><td>alve-ol-us</td><td>alvė-ōl-ůs</td><td>n. a tiny air sac in the lungs, formed by terminal dilation of air passageways</td></tr>
 <tr><td>a.m</td><td></td><td>a.m</td><td></td><td>adv. before noon</td></tr>
 <tr><td>A.M.</td><td>A.M.</td><td>A.M.</td><td>A.M.</td><td></td></tr>
 <tr><td>a.m.</td><td>a.m.</td><td>a.m.</td><td>a.m.</td><td>adv. before noon</td></tr>
 <tr><td>AM</td><td>AM</td><td>AM</td><td>AM</td><td></td></tr>
+<tr><td>amish</td><td>àmish</td><td>am-ish</td><td>àm-ish</td><td>n. an American follower of the Mennonite religion</td></tr>
 <tr><td>amity</td><td>amitẏ</td><td>am-ity</td><td>am-itẏ</td><td>n. a cordial disposition<br>n. a state of friendship and cordiality</td></tr>
+<tr><td>amour</td><td>åmoūr</td><td>am-our</td><td>åm-oūr</td><td>n a usually secretive or illicit sexual relationship</td></tr>
+<tr><td>amiable</td><td>āmiåble</td><td>am-i-able</td><td>ām-i-åble</td><td>a. disposed to please; friendly and pleasant</td></tr>
 <tr><td>amicable</td><td>amicåble</td><td>am-ic-able</td><td>am-ic-åble</td><td>a. characterized by friendship and good will</td></tr>
 <tr><td>amateur</td><td>amåte̊ur</td><td>am-at-eur</td><td>am-åt-e̊ur</td><td>n. a person who does something for pleasure rather than for money<br>a. doing something for pleasure rather than professionally</td></tr>
 <tr><td>amatory</td><td>amåto̊rẏ</td><td>am-at-ory</td><td>am-åt-o̊rẏ</td><td>a. expressive of or exciting sexual love or romance</td></tr>
+<tr><td>amoroso</td><td>amorōsō</td><td>am-or-oso</td><td>am-or-ōsō</td><td>n. a lover</td></tr>
+<tr><td>amorous</td><td>amo̊ro̊us</td><td>am-or-ous</td><td>am-o̊r-o̊us</td><td>a. inclined toward or displaying love</td></tr>
+<tr><td>amiability</td><td>āmiåbilitẏ</td><td>am-i-abil-ity</td><td>ām-i-åbil-itẏ</td><td>n. a disposition to be friendly and approachable</td></tr>
 <tr><td>amateurish</td><td>amåte̊urish</td><td>am-at-eur-ish</td><td>am-åt-e̊ur-ish</td><td>a. lacking professional skill or expertise</td></tr>
 <tr><td>amateurism</td><td>amåte̊uriṡm</td><td>am-at-eur-ism</td><td>am-åt-e̊ur-iṡm</td><td>n. the belief that people should participate in sports as a hobby rather than for money</td></tr>
+<tr><td>amiably</td><td>āmiåblẏ</td><td>am-i-ab-ly</td><td>ām-i-åb-lẏ</td><td>adv. in a friendly and pleasant manner</td></tr>
 <tr><td>amicably</td><td>amicåblẏ</td><td>am-ic-ab-ly</td><td>am-ic-åb-lẏ</td><td>adv. in an amicable manner</td></tr>
+<tr><td>amorousness</td><td>amo̊ro̊usnėss</td><td>am-or-ous-ness</td><td>am-o̊r-o̊us-nėss</td><td>n. the quality of being romantic or amorous</td></tr>
+<tr><td>enamor</td><td>ėnamo̊r</td><td>en-am-or</td><td>ėn-am-o̊r</td><td>v attract; cause to be enamored</td></tr>
+<tr><td>enamored</td><td>ėnamo̊r𝕖d</td><td>en-am-or-ed</td><td>ėn-am-o̊r-𝕖d</td><td>a. marked by foolish or unreasoning fondness</td></tr>
+<tr><td>paramour</td><td>paråmoūr</td><td>par-am-our</td><td>par-åm-oūr</td><td>n. a woman&#x27;s lover<br>n. a woman who cohabits with an important man</td></tr>
 <tr><td>amalgam</td><td>åmalgam</td><td>amalgam</td><td>åmalgam</td><td>n. a combination or blend of diverse things</td></tr>
 <tr><td>amalgamate</td><td>åmalgåmāte</td><td>amalgam-ate</td><td>åmalgåm-āte</td><td>v. to join or combine together into one whole</td></tr>
 <tr><td>amalgamated</td><td>åmalgåmātėd</td><td>amalgam-at-ed</td><td>åmalgåm-āt-ėd</td><td>v. to combine or unite to form one organization or structure</td></tr>
 <tr><td>amalgamation</td><td>åmalgåmātio̊n</td><td>amalgam-at-ion</td><td>åmalgåm-āt-io̊n</td><td>n. the combination of two or more commercial companies</td></tr>
-<tr><td>diamante</td><td>dīåmàntè</td><td>di-aman-te</td><td>dī-åmàn-tè</td><td>n. fabric covered with glittering ornaments such as sequins or rhinestones</td></tr>
-<tr><td>amaranth</td><td>amåranth</td><td>amaranth</td><td>amåranth</td><td>n. any plant of the genus Amaranthus having dense plumes of green or red flowers</td></tr>
-<tr><td>amaretto</td><td>amårettō</td><td>amaretto</td><td>amårettō</td><td>n. an Italian almond liqueur</td></tr>
-<tr><td>amaryllis</td><td>amårẏllis</td><td>amaryllis</td><td>amårẏllis</td><td>n. bulbous plant having showy white to reddish flowers</td></tr>
-<tr><td>ambit</td><td>ambit</td><td>ambit</td><td>ambit</td><td>n. the range or scope of something</td></tr>
+<tr><td>amaretto</td><td>amårettō</td><td>amar-ett-o</td><td>amår-ett-ō</td><td>n. an Italian almond liqueur</td></tr>
+<tr><td>amaryllis</td><td>amårẏllis</td><td>amaryll-is</td><td>amårẏll-is</td><td>n. bulbous plant having showy white to reddish flowers</td></tr>
+<tr><td>amazon</td><td>amåzo̊n</td><td>amazon</td><td>amåzo̊n</td><td>n. a large strong and aggressive woman<br>n. a major South American river</td></tr>
+<tr><td>amazonian</td><td>amåzōniån</td><td>amazon-ian</td><td>amåzōn-iån</td><td>a. of or relating to the Amazon region; tall and strong like an Amazon</td></tr>
 <tr><td>ambiance</td><td>ambiånce</td><td>ambi-ance</td><td>ambi-ånce</td><td>n. the atmosphere of an environment</td></tr>
+<tr><td>amble</td><td>amble</td><td>am-ble</td><td>am-ble</td><td>n. a leisurely walk<br>v. to walk at a leisurely pace</td></tr>
 <tr><td>ambience</td><td>ambie̊nce</td><td>ambi-ence</td><td>ambi-e̊nce</td><td>n. the atmosphere or feeling of a place</td></tr>
 <tr><td>ambient</td><td>ambie̊nt</td><td>ambi-ent</td><td>ambi-e̊nt</td><td>a. completely enveloping; relating to the immediate surroundings</td></tr>
 <tr><td>ambulance</td><td>ambūlånce</td><td>amb-ul-ance</td><td>amb-ūl-ånce</td><td>n. a vehicle used for transporting sick or injured people to hospital</td></tr>
 <tr><td>ambulate</td><td>ambūlāte</td><td>amb-ul-ate</td><td>amb-ūl-āte</td><td>v. walk about; not be bedridden or incapable of walking</td></tr>
-<tr><td>ambiguity</td><td>ambigūitẏ</td><td>ambi-gu-ity</td><td>ambi-gū-itẏ</td><td>n. the quality of being open to more than one interpretation<br>n. doubtfulness of meaning</td></tr>
+<tr><td>ambiguity</td><td>ambigūitẏ</td><td>ambig-u-ity</td><td>ambig-ū-itẏ</td><td>n. the quality of being open to more than one interpretation<br>n. doubtfulness of meaning</td></tr>
 <tr><td>ambiguous</td><td>ambigūo̊us</td><td>ambig-u-ous</td><td>ambig-ū-o̊us</td><td>a. having more than one possible meaning<br>a. unclear or inexact</td></tr>
 <tr><td>ambulation</td><td>ambūlātio̊n</td><td>amb-ul-at-ion</td><td>amb-ūl-āt-io̊n</td><td>n. walking about</td></tr>
 <tr><td>ambiguously</td><td>ambigūo̊uslẏ</td><td>ambig-u-ous-ly</td><td>ambig-ū-o̊us-lẏ</td><td>adv. in an ambiguous manner</td></tr>
@@ -709,80 +720,66 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>preamble</td><td>prēamble</td><td>pre-am-ble</td><td>prē-am-ble</td><td>n. an introduction to a formal document</td></tr>
 <tr><td>perambulate</td><td>pe̊rambūlāte</td><td>per-amb-ul-ate</td><td>pe̊r-amb-ūl-āte</td><td>v. to walk through or around</td></tr>
 <tr><td>perambulation</td><td>pe̊rambūlātio̊n</td><td>per-amb-ul-at-ion</td><td>pe̊r-amb-ūl-āt-io̊n</td><td>n. a walk around a territory in order to officially assert and record its boundaries</td></tr>
-<tr><td>unambitious</td><td>ûnambitio̊us</td><td>un-ambit-ious</td><td>ûn-ambit-io̊us</td><td>a. having little desire for success or achievement</td></tr>
 <tr><td>unambiguous</td><td>ûnambigūo̊us</td><td>un-ambig-u-ous</td><td>ûn-ambig-ū-o̊us</td><td>a. having or exhibiting a single clearly defined meaning</td></tr>
 <tr><td>unambiguously</td><td>ûnambigūo̊uslẏ</td><td>un-ambig-u-ous-ly</td><td>ûn-ambig-ū-o̊us-lẏ</td><td>adv. in a clear and definite manner</td></tr>
 <tr><td>amber</td><td>ambe̊r</td><td>amber</td><td>ambe̊r</td><td>n. a hard yellowish translucent fossil resin used for jewelry<br>a. of a medium to dark brownish yellow color</td></tr>
-<tr><td>ambergris</td><td>ambe̊rgris</td><td>ambergris</td><td>ambe̊rgris</td><td>n. waxy substance from sperm whale found floating at sea; used in perfume</td></tr>
-<tr><td>amble</td><td>amble</td><td>amble</td><td>amble</td><td>n. a leisurely walk<br>v. to walk at a leisurely pace</td></tr>
+<tr><td>ambergris</td><td>ambe̊rgris</td><td>amber-gris</td><td>ambe̊r-gris</td><td>n. waxy substance from sperm whale found floating at sea; used in perfume</td></tr>
 <tr><td>ambo</td><td>ambō</td><td>ambo</td><td>ambō</td><td>n. a platform raised above the surrounding level to give prominence to the person on it</td></tr>
-<tr><td>ambrosia</td><td>ambrōṡiå</td><td>ambrosia</td><td>ambrōṡiå</td><td>n. (in mythology) the food of the gods<br>n. something very delicious</td></tr>
-<tr><td>ambrosial</td><td>ambrōṡiål</td><td>am-bros-i-al</td><td>am-brōṡ-i-ål</td><td>a. extremely pleasing to the taste; sweet and fragrant</td></tr>
 <tr><td>enamel</td><td>ėname̊l</td><td>en-amel</td><td>ėn-ame̊l</td><td>n. a hard glossy coating; the hard substance covering a tooth<br>vt. coat with enamel</td></tr>
 <tr><td>enameled</td><td>ėname̊l𝕖d</td><td>en-amel-ed</td><td>ėn-ame̊l-𝕖d</td><td>v. coat, inlay, or surface with enamel</td></tr>
 <tr><td>enameling</td><td>ėname̊ling</td><td>en-amel-ing</td><td>ėn-ame̊l-ing</td><td>v. coat, inlay, or surface with enamel</td></tr>
+<tr><td>enamelware</td><td>ėnamėlwāre</td><td>en-amel-ware</td><td>ėn-amėl-wāre</td><td>n. cooking utensil of enameled iron</td></tr>
+<tr><td>amen</td><td>àmen</td><td>amen</td><td>àmen</td><td>interj. said at the end of a prayer to express agreement</td></tr>
+<tr><td>amenity</td><td>åmenitẏ</td><td>amen-ity</td><td>åmen-itẏ</td><td>n. a pleasant or useful feature of a place; pleasantness</td></tr>
+<tr><td>amenities</td><td>åmeniti𝕖ṡ</td><td>amen-it-ies</td><td>åmen-it-i𝕖ṡ</td><td>n. things that make you comfortable and at ease</td></tr>
 <tr><td>america</td><td>åmericå</td><td></td><td></td><td>n. the continents of North and South America; the United States</td></tr>
 <tr><td>american</td><td>åmericån</td><td></td><td></td><td>a. of or relating to the United States or its people<br>n. a citizen of the United States</td></tr>
-<tr><td>amethyst</td><td>ame̊thẏst</td><td>ameth-yst</td><td>ame̊th-ẏst</td><td>n. a transparent purple variety of quartz; used as a gemstone<br>a. of a moderate purple color</td></tr>
 <tr><td>amharic</td><td>amharic</td><td>amhar-ic</td><td>amhar-ic</td><td>n. the official language of Ethiopia<br>a. of or relating to the Amhara people or their language</td></tr>
-<tr><td>amiable</td><td>āmiåble</td><td>ami-able</td><td>āmi-åble</td><td>a. disposed to please; friendly and pleasant</td></tr>
-<tr><td>amiability</td><td>āmiåbilitẏ</td><td>ami-abil-ity</td><td>āmi-åbil-itẏ</td><td>n. a disposition to be friendly and approachable</td></tr>
-<tr><td>amiably</td><td>āmiåblẏ</td><td>ami-ab-ly</td><td>āmi-åb-lẏ</td><td>adv. in a friendly and pleasant manner</td></tr>
-<tr><td>aminotransferase</td><td>åmino̊trånsfe̊rāṡe</td><td>amino-trans-fer-ase</td><td>åmino̊-tråns-fe̊r-āṡe</td><td>n. a class of transferases that catalyze transamination</td></tr>
-<tr><td>acetaminophen</td><td>acėtaminophe̊n</td><td>acet-amin-o-phen</td><td>acėt-amin-o-phe̊n</td><td>n. an analgesic for mild pain but not for inflammation; also used as an antipyretic</td></tr>
-<tr><td>phenylpropanolamine</td><td>phenẏlprōpånolåmĩne</td><td>phenyl-propanol-amine</td><td>phenẏl-prōpånol-åmĩne</td><td>n. an adrenergic drug used to relieve allergic or respiratory conditions</td></tr>
 <tr><td>amine</td><td>amīne</td><td>amine</td><td>amīne</td><td>n. a compound derived from ammonia by replacing hydrogen atoms with hydrocarbon radicals</td></tr>
+<tr><td>amino</td><td>åmĩnō</td><td>amin-o</td><td>åmĩn-ō</td><td>a. relating to or containing the amino group</td></tr>
+<tr><td>aminotransferase</td><td>åmino̊trånsfe̊rāṡe</td><td>amin-o-trans-fer-ase</td><td>åmin-o̊-tråns-fe̊r-āṡe</td><td>n. a class of transferases that catalyze transamination</td></tr>
+<tr><td>acetaminophen</td><td>acėtaminophe̊n</td><td>acet-amin-o-phen</td><td>acėt-amin-o-phe̊n</td><td>n. an analgesic for mild pain but not for inflammation; also used as an antipyretic</td></tr>
+<tr><td>chloramine</td><td>c𝕙loråmĩne</td><td>chlor-amine</td><td>c𝕙lor-åmĩne</td><td>n. any of several compounds of chlorine and nitrogen; used as an antiseptic</td></tr>
+<tr><td>daminozide</td><td>dāminozīde</td><td>d-amin-o-zide</td><td>d-āmin-o-zīde</td><td>n. a chemical sprayed on fruit trees to regulate their growth</td></tr>
 <tr><td>monoamine</td><td>monōåmĩne</td><td>mono-amine</td><td>monō-åmĩne</td><td>n. a molecule containing one amine group (especially one that is a neurotransmitter)</td></tr>
+<tr><td>thiamin</td><td>thīåmin</td><td>thi-amin</td><td>thī-åmin</td><td>n. a B vitamin that prevents beriberi; maintains appetite and growth</td></tr>
 <tr><td>thiamine</td><td>thīåmīne</td><td>thi-amine</td><td>thī-åmīne</td><td>n. a B vitamin that prevents beriberi</td></tr>
+<tr><td>paracetamol</td><td>paråcetåmol</td><td>par-acet-am-ol</td><td>par-åcet-åm-ol</td><td>n. a drug used to relieve pain and reduce fever; acetaminophen</td></tr>
 <tr><td>diphenhydramine</td><td>dīphenhȳdråmĩne</td><td>di-phen-hydr-amine</td><td>dī-phen-hȳdr-åmĩne</td><td>n. an antihistamine used to treat allergic reactions and motion sickness</td></tr>
-<tr><td>amino</td><td>åmĩnō</td><td>amino</td><td>åmĩnō</td><td>a. relating to or containing the amino group</td></tr>
-<tr><td>amish</td><td>àmish</td><td>amish</td><td>àmish</td><td>n. an American follower of the Mennonite religion</td></tr>
-<tr><td>amma</td><td>ammå</td><td>amma</td><td>ammå</td><td>n. a spiritual mother or abbess</td></tr>
-<tr><td>ammo</td><td>ammō</td><td>ammo</td><td>ammō</td><td>n projectiles to be fired from a gun</td></tr>
+<tr><td>phenylpropanolamine</td><td>phenẏlprōpånolåmĩne</td><td>phen-yl-propan-ol-amine</td><td>phen-ẏl-prōpån-ol-åmĩne</td><td>n. an adrenergic drug used to relieve allergic or respiratory conditions</td></tr>
+<tr><td>amma</td><td>ammå</td><td>amm-a</td><td>amm-å</td><td>n. a spiritual mother or abbess</td></tr>
+<tr><td>ammo</td><td>ammō</td><td>amm-o</td><td>amm-ō</td><td>n projectiles to be fired from a gun</td></tr>
 <tr><td>ammonia</td><td>ammōniå</td><td>ammon-ia</td><td>ammōn-iå</td><td>n. a pungent gas compounded of nitrogen and hydrogen (NH3)</td></tr>
+<tr><td>ammonite</td><td>ammo̊nīte</td><td>ammon-ite</td><td>ammo̊n-īte</td><td>n. one of the coiled chambered fossil shells of extinct mollusks</td></tr>
 <tr><td>ammonium</td><td>ammōniům</td><td>ammon-ium</td><td>ammōn-iům</td><td>n. the ion NH4 derived from ammonia; behaves in many respects like an alkali metal ion</td></tr>
-<tr><td>ammonite</td><td>ammo̊nīte</td><td>ammonite</td><td>ammo̊nīte</td><td>n. one of the coiled chambered fossil shells of extinct mollusks</td></tr>
-<tr><td>amnio</td><td>amniō</td><td>amnio</td><td>amniō</td><td>n. short for amniocentesis</td></tr>
-<tr><td>amniocentesis</td><td>amniōce̊ntēsis</td><td>amnio-centes-is</td><td>amniō-ce̊ntēs-is</td><td>n. (pregnancy) extraction of amniotic fluid to aid in the diagnosis of fetal abnormalities</td></tr>
 <tr><td>amniotic</td><td>amniotic</td><td>amniot-ic</td><td>amniot-ic</td><td>a. of or related to the amnion or characterized by developing an amnion</td></tr>
+<tr><td>amnio</td><td>amniō</td><td>amni-o</td><td>amni-ō</td><td>n. short for amniocentesis</td></tr>
+<tr><td>amniocentesis</td><td>amniōce̊ntēsis</td><td>amni-o-cent-esis</td><td>amni-ō-ce̊nt-ēsis</td><td>n. (pregnancy) extraction of amniotic fluid to aid in the diagnosis of fetal abnormalities</td></tr>
 <tr><td>amo</td><td>àmō</td><td>amo</td><td>àmō</td><td>n. a Latin American political movement</td></tr>
 <tr><td>amoeba</td><td>åmoēbå</td><td>amoeb-a</td><td>åmoēb-å</td><td>n. a protozoan forming temporary pseudopods for feeding and locomotion</td></tr>
 <tr><td>amoebic</td><td>åmoēbic</td><td>amoeb-ic</td><td>åmoēb-ic</td><td>a. pertaining to or resembling amoebae</td></tr>
 <tr><td>amok</td><td>åmok</td><td>amok</td><td>åmok</td><td>adv. in a murderous frenzy; wildly</td></tr>
-<tr><td>amorous</td><td>amo̊ro̊us</td><td>amor-ous</td><td>amo̊r-o̊us</td><td>a. inclined toward or displaying love</td></tr>
-<tr><td>amorousness</td><td>amo̊ro̊usnėss</td><td>amor-ous-ness</td><td>amo̊r-o̊us-nėss</td><td>n. the quality of being romantic or amorous</td></tr>
-<tr><td>enamor</td><td>ėnamo̊r</td><td>en-am-or</td><td>ėn-am-o̊r</td><td>v attract; cause to be enamored</td></tr>
-<tr><td>enamored</td><td>ėnamo̊r𝕖d</td><td>en-am-or-ed</td><td>ėn-am-o̊r-𝕖d</td><td>a. marked by foolish or unreasoning fondness</td></tr>
-<tr><td>amoroso</td><td>amorōsō</td><td>amoroso</td><td>amorōsō</td><td>n. a lover</td></tr>
-<tr><td>amour</td><td>åmoūr</td><td>amour</td><td>åmoūr</td><td>n a usually secretive or illicit sexual relationship</td></tr>
-<tr><td>paramour</td><td>paråmoūr</td><td>par-amour</td><td>par-åmoūr</td><td>n. a woman&#x27;s lover<br>n. a woman who cohabits with an important man</td></tr>
-<tr><td>amoxicillin</td><td>amo̊xicillin</td><td>amoxicillin</td><td>amo̊xicillin</td><td>n. an antibiotic; a semisynthetic oral penicillin used to treat bacterial infections</td></tr>
 <tr><td>amp</td><td>amp</td><td>amp</td><td>amp</td><td>n. the basic unit of electric current</td></tr>
 <tr><td>ampere</td><td>ampere</td><td>ampere</td><td>ampere</td><td>n. the basic unit of electric current adopted under the Systeme International d&#x27;Unites</td></tr>
-<tr><td>amperage</td><td>ampe̊rȧge</td><td>amp-er-age</td><td>amp-e̊r-ȧge</td><td>n. the strength of an electrical current measured in amperes</td></tr>
+<tr><td>amperage</td><td>ampe̊rȧge</td><td>amper-age</td><td>ampe̊r-ȧge</td><td>n. the strength of an electrical current measured in amperes</td></tr>
+<tr><td>ampoule</td><td>ampoūle</td><td>amp-oule</td><td>amp-oūle</td><td>n. a small sealed glass container for a drug (especially for injection)</td></tr>
+<tr><td>ampule</td><td>ampūle</td><td>amp-ule</td><td>amp-ūle</td><td>n. a small sealed sterile container of a drug for injection</td></tr>
+<tr><td>ampulla</td><td>ampùllå</td><td>amp-ull-a</td><td>amp-ùll-å</td><td>n. the dilated portion of a canal or duct especially of the semicircular canals of the ear<br>n. a flask that has two handles; used by Romans for wines or oils</td></tr>
+<tr><td>chloramphenicol</td><td>c𝕙loråmphenicol</td><td>chlor-amphenicol</td><td>c𝕙lor-åmphenicol</td><td>n. an oral antibiotic (trade name Chloromycetin) used to treat serious infections</td></tr>
 <tr><td>amphetamine</td><td>amphetåmĩne</td><td>amphet-am-ine</td><td>amphet-åm-ĩne</td><td>n. a central nervous system stimulant</td></tr>
 <tr><td>methamphetamine</td><td>methåmphetåmĩne</td><td>meth-amphet-am-ine</td><td>meth-åmphet-åm-ĩne</td><td>n. an amphetamine derivative used as a stimulant to the nervous system</td></tr>
-<tr><td>amphora</td><td>amphorå</td><td>amphor-a</td><td>amphor-å</td><td>n. an ancient jar with two handles and a narrow neck, used to hold oil or wine</td></tr>
-<tr><td>amphotericin</td><td>ampho̊tericin</td><td>amphot-er-ic-in</td><td>ampho̊t-er-ic-in</td><td>n. an antibiotic and antifungal agent</td></tr>
-<tr><td>ampicillin</td><td>ampicillin</td><td>ampicillin</td><td>ampicillin</td><td>n. a semisynthetic penicillin used to treat bacterial infections</td></tr>
-<tr><td>ampoule</td><td>ampoūle</td><td>ampoule</td><td>ampoūle</td><td>n. a small sealed glass container for a drug (especially for injection)</td></tr>
-<tr><td>ampule</td><td>ampūle</td><td>ampule</td><td>ampūle</td><td>n. a small sealed sterile container of a drug for injection</td></tr>
-<tr><td>ampulla</td><td>ampùllå</td><td>ampulla</td><td>ampùllå</td><td>n. the dilated portion of a canal or duct especially of the semicircular canals of the ear<br>n. a flask that has two handles; used by Romans for wines or oils</td></tr>
+<tr><td>amphotericin</td><td>ampho̊tericin</td><td>ampho-ter-ic-in</td><td>ampho̊-ter-ic-in</td><td>n. an antibiotic and antifungal agent</td></tr>
 <tr><td>Amsterdam</td><td>Amste̊rdam</td><td>Amst-er-dam</td><td>Amst-e̊r-dam</td><td>n. the capital city of the Netherlands</td></tr>
-<tr><td>amulet</td><td>amūlėt</td><td>amulet</td><td>amūlėt</td><td>n. a trinket thought to be a magical protection</td></tr>
-<tr><td>unamused</td><td>ûnåmūṡ𝕖d</td><td>un-amus-ed</td><td>ûn-åmūṡ-𝕖d</td><td>a. not amused; annoyed or displeased</td></tr>
+<tr><td>amulet</td><td>amūlėt</td><td>amu-let</td><td>amū-lėt</td><td>n. a trinket thought to be a magical protection</td></tr>
 <tr><td>Amy</td><td>Āmẏ</td><td>Amy</td><td>Āmẏ</td><td>n. a female given name</td></tr>
-<tr><td>amygdala</td><td>amẏgdàlå</td><td>amygdala</td><td>amẏgdàlå</td><td>n. an almond-shaped neural structure in the anterior part of the temporal lobe</td></tr>
+<tr><td>amygdala</td><td>amẏgdàlå</td><td>amygdal-a</td><td>amẏgdàl-å</td><td>n. an almond-shaped neural structure in the anterior part of the temporal lobe</td></tr>
 <tr><td>amyloid</td><td>amẏloid</td><td>amyl-oid</td><td>amẏl-oid</td><td>n. a waxy translucent protein resembling starch that results from degeneration of tissue</td></tr>
 <tr><td>amyloidosis</td><td>amẏloidōsis</td><td>amyl-oid-osis</td><td>amẏl-oid-ōsis</td><td>n. a disorder characterized by deposit of amyloid in organs or tissues</td></tr>
 <tr><td>anile</td><td>ānīle</td><td>an-ile</td><td>ān-īle</td><td>a. like a foolish old woman; senile</td></tr>
-<tr><td>anaconda</td><td>anåcondå</td><td>anaconda</td><td>anåcondå</td><td>n. a large boa of tropical South America</td></tr>
-<tr><td>anagnorisis</td><td>anågno̊risiṡ</td><td>anagnorisis</td><td>anågno̊risiṡ</td><td>n. the point in a drama at which a character makes a critical discovery</td></tr>
-<tr><td>anal</td><td>ānål</td><td>anal</td><td>ānål</td><td>a. of or relating to the anus</td></tr>
-<tr><td>ananda</td><td>ànåndå</td><td>ananda</td><td>ànåndå</td><td>n. (Sanskrit) supreme joy or bliss</td></tr>
-<tr><td>anasazi</td><td>anåsàzi</td><td>anasazi</td><td>anåsàzi</td><td>n. a Native American people of the southwestern US</td></tr>
-<tr><td>anathema</td><td>ånathe̊må</td><td>anathema</td><td>ånathe̊må</td><td>n. a detested person<br>n. a formal ecclesiastical curse accompanied by excommunication</td></tr>
-<tr><td>anatolian</td><td>anåtōliån</td><td>anatol-ian</td><td>anåtōl-iån</td><td>a. of or relating to Anatolia or its people<br>n. a native or inhabitant of Anatolia</td></tr>
+<tr><td>koan</td><td>kōàn</td><td>ko-an</td><td>kō-àn</td><td>n. a paradoxical riddle used in Zen Buddhism to show the inadequacy of logical reasoning</td></tr>
+<tr><td>anaconda</td><td>anåcondå</td><td>anacond-a</td><td>anåcond-å</td><td>n. a large boa of tropical South America</td></tr>
+<tr><td>ananda</td><td>ànåndå</td><td>anand-a</td><td>ànånd-å</td><td>n. (Sanskrit) supreme joy or bliss</td></tr>
+<tr><td>ancho</td><td>anchō</td><td>anch-o</td><td>anch-ō</td><td>n. a dried poblano chili pepper</td></tr>
 <tr><td>anchor</td><td>ancho̊r</td><td>anch-or</td><td>anch-o̊r</td><td>n. a heavy device used to moor a vessel to the sea bottom<br>n. a person who presents a television program<br>v. to moor with an anchor</td></tr>
 <tr><td>anchorage</td><td>anc𝕙o̊rȧge</td><td>anch-or-age</td><td>anc𝕙-o̊r-ȧge</td><td>n. the condition of being secured to a base; a place for vessels to anchor</td></tr>
 <tr><td>anchored</td><td>anc𝕙o̊r𝕖d</td><td>anch-or-ed</td><td>anc𝕙-o̊r-𝕖d</td><td>v. fix firmly and stably<br>v. secure a vessel with an anchor</td></tr>
@@ -790,45 +787,43 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>anchorite</td><td>anc𝕙o̊rīte</td><td>anch-or-ite</td><td>anc𝕙-o̊r-īte</td><td>n. a person who lives in religious seclusion; a hermit</td></tr>
 <tr><td>anchorman</td><td>anc𝕙o̊rmån</td><td>anch-or-man</td><td>anc𝕙-o̊r-mån</td><td>n. a television reporter who coordinates a broadcast with multiple correspondents</td></tr>
 <tr><td>anchors</td><td>anc𝕙o̊rṡ</td><td>anch-or-s</td><td>anc𝕙-o̊r-ṡ</td><td></td></tr>
-<tr><td>anchorwoman</td><td>anc𝕙o̊rwõmån</td><td>anch-or-woman</td><td>anc𝕙-o̊r-wõmån</td><td>n. a female television or radio news anchor</td></tr>
-<tr><td>ancho</td><td>anchō</td><td>ancho</td><td>anchō</td><td>n. a dried poblano chili pepper</td></tr>
-<tr><td>anchovy</td><td>anchōvẏ</td><td>anchovy</td><td>anchōvẏ</td><td>n. tiny fishes usually canned or salted, used as seasoning<br>n. small herring-like fishes often canned whole, abundant in tropical waters</td></tr>
+<tr><td>anchorwoman</td><td>anc𝕙o̊rwõmån</td><td>anch-or-wo-man</td><td>anc𝕙-o̊r-wõ-mån</td><td>n. a female television or radio news anchor</td></tr>
+<tr><td>anchovy</td><td>anchōvẏ</td><td>anchov-y</td><td>anchōv-ẏ</td><td>n. tiny fishes usually canned or salted, used as seasoning<br>n. small herring-like fishes often canned whole, abundant in tropical waters</td></tr>
 <tr><td>ancillary</td><td>ancillårẏ</td><td>ancill-ary</td><td>ancill-årẏ</td><td>a. furnishing added support</td></tr>
-<tr><td>emancipate</td><td>ėmancipāte</td><td>em-ancip-ate</td><td>ėm-ancip-āte</td><td>v. to free from restraint or control</td></tr>
-<tr><td>emancipated</td><td>ėmancipātėd</td><td>em-ancip-at-ed</td><td>ėm-ancip-āt-ėd</td><td>a. free from traditional social or legal restraints</td></tr>
-<tr><td>emancipation</td><td>ėmancipātio̊n</td><td>em-ancip-at-ion</td><td>ėm-ancip-āt-io̊n</td><td>n. freeing someone from the control of another, especially a minor from parental control</td></tr>
-<tr><td>ancova</td><td></td><td>ancova</td><td></td><td>n. analysis of covariance (statistics)</td></tr>
+<tr><td>ancova</td><td></td><td>an-co-va</td><td></td><td>n. analysis of covariance (statistics)</td></tr>
 <tr><td>and</td><td>and</td><td>and</td><td>and</td><td>conj. used to connect words, clauses, or sentences</td></tr>
+<tr><td>andante</td><td>andàntè</td><td>and-ante</td><td>and-àntè</td><td>n. a moderately slow tempo (a walking pace)<br>n. a musical composition to be performed moderately slow<br>a. (of tempo) moderately slow</td></tr>
+<tr><td>ampersand</td><td>ampe̊rsand</td><td>am-per-s-and</td><td>am-pe̊r-s-and</td><td>n. a punctuation mark (&amp;) used to represent conjunction (and)</td></tr>
 <tr><td>andalusian</td><td>andålūṡiån</td><td>andalus-ian</td><td>andålūṡ-iån</td><td>a. of or relating to Andalusia or its people<br>n. a native or inhabitant of Andalusia</td></tr>
-<tr><td>andante</td><td>andàntè</td><td>andante</td><td>andàntè</td><td>n. a moderately slow tempo (a walking pace)<br>n. a musical composition to be performed moderately slow<br>a. (of tempo) moderately slow</td></tr>
 <tr><td>andean</td><td>andēån</td><td>ande-an</td><td>andē-ån</td><td>a. relating to the Andes and their inhabitants</td></tr>
-<tr><td>andiron</td><td>andīro̊n</td><td>andiron</td><td>andīro̊n</td><td>n. metal supports for logs in a fireplace</td></tr>
 <tr><td>andouille</td><td>andoūille</td><td>andouille</td><td>andoūille</td><td>n. a spicy smoked pork sausage of French origin</td></tr>
 <tr><td>android</td><td>android</td><td>andr-oid</td><td>andr-oid</td><td>n. an automaton that resembles a human being</td></tr>
-<tr><td>dehydroepiandrosterone</td><td>dēhȳdrōėpiandroste̊rōne</td><td>de-hydro-epi-andro-sterone</td><td>dē-hȳdrō-ėpi-andro-ste̊rōne</td><td>n. a steroid hormone produced by the adrenal glands (DHEA)</td></tr>
-<tr><td>androstenedione</td><td>andro̊stēn𝕖dīōne</td><td>andro-stene-di-one</td><td>andro̊-stēn𝕖-dī-ōne</td><td>n. a steroid hormone that is a precursor to testosterone and estrogen</td></tr>
-<tr><td>Andromeda</td><td>Andromėdå</td><td>Andromeda</td><td>Andromėdå</td><td>n. a princess in Greek mythology; a northern constellation</td></tr>
-<tr><td>anecdote</td><td>anėcdōte</td><td>anecdote</td><td>anėcdōte</td><td>n. a short, amusing or interesting story about a real person or event</td></tr>
-<tr><td>anecdotal</td><td>anėcdōtål</td><td>anecdot-al</td><td>anėcdōt-ål</td><td>a. based on personal accounts rather than facts or research</td></tr>
-<tr><td>anemone</td><td>ånemo̊nė</td><td>anemone</td><td>ånemo̊nė</td><td>n. any woodland plant of the genus Anemone grown for its beautiful flowers</td></tr>
+<tr><td>androstenedione</td><td>andro̊stēn𝕖dīōne</td><td>andr-o-st-ene-di-one</td><td>andr-o̊-st-ēn𝕖-dī-ōne</td><td>n. a steroid hormone that is a precursor to testosterone and estrogen</td></tr>
+<tr><td>pachysandra</td><td>pac𝕙ẏsandrå</td><td>pachys-andr-a</td><td>pac𝕙ẏs-andr-å</td><td>n. any plant of the genus Pachysandra; low evergreen herbs used as ground cover</td></tr>
+<tr><td>dehydroepiandrosterone</td><td>dēhȳdrōėpiandroste̊rōne</td><td>de-hy-dro-epi-andr-o-ster-one</td><td>dē-hȳ-drō-ėpi-andr-o-ste̊r-ōne</td><td>n. a steroid hormone produced by the adrenal glands (DHEA)</td></tr>
+<tr><td>anemone</td><td>ånemo̊nė</td><td>anem-one</td><td>ånem-o̊nė</td><td>n. any woodland plant of the genus Anemone grown for its beautiful flowers</td></tr>
 <tr><td>anemometer</td><td>anėmomėte̊r</td><td>anem-o-met-er</td><td>anėm-o-mėt-e̊r</td><td>n. a gauge for recording the speed and direction of wind</td></tr>
-<tr><td>aneurysm</td><td>aneūrẏṡm</td><td>aneurysm</td><td>aneūrẏṡm</td><td>n. a saclike widening of an artery resulting from weakening of the artery wall</td></tr>
 <tr><td>angel</td><td>ānge̊l</td><td>ang-el</td><td>āng-e̊l</td><td>n. a spiritual being believed to act as a messenger of God<br>n. a kind and good person</td></tr>
 <tr><td>anger</td><td>ange̊r</td><td>ang-er</td><td>ang-e̊r</td><td>n. a strong feeling of annoyance or hostility<br>v. make someone angry</td></tr>
-<tr><td>angled</td><td>angl𝕖d</td><td>angl-ed</td><td>angl-𝕖d</td><td>a. forming or set at an angle</td></tr>
-<tr><td>angler</td><td>angle̊r</td><td>angl-er</td><td>angl-e̊r</td><td>n. a person who fishes with a hook and line</td></tr>
-<tr><td>angelfish</td><td>ānge̊lfish</td><td>angel-fish</td><td>ānge̊l-fish</td><td>n. a butterfly fish of the genus Pomacanthus</td></tr>
-<tr><td>angelic</td><td>angelic</td><td>angel-ic</td><td>angel-ic</td><td>a. of or relating to angels; saintly</td></tr>
+<tr><td>angina</td><td>angīnå</td><td>ang-ina</td><td>ang-īnå</td><td>n. a disease of the throat marked by spasmodic pain</td></tr>
 <tr><td>angle</td><td>angle</td><td>ang-le</td><td>ang-le</td><td>n. the space between two lines or planes that intersect; measured in degrees or radians<br>v. move or proceed at an angle<br>v. fish with a hook</td></tr>
 <tr><td>angry</td><td>angrẏ</td><td>angr-y</td><td>angr-ẏ</td><td>a. feeling or showing strong annoyance or hostility</td></tr>
+<tr><td>angular</td><td>angūlår</td><td>ang-ul-ar</td><td>ang-ūl-år</td><td>a. measured by an angle or by the rate of change of an angle<br>a. having angles or an angular shape</td></tr>
 <tr><td>angered</td><td>ange̊r𝕖d</td><td>ang-er-ed</td><td>ang-e̊r-𝕖d</td><td>a. marked by extreme anger</td></tr>
 <tr><td>angrier</td><td>angrie̊r</td><td>angr-i-er</td><td>angr-i-e̊r</td><td></td></tr>
 <tr><td>angriest</td><td>angriėst</td><td>angr-i-est</td><td>angr-i-ėst</td><td></td></tr>
+<tr><td>angled</td><td>angl𝕖d</td><td>ang-l-ed</td><td>ang-l-𝕖d</td><td>a. forming or set at an angle</td></tr>
+<tr><td>angler</td><td>angle̊r</td><td>ang-l-er</td><td>ang-l-e̊r</td><td>n. a person who fishes with a hook and line</td></tr>
+<tr><td>angelfish</td><td>ānge̊lfish</td><td>ang-el-fish</td><td>āng-e̊l-fish</td><td>n. a butterfly fish of the genus Pomacanthus</td></tr>
+<tr><td>angelic</td><td>angelic</td><td>ang-el-ic</td><td>ang-el-ic</td><td>a. of or relating to angels; saintly</td></tr>
+<tr><td>angling</td><td>angling</td><td>ang-l-ing</td><td>ang-l-ing</td><td>n. fishing with a hook and line</td></tr>
 <tr><td>angrily</td><td>angrilẏ</td><td>angr-i-ly</td><td>angr-i-lẏ</td><td>adv. with anger</td></tr>
 <tr><td>angels</td><td>ānge̊lṡ</td><td>ang-el-s</td><td>āng-e̊l-ṡ</td><td></td></tr>
 <tr><td>angers</td><td>ange̊rṡ</td><td>ang-er-s</td><td>ang-e̊r-ṡ</td><td></td></tr>
 <tr><td>angles</td><td>angl𝕖ṡ</td><td>ang-le-s</td><td>ang-l𝕖-ṡ</td><td></td></tr>
-<tr><td>archangel</td><td>àrchānge̊l</td><td>arch-angel</td><td>àrch-ānge̊l</td><td>n. an angel ranked above the highest rank in the celestial hierarchy</td></tr>
+<tr><td>angularity</td><td>angūlaritẏ</td><td>ang-ul-ar-ity</td><td>ang-ūl-ar-itẏ</td><td>n. the property possessed by a shape that has angles</td></tr>
+<tr><td>angulation</td><td>angūlātio̊n</td><td>ang-ul-at-ion</td><td>ang-ūl-āt-io̊n</td><td>n. the precise measurement of angles</td></tr>
+<tr><td>archangel</td><td>àrchānge̊l</td><td>arch-ang-el</td><td>àrch-āng-e̊l</td><td>n. an angel ranked above the highest rank in the celestial hierarchy</td></tr>
 <tr><td>cholangitis</td><td>c𝕙ōlangītis</td><td>chol-ang-itis</td><td>c𝕙ōl-ang-ītis</td><td>n. inflammation of the bile ducts</td></tr>
 <tr><td>quadrangle</td><td>quãdrangle</td><td>quadr-angle</td><td>quãdr-angle</td><td>n. a four-sided polygon<br>n. a rectangular area surrounded on all sides by buildings</td></tr>
 <tr><td>triangle</td><td>trīangle</td><td>tri-angle</td><td>trī-angle</td><td>n. a figure with three straight sides and three angles</td></tr>
@@ -837,33 +832,28 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>triangulate</td><td>trīangūlāte</td><td>tri-ang-ul-ate</td><td>trī-ang-ūl-āte</td><td>v. divide into triangles or give a triangular form to<br>v. measure by using trigonometry</td></tr>
 <tr><td>triangulated</td><td>trīangūlātėd</td><td>tri-ang-ul-at-ed</td><td>trī-ang-ūl-āt-ėd</td><td>v. divide into triangles or give a triangular form to</td></tr>
 <tr><td>triangulation</td><td>trīangūlātio̊n</td><td>tri-ang-ul-at-ion</td><td>trī-ang-ūl-āt-io̊n</td><td>n. determining a fixed point using angles from two known fixed points</td></tr>
-<tr><td>angina</td><td>angīnå</td><td>angina</td><td>angīnå</td><td>n. a disease of the throat marked by spasmodic pain</td></tr>
-<tr><td>angiotensin</td><td>angiōte̊nsin</td><td>angio-tensin</td><td>angiō-te̊nsin</td><td>n. a substance that causes narrowing of blood vessels</td></tr>
-<tr><td>angiogenesis</td><td>angiōgenėsis</td><td>angio-gen-esis</td><td>angiō-gen-ėsis</td><td>n. the formation of new blood vessels</td></tr>
-<tr><td>angioplasty</td><td>angioplåstẏ</td><td>angio-plast-y</td><td>angio-plåst-ẏ</td><td>n. an operation to repair a damaged blood vessel or unblock a coronary artery</td></tr>
-<tr><td>angling</td><td>angling</td><td>ang-ling</td><td>ang-ling</td><td>n. fishing with a hook and line</td></tr>
+<tr><td>angiogenesis</td><td>angiōgenėsis</td><td>angi-o-gen-esis</td><td>angi-ō-gen-ėsis</td><td>n. the formation of new blood vessels</td></tr>
+<tr><td>angiotensin</td><td>angiōte̊nsin</td><td>angi-o-tens-in</td><td>angi-ō-te̊ns-in</td><td>n. a substance that causes narrowing of blood vessels</td></tr>
+<tr><td>angioplasty</td><td>angioplåstẏ</td><td>angi-o-plast-y</td><td>angi-o-plåst-ẏ</td><td>n. an operation to repair a damaged blood vessel or unblock a coronary artery</td></tr>
+<tr><td>anglo</td><td>anglō</td><td>angl-o</td><td>angl-ō</td><td>n. a white person of Anglo-Saxon origin</td></tr>
 <tr><td>anglican</td><td>anglicån</td><td>angl-ic-an</td><td>angl-ic-ån</td><td>n. a member of the Church of England or related churches<br>a. relating to the Church of England</td></tr>
-<tr><td>anglicized</td><td>anglicīz𝕖d</td><td>anglic-iz-ed</td><td>anglic-īz-𝕖d</td><td>v. make English in appearance</td></tr>
-<tr><td>anglo</td><td>anglō</td><td>anglo</td><td>anglō</td><td>n. a white person of Anglo-Saxon origin</td></tr>
-<tr><td>anglophile</td><td>anglo̊phīle</td><td>anglo-phile</td><td>anglo̊-phīle</td><td>n. a person who is fond of or greatly admires England or Britain</td></tr>
+<tr><td>anglophile</td><td>anglo̊phīle</td><td>angl-o-phile</td><td>angl-o̊-phīle</td><td>n. a person who is fond of or greatly admires England or Britain</td></tr>
+<tr><td>anglicized</td><td>anglicīz𝕖d</td><td>angl-ic-iz-ed</td><td>angl-ic-īz-𝕖d</td><td>v. make English in appearance</td></tr>
 <tr><td>angolan</td><td>angōlån</td><td>angol-an</td><td>angōl-ån</td><td>a. of or relating to Angola or its people<br>n. a native or inhabitant of Angola</td></tr>
 <tr><td>angora</td><td>angorå</td><td>angora</td><td>angorå</td><td>n. the capital of Turkey; located in west-central Turkey<br>n. a domestic breed of goat raised for its long silky hair<br>n. a domestic breed of cat with long silky hair<br>n. a long-haired breed of rabbit</td></tr>
 <tr><td>angst</td><td>àngst</td><td>angst</td><td>àngst</td><td>n. an acute but unspecific feeling of anxiety</td></tr>
-<tr><td>angstrom</td><td>angstrom</td><td>angstrom</td><td>angstrom</td><td>n. a unit of length equal to one ten billionth of a meter</td></tr>
 <tr><td>anguish</td><td>anguish</td><td>angu-ish</td><td>angu-ish</td><td>n. extreme mental distress<br>v. suffer great pains or distress</td></tr>
 <tr><td>anguished</td><td>anguish𝕖ḋ</td><td>angu-ish-ed</td><td>angu-ish-𝕖ḋ</td><td>a. experiencing intense pain especially mental pain</td></tr>
 <tr><td>anguishing</td><td>anguishing</td><td>angu-ish-ing</td><td>angu-ish-ing</td><td>v. suffer great pains or distress<br>v. cause emotional anguish or make miserable</td></tr>
-<tr><td>angular</td><td>angūlår</td><td>ang-ul-ar</td><td>ang-ūl-år</td><td>a. measured by an angle or by the rate of change of an angle<br>a. having angles or an angular shape</td></tr>
-<tr><td>angularity</td><td>angūlaritẏ</td><td>angul-ar-ity</td><td>angūl-ar-itẏ</td><td>n. the property possessed by a shape that has angles</td></tr>
-<tr><td>angulation</td><td>angūlātio̊n</td><td>angul-at-ion</td><td>angūl-āt-io̊n</td><td>n. the precise measurement of angles</td></tr>
 <tr><td>ani</td><td>àni</td><td>ani</td><td>àni</td><td>n. a tropical American bird of the cuckoo family</td></tr>
 <tr><td>anil</td><td>anil</td><td>anil</td><td>anil</td><td>n. a blue dye obtained from plants or made synthetically</td></tr>
-<tr><td>anima</td><td>animå</td><td>anima</td><td>animå</td><td>n. (Jungian psychology) the inner self that is in touch with the unconscious</td></tr>
-<tr><td>animus</td><td>animůs</td><td>animus</td><td>animůs</td><td>n. a feeling of ill will arousing active hostility</td></tr>
+<tr><td>anime</td><td>animè</td><td>anime</td><td>animè</td><td>n. a style of Japanese animated film or television programming</td></tr>
+<tr><td>anima</td><td>animå</td><td>anim-a</td><td>anim-å</td><td>n. (Jungian psychology) the inner self that is in touch with the unconscious</td></tr>
 <tr><td>animal</td><td>animål</td><td>anim-al</td><td>anim-ål</td><td>n. a living creature that is not a plant or human<br>a. relating to the physical instincts of humans</td></tr>
 <tr><td>animate</td><td>animāte</td><td>anim-ate</td><td>anim-āte</td><td>v. give new life or energy to<br>a. endowed with life; living</td></tr>
 <tr><td>animism</td><td>animiṡm</td><td>anim-ism</td><td>anim-iṡm</td><td>n. the doctrine that all natural objects and the universe itself have souls</td></tr>
 <tr><td>animist</td><td>animist</td><td>anim-ist</td><td>anim-ist</td><td>n. one who accepts the doctrine of animism<br>a. of or pertaining to the doctrine of animism</td></tr>
+<tr><td>animus</td><td>animůs</td><td>anim-us</td><td>anim-ůs</td><td>n. a feeling of ill will arousing active hostility</td></tr>
 <tr><td>animated</td><td>animātėd</td><td>anim-at-ed</td><td>anim-āt-ėd</td><td>a. full of life or excitement<br>a. made to appear to move as living creatures do</td></tr>
 <tr><td>animality</td><td>animalitẏ</td><td>anim-al-ity</td><td>anim-al-itẏ</td><td>n. the physical (or animal) side of a person as opposed to the spirit or intellect</td></tr>
 <tr><td>animating</td><td>animāting</td><td>anim-at-ing</td><td>anim-āt-ing</td><td>a. giving spirit and vivacity</td></tr>
@@ -874,7 +864,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>animals</td><td>animålṡ</td><td>anim-al-s</td><td>anim-ål-ṡ</td><td></td></tr>
 <tr><td>animates</td><td>animāt𝕖s</td><td>anim-ate-s</td><td>anim-āt𝕖-s</td><td></td></tr>
 <tr><td>animalistic</td><td>animålistic</td><td>anim-al-ist-ic</td><td>anim-ål-ist-ic</td><td>a. of or pertaining to animalism</td></tr>
+<tr><td>animatronic</td><td>animåtronic</td><td>anim-a-tron-ic</td><td>anim-å-tron-ic</td><td>a. relating to robots simulating the appearance and behavior of humans or animals</td></tr>
 <tr><td>animatedly</td><td>animātėdlẏ</td><td>anim-at-ed-ly</td><td>anim-āt-ėd-lẏ</td><td>adv. in an animated manner; with liveliness</td></tr>
+<tr><td>animatronics</td><td>animåtronics</td><td>anim-a-tron-ic-s</td><td>anim-å-tron-ic-s</td><td>n. the construction of robots to look like animals (developed for Disneyland)</td></tr>
 <tr><td>equanimity</td><td>ēquånimitẏ</td><td>equ-anim-ity</td><td>ēqu-ånim-itẏ</td><td>n steadiness of mind under stress</td></tr>
 <tr><td>inanimate</td><td>inanimåte</td><td>in-anim-ate</td><td>in-anim-åte</td><td>a. not endowed with life</td></tr>
 <tr><td>magnanimity</td><td>magnånimitẏ</td><td>magn-anim-ity</td><td>magn-ånim-itẏ</td><td>n. liberality in bestowing gifts; extremely liberal and generous of spirit</td></tr>
@@ -886,18 +878,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unanimity</td><td>ūnånimitẏ</td><td>un-anim-ity</td><td>ūn-ånim-itẏ</td><td>n. everyone being of one mind</td></tr>
 <tr><td>unanimous</td><td>ūnanimo̊us</td><td>un-anim-ous</td><td>ūn-anim-o̊us</td><td>a. in complete agreement</td></tr>
 <tr><td>unanimously</td><td>ūnanimo̊uslẏ</td><td>un-anim-ous-ly</td><td>ūn-anim-o̊us-lẏ</td><td>adv. with complete agreement; without dissent</td></tr>
-<tr><td>animatronic</td><td>animåtronic</td><td>anima-tron-ic</td><td>animå-tron-ic</td><td>a. relating to robots simulating the appearance and behavior of humans or animals</td></tr>
-<tr><td>animatronics</td><td>animåtronics</td><td>anima-tron-ic-s</td><td>animå-tron-ic-s</td><td>n. the construction of robots to look like animals (developed for Disneyland)</td></tr>
-<tr><td>anime</td><td>animè</td><td>anime</td><td>animè</td><td>n. a style of Japanese animated film or television programming</td></tr>
 <tr><td>anisette</td><td>anisette</td><td>anis-ette</td><td>anis-ette</td><td>n. a sweet liqueur flavored with aniseed</td></tr>
 <tr><td>anise</td><td>anise</td><td>anise</td><td>anise</td><td>n. a plant cultivated for its aromatic seeds and oil, used as flavoring<br>n. liquorice-flavored seeds used in cooking and liquors</td></tr>
-<tr><td>anklet</td><td>anklėt</td><td>ankl-et</td><td>ankl-ėt</td><td>n. an ornament worn around the ankle<br>n. a sock that reaches just above the ankle</td></tr>
 <tr><td>ankle</td><td>ankle</td><td>ank-le</td><td>ank-le</td><td>n. the joint connecting the foot with the leg</td></tr>
+<tr><td>anklet</td><td>anklėt</td><td>ank-l-et</td><td>ank-l-ėt</td><td>n. an ornament worn around the ankle<br>n. a sock that reaches just above the ankle</td></tr>
 <tr><td>ankles</td><td>ankl𝕖ṡ</td><td>ank-le-s</td><td>ank-l𝕖-ṡ</td><td></td></tr>
 <tr><td>ankh</td><td>ank𝕙</td><td>ankh</td><td>ank𝕙</td><td>n. a cross with a loop at the top, an ancient Egyptian symbol of life</td></tr>
 <tr><td>annal</td><td>annål</td><td>ann-al</td><td>ann-ål</td><td>n. a record of events year by year</td></tr>
+<tr><td>Annie</td><td>Annie</td><td>Ann-ie</td><td>Ann-ie</td><td>n. a female given name</td></tr>
 <tr><td>annual</td><td>annūål</td><td>ann-u-al</td><td>ann-ū-ål</td><td>a. occurring or done once a year<br>n. a book or magazine published once a year</td></tr>
 <tr><td>annalist</td><td>annålist</td><td>ann-al-ist</td><td>ann-ål-ist</td><td>n. a writer of annals or historical records</td></tr>
+<tr><td>annuity</td><td>ånnūitẏ</td><td>ann-u-ity</td><td>ånn-ū-itẏ</td><td>n. income from capital investment paid in a series of regular payments</td></tr>
 <tr><td>annals</td><td>annålṡ</td><td>ann-al-s</td><td>ann-ål-ṡ</td><td>n. a record of events year by year; historical records</td></tr>
 <tr><td>anniversary</td><td>annive̊rsårẏ</td><td>ann-i-vers-ary</td><td>ann-i-ve̊rs-årẏ</td><td>n. the date on which an event occurred in a previous year, celebrated annually</td></tr>
 <tr><td>annually</td><td>annūållẏ</td><td>ann-u-al-ly</td><td>ann-ū-ål-lẏ</td><td>adv. once a year; every year</td></tr>
@@ -911,33 +902,32 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>semiannually</td><td>semiannūållẏ</td><td>semi-ann-u-al-ly</td><td>semi-ann-ū-ål-lẏ</td><td>adv. twice a year</td></tr>
 <tr><td>anneal</td><td>ånnēal</td><td>anneal</td><td>ånnēal</td><td>v. bring to a desired consistency by gradually heating and cooling</td></tr>
 <tr><td>annealing</td><td>ånnēaling</td><td>anneal-ing</td><td>ånnēal-ing</td><td>n. hardening something by heat treatment</td></tr>
-<tr><td>Annie</td><td>Annie</td><td>Annie</td><td>Annie</td><td>n. a female given name</td></tr>
-<tr><td>annuity</td><td>ånnūitẏ</td><td>annu-ity</td><td>ånnū-itẏ</td><td>n. income from capital investment paid in a series of regular payments</td></tr>
-<tr><td>annular</td><td>annūlår</td><td>annul-ar</td><td>annūl-år</td><td>a. shaped like a ring</td></tr>
-<tr><td>annulus</td><td>annūlůs</td><td>annul-us</td><td>annūl-ůs</td><td>n. a ring-shaped object or structure</td></tr>
-<tr><td>anodized</td><td>ano̊dīz𝕖d</td><td>anod-iz-ed</td><td>ano̊d-īz-𝕖d</td><td>v. coat a metal with an oxide coat</td></tr>
+<tr><td>annular</td><td>annūlår</td><td>ann-ul-ar</td><td>ann-ūl-år</td><td>a. shaped like a ring</td></tr>
+<tr><td>annulus</td><td>annūlůs</td><td>ann-ul-us</td><td>ann-ūl-ůs</td><td>n. a ring-shaped object or structure</td></tr>
 <tr><td>anole</td><td>anōle</td><td>anole</td><td>anōle</td><td>n. small tropical American lizards with the ability to change skin color</td></tr>
-<tr><td>anomie</td><td>ånomiē</td><td>anomie</td><td>ånomiē</td><td>n. personal state of isolation and anxiety resulting from a lack of social control<br>n. lack of moral standards in a society</td></tr>
 <tr><td>anon</td><td>ånon</td><td>anon</td><td>ånon</td><td>adv. at another time<br>adv. in a little while</td></tr>
 <tr><td>anorak</td><td>anorak</td><td>anorak</td><td>anorak</td><td>n. a kind of heavy jacket with a hood</td></tr>
-<tr><td>anova</td><td></td><td>anova</td><td></td><td>n. analysis of variance; a statistical method for testing differences among group means</td></tr>
+<tr><td>anova</td><td></td><td>an-o-va</td><td></td><td>n. analysis of variance; a statistical method for testing differences among group means</td></tr>
+<tr><td>manova</td><td></td><td>m-an-o-va</td><td></td><td>n. multivariate analysis of variance for comparing multivariate sample means</td></tr>
 <tr><td>ant</td><td>ant</td><td>ant</td><td>ant</td><td>n. a small insect that lives in organized colonies</td></tr>
-<tr><td>anteater</td><td>antēate̊r</td><td>ant-eater</td><td>ant-ēate̊r</td><td>n. a mammal that feeds on ants and termites</td></tr>
 <tr><td>anthill</td><td>anthill</td><td>ant-hill</td><td>ant-hill</td><td>n. a mound of earth made by ants as they dig their nest</td></tr>
 <tr><td>ants</td><td>ants</td><td>ant-s</td><td>ant-s</td><td></td></tr>
 <tr><td>antenna</td><td>antennå</td><td>ant-enn-a</td><td>ant-enn-å</td><td>n. an electrical device that sends or receives radio signals<br>n. one of a pair of feelers on the head of an insect</td></tr>
+<tr><td>anteater</td><td>antēate̊r</td><td>ant-eat-er</td><td>ant-ēat-e̊r</td><td>n. a mammal that feeds on ants and termites</td></tr>
+<tr><td>antsy</td><td>antsẏ</td><td>ant-s-y</td><td>ant-s-ẏ</td><td>a. nervous and unable to relax</td></tr>
 <tr><td>ante</td><td>antē</td><td>ante</td><td>antē</td><td>n. (poker) the initial contribution that each player makes to the pot<br>v. place one&#x27;s stake</td></tr>
-<tr><td>anterior</td><td>antērio̊r</td><td>ante-ri-or</td><td>antē-ri-o̊r</td><td>a. near the head end or toward the front; earlier in time</td></tr>
-<tr><td>anteriorly</td><td>antērio̊rlẏ</td><td>ante-ri-or-ly</td><td>antē-ri-o̊r-lẏ</td><td>adv. in an anterior direction</td></tr>
+<tr><td>anterior</td><td>antērio̊r</td><td>anter-i-or</td><td>antēr-i-o̊r</td><td>a. near the head end or toward the front; earlier in time</td></tr>
+<tr><td>anteriorly</td><td>antērio̊rlẏ</td><td>anter-i-or-ly</td><td>antēr-i-o̊r-lẏ</td><td>adv. in an anterior direction</td></tr>
 <tr><td>antelope</td><td>antėlōpe</td><td>antelope</td><td>antėlōpe</td><td>n. a graceful swift-running animal with long horns</td></tr>
+<tr><td>anther</td><td>anthe̊r</td><td>anth-er</td><td>anth-e̊r</td><td>n. the part of the stamen that contains pollen</td></tr>
+<tr><td>anthologist</td><td>antholo̊gist</td><td>anth-o-log-ist</td><td>anth-o-lo̊g-ist</td><td>n. an editor who makes selections for an anthology</td></tr>
+<tr><td>anthologize</td><td>antholo̊gīze</td><td>anth-o-log-ize</td><td>anth-o-lo̊g-īze</td><td>v. compile an anthology</td></tr>
+<tr><td>anthology</td><td>antholo̊gẏ</td><td>anth-o-log-y</td><td>anth-o-lo̊g-ẏ</td><td>n. a collection of selected literary passages</td></tr>
 <tr><td>dianthus</td><td>dīanthůs</td><td>di-anth-us</td><td>dī-anth-ůs</td><td>n. carnations and pinks</td></tr>
 <tr><td>perianth</td><td>pērianth</td><td>peri-anth</td><td>pēri-anth</td><td>n. the outer parts of a flower (calyx and corolla) enclosing the stamens and pistils</td></tr>
 <tr><td>anthem</td><td>anthe̊m</td><td>anthem</td><td>anthe̊m</td><td>n. a song of praise or loyalty</td></tr>
 <tr><td>anthemic</td><td>anthemic</td><td>anthem-ic</td><td>anthem-ic</td><td>a. relating to or resembling an anthem</td></tr>
 <tr><td>anthems</td><td>anthe̊mṡ</td><td>anthem-s</td><td>anthe̊m-ṡ</td><td></td></tr>
-<tr><td>anther</td><td>anthe̊r</td><td>anther</td><td>anthe̊r</td><td>n. the part of the stamen that contains pollen</td></tr>
-<tr><td>anthologist</td><td>antholo̊gist</td><td>anth-o-log-ist</td><td>anth-o-lo̊g-ist</td><td>n. an editor who makes selections for an anthology</td></tr>
-<tr><td>anthology</td><td>antholo̊gẏ</td><td>anth-o-log-y</td><td>anth-o-lo̊g-ẏ</td><td>n. a collection of selected literary passages</td></tr>
 <tr><td>anthracite</td><td>anthråcīte</td><td>anthrac-ite</td><td>anthråc-īte</td><td>n. a hard natural coal that burns slowly and gives intense heat</td></tr>
 <tr><td>anthrax</td><td>anthrax</td><td>anthrax</td><td>anthrax</td><td>n. a serious infectious disease caused by bacteria</td></tr>
 <tr><td>anthropic</td><td>anthropic</td><td>anthrop-ic</td><td>anthrop-ic</td><td>a. relating to mankind or the period of mankind&#x27;s existence</td></tr>
@@ -945,6 +935,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>anthropologist</td><td>anthro̊polo̊gist</td><td>anthrop-o-log-ist</td><td>anthro̊p-o-lo̊g-ist</td><td>n. a person who studies human societies and cultures</td></tr>
 <tr><td>anthropometric</td><td>anthro̊po̊metric</td><td>anthrop-o-metr-ic</td><td>anthro̊p-o̊-metr-ic</td><td>a. of or relating to anthropometry</td></tr>
 <tr><td>anthropology</td><td>anthro̊polo̊gẏ</td><td>anthrop-o-log-y</td><td>anthro̊p-o-lo̊g-ẏ</td><td>n. the study of human societies and cultures</td></tr>
+<tr><td>anthropometry</td><td>anthro̊pomėtrẏ</td><td>anthrop-o-metr-y</td><td>anthro̊p-o-mėtr-ẏ</td><td>n. measurement and study of the human body and its parts and capacities</td></tr>
 <tr><td>anthropological</td><td>anthro̊po̊logicål</td><td>anthrop-o-log-ic-al</td><td>anthro̊p-o̊-log-ic-ål</td><td>a. of or relating to anthropology</td></tr>
 <tr><td>anthropologically</td><td>anthro̊po̊logicållẏ</td><td>anthrop-o-log-ic-al-ly</td><td>anthro̊p-o̊-log-ic-ål-lẏ</td><td>adv. from an anthropological perspective</td></tr>
 <tr><td>lycanthrope</td><td>lȳcanthrōpe</td><td>lyc-anthrope</td><td>lȳc-anthrōpe</td><td>n. a monster able to change appearance from human to wolf and back again</td></tr>
@@ -957,21 +948,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>antics</td><td>antics</td><td>antic-s</td><td>antic-s</td><td>n. ludicrous or grotesque acts done for fun and amusement</td></tr>
 <tr><td>antiguan</td><td>antiguàn</td><td>antigu-an</td><td>antigu-àn</td><td>a. of or relating to Antigua or its people<br>n. a native of Antigua</td></tr>
 <tr><td>antillean</td><td>antillēan</td><td>antille-an</td><td>antillē-an</td><td>a. of or relating to the Antilles islands in the Caribbean</td></tr>
-<tr><td>antiquary</td><td>antiquårẏ</td><td>antiqu-ary</td><td>antiqu-årẏ</td><td>n. an expert or collector of antiquities</td></tr>
-<tr><td>antiquate</td><td>antiquāte</td><td>antiqu-ate</td><td>antiqu-āte</td><td>vt. to make obsolete or out of date</td></tr>
+<tr><td>antimony</td><td>antimo̊nẏ</td><td>antimon-y</td><td>antimo̊n-ẏ</td><td>n. a metallic element having four allotropic forms; used in a wide variety of alloys</td></tr>
 <tr><td>ancient</td><td>āncie̊nt</td><td>anci-ent</td><td>ānci-e̊nt</td><td>a. belonging to the very distant past<br>a. very old</td></tr>
-<tr><td>antiqued</td><td>antĩqu𝕖ḋ</td><td>antiqu-ed</td><td>antĩqu-𝕖ḋ</td><td>v. give an antique appearance to</td></tr>
-<tr><td>antiquity</td><td>antiquitẏ</td><td>antiqu-ity</td><td>antiqu-itẏ</td><td>n. the historic period preceding the Middle Ages in Europe<br>n. an artifact surviving from the past</td></tr>
 <tr><td>antique</td><td>antĩque</td><td>anti-que</td><td>antĩ-que</td><td>n. a piece of furniture or art from an earlier period<br>a. belonging to the past; old-fashioned</td></tr>
-<tr><td>antiquated</td><td>antiquātėd</td><td>antiqu-at-ed</td><td>antiqu-āt-ėd</td><td>a. outdated and no longer useful</td></tr>
-<tr><td>antiquarian</td><td>antiquāriån</td><td>antiqu-ar-ian</td><td>antiqu-ār-iån</td><td>n. an expert or collector of antiquities<br>a. of or relating to antiques or antiquities</td></tr>
+<tr><td>antiquary</td><td>antiquårẏ</td><td>anti-qu-ary</td><td>anti-qu-årẏ</td><td>n. an expert or collector of antiquities</td></tr>
+<tr><td>antiquate</td><td>antiquāte</td><td>anti-qu-ate</td><td>anti-qu-āte</td><td>vt. to make obsolete or out of date</td></tr>
+<tr><td>antiqued</td><td>antĩqu𝕖ḋ</td><td>anti-qu-ed</td><td>antĩ-qu-𝕖ḋ</td><td>v. give an antique appearance to</td></tr>
+<tr><td>antiquity</td><td>antiquitẏ</td><td>anti-qu-ity</td><td>anti-qu-itẏ</td><td>n. the historic period preceding the Middle Ages in Europe<br>n. an artifact surviving from the past</td></tr>
 <tr><td>antiques</td><td>antĩqu𝕖s</td><td>anti-que-s</td><td>antĩ-qu𝕖-s</td><td></td></tr>
-<tr><td>antiquarianism</td><td>antiquāriåniṡm</td><td>antiqu-ar-ian-ism</td><td>antiqu-ār-iån-iṡm</td><td>n. the study of antiquities; a love of things from the past</td></tr>
+<tr><td>antiquated</td><td>antiquātėd</td><td>anti-qu-at-ed</td><td>anti-qu-āt-ėd</td><td>a. outdated and no longer useful</td></tr>
+<tr><td>antiquarian</td><td>antiquāriån</td><td>anti-qu-ar-ian</td><td>anti-qu-ār-iån</td><td>n. an expert or collector of antiquities<br>a. of or relating to antiques or antiquities</td></tr>
+<tr><td>antiquarianism</td><td>antiquāriåniṡm</td><td>anti-qu-ar-ian-ism</td><td>anti-qu-ār-iån-iṡm</td><td>n. the study of antiquities; a love of things from the past</td></tr>
 <tr><td>antler</td><td>antle̊r</td><td>antler</td><td>antle̊r</td><td>n. the deciduous horn of a member of the deer family</td></tr>
 <tr><td>antlered</td><td>antle̊r𝕖d</td><td>antler-ed</td><td>antle̊r-𝕖d</td><td>a. having antlers</td></tr>
-<tr><td>antrum</td><td>antrům</td><td>antrum</td><td>antrům</td><td>n. a natural cavity or hollow in a bone</td></tr>
-<tr><td>antsy</td><td>antsẏ</td><td>antsy</td><td>antsẏ</td><td>a. nervous and unable to relax</td></tr>
+<tr><td>antrum</td><td>antrům</td><td>antr-um</td><td>antr-ům</td><td>n. a natural cavity or hollow in a bone</td></tr>
 <tr><td>anus</td><td>ānůs</td><td>anus</td><td>ānůs</td><td>n. the excretory opening at the end of the alimentary canal</td></tr>
+<tr><td>anal</td><td>ānål</td><td>an-al</td><td>ān-ål</td><td>a. of or relating to the anus</td></tr>
 <tr><td>anuses</td><td>ānûsėṡ</td><td>anus-es</td><td>ānûs-ėṡ</td><td></td></tr>
 <tr><td>anvil</td><td>anvi̊l</td><td>anvil</td><td>anvi̊l</td><td>n. a heavy block of iron on which hot metals are shaped</td></tr>
 <tr><td>anxious</td><td>anxio̊us</td><td>anxi-ous</td><td>anxi-o̊us</td><td>a. feeling worry, nervousness, or unease<br>a. eagerly wanting something to happen</td></tr>
@@ -985,51 +977,37 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>anyhow</td><td>anẏhòw</td><td>any-how</td><td>anẏ-hòw</td><td>adv. in any case; anyway</td></tr>
 <tr><td>anyone</td><td>anẏone</td><td>any-one</td><td>anẏ-one</td><td>pron. any person at all; anybody</td></tr>
 <tr><td>anything</td><td>anything</td><td>any-thing</td><td>any-thing</td><td>pron. any object, event, or fact of any kind<br>adv. in any measure; at all</td></tr>
+<tr><td>anytime</td><td>anẏtīme</td><td>any-time</td><td>anẏ-tīme</td><td>adv. at any time; whenever</td></tr>
 <tr><td>anyway</td><td>anywāy</td><td>any-way</td><td>any-wāy</td><td>adv. in any case; regardless of what has been said or done</td></tr>
 <tr><td>anywhere</td><td>anywhère</td><td>any-where</td><td>any-whère</td><td>adv. in or to any place</td></tr>
 <tr><td>aorta</td><td>āortå</td><td>aort-a</td><td>āort-å</td><td>n. the large artery carrying blood from the heart&#x27;s left ventricle to branch arteries</td></tr>
 <tr><td>aortic</td><td>āortic</td><td>aort-ic</td><td>āort-ic</td><td>a. of or relating to the aorta</td></tr>
-<tr><td>applet</td><td>applėt</td><td>appl-et</td><td>appl-ėt</td><td>n. a small application program that runs within a larger program</td></tr>
-<tr><td>applejack</td><td>appl𝕖jack</td><td>apple-jack</td><td>appl𝕖-jack</td><td>n. distilled from hard cider</td></tr>
 <tr><td>apple</td><td>apple</td><td>app-le</td><td>app-le</td><td>n. fruit with red or yellow or green skin and sweet to tart crisp whitish flesh</td></tr>
-<tr><td>applesauce</td><td>appl𝕖sãuce</td><td>apple-sauce</td><td>appl𝕖-sãuce</td><td>n. puree of stewed apples usually sweetened and spiced</td></tr>
-<tr><td>applewood</td><td>appl𝕖wood</td><td>apple-wood</td><td>appl𝕖-wood</td><td>n. wood of any of various apple trees of the genus Malus</td></tr>
+<tr><td>applejack</td><td>appl𝕖jack</td><td>app-le-jack</td><td>app-l𝕖-jack</td><td>n. distilled from hard cider</td></tr>
 <tr><td>apples</td><td>appl𝕖ṡ</td><td>app-le-s</td><td>app-l𝕖-ṡ</td><td></td></tr>
+<tr><td>applesauce</td><td>appl𝕖sãuce</td><td>app-le-sauce</td><td>app-l𝕖-sãuce</td><td>n. puree of stewed apples usually sweetened and spiced</td></tr>
+<tr><td>applewood</td><td>appl𝕖wood</td><td>app-le-wood</td><td>app-l𝕖-wood</td><td>n. wood of any of various apple trees of the genus Malus</td></tr>
 <tr><td>apache</td><td>åpachē</td><td>apache</td><td>åpachē</td><td>n. a member of a Native American people of the southwestern US</td></tr>
-<tr><td>apartheid</td><td>åpàrthèid</td><td>apart-heid</td><td>åpàrt-hèid</td><td>n. a policy of racial segregation and discrimination</td></tr>
-<tr><td>apartness</td><td>åpàrtnėss</td><td>apart-ness</td><td>åpàrt-nėss</td><td>n. the quality of standing apart</td></tr>
-<tr><td>hydroxyapatite</td><td>hȳdroxẏapåtīte</td><td>hydroxy-apat-ite</td><td>hȳdroxẏ-apåt-īte</td><td>n. a mineral consisting of calcium phosphate</td></tr>
+<tr><td>hydroxyapatite</td><td>hȳdroxẏapåtīte</td><td>hydr-oxy-apat-ite</td><td>hȳdr-oxẏ-apåt-īte</td><td>n. a mineral consisting of calcium phosphate</td></tr>
 <tr><td>ape</td><td>āpe</td><td>ape</td><td>āpe</td><td>n. any of various primates with short tails or no tail at all<br>v. imitate uncritically and in every aspect</td></tr>
 <tr><td>apes</td><td>āp𝕖s</td><td>ape-s</td><td>āp𝕖-s</td><td></td></tr>
-<tr><td>aperitif</td><td>åperi̊tĩf</td><td>aperitif</td><td>åperi̊tĩf</td><td>n. an alcoholic beverage taken before a meal as an appetizer</td></tr>
 <tr><td>aperture</td><td>ape̊rtůre</td><td>apert-ure</td><td>ape̊rt-ůre</td><td>n. a device that controls amount of light admitted; an opening</td></tr>
+<tr><td>aperitif</td><td>åperi̊tĩf</td><td>aper-it-if</td><td>åper-i̊t-ĩf</td><td>n. an alcoholic beverage taken before a meal as an appetizer</td></tr>
 <tr><td>apex</td><td>āpex</td><td>apex</td><td>āpex</td><td>n. the highest point or peak</td></tr>
-<tr><td>aphid</td><td>āphid</td><td>aphid</td><td>āphid</td><td>n. a small plant-sucking insect</td></tr>
-<tr><td>aphorism</td><td>apho̊riṡm</td><td>aphor-ism</td><td>apho̊r-iṡm</td><td>n. a short pithy instructive saying</td></tr>
-<tr><td>aphoristic</td><td>aphoristic</td><td>aphor-ist-ic</td><td>aphor-ist-ic</td><td>a. terse and witty and like a maxim</td></tr>
-<tr><td>aphrodisiac</td><td>aphro̊diṡiac</td><td>aphrodis-iac</td><td>aphro̊diṡ-iac</td><td>n. a drug or other agent that stimulates sexual desire<br>a. exciting sexual desire</td></tr>
-<tr><td>apiary</td><td>āpiårẏ</td><td>api-ary</td><td>āpi-årẏ</td><td>n. a shed containing a number of beehives</td></tr>
 <tr><td>apical</td><td>apicål</td><td>apic-al</td><td>apic-ål</td><td>a. situated at an apex</td></tr>
-<tr><td>aplomb</td><td>åplom𝕓</td><td>aplomb</td><td>åplom𝕓</td><td>n. great coolness and composure under strain</td></tr>
-<tr><td>apocrypha</td><td>åpocrẏphå</td><td>apocrypha</td><td>åpocrẏphå</td><td>n. writings of doubtful authority</td></tr>
+<tr><td>aphid</td><td>āphid</td><td>aphid</td><td>āphid</td><td>n. a small plant-sucking insect</td></tr>
+<tr><td>aphrodisiac</td><td>aphro̊diṡiac</td><td>aphrodis-i-ac</td><td>aphro̊diṡ-i-ac</td><td>n. a drug or other agent that stimulates sexual desire<br>a. exciting sexual desire</td></tr>
+<tr><td>apiary</td><td>āpiårẏ</td><td>api-ary</td><td>āpi-årẏ</td><td>n. a shed containing a number of beehives</td></tr>
 <tr><td>apollonian</td><td>åpo̊llōniån</td><td>apollon-ian</td><td>åpo̊llōn-iån</td><td>a. characterized by reason, rationality, and restraint, as opposed to emotion and instinct</td></tr>
-<tr><td>aporia</td><td>åporiå</td><td>aporia</td><td>åporiå</td><td>n. a rhetorical device expressing doubt or perplexity</td></tr>
-<tr><td>apostle</td><td>åpos𝕥le</td><td>apostle</td><td>åpos𝕥le</td><td>n. one of the twelve original disciples of Christ<br>n. an important early Christian missionary</td></tr>
-<tr><td>apothegm</td><td>åpothe𝕘m</td><td>apothegm</td><td>åpothe𝕘m</td><td>n. a short, instructive saying; an aphorism</td></tr>
 <tr><td>app</td><td>app</td><td>app</td><td>app</td><td>n. a self-contained program or piece of software designed to fulfill a particular purpose</td></tr>
 <tr><td>appian</td><td>åppiån</td><td>app-ian</td><td>åpp-iån</td><td>a. of or relating to Appius or the Appian Way</td></tr>
+<tr><td>applet</td><td>applėt</td><td>app-let</td><td>app-lėt</td><td>n. a small application program that runs within a larger program</td></tr>
 <tr><td>appy</td><td>appẏ</td><td>app-y</td><td>app-ẏ</td><td>a. (informal) happy; relating to appendectomy</td></tr>
 <tr><td>appalachian</td><td>appålāċhiån</td><td>appalach-ian</td><td>appålāċh-iån</td><td>a. relating to the Appalachian Mountains or the surrounding region<br>n. a native or inhabitant of the Appalachian region</td></tr>
-<tr><td>apparatchik</td><td>appåratchik</td><td>apparatchik</td><td>appåratchik</td><td>n. an official of a large organization, especially a political one</td></tr>
-<tr><td>apparel</td><td>åppare̊l</td><td>apparel</td><td>åppare̊l</td><td>n. clothing in general</td></tr>
-<tr><td>unappealing</td><td>ûnåppēaling</td><td>un-appeal-ing</td><td>ûn-åppēal-ing</td><td>a. not able to attract favorable attention</td></tr>
-<tr><td>disapprobation</td><td>disappro̊bātio̊n</td><td>dis-approb-at-ion</td><td>dis-appro̊b-āt-io̊n</td><td>n. an expression of strong disapproval; pronouncing as wrong or morally culpable</td></tr>
 <tr><td>apricot</td><td>āpricot</td><td>apricot</td><td>āpricot</td><td>n. a small round fruit with yellow-orange skin<br>n. the tree that produces apricots</td></tr>
 <tr><td>april</td><td>āpri̊l</td><td></td><td></td><td>n. the fourth month of the year</td></tr>
 <tr><td>apron</td><td>āpro̊n</td><td>apron</td><td>āpro̊n</td><td>n. a garment worn to protect clothing</td></tr>
 <tr><td>aproned</td><td>āpro̊n𝕖d</td><td>apron-ed</td><td>āpro̊n-𝕖d</td><td>a. wearing an apron</td></tr>
-<tr><td>apropos</td><td>apro̊pō𝕤</td><td>apropos</td><td>apro̊pō𝕤</td><td>a. of an appropriate or pertinent nature<br>adv. at an opportune time</td></tr>
-<tr><td>synapsis</td><td>sẏnapsis</td><td>syn-aps-is</td><td>sẏn-aps-is</td><td>n. the junction between two nerve cells</td></tr>
 <tr><td>apse</td><td>apse</td><td>apse</td><td>apse</td><td>n. a domed or vaulted recess in a building, especially at the east end of a church</td></tr>
 <tr><td>apt</td><td>apt</td><td>apt</td><td>apt</td><td>a. appropriate or suitable<br>a. likely to do something<br>a. quick to learn</td></tr>
 <tr><td>aptitude</td><td>aptitūde</td><td>apt-itude</td><td>apt-itūde</td><td>n. inherent ability</td></tr>
@@ -1046,23 +1024,24 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>adaptation</td><td>adaptātio̊n</td><td>ad-apt-at-ion</td><td>ad-apt-āt-io̊n</td><td>n. the action or process of adapting<br>n. a modified version of a work</td></tr>
 <tr><td>adaptational</td><td>ådåptātio̊nål</td><td>ad-apt-at-ion-al</td><td>åd-åpt-āt-io̊n-ål</td><td>a. of or relating to adaptation</td></tr>
 <tr><td>inapt</td><td>inapt</td><td>in-apt</td><td>in-apt</td><td>a. not elegant or graceful in expression</td></tr>
-<tr><td>synaptic</td><td>sẏnaptic</td><td>syn-apt-ic</td><td>sẏn-apt-ic</td><td>a. (neuroscience) of or involving synapses</td></tr>
-<tr><td>aquarium</td><td>åquāriům</td><td>aqu-arium</td><td>åqu-āriům</td><td>n. a tank of water for keeping live fish and underwater animals</td></tr>
-<tr><td>aquatic</td><td>åquatic</td><td>aquat-ic</td><td>åquat-ic</td><td>n. a plant that lives in or on water<br>a. relating to or consisting of or being in water</td></tr>
+<tr><td>maladaptive</td><td>malådaptive</td><td>mal-ad-apt-ive</td><td>mal-åd-apt-ive</td><td>a. showing faulty adaptation</td></tr>
 <tr><td>aquifer</td><td>aquife̊r</td><td>aqu-i-fer</td><td>aqu-i-fe̊r</td><td>n. an underground layer of rock yielding groundwater</td></tr>
+<tr><td>aquarium</td><td>åquāriům</td><td>aqu-ar-ium</td><td>åqu-ār-iům</td><td>n. a tank of water for keeping live fish and underwater animals</td></tr>
+<tr><td>aquatic</td><td>åquatic</td><td>aqu-at-ic</td><td>åqu-at-ic</td><td>n. a plant that lives in or on water<br>a. relating to or consisting of or being in water</td></tr>
 <tr><td>aqueous</td><td>āquėo̊us</td><td>aqu-e-ous</td><td>āqu-ė-o̊us</td><td>a. similar to or containing or dissolved in water<br>a. produced by the action of water</td></tr>
-<tr><td>semiaquatic</td><td>semiåquatic</td><td>semi-aquat-ic</td><td>semi-åquat-ic</td><td>a. partially aquatic; living or growing partly on land and partly in water</td></tr>
+<tr><td>semiaquatic</td><td>semiåquatic</td><td>semi-aqu-at-ic</td><td>semi-åqu-at-ic</td><td>a. partially aquatic; living or growing partly on land and partly in water</td></tr>
 <tr><td>subaqueous</td><td>sûbāquėo̊us</td><td>sub-aqu-e-ous</td><td>sûb-āqu-ė-o̊us</td><td>a. existing or done under water</td></tr>
 <tr><td>opaque</td><td>ōpāque</td><td>op-aque</td><td>ōp-āque</td><td>a. not able to be seen through; not clear</td></tr>
 <tr><td>opaquely</td><td>ōpāqu𝕖lẏ</td><td>op-aque-ly</td><td>ōp-āqu𝕖-lẏ</td><td>adv. in an opaque manner</td></tr>
 <tr><td>opaqueness</td><td>ōpāqu𝕖nėss</td><td>op-aque-ness</td><td>ōp-āqu𝕖-nėss</td><td>n. incomprehensibility resulting from obscurity of meaning<br>n. the quality of being opaque to a degree</td></tr>
+<tr><td>opacification</td><td>opåcificātio̊n</td><td>op-ac-i-fic-at-ion</td><td>op-åc-i-fic-āt-io̊n</td><td>n. the process of becoming cloudy or opaque</td></tr>
+<tr><td>opacity</td><td>opacitẏ</td><td>op-ac-ity</td><td>op-ac-itẏ</td><td>n. the quality of being opaque</td></tr>
 <tr><td>aquiline</td><td>aquilīne</td><td>aquil-ine</td><td>aquil-īne</td><td>a. like an eagle; curved like an eagle&#x27;s beak</td></tr>
 <tr><td>arable</td><td>aråble</td><td>ar-able</td><td>ar-åble</td><td>a. capable of being farmed productively</td></tr>
-<tr><td>arab</td><td>aråb</td><td>arab</td><td>aråb</td><td>n. a member of an Arabic-speaking people<br>a. relating to Arabs</td></tr>
-<tr><td>arabesque</td><td>aråbesque</td><td>arabesque</td><td>aråbesque</td><td>n. a ballet position with one leg raised behind and arms outstretched in a graceful pose</td></tr>
-<tr><td>Arabia</td><td>Årābiå</td><td>Arab-ia</td><td>Årāb-iå</td><td>n. a peninsula in Southwest Asia</td></tr>
-<tr><td>arabic</td><td>aråbic</td><td>arab-ic</td><td>aråb-ic</td><td>n. the Semitic language of the Arabs<br>a. of or relating to Arabia or the Arabs</td></tr>
-<tr><td>arabica</td><td>årabicå</td><td>arab-ica</td><td>årab-icå</td><td>n. a species of coffee plant producing high-quality coffee beans</td></tr>
+<tr><td>arid</td><td>arid</td><td>ar-id</td><td>ar-id</td><td>a. having little or no rainfall; very dry<br>a. lacking interest or excitement</td></tr>
+<tr><td>arum</td><td>arům</td><td>ar-um</td><td>ar-ům</td><td>n. starch resembling sago that is obtained from cuckoopint root<br>n. any plant of the family Araceae; small flowers on a spadix surrounded by a spathe</td></tr>
+<tr><td>aridity</td><td>ariditẏ</td><td>ar-id-ity</td><td>ar-id-itẏ</td><td>n. a deficiency of moisture, especially from permanent absence of rainfall</td></tr>
+<tr><td>semiarid</td><td>semiarid</td><td>semi-ar-id</td><td>semi-ar-id</td><td>a. somewhat dry with little rainfall</td></tr>
 <tr><td>arabian</td><td>årābiån</td><td></td><td></td><td>a. of or relating to Arabia or its inhabitants<br>n. a native or inhabitant of Arabia</td></tr>
 <tr><td>arachnid</td><td>årac𝕙nid</td><td>arachn-id</td><td>årac𝕙n-id</td><td>n. air-breathing arthropods characterized by simple eyes and four pairs of legs</td></tr>
 <tr><td>subarachnoid</td><td>sûbårac𝕙noid</td><td>sub-arachn-oid</td><td>sûb-årac𝕙n-oid</td><td>a. situated below the arachnoid membrane</td></tr>
@@ -1071,32 +1050,40 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>aramaic</td><td>aråmāic</td><td>aram-a-ic</td><td>aråm-ā-ic</td><td>n. a Semitic language originally of the ancient Arameans</td></tr>
 <tr><td>arb</td><td>àrb</td><td>arb</td><td>àrb</td><td>n. someone who engages in arbitrage</td></tr>
 <tr><td>arbitrage</td><td>àrbitràge</td><td>arbitr-age</td><td>àrbitr-àge</td><td>n. a kind of hedged investment meant to capture slight differences in price<br>v. practice arbitrage, as in the stock market</td></tr>
-<tr><td>arbitrageur</td><td>àrbitràge̊ur</td><td>arbitr-ageur</td><td>àrbitr-àge̊ur</td><td>n. a person who profits from price differences between markets</td></tr>
 <tr><td>arbitral</td><td>àrbitrål</td><td>arbitr-al</td><td>àrbitr-ål</td><td>a. relating to or resulting from arbitration</td></tr>
 <tr><td>arbitrary</td><td>àrbitrårẏ</td><td>arbitr-ary</td><td>àrbitr-årẏ</td><td>a. based on random choice or personal whim</td></tr>
 <tr><td>arbitrate</td><td>àrbitrāte</td><td>arbitr-ate</td><td>àrbitr-āte</td><td>v. act between parties with a view to reconciling differences</td></tr>
 <tr><td>arbiter</td><td>àrbite̊r</td><td>arbit-er</td><td>àrbit-e̊r</td><td>n. a person chosen to settle a dispute</td></tr>
+<tr><td>arbitrageur</td><td>àrbitràge̊ur</td><td>arbitr-ag-eur</td><td>àrbitr-àg-e̊ur</td><td>n. a person who profits from price differences between markets</td></tr>
 <tr><td>arbitration</td><td>àrbitrātio̊n</td><td>arbitr-at-ion</td><td>àrbitr-āt-io̊n</td><td>n. the process of settling a dispute by an impartial third party</td></tr>
 <tr><td>arbitrarily</td><td>àrbitrārilẏ</td><td>arbitr-ari-ly</td><td>àrbitr-āri-lẏ</td><td>adv. in a random manner</td></tr>
-<tr><td>arbitrariness</td><td>àrbitrårinėss</td><td>arbitrar-i-ness</td><td>àrbitrår-i-nėss</td><td>n. the trait of acting unpredictably and more from whim or caprice than from reason</td></tr>
+<tr><td>arbitrariness</td><td>àrbitrårinėss</td><td>arbitr-ari-ness</td><td>àrbitr-åri-nėss</td><td>n. the trait of acting unpredictably and more from whim or caprice than from reason</td></tr>
 <tr><td>arbitrator</td><td>àrbitrāto̊r</td><td>arbitr-at-or</td><td>àrbitr-āt-o̊r</td><td>n someone chosen to judge and decide a disputed issue</td></tr>
 <tr><td>arbor</td><td>àrbo̊r</td><td>arbor</td><td>àrbo̊r</td><td>n. a framework that supports climbing plants<br>n. tree</td></tr>
-<tr><td>arboreal</td><td>àrborēål</td><td>arbor-eal</td><td>àrbor-ēål</td><td>a. inhabiting or frequenting trees<br>a. resembling a tree in form and branching structure</td></tr>
 <tr><td>arboretum</td><td>àrboretům</td><td>arbor-etum</td><td>àrbor-etům</td><td>n. a facility where trees and shrubs are cultivated for exhibition</td></tr>
 <tr><td>arborist</td><td>àrborist</td><td>arbor-ist</td><td>àrbor-ist</td><td>n. a specialist in the care and maintenance of trees</td></tr>
+<tr><td>arboreal</td><td>àrborēål</td><td>arbor-e-al</td><td>àrbor-ē-ål</td><td>a. inhabiting or frequenting trees<br>a. resembling a tree in form and branching structure</td></tr>
+<tr><td>Nullarbor</td><td>Nûllàrbo̊r</td><td>Null-arbor</td><td>Nûll-àrbo̊r</td><td>n. a vast plain in southern Australia</td></tr>
 <tr><td>arc</td><td>àrc</td><td>arc</td><td>àrc</td><td>n. a curve forming part of a circle</td></tr>
 <tr><td>arcade</td><td>àrcāde</td><td>arc-ade</td><td>àrc-āde</td><td>n. a covered passageway with shops; a series of arches</td></tr>
 <tr><td>arcing</td><td>àrcing</td><td>arc-ing</td><td>àrc-ing</td><td>v. form an electric arc (arc的现在分词)</td></tr>
 <tr><td>arcminute</td><td>àrcminūte</td><td>arc-min-ute</td><td>àrc-min-ūte</td><td>n. a unit of angular distance equal to a 60th of a degree</td></tr>
 <tr><td>arcadian</td><td>àrcādiån</td><td>arcad-ian</td><td>àrcād-iån</td><td>a. (used with regard to idealized country life) idyllically rustic<br>n. an inhabitant of Arcadia</td></tr>
+<tr><td>arcane</td><td>àrcāne</td><td>arcane</td><td>àrcāne</td><td>a. requiring secret or mysterious knowledge</td></tr>
 <tr><td>arcana</td><td>àrcànå</td><td>arcan-a</td><td>àrcàn-å</td><td>n. information known only to a special group; mysteries</td></tr>
-<tr><td>arcane</td><td>àrcāne</td><td>arcan-e</td><td>àrcān-e</td><td>a. requiring secret or mysterious knowledge</td></tr>
 <tr><td>arch</td><td>àrch</td><td>arch</td><td>àrch</td><td>n. a curved structure supporting weight above an opening<br>v. to form an arch<br>a. playfully cheeky</td></tr>
 <tr><td>arched</td><td>àrch𝕖ḋ</td><td>arch-ed</td><td>àrch-𝕖ḋ</td><td>a. having the form of an arch<br>a. curved</td></tr>
 <tr><td>archer</td><td>àrche̊r</td><td>arch-er</td><td>àrch-e̊r</td><td>n. a person who is expert in the use of a bow and arrow</td></tr>
-<tr><td>archery</td><td>àrche̊rẏ</td><td>arch-ery</td><td>àrch-e̊rẏ</td><td>n. the sport of shooting arrows with a bow</td></tr>
 <tr><td>arching</td><td>àrching</td><td>arch-ing</td><td>àrch-ing</td><td>n. the act of forming an arch or curve<br>a. forming or resembling an arch</td></tr>
+<tr><td>archive</td><td>àrc𝕙īve</td><td>arch-ive</td><td>àrc𝕙-īve</td><td>n. a place where historical documents are stored<br>v. to store documents in an archive</td></tr>
 <tr><td>archly</td><td>àrchlẏ</td><td>arch-ly</td><td>àrch-lẏ</td><td>adv. with playful slyness or roguishness</td></tr>
+<tr><td>archway</td><td>àrchwāy</td><td>arch-way</td><td>àrch-wāy</td><td>n. a passageway under a curved masonry construction</td></tr>
+<tr><td>archival</td><td>àrc𝕙īvål</td><td>arch-iv-al</td><td>àrc𝕙-īv-ål</td><td>a. of or relating to or contained in an archive</td></tr>
+<tr><td>archived</td><td>àrc𝕙īv𝕖d</td><td>arch-iv-ed</td><td>àrc𝕙-īv-𝕖d</td><td>v. put into an archive</td></tr>
+<tr><td>archiving</td><td>àrc𝕙īving</td><td>arch-iv-ing</td><td>àrc𝕙-īv-ing</td><td>v put into an archive</td></tr>
+<tr><td>archivist</td><td>àrc𝕙īvist</td><td>arch-iv-ist</td><td>àrc𝕙-īv-ist</td><td>n. a person in charge of collecting and cataloguing archives</td></tr>
+<tr><td>archives</td><td>àrc𝕙īv𝕖ṡ</td><td>arch-ive-s</td><td>àrc𝕙-īv𝕖-ṡ</td><td>n. a place where historical records are stored</td></tr>
+<tr><td>archery</td><td>àrche̊rẏ</td><td>arch-er-y</td><td>àrch-e̊r-ẏ</td><td>n. the sport of shooting arrows with a bow</td></tr>
 <tr><td>anarchic</td><td>anàrc𝕙ic</td><td>an-arch-ic</td><td>an-àrc𝕙-ic</td><td>a. without law or control</td></tr>
 <tr><td>anarchism</td><td>anårc𝕙iṡm</td><td>an-arch-ism</td><td>an-årc𝕙-iṡm</td><td>n. a political theory favoring the abolition of governments</td></tr>
 <tr><td>anarchist</td><td>anàrc𝕙ist</td><td>an-arch-ist</td><td>an-àrc𝕙-ist</td><td>n. an advocate of anarchism</td></tr>
@@ -1113,27 +1100,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>monarch</td><td>monårch</td><td>mon-arch</td><td>mon-årch</td><td>n. a ruler or principal or chief</td></tr>
 <tr><td>monarchic</td><td>mo̊nàrc𝕙ic</td><td>mon-arch-ic</td><td>mo̊n-àrc𝕙-ic</td><td>a. ruled by or having the supreme power resting with a monarch</td></tr>
 <tr><td>monarchist</td><td>monårc𝕙ist</td><td>mon-arch-ist</td><td>mon-årc𝕙-ist</td><td>n. an advocate of the principles of monarchy</td></tr>
-<tr><td>matriarchy</td><td>mātriàrc𝕙ẏ</td><td>matri-arch-y</td><td>mātri-àrc𝕙-ẏ</td><td>n. a social organization where a female is the family head and title is traced through her</td></tr>
 <tr><td>monarchy</td><td>monårc𝕙ẏ</td><td>mon-arch-y</td><td>mon-årc𝕙-ẏ</td><td>n. a form of government with a king or queen as head of state</td></tr>
 <tr><td>monarchical</td><td>mo̊nàrc𝕙icål</td><td>mon-arch-ic-al</td><td>mo̊n-àrc𝕙-ic-ål</td><td>a. having the characteristics of or befitting a monarch<br>a. ruled by a monarch</td></tr>
 <tr><td>oligarch</td><td>oligàrc𝕙</td><td>olig-arch</td><td>olig-àrc𝕙</td><td>n. one of the rulers in an oligarchy</td></tr>
-<tr><td>overarching</td><td>ōve̊ràrching</td><td>over-arching</td><td>ōve̊r-àrching</td><td>a. dominating; encompassing everything</td></tr>
 <tr><td>oligarchic</td><td>oligàrc𝕙ic</td><td>olig-arch-ic</td><td>olig-àrc𝕙-ic</td><td>a. of or relating to or supporting or characteristic of an oligarchy</td></tr>
+<tr><td>overarching</td><td>ōve̊ràrching</td><td>over-arch-ing</td><td>ōve̊r-àrch-ing</td><td>a. dominating; encompassing everything</td></tr>
 <tr><td>oligarchy</td><td>oligàrc𝕙ẏ</td><td>olig-arch-y</td><td>olig-àrc𝕙-ẏ</td><td>n. a political system governed by a few people</td></tr>
+<tr><td>matriarchy</td><td>mātriàrc𝕙ẏ</td><td>matr-i-arch-y</td><td>mātr-i-àrc𝕙-ẏ</td><td>n. a social organization where a female is the family head and title is traced through her</td></tr>
 <tr><td>nonhierarchical</td><td>nonhīe̊ràrc𝕙icål</td><td>non-hier-arch-ic-al</td><td>non-hīe̊r-àrc𝕙-ic-ål</td><td>a. not hierarchical; not arranged in order of rank</td></tr>
 <tr><td>archaic</td><td>àrc𝕙āic</td><td>archa-ic</td><td>àrc𝕙ā-ic</td><td>a. very old or old-fashioned</td></tr>
 <tr><td>archaism</td><td>àrc𝕙āiṡm</td><td>archa-ism</td><td>àrc𝕙ā-iṡm</td><td>n. the use of an archaic expression</td></tr>
-<tr><td>archaeopteryx</td><td>àrc𝕙aēopte̊rẏx</td><td>archaeopteryx</td><td>àrc𝕙aēopte̊rẏx</td><td>n. the earliest known bird, from the Jurassic period</td></tr>
-<tr><td>archeologist</td><td>àrc𝕙ėolo̊gist</td><td>arche-o-log-ist</td><td>àrc𝕙ė-o-lo̊g-ist</td><td>n. an anthropologist who studies prehistoric people and their culture</td></tr>
-<tr><td>archetypally</td><td>àrc𝕙ėtȳpållẏ</td><td>arche-typ-al-ly</td><td>àrc𝕙ė-tȳp-ål-lẏ</td><td>adv. in a typical or archetypal manner</td></tr>
 <tr><td>menarche</td><td>menàrche</td><td>men-arche</td><td>men-àrche</td><td>n. the first occurrence of menstruation in a woman</td></tr>
-<tr><td>archimedean</td><td>àrc𝕙imedėån</td><td>archimedean</td><td>àrc𝕙imedėån</td><td>a. of or relating to Archimedes or his principles</td></tr>
-<tr><td>archive</td><td>àrc𝕙īve</td><td>archive</td><td>àrc𝕙īve</td><td>n. a place where historical documents are stored<br>v. to store documents in an archive</td></tr>
-<tr><td>archival</td><td>àrc𝕙īvål</td><td>archiv-al</td><td>àrc𝕙īv-ål</td><td>a. of or relating to or contained in an archive</td></tr>
-<tr><td>archived</td><td>àrc𝕙īv𝕖d</td><td>archiv-ed</td><td>àrc𝕙īv-𝕖d</td><td>v. put into an archive</td></tr>
-<tr><td>archiving</td><td>àrc𝕙īving</td><td>archiv-ing</td><td>àrc𝕙īv-ing</td><td>v put into an archive</td></tr>
-<tr><td>archivist</td><td>àrc𝕙īvist</td><td>archiv-ist</td><td>àrc𝕙īv-ist</td><td>n. a person in charge of collecting and cataloguing archives</td></tr>
-<tr><td>archives</td><td>àrc𝕙īv𝕖ṡ</td><td>archive-s</td><td>àrc𝕙īv𝕖-ṡ</td><td>n. a place where historical records are stored</td></tr>
 <tr><td>arctic</td><td>àrctic</td><td>arct-ic</td><td>àrct-ic</td><td>a. relating to the region around the North Pole<br>n. the Arctic region</td></tr>
 <tr><td>antarctic</td><td>antàrctic</td><td>ant-arct-ic</td><td>ant-àrct-ic</td><td>n. the region around the south pole<br>a. relating to the Antarctic region</td></tr>
 <tr><td>antarctica</td><td>antàrcticå</td><td>ant-arct-ic-a</td><td>ant-àrct-ic-å</td><td>n. the continent around the South Pole</td></tr>
@@ -1144,47 +1121,38 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>ardently</td><td>àrde̊ntlẏ</td><td>ard-ent-ly</td><td>àrd-e̊nt-lẏ</td><td>adv. in an ardent manner</td></tr>
 <tr><td>arduous</td><td>àrdūo̊us</td><td>ardu-ous</td><td>àrdū-o̊us</td><td>a. characterized by effort to the point of exhaustion; difficult to accomplish</td></tr>
 <tr><td>arduously</td><td>àrdūo̊uslẏ</td><td>ardu-ous-ly</td><td>àrdū-o̊us-lẏ</td><td>adv. in an arduous manner</td></tr>
-<tr><td>areal</td><td>ārēål</td><td>are-al</td><td>ārē-ål</td><td>a. of or relating to or involving an area</td></tr>
-<tr><td>aren&#x27;t</td><td></td><td>are-n&#x27;t</td><td></td><td>v. are not</td></tr>
 <tr><td>area</td><td>ārēå</td><td>area</td><td>ārēå</td><td>n. a particular extent of space; a subject of study; a region</td></tr>
+<tr><td>areal</td><td>ārēål</td><td>are-al</td><td>ārē-ål</td><td>a. of or relating to or involving an area</td></tr>
 <tr><td>areas</td><td>ārēåṡ</td><td>area-s</td><td>ārēå-ṡ</td><td></td></tr>
 <tr><td>areawide</td><td>ārēåwīde</td><td>area-wide</td><td>ārēå-wīde</td><td>a. extending over an entire area</td></tr>
-<tr><td>arena</td><td>årēnå</td><td>arena</td><td>årēnå</td><td>n. a large enclosed area for public events or sports</td></tr>
-<tr><td>areola</td><td>arėōlå</td><td>areola</td><td>arėōlå</td><td>n. small circular area such as that around the human nipple</td></tr>
+<tr><td>areola</td><td>arėōlå</td><td>are-ol-a</td><td>arė-ōl-å</td><td>n. small circular area such as that around the human nipple</td></tr>
+<tr><td>arena</td><td>årēnå</td><td>aren-a</td><td>årēn-å</td><td>n. a large enclosed area for public events or sports</td></tr>
 <tr><td>argue</td><td>àrgūe</td><td>argue</td><td>àrgūe</td><td>v. to give reasons or cite evidence in support of something<br>v. to exchange or express diverging views in a heated way</td></tr>
 <tr><td>arguable</td><td>àrgūåble</td><td>argu-able</td><td>àrgū-åble</td><td>a. capable of being supported by argument; open to debate</td></tr>
 <tr><td>argued</td><td>àrgū𝕖d</td><td>argu-ed</td><td>àrgū-𝕖d</td><td></td></tr>
 <tr><td>arguing</td><td>àrgūing</td><td>argu-ing</td><td>àrgū-ing</td><td></td></tr>
 <tr><td>argument</td><td>àrgūme̊nt</td><td>argu-ment</td><td>àrgū-me̊nt</td><td>n. a discussion in which reasons are put forward for and against something<br>n. a reason given to support or oppose something</td></tr>
+<tr><td>argon</td><td>àrgon</td><td>arg-on</td><td>àrg-on</td><td>n. a colorless odorless inert gas making up about 1% of the atmosphere</td></tr>
 <tr><td>argues</td><td>àrgū𝕖ṡ</td><td>argue-s</td><td>àrgū𝕖-ṡ</td><td></td></tr>
 <tr><td>arguably</td><td>àrgūåblẏ</td><td>argu-ab-ly</td><td>àrgū-åb-lẏ</td><td>adv. as can be shown by argument</td></tr>
 <tr><td>arguments</td><td>àrgūme̊nts</td><td>argu-ment-s</td><td>àrgū-me̊nt-s</td><td></td></tr>
 <tr><td>argumentation</td><td>àrgūme̊ntātio̊n</td><td>argu-ment-at-ion</td><td>àrgū-me̊nt-āt-io̊n</td><td>n. a course of reasoning aimed at demonstrating a truth or falsehood</td></tr>
 <tr><td>argumentative</td><td>àrgūmentåtive</td><td>argu-ment-at-ive</td><td>àrgū-ment-åt-ive</td><td>a. given to or characterized by argument</td></tr>
+<tr><td>counterargument</td><td>còunte̊ràrgūme̊nt</td><td>counter-argu-ment</td><td>còunte̊r-àrgū-me̊nt</td><td>n. an argument offered in opposition to another argument</td></tr>
 <tr><td>inarguable</td><td>inàrgūåble</td><td>in-argu-able</td><td>in-àrgū-åble</td><td>a. against which no argument can be made</td></tr>
 <tr><td>unarguable</td><td>ûnàrgūåble</td><td>un-argu-able</td><td>ûn-àrgū-åble</td><td>a. against which no argument can be made</td></tr>
 <tr><td>unarguably</td><td>ûnàrgūåblẏ</td><td>un-argu-ab-ly</td><td>ûn-àrgū-åb-lẏ</td><td>adv. in an unarguable and agreed manner</td></tr>
 <tr><td>argentine</td><td>àrge̊ntīne</td><td>argent-ine</td><td>àrge̊nt-īne</td><td>a. of or relating to Argentina<br>n. a native or inhabitant of Argentina</td></tr>
-<tr><td>argentinian</td><td>àrge̊ntiniån</td><td>argentin-ian</td><td>àrge̊ntin-iån</td><td>a. of or relating to or characteristic of Argentina<br>n. a native or inhabitant of Argentina</td></tr>
 <tr><td>argentinean</td><td>àrge̊ntinėån</td><td>argent-ine-an</td><td>àrge̊nt-inė-ån</td><td>a. of or relating to or characteristic of Argentina</td></tr>
+<tr><td>argentinian</td><td>àrge̊ntiniån</td><td>argent-in-ian</td><td>àrge̊nt-in-iån</td><td>a. of or relating to or characteristic of Argentina<br>n. a native or inhabitant of Argentina</td></tr>
 <tr><td>argh</td><td>àrg𝕙</td><td>argh</td><td>àrg𝕙</td><td></td></tr>
-<tr><td>arginine</td><td>àrginīne</td><td>arginine</td><td>àrginīne</td><td>n. an amino acid found in proteins and necessary for nutrition</td></tr>
-<tr><td>argon</td><td>àrgon</td><td>argon</td><td>àrgon</td><td>n. a colorless odorless inert gas making up about 1% of the atmosphere</td></tr>
+<tr><td>arginine</td><td>àrginīne</td><td>argin-ine</td><td>àrgin-īne</td><td>n. an amino acid found in proteins and necessary for nutrition</td></tr>
 <tr><td>argot</td><td>àrgo̊t</td><td>argot</td><td>àrgo̊t</td><td>n a characteristic language of a particular group (as among thieves)</td></tr>
 <tr><td>argyle</td><td>àrgȳle</td><td>argyle</td><td>àrgȳle</td><td>n. a pattern of varicolored diamonds on a solid background, originally for knitwear</td></tr>
 <tr><td>arian</td><td>āriån</td><td>ar-ian</td><td>ār-iån</td><td>a. relating to Arius&#x27;s doctrine that Christ was not of the same substance as God</td></tr>
 <tr><td>aria</td><td>āriå</td><td>aria</td><td>āriå</td><td>n. an elaborate song for solo voice</td></tr>
-<tr><td>arid</td><td>arid</td><td>arid</td><td>arid</td><td>a. having little or no rainfall; very dry<br>a. lacking interest or excitement</td></tr>
-<tr><td>aridity</td><td>ariditẏ</td><td>arid-ity</td><td>arid-itẏ</td><td>n. a deficiency of moisture, especially from permanent absence of rainfall</td></tr>
-<tr><td>semiarid</td><td>semiarid</td><td>semi-arid</td><td>semi-arid</td><td>a. somewhat dry with little rainfall</td></tr>
-<tr><td>aristotelian</td><td>aristōtēliån</td><td>aristotel-ian</td><td>aristōtēl-iån</td><td>a. of or relating to Aristotle or his philosophy</td></tr>
-<tr><td>arithmetical</td><td>arithmeticål</td><td>arith-met-ic-al</td><td>arith-met-ic-ål</td><td>a. relating to or involving arithmetic</td></tr>
-<tr><td>arithmetically</td><td>arithmeticållẏ</td><td>arith-met-ic-al-ly</td><td>arith-met-ic-ål-lẏ</td><td>adv. with respect to arithmetic</td></tr>
-<tr><td>logarithm</td><td>logåriṫhm</td><td>log-arithm</td><td>log-åriṫhm</td><td>n. the exponent required to produce a given number</td></tr>
-<tr><td>logarithmic</td><td>logåriṫhmic</td><td>log-arithm-ic</td><td>log-åriṫhm-ic</td><td>a. of or relating to or using logarithms</td></tr>
-<tr><td>logarithmically</td><td>logåriṫhmicållẏ</td><td>log-arithm-ic-al-ly</td><td>log-åriṫhm-ic-ål-lẏ</td><td>adv. in a logarithmic manner</td></tr>
-<tr><td>antilogarithm</td><td>antilogårithm</td><td>anti-log-arithm</td><td>anti-log-årithm</td><td>n. the number whose logarithm is a given value</td></tr>
 <tr><td>ark</td><td>àrk</td><td>ark</td><td>àrk</td><td>n. a boat built by Noah to save his family and animals from the flood</td></tr>
+<tr><td>autarkic</td><td>ãutàrkic</td><td>aut-ark-ic</td><td>ãut-àrk-ic</td><td>a. of countries; not relying on imports</td></tr>
 <tr><td>autarky</td><td>ãutàrkẏ</td><td>aut-ark-y</td><td>ãut-àrk-ẏ</td><td>n. economic self-sufficiency; a policy of national independence</td></tr>
 <tr><td>arm</td><td>àrm</td><td>arm</td><td>àrm</td><td>n. the upper limb of the human body from shoulder to hand<br>v. to supply with weapons or equip for war</td></tr>
 <tr><td>armed</td><td>àrm𝕖d</td><td>arm-ed</td><td>àrm-𝕖d</td><td>a. having weapons or bearing arms<br>a. having arms or arms as specified</td></tr>
@@ -1193,19 +1161,23 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>arming</td><td>àrming</td><td>arm-ing</td><td>àrm-ing</td><td>n. the act of equiping with weapons in preparation for war</td></tr>
 <tr><td>armless</td><td>àrmlėss</td><td>arm-less</td><td>àrm-lėss</td><td>a. having no arms</td></tr>
 <tr><td>armlet</td><td>àrmlėt</td><td>arm-let</td><td>àrm-lėt</td><td>n. a band worn around the arm for decoration</td></tr>
+<tr><td>armoire</td><td>àrmoire</td><td>arm-oire</td><td>àrm-oire</td><td>n. a large wardrobe or cabinet; originally used for storing weapons</td></tr>
 <tr><td>armor</td><td>àrmo̊r</td><td>arm-or</td><td>àrm-o̊r</td><td>n. a protective covering worn in battle<br>n. tough protective covering of an animal</td></tr>
-<tr><td>armory</td><td>àrmo̊rẏ</td><td>arm-ory</td><td>àrm-o̊rẏ</td><td>n. a place where weapons are stored or made</td></tr>
 <tr><td>armour</td><td>àrmo̊ur</td><td>arm-our</td><td>àrm-o̊ur</td><td>n. protective covering made of metal and used in combat<br>v. equip with armor</td></tr>
 <tr><td>armpit</td><td>àrmpit</td><td>arm-pit</td><td>àrm-pit</td><td>n. the hollow under the arm where it is joined to the shoulder</td></tr>
 <tr><td>arms</td><td>àrmṡ</td><td>arm-s</td><td>àrm-ṡ</td><td>n. weapons; the heraldic bearings of a family</td></tr>
+<tr><td>Armstrong</td><td>Àrmstrong</td><td>Arm-strong</td><td>Àrm-strong</td><td>n. a surname</td></tr>
 <tr><td>army</td><td>àrmẏ</td><td>arm-y</td><td>àrm-ẏ</td><td>n. an organized military force equipped for fighting on land<br>n. a large number of people or things</td></tr>
+<tr><td>armada</td><td>àrmàdå</td><td>arm-ad-a</td><td>àrm-àd-å</td><td>n. a large fleet</td></tr>
 <tr><td>armored</td><td>àrmo̊r𝕖d</td><td>arm-or-ed</td><td>àrm-o̊r-𝕖d</td><td>a. protected by armor (used of persons or things military)</td></tr>
 <tr><td>armorer</td><td>àrmo̊re̊r</td><td>arm-or-er</td><td>àrm-o̊r-e̊r</td><td>n. a person who makes or repairs weapons or armor</td></tr>
 <tr><td>armoured</td><td>àrmo̊ur𝕖d</td><td>arm-our-ed</td><td>àrm-o̊ur-𝕖d</td><td>a. protected by armor</td></tr>
 <tr><td>armament</td><td>àrmåme̊nt</td><td>arm-a-ment</td><td>àrm-å-me̊nt</td><td>n. weaponry used by military or naval force</td></tr>
-<tr><td>armature</td><td>àrmåtůre</td><td>arm-a-ture</td><td>àrm-å-tůre</td><td>n. a coil in which voltage is induced by motion through a magnetic field</td></tr>
+<tr><td>armature</td><td>àrmåtůre</td><td>arm-at-ure</td><td>àrm-åt-ůre</td><td>n. a coil in which voltage is induced by motion through a magnetic field</td></tr>
+<tr><td>armory</td><td>àrmo̊rẏ</td><td>arm-or-y</td><td>àrm-o̊r-ẏ</td><td>n. a place where weapons are stored or made</td></tr>
 <tr><td>armoury</td><td>àrmo̊urẏ</td><td>arm-our-y</td><td>àrm-o̊ur-ẏ</td><td>n. a place where weapons are stored or made</td></tr>
-<tr><td>armamentarium</td><td>àrmåme̊ntāriům</td><td>arm-a-ment-arium</td><td>àrm-å-me̊nt-āriům</td><td>n. the collection of equipment and methods used in the practice of medicine</td></tr>
+<tr><td>armadillo</td><td>àrmådillō</td><td>arm-ad-ill-o</td><td>àrm-åd-ill-ō</td><td>n. a burrowing mammal with body covered in strong bony plates</td></tr>
+<tr><td>armamentarium</td><td>àrmåme̊ntāriům</td><td>arm-a-ment-ar-ium</td><td>àrm-å-me̊nt-ār-iům</td><td>n. the collection of equipment and methods used in the practice of medicine</td></tr>
 <tr><td>disarm</td><td>disàrm</td><td>dis-arm</td><td>dis-àrm</td><td>v. remove offensive capability from<br>v. make less hostile; win over</td></tr>
 <tr><td>disarming</td><td>disàrming</td><td>dis-arm-ing</td><td>dis-àrm-ing</td><td>n. act of reducing or depriving of arms<br>a. capable of allaying hostility</td></tr>
 <tr><td>disarmingly</td><td>disàrminglẏ</td><td>dis-arm-ing-ly</td><td>dis-àrm-ing-lẏ</td><td>adv. in a disarming manner</td></tr>
@@ -1215,43 +1187,32 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rearmament</td><td>rēàrmåme̊nt</td><td>re-arm-a-ment</td><td>rē-àrm-å-me̊nt</td><td>n. the act of arming again</td></tr>
 <tr><td>underarm</td><td>ûnde̊ràrm</td><td>under-arm</td><td>ûnde̊r-àrm</td><td>a. located below the armpit<br>adv. with the hand swung below shoulder level</td></tr>
 <tr><td>unarmed</td><td>ûnàrm𝕖d</td><td>un-arm-ed</td><td>ûn-àrm-𝕖d</td><td>a. not having or using arms; lacking barbs or stings</td></tr>
-<tr><td>unarmored</td><td>ûnàrmo̊r𝕖d</td><td>un-armor-ed</td><td>ûn-àrmo̊r-𝕖d</td><td>a. used of animals; without protective covering<br>a. (used of persons or things military) without protective armor</td></tr>
-<tr><td>armada</td><td>àrmàdå</td><td>armada</td><td>àrmàdå</td><td>n. a large fleet</td></tr>
-<tr><td>armadillo</td><td>àrmådillō</td><td>armadillo</td><td>àrmådillō</td><td>n. a burrowing mammal with body covered in strong bony plates</td></tr>
-<tr><td>armageddon</td><td>àrmågeddo̊n</td><td>armageddon</td><td>àrmågeddo̊n</td><td>n. a decisive or catastrophic conflict</td></tr>
+<tr><td>unarmored</td><td>ûnàrmo̊r𝕖d</td><td>un-arm-or-ed</td><td>ûn-àrm-o̊r-𝕖d</td><td>a. used of animals; without protective covering<br>a. (used of persons or things military) without protective armor</td></tr>
+<tr><td>gendarme</td><td>gendàrme</td><td>gen-d-arme</td><td>gen-d-àrme</td><td>n. a French policeman</td></tr>
+<tr><td>gendarmerie</td><td>gendàrme̊rie</td><td>gen-d-arm-erie</td><td>gen-d-àrm-e̊rie</td><td>n. French police force; a group of gendarmes or gendarmes collectively</td></tr>
 <tr><td>armenian</td><td>àrmēniån</td><td>armen-ian</td><td>àrmēn-iån</td><td>n. a native or inhabitant of Armenia<br>a. of or relating to Armenia</td></tr>
-<tr><td>armoire</td><td>àrmoire</td><td>armoire</td><td>àrmoire</td><td>n. a large wardrobe or cabinet; originally used for storing weapons</td></tr>
-<tr><td>Armstrong</td><td>Àrmstrong</td><td>Armstrong</td><td>Àrmstrong</td><td>n. a surname</td></tr>
-<tr><td>arnica</td><td>àrnicå</td><td>arnica</td><td>àrnicå</td><td>n. a plant used in treating bruises</td></tr>
-<tr><td>aroma</td><td>årōmå</td><td>aroma</td><td>årōmå</td><td>n. a distinctive odor that is pleasant</td></tr>
-<tr><td>aromatic</td><td>årōmatic</td><td>aromat-ic</td><td>årōmat-ic</td><td>a. having a strong pleasant smell</td></tr>
-<tr><td>arpeggio</td><td>àrpeggiō</td><td>arpeggio</td><td>àrpeggiō</td><td>n. a chord whose notes are played in rapid succession rather than simultaneously</td></tr>
-<tr><td>arrant</td><td>arrånt</td><td>arr-ant</td><td>arr-ånt</td><td>a. without qualification; used informally as intensifiers</td></tr>
+<tr><td>arnica</td><td>àrnicå</td><td>arn-ic-a</td><td>àrn-ic-å</td><td>n. a plant used in treating bruises</td></tr>
+<tr><td>aroma</td><td>årōmå</td><td>arom-a</td><td>årōm-å</td><td>n. a distinctive odor that is pleasant</td></tr>
+<tr><td>aromatic</td><td>årōmatic</td><td>arom-at-ic</td><td>årōm-at-ic</td><td>a. having a strong pleasant smell</td></tr>
 <tr><td>arrow</td><td>arrōw</td><td>arr-ow</td><td>arr-ōw</td><td>n. a sharp projectile shot from a bow<br>n. a sign used to indicate direction</td></tr>
-<tr><td>microarray</td><td>mīcrōårrāy</td><td>micro-array</td><td>mīcrō-årrāy</td><td>n. a grid of tiny DNA or protein samples arranged on a solid surface for analysis</td></tr>
-<tr><td>arriviste</td><td>årrivĩste</td><td>arriviste</td><td>årrivĩste</td><td>n. a person who has suddenly risen in wealth but not gained social acceptance</td></tr>
-<tr><td>arrondissement</td><td>arro̊ndiss𝕖me̊nt</td><td>arrondissement</td><td>arro̊ndiss𝕖me̊nt</td><td>n. an administrative division of a French department</td></tr>
-<tr><td>arroyo</td><td>arroẏō</td><td>arroyo</td><td>arroẏō</td><td>n. a stream or brook</td></tr>
+<tr><td>arroyo</td><td>arroẏō</td><td>arroy-o</td><td>arroẏ-ō</td><td>n. a stream or brook</td></tr>
 <tr><td>arse</td><td>àrse</td><td>arse</td><td>àrse</td><td>n. vulgar slang for anus</td></tr>
-<tr><td>arson</td><td>àrso̊n</td><td>arson</td><td>àrso̊n</td><td>n. malicious burning to destroy property</td></tr>
-<tr><td>arsonist</td><td>àrso̊nist</td><td>arson-ist</td><td>àrso̊n-ist</td><td>n. a criminal who illegally sets fire to property</td></tr>
+<tr><td>arson</td><td>àrso̊n</td><td>ars-on</td><td>àrs-o̊n</td><td>n. malicious burning to destroy property</td></tr>
+<tr><td>arsonist</td><td>àrso̊nist</td><td>ars-on-ist</td><td>àrs-o̊n-ist</td><td>n. a criminal who illegally sets fire to property</td></tr>
 <tr><td>arsenal</td><td>àrse̊nål</td><td>arsen-al</td><td>àrse̊n-ål</td><td>n. a collection of weapons and military equipment<br>n. a building where weapons are stored</td></tr>
 <tr><td>arsenate</td><td>àrse̊nāte</td><td>arsen-ate</td><td>àrse̊n-āte</td><td>n. a salt or ester of arsenic acid</td></tr>
 <tr><td>arsenic</td><td>àrs𝕖nic</td><td>arsen-ic</td><td>àrs𝕖n-ic</td><td>n. a very poisonous metallic element; a white powdered poisonous oxide</td></tr>
 <tr><td>arsenide</td><td>àrse̊nīde</td><td>arsen-ide</td><td>àrse̊n-īde</td><td>n. a compound of arsenic with a more positive element</td></tr>
 <tr><td>art</td><td>àrt</td><td>art</td><td>àrt</td><td>n. the expression or application of human creative skill and imagination<br>n. works produced by such skill and imagination</td></tr>
-<tr><td>artery</td><td>àrte̊rẏ</td><td>art-ery</td><td>àrt-e̊rẏ</td><td>n. a blood vessel that carries blood from the heart<br>n. a major road or route</td></tr>
 <tr><td>artful</td><td>àrtfůl</td><td>art-ful</td><td>àrt-fůl</td><td>a. marked by skill in achieving a desired end especially with cunning or craft</td></tr>
-<tr><td>artesian</td><td>àrtēṡiån</td><td>artes-ian</td><td>àrtēṡ-iån</td><td>a. (of water) rising to the surface under internal hydrostatic pressure</td></tr>
 <tr><td>artist</td><td>àrtist</td><td>art-ist</td><td>àrt-ist</td><td>n. a person who creates works of art, especially paintings or sculptures</td></tr>
+<tr><td>artiste</td><td>àrtĩste</td><td>art-iste</td><td>àrt-ĩste</td><td>n. a public performer (a dancer or singer)</td></tr>
 <tr><td>artless</td><td>àrtlėss</td><td>art-less</td><td>àrt-lėss</td><td>a. simple and natural; without cunning or deceit</td></tr>
 <tr><td>arts</td><td>àrts</td><td>art-s</td><td>àrt-s</td><td></td></tr>
-<tr><td>artsy</td><td>àrtsẏ</td><td>arts-y</td><td>àrts-ẏ</td><td>a. showing artistic or artsy pretensions</td></tr>
+<tr><td>artwork</td><td>àrtwo̊rk</td><td>art-work</td><td>àrt-wo̊rk</td><td>n. illustrations or other visual material in a publication<br>n. a work of art</td></tr>
 <tr><td>arty</td><td>àrtẏ</td><td>art-y</td><td>àrt-ẏ</td><td>a. showily imitative of art or artists; pretentiously artistic</td></tr>
-<tr><td>arterial</td><td>àrtēriål</td><td>arter-i-al</td><td>àrtēr-i-ål</td><td>a. of or involving or contained in the arteries</td></tr>
 <tr><td>artisan</td><td>àrtisån</td><td>art-is-an</td><td>àrt-is-ån</td><td>n. a skilled worker who makes things by hand</td></tr>
-<tr><td>artiste</td><td>àrtĩste</td><td>art-ist-e</td><td>àrt-ĩst-e</td><td>n. a public performer (a dancer or singer)</td></tr>
-<tr><td>artillery</td><td>àrtille̊rẏ</td><td>ar-till-ery</td><td>àr-till-e̊rẏ</td><td>n. large guns used in warfare<br>n. the branch of the army that uses these guns</td></tr>
+<tr><td>artifice</td><td>àrtifice</td><td>art-if-ice</td><td>àrt-if-ice</td><td>n. a clever trick or stratagem</td></tr>
 <tr><td>artistic</td><td>àrtistic</td><td>art-ist-ic</td><td>àrt-ist-ic</td><td>a. relating to art or artists</td></tr>
 <tr><td>artfully</td><td>àrtfůllẏ</td><td>art-ful-ly</td><td>àrt-fůl-lẏ</td><td>adv. in an artful manner</td></tr>
 <tr><td>article</td><td>àrticle</td><td>art-ic-le</td><td>àrt-ic-le</td><td>n. a piece of writing included in a newspaper or magazine<br>n. a determiner that precedes nouns (a, an, the)</td></tr>
@@ -1259,147 +1220,143 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>artfulness</td><td>àrtfůlnėss</td><td>art-ful-ness</td><td>àrt-fůl-nėss</td><td>n. the quality of being adroit in taking unfair advantage</td></tr>
 <tr><td>artistry</td><td>àrtistrẏ</td><td>art-ist-ry</td><td>àrt-ist-rẏ</td><td>n. a superior skill developed through study and practice</td></tr>
 <tr><td>artists</td><td>àrtists</td><td>art-ist-s</td><td>àrt-ist-s</td><td></td></tr>
+<tr><td>artsy</td><td>àrtsẏ</td><td>art-s-y</td><td>àrt-s-ẏ</td><td>a. showing artistic or artsy pretensions</td></tr>
 <tr><td>artisanal</td><td>àrtisånål</td><td>art-is-an-al</td><td>àrt-is-ån-ål</td><td>a. made in a traditional or non-mechanized way</td></tr>
 <tr><td>articular</td><td>àrticūlår</td><td>art-ic-ul-ar</td><td>àrt-ic-ūl-år</td><td>a. relating to or affecting the joints of the body</td></tr>
 <tr><td>articulate</td><td>àrticūlāte</td><td>art-ic-ul-ate</td><td>àrt-ic-ūl-āte</td><td>v. to express an idea or feeling easily and clearly<br>a. showing the ability to speak clearly and expressively</td></tr>
 <tr><td>artificer</td><td>àrtifice̊r</td><td>art-if-ic-er</td><td>àrt-if-ic-e̊r</td><td>n. a skilled craftsman or inventor</td></tr>
-<tr><td>arteriovenous</td><td>àrtēriōvēno̊us</td><td>arter-io-ven-ous</td><td>àrtēr-iō-vēn-o̊us</td><td>a. connecting an artery to a vein</td></tr>
 <tr><td>articles</td><td>àrticl𝕖ṡ</td><td>art-ic-le-s</td><td>àrt-ic-l𝕖-ṡ</td><td></td></tr>
+<tr><td>artillery</td><td>àrtille̊rẏ</td><td>art-ill-er-y</td><td>àrt-ill-e̊r-ẏ</td><td>n. large guns used in warfare<br>n. the branch of the army that uses these guns</td></tr>
 <tr><td>artificial</td><td>àrtificiål</td><td>art-if-ic-i-al</td><td>àrt-if-ic-i-ål</td><td>a. made by humans rather than occurring naturally<br>a. insincere or affected</td></tr>
 <tr><td>articulated</td><td>àrticūlātėd</td><td>art-ic-ul-at-ed</td><td>àrt-ic-ūl-āt-ėd</td><td>a. consisting of segments held together by joints</td></tr>
 <tr><td>articulation</td><td>àrticūlātio̊n</td><td>art-ic-ul-at-ion</td><td>àrt-ic-ūl-āt-io̊n</td><td>n. the formation of clear speech sounds<br>n. a joint or connection</td></tr>
 <tr><td>artistically</td><td>àrtisticållẏ</td><td>art-ist-ic-al-ly</td><td>àrt-ist-ic-ål-lẏ</td><td>adv. in an artistic manner</td></tr>
 <tr><td>articulately</td><td>àrticūlāt𝕖lẏ</td><td>art-ic-ul-ate-ly</td><td>àrt-ic-ūl-āt𝕖-lẏ</td><td>adv. in an articulate manner</td></tr>
+<tr><td>artilleryman</td><td>àrtille̊rẏmån</td><td>art-ill-er-y-man</td><td>àrt-ill-e̊r-ẏ-mån</td><td>n. a serviceman in the artillery</td></tr>
 <tr><td>articulateness</td><td>àrticūlāt𝕖nėss</td><td>art-ic-ul-ate-ness</td><td>àrt-ic-ūl-āt𝕖-nėss</td><td>n. the quality of being facile in speech and writing</td></tr>
+<tr><td>articulator</td><td>àrticūlāto̊r</td><td>art-ic-ul-at-or</td><td>àrt-ic-ūl-āt-o̊r</td><td>n. a movable speech organ</td></tr>
 <tr><td>articulatory</td><td>àrticūlāto̊rẏ</td><td>art-ic-ul-at-ory</td><td>àrt-ic-ūl-āt-o̊rẏ</td><td>a. of or relating to articulation</td></tr>
 <tr><td>artificiality</td><td>àrtificialitẏ</td><td>art-if-ic-i-al-ity</td><td>àrt-if-ic-i-al-itẏ</td><td>n. the quality of being produced by people and not occurring naturally</td></tr>
 <tr><td>artificially</td><td>àrtificiållẏ</td><td>art-if-ic-i-al-ly</td><td>àrt-if-ic-i-ål-lẏ</td><td>adv. not by natural means</td></tr>
 <tr><td>disarticulation</td><td>disàrticūlātio̊n</td><td>dis-art-ic-ul-at-ion</td><td>dis-àrt-ic-ūl-āt-io̊n</td><td>n. separation at a joint</td></tr>
-<tr><td>endarterectomy</td><td>endàrte̊recto̊mẏ</td><td>end-arter-ec-tom-y</td><td>end-àrte̊r-ec-to̊m-ẏ</td><td>n. surgical removal of the inner lining of an artery that is clogged with atherosclerosis</td></tr>
 <tr><td>inarticulate</td><td>inàrticūlåte</td><td>in-art-ic-ul-ate</td><td>in-àrt-ic-ūl-åte</td><td>a. without or deprived of the use of speech or words</td></tr>
 <tr><td>inarticulateness</td><td>inàrticūlåt𝕖nėss</td><td>in-art-ic-ul-ate-ness</td><td>in-àrt-ic-ūl-åt𝕖-nėss</td><td>n. the state or quality of being inarticulate</td></tr>
 <tr><td>rearticulate</td><td>rēàrticūlāte</td><td>re-art-ic-ul-ate</td><td>rē-àrt-ic-ūl-āte</td><td>v. articulate again or anew</td></tr>
 <tr><td>unarticulated</td><td>ûnàrticūlātėd</td><td>un-art-ic-ul-at-ed</td><td>ûn-àrt-ic-ūl-āt-ėd</td><td>a. not consisting of segments that are held together by joints<br>a. uttered without the use of normal words or syllables</td></tr>
-<tr><td>artemisia</td><td>àrtėmiṡiå</td><td>artemisia</td><td>àrtėmiṡiå</td><td>n. a composite shrub or herb of the genus Artemisia with aromatic green or greyish foliage</td></tr>
-<tr><td>arthritis</td><td>àrthrītis</td><td>arthrit-is</td><td>àrthrīt-is</td><td>n. inflammation of a joint or joints</td></tr>
-<tr><td>arthritic</td><td>àrthritic</td><td>ar-thrit-ic</td><td>àr-thrit-ic</td><td>a. of or pertaining to arthritis</td></tr>
+<tr><td>artemisia</td><td>àrtėmiṡiå</td><td>artemis-ia</td><td>àrtėmiṡ-iå</td><td>n. a composite shrub or herb of the genus Artemisia with aromatic green or greyish foliage</td></tr>
+<tr><td>artery</td><td>àrte̊rẏ</td><td>arter-y</td><td>àrte̊r-ẏ</td><td>n. a blood vessel that carries blood from the heart<br>n. a major road or route</td></tr>
+<tr><td>arterial</td><td>àrtēriål</td><td>arter-i-al</td><td>àrtēr-i-ål</td><td>a. of or involving or contained in the arteries</td></tr>
+<tr><td>arteriovenous</td><td>àrtēriōvēno̊us</td><td>arter-i-o-ven-ous</td><td>àrtēr-i-ō-vēn-o̊us</td><td>a. connecting an artery to a vein</td></tr>
+<tr><td>endarterectomy</td><td>endàrte̊recto̊mẏ</td><td>end-arter-ec-tom-y</td><td>end-àrte̊r-ec-to̊m-ẏ</td><td>n. surgical removal of the inner lining of an artery that is clogged with atherosclerosis</td></tr>
+<tr><td>artesian</td><td>àrtēṡiån</td><td>artes-ian</td><td>àrtēṡ-iån</td><td>a. (of water) rising to the surface under internal hydrostatic pressure</td></tr>
+<tr><td>arthritis</td><td>àrthrītis</td><td>arthr-itis</td><td>àrthr-ītis</td><td>n. inflammation of a joint or joints</td></tr>
+<tr><td>arthritic</td><td>àrthritic</td><td>arthr-it-ic</td><td>àrthr-it-ic</td><td>a. of or pertaining to arthritis</td></tr>
 <tr><td>arthropod</td><td>àrthro̊pod</td><td>arthr-o-pod</td><td>àrthr-o̊-pod</td><td>n. an invertebrate having jointed limbs and a segmented body with an exoskeleton</td></tr>
 <tr><td>osteoarthritis</td><td>ostėōàrthrītis</td><td>oste-o-arthr-itis</td><td>ostė-ō-àrthr-ītis</td><td>n. chronic breakdown of cartilage in the joints</td></tr>
 <tr><td>Arthur</td><td>Àrthůr</td><td>Arthur</td><td>Àrthůr</td><td>n. a male given name</td></tr>
 <tr><td>arthurian</td><td>àrthūriån</td><td>arthur-ian</td><td>àrthūr-iån</td><td>a. of or relating to King Arthur and the legends of his court</td></tr>
 <tr><td>arti</td><td>àrti</td><td>arti</td><td>àrti</td><td>n. a Hindu ritual in which light from wicks soaked in ghee is offered to deities</td></tr>
 <tr><td>artichoke</td><td>àrtichōke</td><td>artichoke</td><td>àrtichōke</td><td>n. a thistlelike plant cultivated for its edible flower head</td></tr>
-<tr><td>arugula</td><td>arūgūlå</td><td>arugula</td><td>arūgūlå</td><td>n. a plant used in salads</td></tr>
-<tr><td>arum</td><td>arům</td><td>arum</td><td>arům</td><td>n. starch resembling sago that is obtained from cuckoopint root<br>n. any plant of the family Araceae; small flowers on a spadix surrounded by a spathe</td></tr>
-<tr><td>aryan</td><td>àrẏån</td><td>aryan</td><td>àrẏån</td><td>n. a member of the Indo-Iranian branch of the Indo-European family<br>a. relating to the Indo-Iranian peoples</td></tr>
-<tr><td>arytenoid</td><td>arẏtēnoid</td><td>arytenoid</td><td>arẏtēnoid</td><td>n. either of two cartilages at the back of the larynx to which vocal folds are attached</td></tr>
+<tr><td>arugula</td><td>arūgūlå</td><td>arug-ul-a</td><td>arūg-ūl-å</td><td>n. a plant used in salads</td></tr>
+<tr><td>aryan</td><td>àrẏån</td><td>ary-an</td><td>àrẏ-ån</td><td>n. a member of the Indo-Iranian branch of the Indo-European family<br>a. relating to the Indo-Iranian peoples</td></tr>
+<tr><td>arytenoid</td><td>arẏtēnoid</td><td>aryten-oid</td><td>arẏtēn-oid</td><td>n. either of two cartilages at the back of the larynx to which vocal folds are attached</td></tr>
 <tr><td>as</td><td>aṡ</td><td>as</td><td>aṡ</td><td>adv. to the same degree or extent<br>prep. in the role of; functioning as<br>conj. during the time that; in the same way that; because</td></tr>
 <tr><td>Asia</td><td>Āsiå</td><td>Asi-a</td><td>Āsi-å</td><td>n. the largest continent</td></tr>
 <tr><td>Asian</td><td>Āsiån</td><td>Asi-an</td><td>Āsi-ån</td><td>n. a native or inhabitant of Asia<br>a. relating to Asia</td></tr>
+<tr><td>asiatic</td><td>ās̃iatic</td><td>asi-at-ic</td><td>ās̃i-at-ic</td><td>n. a native or inhabitant of Asia<br>a. of or relating to Asia or its peoples</td></tr>
 <tr><td>Asians</td><td>Āsiånṡ</td><td>Asi-an-s</td><td>Āsi-ån-ṡ</td><td></td></tr>
+<tr><td>australasian</td><td>ãustrålāṡiån</td><td>austr-al-asi-an</td><td>ãustr-ål-āṡi-ån</td><td>n. a native or inhabitant of Australasia<br>a. of or relating to Australasia</td></tr>
+<tr><td>amerasian</td><td>ame̊rāṡiån</td><td>a-mer-asi-an</td><td>a-me̊r-āṡi-ån</td><td>n. a person of American and Asian descent</td></tr>
+<tr><td>ascites</td><td>åscītēṡ</td><td>asc-ites</td><td>åsc-ītēṡ</td><td>n. accumulation of serous fluid in peritoneal cavity</td></tr>
 <tr><td>ascetic</td><td>åscetic</td><td>ascet-ic</td><td>åscet-ic</td><td>a. practicing strict self-denial<br>n. a person who practices self-denial</td></tr>
 <tr><td>asceticism</td><td>åsceticiṡm</td><td>ascet-ic-ism</td><td>åscet-ic-iṡm</td><td>n. rigorous self-denial and active self-restraint</td></tr>
-<tr><td>ascites</td><td>åscītēṡ</td><td>ascites</td><td>åscītēṡ</td><td>n. accumulation of serous fluid in peritoneal cavity</td></tr>
 <tr><td>ascot</td><td>ascot</td><td>ascot</td><td>ascot</td><td>n. a cravat with wide square ends; secured with an ornamental pin</td></tr>
-<tr><td>emasculate</td><td>ėmascūlāte</td><td>em-ascul-ate</td><td>ėm-ascūl-āte</td><td>v. deprive of strength or vigor<br>v. remove the testicles of a male animal</td></tr>
-<tr><td>emasculated</td><td>ėmascūlātėd</td><td>em-ascul-at-ed</td><td>ėm-ascūl-āt-ėd</td><td>a. deprived of strength or vigor<br>a. (of a male animal) having the testicles removed</td></tr>
-<tr><td>emasculation</td><td>ėmascūlātio̊n</td><td>em-ascul-at-ion</td><td>ėm-ascūl-āt-io̊n</td><td>n. loss of power and masculinity</td></tr>
 <tr><td>ash</td><td>ash</td><td>ash</td><td>ash</td><td>n. the powder left after something has burned<br>n. a type of tree</td></tr>
 <tr><td>ashen</td><td>ashe̊n</td><td>ash-en</td><td>ash-e̊n</td><td>a. anemic looking from illness or emotion</td></tr>
 <tr><td>ashes</td><td>ashėṡ</td><td>ash-es</td><td>ash-ėṡ</td><td></td></tr>
 <tr><td>ashtray</td><td>ashtrāy</td><td>ash-tray</td><td>ash-trāy</td><td>n. a receptacle for the ash from smokers&#x27; cigars or cigarettes</td></tr>
 <tr><td>ashy</td><td>ashẏ</td><td>ash-y</td><td>ash-ẏ</td><td>a. of a light grey</td></tr>
 <tr><td>ashtrays</td><td>ashtrāyṡ</td><td>ash-tray-s</td><td>ash-trāy-ṡ</td><td></td></tr>
+<tr><td>ashkenazi</td><td>ashke̊nàzi</td><td>ashkenaz-i</td><td>ashke̊nàz-i</td><td>n. a Jew of eastern European or German descent</td></tr>
 <tr><td>ashkenazic</td><td>ashke̊nazic</td><td>ashkenaz-ic</td><td>ashke̊naz-ic</td><td>a. of or relating to Jewish settlers in central and eastern Europe</td></tr>
-<tr><td>ashkenazi</td><td>ashke̊nàzi</td><td>ashkenazi</td><td>ashke̊nàzi</td><td>n. a Jew of eastern European or German descent</td></tr>
-<tr><td>ashram</td><td>ashram</td><td>ashram</td><td>ashram</td><td>n. a place of religious retreat modeled after the Indian ashram<br>n. (India) a place of religious retreat for Hindus</td></tr>
-<tr><td>asiatic</td><td>ās̃iatic</td><td>asi-at-ic</td><td>ās̃i-at-ic</td><td>n. a native or inhabitant of Asia<br>a. of or relating to Asia or its peoples</td></tr>
 <tr><td>asia</td><td>āsiå</td><td></td><td></td><td>n. the largest continent</td></tr>
-<tr><td>amerasian</td><td>ame̊rāṡiån</td><td>amer-asi-an</td><td>ame̊r-āṡi-ån</td><td>n. a person of American and Asian descent</td></tr>
-<tr><td>australasian</td><td>ãustrålāṡiån</td><td>austral-asi-an</td><td>ãustrål-āṡi-ån</td><td>n. a native or inhabitant of Australasia<br>a. of or relating to Australasia</td></tr>
 <tr><td>asian</td><td>ās̃iån</td><td></td><td></td><td>n. a native or inhabitant of Asia<br>a. relating to Asia</td></tr>
-<tr><td>asinine</td><td>asinīne</td><td>as-inine</td><td>as-inīne</td><td>a. devoid of intelligence</td></tr>
+<tr><td>asinine</td><td>asinīne</td><td>asin-ine</td><td>asin-īne</td><td>a. devoid of intelligence</td></tr>
 <tr><td>ask</td><td>àsk</td><td>ask</td><td>àsk</td><td>v. to put a question to; to request; to invite</td></tr>
 <tr><td>asked</td><td>ask𝕖ḋ</td><td>ask-ed</td><td>ask-𝕖ḋ</td><td></td></tr>
 <tr><td>asking</td><td>àsking</td><td>ask-ing</td><td>àsk-ing</td><td>n. the verbal act of requesting</td></tr>
 <tr><td>asks</td><td>asks</td><td>ask-s</td><td>ask-s</td><td></td></tr>
 <tr><td>unasked</td><td>ûnàsk𝕖ḋ</td><td>un-ask-ed</td><td>ûn-àsk-𝕖ḋ</td><td>a. not asked for; voluntary</td></tr>
 <tr><td>askance</td><td>åskance</td><td>askance</td><td>åskance</td><td>adv. with a sideways glance; with suspicion or disapproval</td></tr>
-<tr><td>askari</td><td>askàri</td><td>askari</td><td>askàri</td><td>n. (in East Africa) a soldier, police officer, or guard</td></tr>
-<tr><td>aspartame</td><td>åspàrtāme</td><td>aspartame</td><td>åspàrtāme</td><td>n. an artificial sweetener used as a sugar substitute</td></tr>
-<tr><td>aspen</td><td>aspe̊n</td><td>aspen</td><td>aspe̊n</td><td>n. a tree with leaves that tremble in the slightest wind</td></tr>
+<tr><td>askari</td><td>askàri</td><td>askar-i</td><td>askàr-i</td><td>n. (in East Africa) a soldier, police officer, or guard</td></tr>
+<tr><td>aspen</td><td>aspe̊n</td><td>asp-en</td><td>asp-e̊n</td><td>n. a tree with leaves that tremble in the slightest wind</td></tr>
+<tr><td>aspic</td><td>aspic</td><td>asp-ic</td><td>asp-ic</td><td>n. savory jelly based on fish or meat stock used as a mold for meats or vegetables</td></tr>
+<tr><td>asparagus</td><td>åsparågůs</td><td>asparag-us</td><td>åsparåg-ůs</td><td>n. a plant whose young shoots are eaten as a vegetable</td></tr>
+<tr><td>aspartame</td><td>åspàrtāme</td><td>aspart-ame</td><td>åspàrt-āme</td><td>n. an artificial sweetener used as a sugar substitute</td></tr>
 <tr><td>asperity</td><td>åsperitẏ</td><td>as-per-ity</td><td>ås-per-itẏ</td><td>n. something hard to endure<br>n. harshness of manner</td></tr>
-<tr><td>aspersion</td><td>åspe̊rsio̊n</td><td>as-pers-ion</td><td>ås-pe̊rs-io̊n</td><td>n. a disparaging remark<br>n. an abusive attack on a person&#x27;s character or good name</td></tr>
-<tr><td>exasperate</td><td>eẋaspe̊rāte</td><td>ex-asper-ate</td><td>eẋ-aspe̊r-āte</td><td>v. make furious<br>v. make worse</td></tr>
-<tr><td>exasperated</td><td>eẋaspe̊rātėd</td><td>ex-asper-at-ed</td><td>eẋ-aspe̊r-āt-ėd</td><td>a. greatly annoyed; out of patience</td></tr>
-<tr><td>exasperating</td><td>eẋaspe̊rāting</td><td>ex-asper-at-ing</td><td>eẋ-aspe̊r-āt-ing</td><td>a. extremely annoying or displeasing</td></tr>
-<tr><td>exasperation</td><td>eẋaspe̊rātio̊n</td><td>ex-asper-at-ion</td><td>eẋ-aspe̊r-āt-io̊n</td><td>n. actions that cause great irritation (or even anger)</td></tr>
-<tr><td>aspergillosis</td><td>åspe̊rgillōsis</td><td>aspergill-osis</td><td>åspe̊rgill-ōsis</td><td>n. an infection caused by a fungus of the genus Aspergillus</td></tr>
-<tr><td>aspic</td><td>aspic</td><td>aspic</td><td>aspic</td><td>n. savory jelly based on fish or meat stock used as a mold for meats or vegetables</td></tr>
-<tr><td>aspirin</td><td>asp𝕚rin</td><td>aspirin</td><td>asp𝕚rin</td><td>n. a drug used to reduce pain and fever</td></tr>
-<tr><td>aspirins</td><td>aspirinṡ</td><td>aspirin-s</td><td>aspirin-ṡ</td><td></td></tr>
+<tr><td>exasperate</td><td>eẋaspe̊rāte</td><td>ex-as-per-ate</td><td>eẋ-as-pe̊r-āte</td><td>v. make furious<br>v. make worse</td></tr>
+<tr><td>exasperated</td><td>eẋaspe̊rātėd</td><td>ex-as-per-at-ed</td><td>eẋ-as-pe̊r-āt-ėd</td><td>a. greatly annoyed; out of patience</td></tr>
+<tr><td>exasperating</td><td>eẋaspe̊rāting</td><td>ex-as-per-at-ing</td><td>eẋ-as-pe̊r-āt-ing</td><td>a. extremely annoying or displeasing</td></tr>
+<tr><td>exasperation</td><td>eẋaspe̊rātio̊n</td><td>ex-as-per-at-ion</td><td>eẋ-as-pe̊r-āt-io̊n</td><td>n. actions that cause great irritation (or even anger)</td></tr>
+<tr><td>aspergillosis</td><td>åspe̊rgillōsis</td><td>asperg-ill-osis</td><td>åspe̊rg-ill-ōsis</td><td>n. an infection caused by a fungus of the genus Aspergillus</td></tr>
 <tr><td>ass</td><td>ass</td><td>ass</td><td>ass</td><td>n. a donkey<br>n. a foolish person</td></tr>
 <tr><td>asses</td><td>assėṡ</td><td>ass-es</td><td>ass-ėṡ</td><td></td></tr>
 <tr><td>assay</td><td>åssāy</td><td>assay</td><td>åssāy</td><td>n. an analysis of the composition of some substance<br>v. to analyze the composition of</td></tr>
 <tr><td>assayer</td><td>åssāye̊r</td><td>assay-er</td><td>åssāy-e̊r</td><td>n. an analyst who assays metals</td></tr>
 <tr><td>bioassay</td><td>bīōåssāy</td><td>bio-assay</td><td>bīō-åssāy</td><td>n. appraisal of biological activity by testing its effect on an organism</td></tr>
-<tr><td>immunoassay</td><td>immūnōassāy</td><td>immun-o-assay</td><td>immūn-ō-assāy</td><td>n. identification of a substance (especially a protein) by its action as an antigen</td></tr>
-<tr><td>asset</td><td>asset</td><td>asset</td><td>asset</td><td>n. a useful or valuable quality<br>n. property owned by a person or company</td></tr>
+<tr><td>immunoassay</td><td>immūnōassāy</td><td>im-mun-o-assay</td><td>im-mūn-ō-assāy</td><td>n. identification of a substance (especially a protein) by its action as an antigen</td></tr>
 <tr><td>assyrian</td><td>åssẏriån</td><td>assyri-an</td><td>åssẏri-ån</td><td>n. a native or inhabitant of Assyria<br>a. of or relating to Assyria or its people or culture</td></tr>
+<tr><td>aster</td><td>aste̊r</td><td>ast-er</td><td>ast-e̊r</td><td>n. a plant with showy daisylike flowers</td></tr>
+<tr><td>asterisk</td><td>aste̊risk</td><td>ast-er-isk</td><td>ast-e̊r-isk</td><td>n. a star-shaped character *</td></tr>
+<tr><td>asterism</td><td>aste̊riṡm</td><td>ast-er-ism</td><td>ast-e̊r-iṡm</td><td>n. a cluster of stars or a small constellation</td></tr>
+<tr><td>asteroid</td><td>aste̊roid</td><td>ast-er-oid</td><td>ast-e̊r-oid</td><td>n. a small rocky body orbiting the sun</td></tr>
+<tr><td>asteroidal</td><td>aste̊roidål</td><td>ast-er-oid-al</td><td>ast-e̊r-oid-ål</td><td>a. of or relating to or resembling an asteroid</td></tr>
 <tr><td>disaster</td><td>diṡàste̊r</td><td>dis-ast-er</td><td>diṡ-àst-e̊r</td><td>n. a sudden event causing great damage or suffering</td></tr>
 <tr><td>disastrous</td><td>diṡàstro̊us</td><td>dis-astr-ous</td><td>diṡ-àstr-o̊us</td><td>a. causing great damage or suffering</td></tr>
 <tr><td>disastrously</td><td>diṡàstro̊uslẏ</td><td>dis-astr-ous-ly</td><td>diṡ-àstr-o̊us-lẏ</td><td>adv. in a disastrous manner</td></tr>
 <tr><td>disasters</td><td>diṡàste̊rṡ</td><td>dis-ast-er-s</td><td>diṡ-àst-e̊r-ṡ</td><td></td></tr>
-<tr><td>aster</td><td>aste̊r</td><td>aster</td><td>aste̊r</td><td>n. a plant with showy daisylike flowers</td></tr>
-<tr><td>asterisk</td><td>aste̊risk</td><td>aster-isk</td><td>aste̊r-isk</td><td>n. a star-shaped character *</td></tr>
-<tr><td>asterism</td><td>aste̊riṡm</td><td>aster-ism</td><td>aste̊r-iṡm</td><td>n. a cluster of stars or a small constellation</td></tr>
-<tr><td>asteroid</td><td>aste̊roid</td><td>aster-oid</td><td>aste̊r-oid</td><td>n. a small rocky body orbiting the sun</td></tr>
-<tr><td>asteroidal</td><td>aste̊roidål</td><td>aster-oid-al</td><td>aste̊r-oid-ål</td><td>a. of or relating to or resembling an asteroid</td></tr>
-<tr><td>neurasthenic</td><td>neūrasthenic</td><td>neur-asthen-ic</td><td>neūr-asthen-ic</td><td>n. a person suffering a nervous breakdown<br>a. of or relating to or suffering from neurasthenia</td></tr>
-<tr><td>asthma</td><td>as𝕥𝕙må</td><td>asthma</td><td>as𝕥𝕙må</td><td>n. a respiratory condition causing difficulty in breathing</td></tr>
-<tr><td>asthmatic</td><td>as𝕥𝕙matic</td><td>asthmat-ic</td><td>as𝕥𝕙mat-ic</td><td>n. a person suffering from asthma<br>a. relating to breathing with a whistling sound</td></tr>
-<tr><td>astilbe</td><td>åstilbe</td><td>astilbe</td><td>åstilbe</td><td>n. a plant of the genus Astilbe with compound leaves and panicles of tiny flowers</td></tr>
+<tr><td>asthma</td><td>as𝕥𝕙må</td><td>asthm-a</td><td>as𝕥𝕙m-å</td><td>n. a respiratory condition causing difficulty in breathing</td></tr>
+<tr><td>asthmatic</td><td>as𝕥𝕙matic</td><td>asthm-at-ic</td><td>as𝕥𝕙m-at-ic</td><td>n. a person suffering from asthma<br>a. relating to breathing with a whistling sound</td></tr>
 <tr><td>astral</td><td>astrål</td><td>astr-al</td><td>astr-ål</td><td>a. relating to or resembling stars</td></tr>
 <tr><td>astronaut</td><td>astro̊nãut</td><td>astr-o-naut</td><td>astr-o̊-nãut</td><td>n. a person who travels in space</td></tr>
-<tr><td>astronautics</td><td>astro̊nãutics</td><td>astr-o-naut-ics</td><td>astr-o̊-nãut-ics</td><td>n. the theory and practice of navigation through air or space</td></tr>
+<tr><td>astronomer</td><td>åstrono̊me̊r</td><td>astr-o-nom-er</td><td>åstr-o-no̊m-e̊r</td><td>n. a person who studies astronomy</td></tr>
+<tr><td>astrometric</td><td>astrōmetric</td><td>astr-o-metr-ic</td><td>astr-ō-metr-ic</td><td>a. of or relating to astrometry</td></tr>
 <tr><td>astronauts</td><td>astro̊nãuts</td><td>astr-o-naut-s</td><td>astr-o̊-nãut-s</td><td></td></tr>
+<tr><td>astrometry</td><td>astrome̊trẏ</td><td>astr-o-metr-y</td><td>astr-o-me̊tr-ẏ</td><td>n. the branch of astronomy that measures the position and motion of celestial bodies</td></tr>
 <tr><td>astronomy</td><td>åstrono̊mẏ</td><td>astr-o-nom-y</td><td>åstr-o-no̊m-ẏ</td><td>n. the scientific study of the stars and planets</td></tr>
 <tr><td>astronautical</td><td>astro̊nãuticål</td><td>astr-o-naut-ic-al</td><td>astr-o̊-nãut-ic-ål</td><td>a. of or belonging to astronauts or the science of astronautics</td></tr>
-<tr><td>zoroastrian</td><td>zorōastriån</td><td>zoro-astr-ian</td><td>zorō-astr-iån</td><td>n. a follower of Zoroastrianism<br>a. of or relating to Zoroastrianism</td></tr>
+<tr><td>astronomical</td><td>åstro̊nomicål</td><td>astr-o-nom-ic-al</td><td>åstr-o̊-nom-ic-ål</td><td>a. relating to astronomy<br>a. extremely large</td></tr>
+<tr><td>astronautics</td><td>astro̊nãutics</td><td>astr-o-naut-ic-s</td><td>astr-o̊-nãut-ic-s</td><td>n. the theory and practice of navigation through air or space</td></tr>
+<tr><td>astronomically</td><td>åstro̊nomicållẏ</td><td>astr-o-nom-ic-al-ly</td><td>åstr-o̊-nom-ic-ål-lẏ</td><td>adv. enormously</td></tr>
 <tr><td>archaeoastronomy</td><td>àrc𝕙aēōåstrono̊mẏ</td><td>archae-o-astr-o-nom-y</td><td>àrc𝕙aē-ō-åstr-o-no̊m-ẏ</td><td></td></tr>
-<tr><td>astragalus</td><td>astrågalůs</td><td>astragalus</td><td>astrågalůs</td><td>n. a large genus of herbs or shrubs of north temperate regions; family Leguminosae</td></tr>
-<tr><td>catastrophe</td><td>cåtastro̊phė</td><td>cat-astrophe</td><td>cåt-astro̊phė</td><td>n. a sudden disaster or great misfortune</td></tr>
-<tr><td>catastrophic</td><td>catåstrophic</td><td>cat-astroph-ic</td><td>cat-åstroph-ic</td><td>a. extremely harmful; causing great damage</td></tr>
-<tr><td>catastrophically</td><td>catåstrophicållẏ</td><td>cat-astroph-ic-al-ly</td><td>cat-åstroph-ic-ål-lẏ</td><td>adv. with disastrous consequences</td></tr>
+<tr><td>astragalus</td><td>astrågalůs</td><td>astragal-us</td><td>astrågal-ůs</td><td>n. a large genus of herbs or shrubs of north temperate regions; family Leguminosae</td></tr>
 <tr><td>astute</td><td>åstūte</td><td>astu-te</td><td>åstū-te</td><td>a. marked by practical hardheaded intelligence</td></tr>
 <tr><td>astutely</td><td>åstūt𝕖lẏ</td><td>astu-te-ly</td><td>åstū-t𝕖-lẏ</td><td>adv. in a shrewd manner</td></tr>
 <tr><td>astuteness</td><td>åstūt𝕖nėss</td><td>astu-te-ness</td><td>åstū-t𝕖-nėss</td><td>n. the intellectual ability to penetrate deeply into ideas</td></tr>
 <tr><td>at</td><td>at</td><td>at</td><td>at</td><td>prep. expressing location or time; indicating a point in space or time</td></tr>
 <tr><td>atavism</td><td>atåviṡm</td><td>atav-ism</td><td>atåv-iṡm</td><td>n. a reappearance of an earlier characteristic</td></tr>
 <tr><td>atavistic</td><td>atåvistic</td><td>atav-ist-ic</td><td>atåv-ist-ic</td><td>a. characteristic of an atavist</td></tr>
-<tr><td>ate</td><td>āte</td><td>ate</td><td>āte</td><td>v. past tense of &quot;eat&quot;</td></tr>
-<tr><td>philatelist</td><td>philatėlist</td><td>phil-atel-ist</td><td>phil-atėl-ist</td><td>n. a person who collects stamps</td></tr>
-<tr><td>philately</td><td>philate̊lẏ</td><td>phil-atel-y</td><td>phil-ate̊l-ẏ</td><td>n. the collecting of stamps</td></tr>
-<tr><td>atelier</td><td>ate̊lièr</td><td>atelier</td><td>ate̊lièr</td><td>n. a studio especially for an artist or designer</td></tr>
+<tr><td>atelier</td><td>ate̊lièr</td><td>atel-ier</td><td>ate̊l-ièr</td><td>n. a studio especially for an artist or designer</td></tr>
 <tr><td>athenian</td><td>athēniån</td><td>athen-ian</td><td>athēn-iån</td><td>a. of or relating to Athens or its people<br>n. a native or resident of Athens</td></tr>
-<tr><td>Athens</td><td>Athėnṡ</td><td>Athens</td><td>Athėnṡ</td><td>n. the capital city of Greece</td></tr>
+<tr><td>Athens</td><td>Athėnṡ</td><td>Athen-s</td><td>Athėn-ṡ</td><td>n. the capital city of Greece</td></tr>
 <tr><td>athlete</td><td>athlėte</td><td>athl-ete</td><td>athl-ėte</td><td>n. a person who is proficient in sports and other forms of physical exercise</td></tr>
-<tr><td>athletic</td><td>athletic</td><td>athlet-ic</td><td>athlet-ic</td><td>a. relating to or befitting athletics or athletes<br>a. having a sturdy and well proportioned body</td></tr>
-<tr><td>athleticism</td><td>athleticiṡm</td><td>athlet-ic-ism</td><td>athlet-ic-iṡm</td><td>n. the practice of engaging in athletic activities</td></tr>
+<tr><td>athletic</td><td>athletic</td><td>athl-et-ic</td><td>athl-et-ic</td><td>a. relating to or befitting athletics or athletes<br>a. having a sturdy and well proportioned body</td></tr>
 <tr><td>athletes</td><td>athlēt𝕖s</td><td>athl-ete-s</td><td>athl-ēt𝕖-s</td><td></td></tr>
-<tr><td>athletics</td><td>athletics</td><td>athlet-ic-s</td><td>athlet-ic-s</td><td>n. participation in sports events</td></tr>
-<tr><td>athletically</td><td>athleticållẏ</td><td>athlet-ic-al-ly</td><td>athlet-ic-ål-lẏ</td><td>adv. in an athletic manner</td></tr>
+<tr><td>athleticism</td><td>athleticiṡm</td><td>athl-et-ic-ism</td><td>athl-et-ic-iṡm</td><td>n. the practice of engaging in athletic activities</td></tr>
+<tr><td>athletics</td><td>athletics</td><td>athl-et-ic-s</td><td>athl-et-ic-s</td><td>n. participation in sports events</td></tr>
+<tr><td>athletically</td><td>athleticållẏ</td><td>athl-et-ic-al-ly</td><td>athl-et-ic-ål-lẏ</td><td>adv. in an athletic manner</td></tr>
 <tr><td>biathlon</td><td>bīåthlon</td><td>bi-athl-on</td><td>bī-åthl-on</td><td>n. an athletic contest combining cross-country skiing and rifle shooting</td></tr>
 <tr><td>decathlete</td><td>dėcathlēte</td><td>dec-athl-ete</td><td>dėc-athl-ēte</td><td>n. an athlete who competes in a decathlon</td></tr>
 <tr><td>decathlon</td><td>dėcathlo̊n</td><td>dec-athl-on</td><td>dėc-athl-o̊n</td><td>n. an athletic contest consisting of ten different events</td></tr>
 <tr><td>heptathlon</td><td>heptathlo̊n</td><td>hept-athl-on</td><td>hept-athl-o̊n</td><td>n. an athletic contest consisting of seven different events</td></tr>
-<tr><td>nonathlete</td><td>nonathlēte</td><td>non-athlete</td><td>non-athlēte</td><td>n. a person who is not an athlete</td></tr>
+<tr><td>nonathlete</td><td>nonathlēte</td><td>non-athl-ete</td><td>non-athl-ēte</td><td>n. a person who is not an athlete</td></tr>
 <tr><td>pentathlon</td><td>pentathlo̊n</td><td>pent-athl-on</td><td>pent-athl-o̊n</td><td>n. an athletic contest consisting of five different events</td></tr>
+<tr><td>triathlete</td><td>trīåthlēte</td><td>tri-athl-ete</td><td>trī-åthl-ēte</td><td>n. one who competes in triathlons</td></tr>
 <tr><td>triathlon</td><td>trīathlo̊n</td><td>tri-athl-on</td><td>trī-athl-o̊n</td><td>n. an athletic contest consisting of three events</td></tr>
-<tr><td>atlantean</td><td>åtlantėån</td><td>atlant-ean</td><td>åtlant-ėån</td><td>a. of or relating to Atlantis or its people</td></tr>
+<tr><td>Atlanta</td><td>Åtlantå</td><td>At-lant-a</td><td>Åt-lant-å</td><td>n. the capital city of Georgia, USA</td></tr>
+<tr><td>atlantean</td><td>åtlantėån</td><td>at-lant-ean</td><td>åt-lant-ėån</td><td>a. of or relating to Atlantis or its people</td></tr>
 <tr><td>Atlantic</td><td>Åtlantic</td><td>At-lant-ic</td><td>Åt-lant-ic</td><td>a. relating to the Atlantic Ocean<br>n. the Atlantic Ocean</td></tr>
-<tr><td>transatlantic</td><td>tranṡåtlantic</td><td>trans-atlant-ic</td><td>tranṡ-åtlant-ic</td><td>a. crossing the Atlantic Ocean</td></tr>
-<tr><td>Atlanta</td><td>Åtlantå</td><td>Atlanta</td><td>Åtlantå</td><td>n. the capital city of Georgia, USA</td></tr>
+<tr><td>transatlantic</td><td>tranṡåtlantic</td><td>trans-at-lant-ic</td><td>tranṡ-åt-lant-ic</td><td>a. crossing the Atlantic Ocean</td></tr>
 <tr><td>atlantic</td><td>åtlantic</td><td></td><td></td><td>a. relating to the Atlantic Ocean<br>n. the Atlantic Ocean</td></tr>
 <tr><td>atlas</td><td>atlås</td><td>atlas</td><td>atlås</td><td>n. a book of maps</td></tr>
 <tr><td>atlatl</td><td>atlatl</td><td>atlatl</td><td>atlatl</td><td>n. a device used to throw spears or darts with greater force and distance</td></tr>
@@ -1408,24 +1365,20 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>ATMs</td><td>ĀTMṡ</td><td>ATM-s</td><td>ĀTM-ṡ</td><td></td></tr>
 <tr><td>atman</td><td>atmån</td><td>atman</td><td>atmån</td><td>n. the individual soul or essence in Hindu philosophy</td></tr>
 <tr><td>atoll</td><td>atoll</td><td>atoll</td><td>atoll</td><td>n. an island consisting of a circular coral reef surrounding a lagoon</td></tr>
-<tr><td>atomized</td><td>ato̊mīz𝕖d</td><td>atom-iz-ed</td><td>ato̊m-īz-𝕖d</td><td>v. break up into small particles<br>v. spray very finely</td></tr>
-<tr><td>atomization</td><td>ato̊mīzātio̊n</td><td>atom-iz-at-ion</td><td>ato̊m-īz-āt-io̊n</td><td>n. the process of reducing to fine particles</td></tr>
-<tr><td>atorvastatin</td><td>atorvaståtin</td><td>atorvastatin</td><td>atorvaståtin</td><td>n. an oral drug (Lipitor) effective in lowering triglycerides and LDL cholesterol</td></tr>
-<tr><td>atrabilious</td><td>atråbilio̊us</td><td>atr-abil-ious</td><td>atr-åbil-io̊us</td><td>a. gloomy; irritable; melancholy</td></tr>
-<tr><td>atrazine</td><td>atrāzĩne</td><td>atrazine</td><td>atrāzĩne</td><td>n. a synthetic compound widely used as an agricultural herbicide</td></tr>
+<tr><td>atrabilious</td><td>atråbilio̊us</td><td>atr-a-bil-ious</td><td>atr-å-bil-io̊us</td><td>a. gloomy; irritable; melancholy</td></tr>
+<tr><td>atrazine</td><td>atrāzĩne</td><td>atraz-ine</td><td>atrāz-ĩne</td><td>n. a synthetic compound widely used as an agricultural herbicide</td></tr>
 <tr><td>atrial</td><td>ātriål</td><td>atri-al</td><td>ātri-ål</td><td>a. of or relating to a cavity or chamber, especially an upper heart chamber</td></tr>
 <tr><td>atrium</td><td>ātriům</td><td>atri-um</td><td>ātri-ům</td><td>n. a central hall; an upper chamber of the heart</td></tr>
 <tr><td>atrocious</td><td>åtrōcio̊us</td><td>atroc-ious</td><td>åtrōc-io̊us</td><td>a. shockingly brutal or cruel</td></tr>
 <tr><td>atrocity</td><td>åtrocitẏ</td><td>atroc-ity</td><td>åtroc-itẏ</td><td>n. the quality of being shockingly cruel and inhumane<br>n. an act of atrocious cruelty</td></tr>
 <tr><td>atrociously</td><td>åtrōcio̊uslẏ</td><td>atroc-ious-ly</td><td>åtrōc-io̊us-lẏ</td><td>adv. in a terrible manner</td></tr>
-<tr><td>atropine</td><td>atro̊pīne</td><td>atropine</td><td>atro̊pīne</td><td>n. a poisonous alkaloid used in medicine to dilate the pupils</td></tr>
 <tr><td>attar</td><td>åttàr</td><td>attar</td><td>åttàr</td><td>n. essential oil or perfume obtained from flowers</td></tr>
-<tr><td>attic</td><td>attic</td><td>attic</td><td>attic</td><td>n. a space or room immediately below the roof of a building</td></tr>
+<tr><td>attic</td><td>attic</td><td>att-ic</td><td>att-ic</td><td>n. a space or room immediately below the roof of a building</td></tr>
 <tr><td>attitude</td><td>attitūde</td><td>att-itude</td><td>att-itūde</td><td>n. a settled way of thinking or feeling<br>n. a physical posture</td></tr>
-<tr><td>attics</td><td>attics</td><td>attic-s</td><td>attic-s</td><td></td></tr>
+<tr><td>attitudinal</td><td>attitūdinål</td><td>att-itudin-al</td><td>att-itūdin-ål</td><td>a. of or relating to attitudes</td></tr>
+<tr><td>attics</td><td>attics</td><td>att-ic-s</td><td>att-ic-s</td><td></td></tr>
 <tr><td>attitudes</td><td>attitūd𝕖ṡ</td><td>att-itude-s</td><td>att-itūd𝕖-ṡ</td><td></td></tr>
-<tr><td>attaboy</td><td>åttaboẏ</td><td>attaboy</td><td>åttaboẏ</td><td>int. an exclamation of encouragement or approval</td></tr>
-<tr><td>Atticus</td><td>Atticůs</td><td>Atticus</td><td>Atticůs</td><td>n. a male given name</td></tr>
+<tr><td>Atticus</td><td>Atticůs</td><td>Att-ic-us</td><td>Att-ic-ůs</td><td>n. a male given name</td></tr>
 <tr><td>attn</td><td>attn</td><td>attn</td><td>attn</td><td>n. abbreviation for attention</td></tr>
 <tr><td>auburn</td><td>ãubůrn</td><td>auburn</td><td>ãubůrn</td><td>a. (of hair) colored a moderate reddish-brown</td></tr>
 <tr><td>auberge</td><td>ãube̊rge</td><td>auberge</td><td>ãube̊rge</td><td>n. a small inn or hostel, especially in France</td></tr>
@@ -1433,29 +1386,33 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>auction</td><td>ãuctio̊n</td><td>auc-tion</td><td>ãuc-tio̊n</td><td>n. the public sale of something to the highest bidder<br>v. sell at an auction</td></tr>
 <tr><td>auctioneer</td><td>ãuctio̊nēer</td><td>auc-tion-eer</td><td>ãuc-tio̊n-ēer</td><td>n. an agent who conducts an auction</td></tr>
 <tr><td>auctions</td><td>ãuctio̊nṡ</td><td>auc-tion-s</td><td>ãuc-tio̊n-ṡ</td><td></td></tr>
-<tr><td>Auckland</td><td>Ãucklånd</td><td>Auckland</td><td>Ãucklånd</td><td>n. a city in New Zealand</td></tr>
-<tr><td>audio</td><td>ãudiō</td><td>audio</td><td>ãudiō</td><td>n. sound, especially recorded or transmitted sound<br>a. relating to sound that is recorded or broadcast</td></tr>
+<tr><td>Auckland</td><td>Ãucklånd</td><td>Auck-land</td><td>Ãuck-lånd</td><td>n. a city in New Zealand</td></tr>
 <tr><td>audience</td><td>ãudie̊nce</td><td>audi-ence</td><td>ãudi-e̊nce</td><td>n. the people who gather to watch or listen to a performance<br>n. the readers or viewers of a work</td></tr>
 <tr><td>audible</td><td>ãudible</td><td>aud-ible</td><td>ãud-ible</td><td>a. heard or perceptible by the ear</td></tr>
+<tr><td>audit</td><td>ãudit</td><td>aud-it</td><td>ãud-it</td><td>n. an official examination of financial accounts<br>v. to examine carefully for accuracy<br>v. to attend a course without receiving credit</td></tr>
+<tr><td>audio</td><td>ãudiō</td><td>audi-o</td><td>ãudi-ō</td><td>n. sound, especially recorded or transmitted sound<br>a. relating to sound that is recorded or broadcast</td></tr>
+<tr><td>audited</td><td>ãuditėd</td><td>aud-it-ed</td><td>ãud-it-ėd</td><td>v. examine carefully for accuracy with the intent of verification</td></tr>
 <tr><td>audacious</td><td>ãudācio̊us</td><td>aud-ac-ious</td><td>ãud-āc-io̊us</td><td>a. invulnerable to fear or intimidation<br>a. disposed to venture or take risks</td></tr>
 <tr><td>audacity</td><td>ãudacitẏ</td><td>aud-ac-ity</td><td>ãud-ac-itẏ</td><td>n. fearless daring<br>n. aggressive boldness or unmitigated effrontery</td></tr>
-<tr><td>audibility</td><td>ãudi̊bilitẏ</td><td>aud-ibil-ity</td><td>ãud-i̊bil-itẏ</td><td>n. quality or fact or degree of being audible or perceptible by the ear</td></tr>
+<tr><td>audibility</td><td>ãudi̊bilitẏ</td><td>aud-ib-ility</td><td>ãud-i̊b-ilitẏ</td><td>n. quality or fact or degree of being audible or perceptible by the ear</td></tr>
+<tr><td>auditing</td><td>ãuditing</td><td>aud-it-ing</td><td>ãud-it-ing</td><td>n. the examination of financial records</td></tr>
+<tr><td>audition</td><td>ãuditio̊n</td><td>aud-it-ion</td><td>ãud-it-io̊n</td><td>n. a test of the suitability of a performer<br>v. perform in order to get a role</td></tr>
 <tr><td>audibly</td><td>ãudiblẏ</td><td>aud-ib-ly</td><td>ãud-ib-lẏ</td><td>adv. in an audible manner</td></tr>
+<tr><td>auditor</td><td>ãudito̊r</td><td>aud-it-or</td><td>ãud-it-o̊r</td><td>n. a person who officially examines financial records</td></tr>
+<tr><td>auditory</td><td>ãudito̊rẏ</td><td>aud-it-ory</td><td>ãud-it-o̊rẏ</td><td>a. relating to hearing</td></tr>
+<tr><td>audiophile</td><td>ãudiōphīle</td><td>audi-o-phile</td><td>ãudi-ō-phīle</td><td>n. a person who is enthusiastic about high-fidelity sound reproduction</td></tr>
 <tr><td>audiences</td><td>ãudie̊ncėṡ</td><td>audi-ence-s</td><td>ãudi-e̊ncė-ṡ</td><td></td></tr>
+<tr><td>auditioned</td><td>ãuditio̊n𝕖d</td><td>aud-it-ion-ed</td><td>ãud-it-io̊n-𝕖d</td><td></td></tr>
+<tr><td>auditioning</td><td>ãuditio̊ning</td><td>aud-it-ion-ing</td><td>ãud-it-io̊n-ing</td><td></td></tr>
+<tr><td>audiologic</td><td>ãudiōlogic</td><td>audi-o-log-ic</td><td>ãudi-ō-log-ic</td><td>a. of or relating to audiology</td></tr>
+<tr><td>audiologist</td><td>ãudiōlo̊gist</td><td>audi-o-log-ist</td><td>ãudi-ō-lo̊g-ist</td><td>n. a specialist in the study of hearing and hearing disorders</td></tr>
+<tr><td>auditorium</td><td>ãuditoriům</td><td>aud-it-or-ium</td><td>ãud-it-or-iům</td><td>n. the area of a theater or concert hall where the audience sits</td></tr>
 <tr><td>audaciously</td><td>ãudācio̊uslẏ</td><td>aud-ac-ious-ly</td><td>ãud-āc-io̊us-lẏ</td><td>adv. in an audacious manner</td></tr>
+<tr><td>auditions</td><td>ãuditio̊nṡ</td><td>aud-it-ion-s</td><td>ãud-it-io̊n-ṡ</td><td></td></tr>
+<tr><td>audiology</td><td>ãudiōlo̊gẏ</td><td>audi-o-log-y</td><td>ãudi-ō-lo̊g-ẏ</td><td>n. the measurement of hearing</td></tr>
+<tr><td>audiological</td><td>ãudiōlogicål</td><td>audi-o-log-ic-al</td><td>ãudi-ō-log-ic-ål</td><td>a. of or relating to audiology</td></tr>
 <tr><td>inaudible</td><td>inãudible</td><td>in-aud-ible</td><td>in-ãud-ible</td><td>a. impossible to hear</td></tr>
 <tr><td>inaudibly</td><td>inãudiblẏ</td><td>in-aud-ib-ly</td><td>in-ãud-ib-lẏ</td><td>adv. in an inaudible manner</td></tr>
-<tr><td>audiophile</td><td>ãudiōphīle</td><td>audio-phile</td><td>ãudiō-phīle</td><td>n. a person who is enthusiastic about high-fidelity sound reproduction</td></tr>
-<tr><td>audit</td><td>ãudit</td><td>audit</td><td>ãudit</td><td>n. an official examination of financial accounts<br>v. to examine carefully for accuracy<br>v. to attend a course without receiving credit</td></tr>
-<tr><td>audited</td><td>ãuditėd</td><td>audit-ed</td><td>ãudit-ėd</td><td>v. examine carefully for accuracy with the intent of verification</td></tr>
-<tr><td>auditing</td><td>ãuditing</td><td>audit-ing</td><td>ãudit-ing</td><td>n. the examination of financial records</td></tr>
-<tr><td>audition</td><td>ãuditio̊n</td><td>audit-ion</td><td>ãudit-io̊n</td><td>n. a test of the suitability of a performer<br>v. perform in order to get a role</td></tr>
-<tr><td>auditor</td><td>ãudito̊r</td><td>audit-or</td><td>ãudit-o̊r</td><td>n. a person who officially examines financial records</td></tr>
-<tr><td>auditorium</td><td>ãuditoriům</td><td>audit-orium</td><td>ãudit-oriům</td><td>n. the area of a theater or concert hall where the audience sits</td></tr>
-<tr><td>auditory</td><td>ãudito̊rẏ</td><td>audit-ory</td><td>ãudit-o̊rẏ</td><td>a. relating to hearing</td></tr>
-<tr><td>auditioned</td><td>ãuditio̊n𝕖d</td><td>audit-ion-ed</td><td>ãudit-io̊n-𝕖d</td><td></td></tr>
-<tr><td>auditioning</td><td>ãuditio̊ning</td><td>audit-ion-ing</td><td>ãudit-io̊n-ing</td><td></td></tr>
-<tr><td>auditions</td><td>ãuditio̊nṡ</td><td>audit-ion-s</td><td>ãudit-io̊n-ṡ</td><td></td></tr>
 <tr><td>augment</td><td>ãugment</td><td>aug-ment</td><td>ãug-ment</td><td>v. to make something greater in size or amount</td></tr>
 <tr><td>augmented</td><td>ãugmentėd</td><td>aug-ment-ed</td><td>ãug-ment-ėd</td><td>a. made greater in amount or strength</td></tr>
 <tr><td>augmentation</td><td>ãugmentātio̊n</td><td>aug-ment-at-ion</td><td>ãug-ment-āt-io̊n</td><td>n. the act of augmenting</td></tr>
@@ -1467,8 +1424,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>inaugurate</td><td>inãugūrāte</td><td>in-augur-ate</td><td>in-ãugūr-āte</td><td>v. to begin or introduce formally</td></tr>
 <tr><td>inauguration</td><td>inãugůrātio̊n</td><td>in-augur-at-ion</td><td>in-ãugůr-āt-io̊n</td><td>n. the act of starting a new operation or practice<br>n. the ceremonial induction into a position</td></tr>
 <tr><td>augustan</td><td>ãugûstån</td><td>august-an</td><td>ãugûst-ån</td><td>a. relating to Augustus or his reign</td></tr>
+<tr><td>augustinian</td><td>ãugůstiniån</td><td>august-in-ian</td><td>ãugůst-in-iån</td><td>a. of or relating to Saint Augustine or his teachings<br>n. a member of an Augustinian order</td></tr>
 <tr><td>august</td><td>ãugůst</td><td></td><td></td><td>n. the eighth month of the year<br>a. profoundly honored; majestic</td></tr>
-<tr><td>augustinian</td><td>ãugůstiniån</td><td>augustin-ian</td><td>ãugůstin-iån</td><td>a. of or relating to Saint Augustine or his teachings<br>n. a member of an Augustinian order</td></tr>
 <tr><td>aunt</td><td>àunt</td><td>aunt</td><td>àunt</td><td>n. the sister of one&#x27;s parent; wife of one&#x27;s uncle</td></tr>
 <tr><td>auntie</td><td>àuntie</td><td>aunt-ie</td><td>àunt-ie</td><td>n. the sister of your father or mother; the wife of your uncle</td></tr>
 <tr><td>aunts</td><td>àunts</td><td>aunt-s</td><td>àunt-s</td><td></td></tr>
@@ -1477,6 +1434,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>auric</td><td>ãuric</td><td>aur-ic</td><td>ãur-ic</td><td>a. of or containing gold</td></tr>
 <tr><td>aurally</td><td>ãurållẏ</td><td>aur-al-ly</td><td>ãur-ål-lẏ</td><td>adv. with regard to sound or the ear</td></tr>
 <tr><td>auricle</td><td>ãuricle</td><td>aur-ic-le</td><td>ãur-ic-le</td><td>n. a small conical pouch projecting from the upper front part of each atrium</td></tr>
+<tr><td>aureole</td><td>ãurėōle</td><td>aur-e-ole</td><td>ãur-ė-ōle</td><td>n. the outermost region of the sun&#x27;s atmosphere; visible as a halo during a solar eclipse</td></tr>
+<tr><td>aureus</td><td>ãurėůs</td><td>aur-e-us</td><td>ãur-ė-ůs</td><td>n. a gold coin of ancient Rome</td></tr>
 <tr><td>auricular</td><td>ãuricūlår</td><td>aur-ic-ul-ar</td><td>ãur-ic-ūl-år</td><td>a. relating to or shaped like the ear</td></tr>
 <tr><td>binaural</td><td>bīnãurål</td><td>bin-aur-al</td><td>bīn-ãur-ål</td><td>a. relating to or having or hearing with two ears</td></tr>
 <tr><td>interaural</td><td>inte̊rãurål</td><td>inter-aur-al</td><td>inte̊r-ãur-ål</td><td>a. occurring between or involving both ears</td></tr>
@@ -1484,118 +1443,94 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>postauricular</td><td>pōstãuricūlår</td><td>post-aur-ic-ul-ar</td><td>pōst-ãur-ic-ūl-år</td><td>a. located behind the auricle of the ear</td></tr>
 <tr><td>preauricular</td><td>prēãuricūlår</td><td>pre-aur-ic-ul-ar</td><td>prē-ãur-ic-ūl-år</td><td>a. situated in front of the auricle of the ear</td></tr>
 <tr><td>aura</td><td>ãurå</td><td>aura</td><td>ãurå</td><td>n. a distinctive atmosphere or quality surrounding a person<br>n. an indication of radiant light drawn around the head of a saint</td></tr>
-<tr><td>aureole</td><td>ãurėōle</td><td>aureol-e</td><td>ãurėōl-e</td><td>n. the outermost region of the sun&#x27;s atmosphere; visible as a halo during a solar eclipse</td></tr>
-<tr><td>aureus</td><td>ãurėůs</td><td>aureus</td><td>ãurėůs</td><td>n. a gold coin of ancient Rome</td></tr>
-<tr><td>aurochs</td><td>ãuroc𝕙ṡ</td><td>aurochs</td><td>ãuroc𝕙ṡ</td><td>n. an extinct species of large wild cattle</td></tr>
+<tr><td>aurora</td><td>åurorå</td><td>auror-a</td><td>åuror-å</td><td>n. bands of light caused by charged solar particles along the earth&#x27;s magnetic field</td></tr>
 <tr><td>auroral</td><td>åurorål</td><td>auror-al</td><td>åuror-ål</td><td>a. of or relating to the atmospheric phenomenon auroras<br>a. characteristic of the dawn</td></tr>
-<tr><td>aurora</td><td>åurorå</td><td>aurora</td><td>åurorå</td><td>n. bands of light caused by charged solar particles along the earth&#x27;s magnetic field</td></tr>
 <tr><td>auscultation</td><td>ãuscůltātio̊n</td><td>auscult-at-ion</td><td>ãuscůlt-āt-io̊n</td><td>n. listening to sounds within the body (usually with a stethoscope)</td></tr>
-<tr><td>auspice</td><td>ãuspice</td><td>auspice</td><td>ãuspice</td><td>n. a favorable omen</td></tr>
-<tr><td>auspicious</td><td>ãuspicio̊us</td><td>auspici-ous</td><td>ãuspici-o̊us</td><td>a. auguring favorable circumstances and good luck</td></tr>
-<tr><td>auspices</td><td>ãuspicėṡ</td><td>auspice-s</td><td>ãuspicė-ṡ</td><td>n. support, protection, or patronage</td></tr>
-<tr><td>auspiciously</td><td>ãuspicio̊uslẏ</td><td>auspici-ous-ly</td><td>ãuspici-o̊us-lẏ</td><td>adv. in an auspicious manner</td></tr>
-<tr><td>inauspicious</td><td>inãuspicio̊us</td><td>in-auspici-ous</td><td>in-ãuspici-o̊us</td><td>a. not auspicious; boding ill</td></tr>
 <tr><td>austere</td><td>ãustēre</td><td>austere</td><td>ãustēre</td><td>a. severely simple and plain<br>a. strict or stern in manner</td></tr>
 <tr><td>austerity</td><td>ãusteritẏ</td><td>auster-ity</td><td>ãuster-itẏ</td><td>n. the condition of living without luxury or comfort</td></tr>
 <tr><td>austerely</td><td>ãustēr𝕖lẏ</td><td>austere-ly</td><td>ãustēr𝕖-lẏ</td><td>adv. in an austere fashion</td></tr>
 <tr><td>austral</td><td>ãustrål</td><td>austr-al</td><td>ãustr-ål</td><td>n. the basic unit of money in Argentina; equal to 100 centavos<br>a. of the south or coming from the south</td></tr>
-<tr><td>australopithecine</td><td>ãustrålopithecĩne</td><td>australopithecin-e</td><td>ãustrålopithecĩn-e</td><td>n. an extinct humanlike bipedal primate with small brain, from 1 to 4 million years ago</td></tr>
+<tr><td>australopithecine</td><td>ãustrålopithecĩne</td><td>austr-al-o-pithec-ine</td><td>ãustr-ål-o-pithec-ĩne</td><td>n. an extinct humanlike bipedal primate with small brain, from 1 to 4 million years ago</td></tr>
 <tr><td>australia</td><td>ãustrāliå</td><td></td><td></td><td>n. a country and continent in the Southern Hemisphere</td></tr>
 <tr><td>australian</td><td>ãustrāliån</td><td></td><td></td><td>a. of or relating to Australia or its people<br>n. a native or inhabitant of Australia</td></tr>
 <tr><td>austrian</td><td>ãustriån</td><td>austri-an</td><td>ãustri-ån</td><td>a. of or relating to Austria<br>n. a native or inhabitant of Austria</td></tr>
+<tr><td>auteur</td><td>ãuteūr</td><td>aut-eur</td><td>ãut-eūr</td><td>n. a filmmaker who has a personal style and keeps creative control over his or her works</td></tr>
 <tr><td>autism</td><td>ãutiṡm</td><td>aut-ism</td><td>ãut-iṡm</td><td>n. a developmental disorder that affects communication and behavior</td></tr>
+<tr><td>auteurist</td><td>ãuteūrist</td><td>aut-eur-ist</td><td>ãut-eūr-ist</td><td>a. of or relating to auteurism in film</td></tr>
 <tr><td>autistic</td><td>ãutistic</td><td>aut-ist-ic</td><td>ãut-ist-ic</td><td>a. characteristic of or affected with autism</td></tr>
-<tr><td>autarkic</td><td>ãutàrkic</td><td>autark-ic</td><td>ãutàrk-ic</td><td>a. of countries; not relying on imports</td></tr>
-<tr><td>auteur</td><td>ãuteūr</td><td>auteur</td><td>ãuteūr</td><td>n. a filmmaker who has a personal style and keeps creative control over his or her works</td></tr>
-<tr><td>auteurist</td><td>ãuteūrist</td><td>auteur-ist</td><td>ãuteūr-ist</td><td>a. of or relating to auteurism in film</td></tr>
-<tr><td>authorise</td><td>ãutho̊rīṡe</td><td>author-ise</td><td>ãutho̊r-īṡe</td><td>vt. to give official permission for something</td></tr>
 <tr><td>author</td><td>ãutho̊r</td><td>auth-or</td><td>ãuth-o̊r</td><td>n. a writer of a book, article, or document</td></tr>
-<tr><td>authorial</td><td>ãuthoriål</td><td>author-i-al</td><td>ãuthor-i-ål</td><td>a. of or by or typical of an author</td></tr>
-<tr><td>authorized</td><td>ãutho̊rīz𝕖d</td><td>author-iz-ed</td><td>ãutho̊r-īz-𝕖d</td><td>a. endowed with authority</td></tr>
 <tr><td>authentic</td><td>ãuthentic</td><td>auth-ent-ic</td><td>ãuth-ent-ic</td><td>a. of undisputed origin and not a copy; genuine</td></tr>
-<tr><td>authoritative</td><td>ãuthoritåtive</td><td>author-itat-ive</td><td>ãuthor-itåt-ive</td><td>a. commanding and self-confident; recognized as being reliable</td></tr>
-<tr><td>authorities</td><td>ãuthoriti𝕖ṡ</td><td>author-it-ies</td><td>ãuthor-it-i𝕖ṡ</td><td>n. the people who have power in a country or organization</td></tr>
-<tr><td>authorizing</td><td>ãutho̊rīzing</td><td>author-iz-ing</td><td>ãutho̊r-īz-ing</td><td>v. grant authorization or clearance for</td></tr>
+<tr><td>authorise</td><td>ãutho̊rīṡe</td><td>auth-or-ise</td><td>ãuth-o̊r-īṡe</td><td>vt. to give official permission for something</td></tr>
 <tr><td>authority</td><td>ãuthoritẏ</td><td>auth-or-ity</td><td>ãuth-or-itẏ</td><td>n. the power or right to give orders or make decisions<br>n. a person with extensive knowledge in a particular field</td></tr>
 <tr><td>authorize</td><td>ãutho̊rīze</td><td>auth-or-ize</td><td>ãuth-o̊r-īze</td><td>v. to give official permission for something</td></tr>
 <tr><td>authors</td><td>ãutho̊rṡ</td><td>auth-or-s</td><td>ãuth-o̊r-ṡ</td><td></td></tr>
 <tr><td>authorship</td><td>ãutho̊rship</td><td>auth-or-ship</td><td>ãuth-o̊r-ship</td><td>n. the act of initiating a new idea or theory or writing</td></tr>
 <tr><td>authenticate</td><td>ãuthenticāte</td><td>auth-ent-ic-ate</td><td>ãuth-ent-ic-āte</td><td>v. to establish the authenticity of something</td></tr>
-<tr><td>authoritarian</td><td>ãuthoritāriån</td><td>author-it-ar-ian</td><td>ãuthor-it-ār-iån</td><td>a. favoring strict obedience to authority</td></tr>
-<tr><td>authorization</td><td>ãutho̊rīzātio̊n</td><td>author-iz-at-ion</td><td>ãutho̊r-īz-āt-io̊n</td><td>n. the act of conferring legality or sanction or formal warrant</td></tr>
+<tr><td>authorial</td><td>ãuthoriål</td><td>auth-or-i-al</td><td>ãuth-or-i-ål</td><td>a. of or by or typical of an author</td></tr>
+<tr><td>authorized</td><td>ãutho̊rīz𝕖d</td><td>auth-or-iz-ed</td><td>ãuth-o̊r-īz-𝕖d</td><td>a. endowed with authority</td></tr>
 <tr><td>authenticity</td><td>ãuthe̊nticitẏ</td><td>auth-ent-ic-ity</td><td>ãuth-e̊nt-ic-itẏ</td><td>n. undisputed credibility</td></tr>
-<tr><td>authoritatively</td><td>ãuthoritåtiv𝕖lẏ</td><td>author-itat-ive-ly</td><td>ãuthor-itåt-iv𝕖-lẏ</td><td>adv. in an authoritative and magisterial manner</td></tr>
+<tr><td>authorizing</td><td>ãutho̊rīzing</td><td>auth-or-iz-ing</td><td>ãuth-o̊r-īz-ing</td><td>v. grant authorization or clearance for</td></tr>
 <tr><td>authenticated</td><td>ãuthenticātėd</td><td>auth-ent-ic-at-ed</td><td>ãuth-ent-ic-āt-ėd</td><td>v. establish the authenticity of something<br>a. established as genuine</td></tr>
+<tr><td>authorities</td><td>ãuthoriti𝕖ṡ</td><td>auth-or-it-i-es</td><td>ãuth-or-it-i-𝕖ṡ</td><td>n. the people who have power in a country or organization</td></tr>
 <tr><td>authentication</td><td>ãuthenticātio̊n</td><td>auth-ent-ic-at-ion</td><td>ãuth-ent-ic-āt-io̊n</td><td>n. validating the authenticity of something or someone</td></tr>
-<tr><td>authoritarianism</td><td>ãuthoritāriåniṡm</td><td>author-it-ar-ian-ism</td><td>ãuthor-it-ār-iån-iṡm</td><td>n. a form of government with an absolute dictator not restricted by law</td></tr>
+<tr><td>authoritarian</td><td>ãuthoritāriån</td><td>auth-or-it-ar-ian</td><td>ãuth-or-it-ār-iån</td><td>a. favoring strict obedience to authority</td></tr>
+<tr><td>authoritative</td><td>ãuthoritåtive</td><td>auth-or-it-at-ive</td><td>ãuth-or-it-åt-ive</td><td>a. commanding and self-confident; recognized as being reliable</td></tr>
+<tr><td>authorization</td><td>ãutho̊rīzātio̊n</td><td>auth-or-iz-at-ion</td><td>ãuth-o̊r-īz-āt-io̊n</td><td>n. the act of conferring legality or sanction or formal warrant</td></tr>
 <tr><td>authentically</td><td>ãuthenticållẏ</td><td>auth-ent-ic-al-ly</td><td>ãuth-ent-ic-ål-lẏ</td><td>adv. genuinely; with authority</td></tr>
+<tr><td>authoritarianism</td><td>ãuthoritāriåniṡm</td><td>auth-or-it-ar-ian-ism</td><td>ãuth-or-it-ār-iån-iṡm</td><td>n. a form of government with an absolute dictator not restricted by law</td></tr>
+<tr><td>authoritatively</td><td>ãuthoritåtiv𝕖lẏ</td><td>auth-or-it-at-ive-ly</td><td>ãuth-or-it-åt-iv𝕖-lẏ</td><td>adv. in an authoritative and magisterial manner</td></tr>
 <tr><td>inauthentic</td><td>inãuthentic</td><td>in-auth-ent-ic</td><td>in-ãuth-ent-ic</td><td>a. intended to deceive</td></tr>
 <tr><td>inauthenticity</td><td>inãuthe̊nticitẏ</td><td>in-auth-ent-ic-ity</td><td>in-ãuth-e̊nt-ic-itẏ</td><td>n. the quality of being inauthentic or not genuine</td></tr>
 <tr><td>reauthorize</td><td>rēãutho̊rīze</td><td>re-auth-or-ize</td><td>rē-ãuth-o̊r-īze</td><td>v. authorize anew; give new or renewed authority to</td></tr>
 <tr><td>reauthorization</td><td>rēãutho̊rīzātio̊n</td><td>re-auth-or-iz-at-ion</td><td>rē-ãuth-o̊r-īz-āt-io̊n</td><td>n. the act of authorizing again</td></tr>
 <tr><td>unauthorized</td><td>ûnãutho̊rīz𝕖d</td><td>un-auth-or-iz-ed</td><td>ûn-ãuth-o̊r-īz-𝕖d</td><td>a. not having official permission</td></tr>
 <tr><td>auto</td><td>ãutō</td><td>auto</td><td>ãutō</td><td>n. a motor vehicle with four wheels; usually propelled by an internal combustion engine</td></tr>
-<tr><td>autoantibody</td><td>ãutōantibodẏ</td><td>auto-antibody</td><td>ãutō-antibodẏ</td><td>n. an antibody acting against the tissues of the organism that produces it</td></tr>
 <tr><td>autobahn</td><td>ãutōbà𝕙n</td><td>auto-bahn</td><td>ãutō-bà𝕙n</td><td>n. an expressway in a German-speaking country</td></tr>
-<tr><td>autobiographer</td><td>ãutōbīogråphe̊r</td><td>auto-biographer</td><td>ãutō-bīogråphe̊r</td><td>n. someone who writes their own biography</td></tr>
-<tr><td>autobiography</td><td>ãutōbīogråphẏ</td><td>auto-biography</td><td>ãutō-bīogråphẏ</td><td>n. a book about a person&#x27;s life written by that person</td></tr>
-<tr><td>autoclave</td><td>ãutōclāve</td><td>auto-clave</td><td>ãutō-clāve</td><td>n. a device for heating above boiling point; used to sterilize surgical instruments</td></tr>
-<tr><td>autocrat</td><td>ãutōcrat</td><td>auto-crat</td><td>ãutō-crat</td><td>n. a cruel and oppressive dictator</td></tr>
-<tr><td>autoerotic</td><td>ãutōėrotic</td><td>auto-erotic</td><td>ãutō-ėrotic</td><td>a. sexually satisfying yourself</td></tr>
-<tr><td>autograph</td><td>ãuto̊graph</td><td>auto-graph</td><td>ãuto̊-graph</td><td>n. a person&#x27;s own signature or handwriting<br>vt. to sign one&#x27;s name on</td></tr>
-<tr><td>autoguider</td><td>ãutōguīde̊r</td><td>auto-guider</td><td>ãutō-guīde̊r</td><td>n. an automatic device for guiding a telescope</td></tr>
-<tr><td>autoimmune</td><td>ãutōimmūne</td><td>auto-immune</td><td>ãutō-immūne</td><td>a. relating to the immune response against substances normally present in the body</td></tr>
-<tr><td>autoimmunity</td><td>ãutōimmūnitẏ</td><td>auto-immunity</td><td>ãutō-immūnitẏ</td><td>n. production of antibodies against the tissues of one&#x27;s own body</td></tr>
-<tr><td>autoloader</td><td>ãutōlōade̊r</td><td>auto-loader</td><td>ãutō-lōade̊r</td><td>n. a mechanism that automatically loads something</td></tr>
-<tr><td>automaker</td><td>ãuto̊māke̊r</td><td>auto-maker</td><td>ãuto̊-māke̊r</td><td>n. a business engaged in the manufacture of automobiles</td></tr>
 <tr><td>automat</td><td>ãuto̊mat</td><td>auto-mat</td><td>ãuto̊-mat</td><td>n. a vending machine from which you can get food<br>n. a cafeteria where food is served from machines</td></tr>
-<tr><td>autoregressive</td><td>ãutōrėgressive</td><td>auto-regressive</td><td>ãutō-rėgressive</td><td>a. of or relating to a statistical model that uses past values to predict future values</td></tr>
 <tr><td>autos</td><td>ãutōṡ</td><td>auto-s</td><td>ãutō-ṡ</td><td></td></tr>
 <tr><td>automate</td><td>ãuto̊māte</td><td>auto-m-ate</td><td>ãuto̊-m-āte</td><td>v. make automatic or control or operate automatically</td></tr>
+<tr><td>automaker</td><td>ãuto̊māke̊r</td><td>auto-mak-er</td><td>ãuto̊-māk-e̊r</td><td>n. a business engaged in the manufacture of automobiles</td></tr>
 <tr><td>autoworker</td><td>ãutōwo̊rke̊r</td><td>auto-work-er</td><td>ãutō-wo̊rk-e̊r</td><td>n. a worker in the automobile industry</td></tr>
-<tr><td>autographing</td><td>ãuto̊graphing</td><td>auto-graph-ing</td><td>ãuto̊-graph-ing</td><td></td></tr>
 <tr><td>automatic</td><td>ãuto̊matic</td><td>auto-mat-ic</td><td>ãuto̊-mat-ic</td><td>a. working by itself without human control<br>a. done without conscious thought</td></tr>
 <tr><td>automation</td><td>ãuto̊mātio̊n</td><td>auto-mat-ion</td><td>ãuto̊-māt-io̊n</td><td>n. the use of machines to do work that was previously done by people</td></tr>
+<tr><td>automatism</td><td>ãuto̊måtiṡm</td><td>auto-mat-ism</td><td>ãuto̊-måt-iṡm</td><td>n. any reaction that occurs automatically without conscious thought</td></tr>
 <tr><td>automobile</td><td>ãuto̊mōbĩle</td><td>auto-mob-ile</td><td>ãuto̊-mōb-ĩle</td><td>n. a road vehicle powered by an engine, typically with four wheels</td></tr>
 <tr><td>automotive</td><td>ãutōmōtive</td><td>auto-mot-ive</td><td>ãutō-mōt-ive</td><td>a. of or relating to motor vehicles</td></tr>
-<tr><td>autographs</td><td>ãuto̊graphṡ</td><td>auto-graph-s</td><td>ãuto̊-graph-ṡ</td><td></td></tr>
-<tr><td>autonomy</td><td>ãutono̊mẏ</td><td>auto-nom-y</td><td>ãuto-no̊m-ẏ</td><td>n. the right or condition of self-government<br>n. personal independence</td></tr>
+<tr><td>automaton</td><td>ãutomåto̊n</td><td>auto-mat-on</td><td>ãuto-måt-o̊n</td><td>n. a mechanism that can move automatically; someone who acts in a mechanical way</td></tr>
+<tr><td>automated</td><td>ãuto̊mātėd</td><td>auto-m-at-ed</td><td>ãuto̊-m-āt-ėd</td><td>a. operated by automation</td></tr>
 <tr><td>automaticity</td><td>ãuto̊måticitẏ</td><td>auto-mat-ic-ity</td><td>ãuto̊-måt-ic-itẏ</td><td>n. the ability to perform actions without conscious thought</td></tr>
-<tr><td>autocorrelation</td><td>ãutōcorrėlātio̊n</td><td>auto-cor-re-lat-ion</td><td>ãutō-cor-rė-lāt-io̊n</td><td>n. the correlation of a signal with a delayed copy of itself</td></tr>
 <tr><td>automatically</td><td>ãuto̊maticållẏ</td><td>auto-mat-ic-al-ly</td><td>ãuto̊-mat-ic-ål-lẏ</td><td>adv. without conscious thought; in a mechanical way</td></tr>
 <tr><td>semiautomatic</td><td>semiãuto̊matic</td><td>semi-auto-mat-ic</td><td>semi-ãuto̊-mat-ic</td><td>a. partially automatic</td></tr>
 <tr><td>autumn</td><td>ãutůmn</td><td>autumn</td><td>ãutůmn</td><td>n the season when the leaves fall from the trees</td></tr>
 <tr><td>autumnal</td><td>ãutûmnål</td><td>autumn-al</td><td>ãutûmn-ål</td><td>a. of or characteristic of autumn</td></tr>
+<tr><td>auxin</td><td>ãuxin</td><td>aux-in</td><td>ãux-in</td><td>n. a plant hormone that regulates growth</td></tr>
 <tr><td>auxiliary</td><td>ãuxiliåry</td><td>aux-i-li-ary</td><td>ãux-i-li-åry</td><td>a. providing additional or supporting help<br>n. a helper or backup</td></tr>
-<tr><td>auxin</td><td>ãuxin</td><td>auxin</td><td>ãuxin</td><td>n. a plant hormone that regulates growth</td></tr>
 <tr><td>avalanche</td><td>avålanċhe</td><td>avalanche</td><td>avålanċhe</td><td>n. a slide of large masses of snow and ice down a mountain<br>v. gather into a huge mass and roll down</td></tr>
 <tr><td>avant</td><td>åvànt</td><td>avant</td><td>åvànt</td><td>a. relating to experimental or innovative art</td></tr>
-<tr><td>avarice</td><td>avårice</td><td>avarice</td><td>avårice</td><td>n. extreme greed; insatiable desire for wealth, personified as one of the deadly sins</td></tr>
-<tr><td>avaricious</td><td>avåricio̊us</td><td>avaricious</td><td>avåricio̊us</td><td>a. immoderately desirous of acquiring wealth</td></tr>
-<tr><td>avatar</td><td>avåtàr</td><td>avatar</td><td>avåtàr</td><td>n. the manifestation of a Hindu deity in human or superhuman or animal form</td></tr>
-<tr><td>averaging</td><td>ave̊rȧging</td><td>aver-ag-ing</td><td>ave̊r-ȧg-ing</td><td>n. the process of calculating an average</td></tr>
+<tr><td>avarice</td><td>avårice</td><td>avar-ice</td><td>avår-ice</td><td>n. extreme greed; insatiable desire for wealth, personified as one of the deadly sins</td></tr>
+<tr><td>avaricious</td><td>avåricio̊us</td><td>avar-ic-ious</td><td>avår-ic-io̊us</td><td>a. immoderately desirous of acquiring wealth</td></tr>
 <tr><td>avian</td><td>āviån</td><td>avi-an</td><td>āvi-ån</td><td>a. relating to birds</td></tr>
 <tr><td>aviary</td><td>āviårẏ</td><td>avi-ary</td><td>āvi-årẏ</td><td>n. a building where birds are kept</td></tr>
 <tr><td>aviate</td><td>āviāte</td><td>avi-ate</td><td>āvi-āte</td><td>v. to fly an aircraft</td></tr>
-<tr><td>avionics</td><td>āvionics</td><td>avion-ics</td><td>āvion-ics</td><td>n. electronic systems and devices for aviation and astronautics</td></tr>
 <tr><td>aviation</td><td>āviātio̊n</td><td>avi-at-ion</td><td>āvi-āt-io̊n</td><td>n. the operation of aircraft</td></tr>
 <tr><td>aviator</td><td>āviāto̊r</td><td>avi-at-or</td><td>āvi-āt-o̊r</td><td>n. someone who operates an aircraft</td></tr>
+<tr><td>avionics</td><td>āvionics</td><td>avi-on-ic-s</td><td>āvi-on-ic-s</td><td>n. electronic systems and devices for aviation and astronautics</td></tr>
 <tr><td>avid</td><td>avid</td><td>avid</td><td>avid</td><td>a. (often followed by &#x27;for&#x27;) ardently or excessively desirous</td></tr>
 <tr><td>avidity</td><td>aviditẏ</td><td>avid-ity</td><td>avid-itẏ</td><td>n. a positive feeling of wanting to push ahead with something</td></tr>
 <tr><td>avidly</td><td>avidlẏ</td><td>avid-ly</td><td>avid-lẏ</td><td>adv. in an avid manner</td></tr>
-<tr><td>avocado</td><td>avo̊càdō</td><td>avocado</td><td>avo̊càdō</td><td>n. a pear-shaped tropical fruit with green skin and yellow pulp</td></tr>
-<tr><td>avulsion</td><td>avûlsio̊n</td><td>avuls-ion</td><td>avûls-io̊n</td><td>n. a forcible tearing or surgical separation of one body part from another</td></tr>
-<tr><td>avuncular</td><td>avûncūlår</td><td>avuncul-ar</td><td>avûncūl-år</td><td>a. resembling a uncle in kindness or indulgence<br>a. being or relating to an uncle</td></tr>
+<tr><td>avocado</td><td>avo̊càdō</td><td>avoc-ad-o</td><td>avo̊c-àd-ō</td><td>n. a pear-shaped tropical fruit with green skin and yellow pulp</td></tr>
+<tr><td>avuncular</td><td>avûncūlår</td><td>avunc-ul-ar</td><td>avûnc-ūl-år</td><td>a. resembling a uncle in kindness or indulgence<br>a. being or relating to an uncle</td></tr>
 <tr><td>aw</td><td>ãw</td><td>aw</td><td>ãw</td><td>int. used to express mild protest, disappointment, or sympathy</td></tr>
-<tr><td>awed</td><td>ãw𝕖d</td><td>aw-ed</td><td>ãw-𝕖d</td><td>a. inspired by a feeling of fearful wonderment or reverence</td></tr>
 <tr><td>awful</td><td>ãwfůl</td><td>aw-ful</td><td>ãw-fůl</td><td>a. very bad, unpleasant, or shocking</td></tr>
 <tr><td>awfuller</td><td>ãwfůlle̊r</td><td>aw-full-er</td><td>ãw-fůll-e̊r</td><td></td></tr>
 <tr><td>awfullest</td><td>ãwfůllėst</td><td>aw-full-est</td><td>ãw-fůll-ėst</td><td></td></tr>
 <tr><td>awfully</td><td>ãwfůllẏ</td><td>aw-ful-ly</td><td>ãw-fůl-lẏ</td><td>adv. used as intensifiers; very</td></tr>
 <tr><td>awfulness</td><td>ãwfůlnėss</td><td>aw-ful-ness</td><td>ãw-fůl-nėss</td><td>n. a quality of extreme unpleasantness</td></tr>
-<tr><td>reawaken</td><td>rēåwāke̊n</td><td>re-awaken</td><td>rē-åwāke̊n</td><td>v. to awaken once again</td></tr>
 <tr><td>awe</td><td>ãwe</td><td>awe</td><td>ãwe</td><td>n. a feeling of respect mixed with fear and wonder<br>v. to inspire awe in</td></tr>
+<tr><td>awed</td><td>ãw𝕖d</td><td>aw-ed</td><td>ãw-𝕖d</td><td>a. inspired by a feeling of fearful wonderment or reverence</td></tr>
+<tr><td>awe-struck</td><td></td><td>awe-struck</td><td></td><td>a. filled with a feeling of awe</td></tr>
 <tr><td>awesome</td><td>ãw𝕖sôme</td><td>awe-some</td><td>ãw𝕖-sôme</td><td>a. inspiring awe, admiration, or wonder</td></tr>
+<tr><td>awestruck</td><td>ãw𝕖strûck</td><td>awe-struck</td><td>ãw𝕖-strûck</td><td>a. filled with wonder and respect</td></tr>
 <tr><td>awesomely</td><td>ãw𝕖sôm𝕖lẏ</td><td>awe-some-ly</td><td>ãw𝕖-sôm𝕖-lẏ</td><td>adv. in an awesome manner; in a way that inspires awe</td></tr>
 <tr><td>overawe</td><td>ōve̊rãwe</td><td>over-awe</td><td>ōve̊r-ãwe</td><td>v. subdue, restrain, or overcome by affecting with a feeling of awe</td></tr>
 <tr><td>awkward</td><td>ãwkwård</td><td>awk-ward</td><td>ãwk-wård</td><td>a. lacking skill or grace<br>a. causing difficulty or embarrassment</td></tr>
@@ -1607,6 +1542,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>awning</td><td>ãwning</td><td>awn-ing</td><td>ãwn-ing</td><td>n. a canopy made of canvas to shelter people or things from rain or sun</td></tr>
 <tr><td>aww</td><td></td><td>aww</td><td></td><td>int. used to express affection, sympathy, or endearment</td></tr>
 <tr><td>ax</td><td>ax</td><td>ax</td><td>ax</td><td>n. a tool with a heavy bladed head mounted on a handle<br>vt. to cut with an ax; to eliminate drastically</td></tr>
+<tr><td>axe</td><td>axe</td><td>axe</td><td>axe</td><td>n. a tool with a heavy bladed head<br>vt. to cut with an axe; to reduce drastically</td></tr>
 <tr><td>axion</td><td>axion</td><td>ax-ion</td><td>ax-ion</td><td>n. a hypothetical elementary particle postulated in quantum chromodynamics</td></tr>
 <tr><td>axis</td><td>axis</td><td>ax-is</td><td>ax-is</td><td>n. a straight line about which a body rotates</td></tr>
 <tr><td>axle</td><td>axle</td><td>ax-le</td><td>ax-le</td><td>n. a shaft on which a wheel rotates</td></tr>
@@ -1615,29 +1551,29 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>axonal</td><td>axonål</td><td>ax-on-al</td><td>ax-on-ål</td><td>a. of or relating to or resembling an axon</td></tr>
 <tr><td>axially</td><td>axiållẏ</td><td>ax-i-al-ly</td><td>ax-i-ål-lẏ</td><td>adv. with respect to an axis</td></tr>
 <tr><td>biaxial</td><td>bīaxiål</td><td>bi-ax-i-al</td><td>bī-ax-i-ål</td><td>a. having two axes</td></tr>
+<tr><td>coaxial</td><td>cōaxiål</td><td>co-ax-i-al</td><td>cō-ax-i-ål</td><td>a. having a common axis</td></tr>
 <tr><td>transaxle</td><td>transaxle</td><td>trans-ax-le</td><td>trans-ax-le</td><td>n. a unit combining the transmission and axle of a motor vehicle</td></tr>
 <tr><td>uniaxial</td><td>ūniaxiål</td><td>uni-ax-i-al</td><td>ūni-ax-i-ål</td><td>a. having only one axis</td></tr>
-<tr><td>y-axis</td><td>y-axis</td><td>y-axis</td><td>y-axis</td><td>n. the vertical axis on a graph</td></tr>
-<tr><td>axe</td><td>axe</td><td>axe</td><td>axe</td><td>n. a tool with a heavy bladed head<br>vt. to cut with an axe; to reduce drastically</td></tr>
+<tr><td>y-axis</td><td>y-axis</td><td>y-ax-is</td><td>y-ax-is</td><td>n. the vertical axis on a graph</td></tr>
 <tr><td>axel</td><td>axe̊l</td><td>axel</td><td>axe̊l</td><td>n. a jump in figure skating with one and a half turns in the air</td></tr>
-<tr><td>axiom</td><td>axio̊m</td><td>axiom</td><td>axio̊m</td><td>n. a proposition whose truth is assumed to be self-evident and not susceptible of proof</td></tr>
-<tr><td>axiomatic</td><td>axio̊matic</td><td>axiomat-ic</td><td>axio̊mat-ic</td><td>a. evident without proof or argument; self-evident</td></tr>
+<tr><td>axiom</td><td>axio̊m</td><td>axi-om</td><td>axi-o̊m</td><td>n. a proposition whose truth is assumed to be self-evident and not susceptible of proof</td></tr>
+<tr><td>axiomatic</td><td>axio̊matic</td><td>axi-om-at-ic</td><td>axi-o̊m-at-ic</td><td>a. evident without proof or argument; self-evident</td></tr>
 <tr><td>axiological</td><td>axio̊logicål</td><td>axi-o-log-ic-al</td><td>axi-o̊-log-ic-ål</td><td>a. of or relating to the study of values</td></tr>
-<tr><td>axilla</td><td>axillå</td><td>axilla</td><td>axillå</td><td>n. the hollow under the arm where it is joined to the shoulder</td></tr>
+<tr><td>axilla</td><td>axillå</td><td>axill-a</td><td>axill-å</td><td>n. the hollow under the arm where it is joined to the shoulder</td></tr>
 <tr><td>axillary</td><td>axillårẏ</td><td>axill-ary</td><td>axill-årẏ</td><td>a. of or relating to the armpit</td></tr>
 <tr><td>ay</td><td>aȳ</td><td>ay</td><td>aȳ</td><td>adv. yes; always</td></tr>
-<tr><td>ayatollah</td><td>aȳåtollå𝕙</td><td>ayatollah</td><td>aȳåtollå𝕙</td><td>n. a high-ranking Shiite religious leader regarded as an authority on religious law</td></tr>
+<tr><td>ayatollah</td><td>aȳåtollå𝕙</td><td>ayat-ol-lah</td><td>aȳåt-ol-lå𝕙</td><td>n. a high-ranking Shiite religious leader regarded as an authority on religious law</td></tr>
 <tr><td>aye</td><td>aȳe</td><td>aye</td><td>aȳe</td><td>adv. yes; always<br>n. a vote in favor</td></tr>
-<tr><td>ayurvedic</td><td>aȳůrvèdic</td><td>ayurved-ic</td><td>aȳůrvèd-ic</td><td>a. relating to Ayurveda, a traditional Indian system of medicine</td></tr>
-<tr><td>azoic</td><td>azōic</td><td>az-o-ic</td><td>az-ō-ic</td><td>a. without life; relating to the earliest geological ages</td></tr>
-<tr><td>azalea</td><td>åzālėå</td><td>azalea</td><td>åzālėå</td><td>n. any of numerous ornamental shrubs grown for their showy flowers of various colors</td></tr>
-<tr><td>azeri</td><td>aze̊ri</td><td>azeri</td><td>aze̊ri</td><td>a. of or relating to Azerbaijan or its people<br>n. a native or inhabitant of Azerbaijan</td></tr>
-<tr><td>azerbaijani</td><td>aze̊rbaījàni</td><td>azerbaijani</td><td>aze̊rbaījàni</td><td>n. a native or inhabitant of Azerbaijan<br>a. of or relating to Azerbaijan or its people</td></tr>
+<tr><td>aztec</td><td>aztec</td><td>az-tec</td><td>az-tec</td><td>n. a member of the Nahuatl people who established an empire in Mexico</td></tr>
+<tr><td>azalea</td><td>åzālėå</td><td>azal-ea</td><td>åzāl-ėå</td><td>n. any of numerous ornamental shrubs grown for their showy flowers of various colors</td></tr>
+<tr><td>diazepam</td><td>dīåzepam</td><td>di-azep-am</td><td>dī-åzep-am</td><td>n. a tranquilizer (trade name Valium) used to relieve anxiety and relax muscles</td></tr>
+<tr><td>carbamazepine</td><td>càrbåmāzėpīne</td><td>carb-am-azep-ine</td><td>càrb-åm-āzėp-īne</td><td>n. an anticonvulsant drug used to treat epilepsy and nerve pain</td></tr>
+<tr><td>azeri</td><td>aze̊ri</td><td>azer-i</td><td>aze̊r-i</td><td>a. of or relating to Azerbaijan or its people<br>n. a native or inhabitant of Azerbaijan</td></tr>
+<tr><td>azerbaijani</td><td>aze̊rbaījàni</td><td>azerbaijan-i</td><td>aze̊rbaījàn-i</td><td>n. a native or inhabitant of Azerbaijan<br>a. of or relating to Azerbaijan or its people</td></tr>
 <tr><td>azimuth</td><td>azimûth</td><td>azimuth</td><td>azimûth</td><td>n. the horizontal angle between the direction of an object and a reference direction</td></tr>
 <tr><td>azimuthal</td><td>azimûthål</td><td>azimuth-al</td><td>azimûth-ål</td><td>a. of or relating to or in azimuth</td></tr>
 <tr><td>altazimuth</td><td>ãltåzimûth</td><td>alt-azimuth</td><td>ãlt-åzimûth</td><td>n. an instrument measuring altitude and azimuth of celestial bodies for navigation</td></tr>
-<tr><td>azithromycin</td><td>azithro̊mȳcin</td><td>azithromycin</td><td>azithro̊mȳcin</td><td>n. an antibiotic used to treat many different types of bacterial infections</td></tr>
-<tr><td>aztec</td><td>aztec</td><td>aztec</td><td>aztec</td><td>n. a member of the Nahuatl people who established an empire in Mexico</td></tr>
+<tr><td>metronidazole</td><td>metro̊nidåzōle</td><td>metronid-azole</td><td>metro̊nid-åzōle</td><td>n. an antibiotic medication used to treat various infections</td></tr>
 <tr><td>azure</td><td>azůre</td><td>azure</td><td>azůre</td><td>n. a light shade of blue<br>v. color azure<br>a. of a deep somewhat purplish blue color similar to that of a clear October sky</td></tr>
 </tbody>
 </table>

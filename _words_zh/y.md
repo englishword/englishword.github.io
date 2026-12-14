@@ -47,7 +47,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>lumberyard</td><td>lûmbe̊ryàrd</td><td>lumb-er-yard</td><td>lûmb-e̊r-yàrd</td><td>n. 木材堆放场, 木材厂</td></tr>
 <tr><td>yarmulke</td><td>yàrmůlke̊</td><td>yarmulke</td><td>yàrmůlke̊</td><td>n. 犹太男子圆顶小帽</td></tr>
 <tr><td>yarn</td><td>yàrn</td><td>yarn</td><td>yàrn</td><td>n. 纱线, 故事<br>v. 讲故事</td></tr>
-<tr><td>yarrow</td><td>yarrōw</td><td>yarrow</td><td>yarrōw</td><td>n. 蓍草</td></tr>
+<tr><td>yarrow</td><td>yarrōw</td><td>yarr-ow</td><td>yarr-ōw</td><td>n. 蓍草</td></tr>
 <tr><td>yaw</td><td>yãw</td><td>yaw</td><td>yãw</td><td>v. 偏航, 偏荡<br>n. 偏航, 摇摆</td></tr>
 <tr><td>yawl</td><td>yãwl</td><td>yawl</td><td>yãwl</td><td>n. 舰载小艇, 杂用船, 小帆船</td></tr>
 <tr><td>yawn</td><td>yãwn</td><td>yawn</td><td>yãwn</td><td>v. 打哈欠<br>n. 哈欠</td></tr>
@@ -89,7 +89,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>yemeni</td><td>yemeni</td><td>yemen-i</td><td>yemen-i</td><td>n. 也门人<br>a. 也门的</td></tr>
 <tr><td>yemenite</td><td>yeme̊nīte</td><td>yemen-ite</td><td>yeme̊n-īte</td><td>n. 也门人<br>a. 也门的</td></tr>
 <tr><td>yen</td><td>yen</td><td>yen</td><td>yen</td><td>n. 日元<br>n. 渴望, 嗜好</td></tr>
-<tr><td>yeoman</td><td>yeōmån</td><td>yeoman</td><td>yeōmån</td><td>n. 自由民, 乡绅, 侍从</td></tr>
+<tr><td>yeoman</td><td>yeōmån</td><td>yeo-man</td><td>yeō-mån</td><td>n. 自由民, 乡绅, 侍从</td></tr>
 <tr><td>yep</td><td>yep</td><td>yep</td><td>yep</td><td>adv. 是的(非正式)</td></tr>
 <tr><td>yer</td><td>ye̊r</td><td>yer</td><td>ye̊r</td><td>pron. 你的（your的口语形式）</td></tr>
 <tr><td>yerba</td><td>ye̊rbå</td><td>yerba</td><td>ye̊rbå</td><td>n. 巴拉圭茶, 草药</td></tr>
@@ -98,7 +98,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>yet</td><td>yet</td><td>yet</td><td>yet</td><td>adv. 还, 仍然, 已经<br>conj. 然而</td></tr>
 <tr><td>yeti</td><td>yeti</td><td>yeti</td><td>yeti</td><td>n. 雪人(传说中的喜马拉雅山野人)</td></tr>
 <tr><td>yew</td><td>yew̄</td><td>yew</td><td>yew̄</td><td>n. 紫杉, 红豆杉</td></tr>
-<tr><td>yiddish</td><td>yiddish</td><td>yiddish</td><td>yiddish</td><td>n. 意第绪语</td></tr>
+<tr><td>yiddish</td><td>yiddish</td><td>yidd-ish</td><td>yidd-ish</td><td>n. 意第绪语</td></tr>
 <tr><td>yield</td><td>yiēld</td><td>yield</td><td>yiēld</td><td>n. 生产量, 投资收益<br>vt. 生产, 出产, 让出, 放弃, 使屈服<br>vi. 屈服, 投降, 弯曲, 塌陷</td></tr>
 <tr><td>yielder</td><td>yiēlde̊r</td><td>yield-er</td><td>yiēld-e̊r</td><td>n. 让步者, 屈服者,提供产品的人</td></tr>
 <tr><td>yielding</td><td>yiēlding</td><td>yield-ing</td><td>yiēld-ing</td><td>a. 柔顺的, 屈从的</td></tr>
@@ -147,7 +147,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>yttrium</td><td>ẏttriům</td><td>yttr-ium</td><td>ẏttr-iům</td><td>n. 钇</td></tr>
 <tr><td>yuan</td><td>yūån</td><td>yuan</td><td>yūån</td><td>n. 元(中国货币)</td></tr>
 <tr><td>Yucatan</td><td>Yūcatån</td><td>Yucat-an</td><td>Yūcat-ån</td><td>n. 尤卡坦半岛(墨西哥)</td></tr>
-<tr><td>yucatecan</td><td>yūcåtecån</td><td>yucatec-an</td><td>yūcåtec-ån</td><td>a. 尤卡坦的, 尤卡坦人的</td></tr>
+<tr><td>yucatecan</td><td>yūcåtecån</td><td>yucat-ec-an</td><td>yūcåt-ec-ån</td><td>a. 尤卡坦的, 尤卡坦人的</td></tr>
 <tr><td>yucca</td><td>yûccå</td><td>yucca</td><td>yûccå</td><td>n. 丝兰<br>[医] 丝兰属</td></tr>
 <tr><td>yuck</td><td>yûck</td><td>yuck</td><td>yûck</td><td>int. 啐, 呸(表示反感)</td></tr>
 <tr><td>yucky</td><td>yûckẏ</td><td>yuck-y</td><td>yûck-ẏ</td><td>a. 令人讨厌的, 恶心的</td></tr>

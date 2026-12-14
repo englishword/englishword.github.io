@@ -21,7 +21,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tbody>
 <tr><td>x-ray</td><td>x-rāy</td><td></td><td></td><td>n. a type of electromagnetic radiation</td></tr>
 <tr><td>zeaxanthin</td><td>zēaxanthin</td><td>zea-xanth-in</td><td>zēa-xanth-in</td><td>n. a yellow carotenoid that is the main pigment in yellow Indian corn</td></tr>
-<tr><td>xenon</td><td>xēnon</td><td>xenon</td><td>xēnon</td><td>n. a colorless odorless inert gaseous element occurring in the atmosphere in trace amounts</td></tr>
+<tr><td>xenon</td><td>xēnon</td><td>xen-on</td><td>xēn-on</td><td>n. a colorless odorless inert gaseous element occurring in the atmosphere in trace amounts</td></tr>
 <tr><td>xeric</td><td>xėric</td><td>xer-ic</td><td>xėr-ic</td><td>a. being deficient in moisture</td></tr>
 <tr><td>xerophyte</td><td>xēro̊phȳte</td><td>xer-o-phyte</td><td>xēr-o̊-phȳte</td><td>n. a plant adapted to dry conditions</td></tr>
 <tr><td>xerox</td><td>xērox</td><td>xerox</td><td>xērox</td><td>n. a copy made by a xerographic printer<br>v. reproduce by xerography</td></tr>

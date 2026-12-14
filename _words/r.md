@@ -2,8 +2,8 @@
 title: "Words starting with R"
 letter: r
 lang: en
-count: 1673
-description: "1673 English words starting with R, with IPS pronunciation, ISM morpheme breakdown and IPSM notation."
+count: 1713
+description: "1713 English words starting with R, with IPS pronunciation, ISM morpheme breakdown and IPSM notation."
 back_label: "← Back to word index"
 hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 ---
@@ -11,7 +11,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <nav class="az-nav" aria-label="A-Z">
 <a href="/words/a/">A</a> <a href="/words/b/">B</a> <a href="/words/c/">C</a> <a href="/words/d/">D</a> <a href="/words/e/">E</a> <a href="/words/f/">F</a> <a href="/words/g/">G</a> <a href="/words/h/">H</a> <a href="/words/i/">I</a> <a href="/words/j/">J</a> <a href="/words/k/">K</a> <a href="/words/l/">L</a> <a href="/words/m/">M</a> <a href="/words/n/">N</a> <a href="/words/o/">O</a> <a href="/words/p/">P</a> <a href="/words/q/">Q</a> <strong>R</strong> <a href="/words/s/">S</a> <a href="/words/t/">T</a> <a href="/words/u/">U</a> <a href="/words/v/">V</a> <a href="/words/w/">W</a> <a href="/words/x/">X</a> <a href="/words/y/">Y</a> <a href="/words/z/">Z</a>
 </nav>
-<p>1673 words</p>
+<p>1713 words</p>
 
 <div class="word-table-scroll" tabindex="0" role="region" aria-label="Words starting with R">
 <table>
@@ -19,19 +19,25 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><th>Word</th><th>IPS</th><th>ISM</th><th>IPSM</th><th>Meaning</th></tr>
 </thead>
 <tbody>
+<tr><td>rabid</td><td>rābid</td><td>rab-id</td><td>rāb-id</td><td>a. of or infected by rabies<br>a. extreme or fanatical in opinion</td></tr>
+<tr><td>rabies</td><td>rābi𝕖ṡ</td><td>rab-ies</td><td>rāb-i𝕖ṡ</td><td>n. an acute viral disease of the nervous system</td></tr>
+<tr><td>rabidly</td><td>rābidlẏ</td><td>rab-id-ly</td><td>rāb-id-lẏ</td><td>adv. in a rabid manner; with extreme violence</td></tr>
+<tr><td>arab</td><td>aråb</td><td>a-rab</td><td>a-råb</td><td>n. a member of an Arabic-speaking people<br>a. relating to Arabs</td></tr>
+<tr><td>arabesque</td><td>aråbesque</td><td>a-rab-esque</td><td>a-råb-esque</td><td>n. a ballet position with one leg raised behind and arms outstretched in a graceful pose</td></tr>
+<tr><td>Arabia</td><td>Årābiå</td><td>A-rab-ia</td><td>Å-rāb-iå</td><td>n. a peninsula in Southwest Asia</td></tr>
 <tr><td>Arabian</td><td>Årābiån</td><td>A-rab-ian</td><td>Å-rāb-iån</td><td>a. of or relating to Arabia or its inhabitants<br>n. a native or inhabitant of Arabia</td></tr>
+<tr><td>arabic</td><td>aråbic</td><td>a-rab-ic</td><td>a-råb-ic</td><td>n. the Semitic language of the Arabs<br>a. of or relating to Arabia or the Arabs</td></tr>
+<tr><td>arabica</td><td>årabicå</td><td>a-rab-ic-a</td><td>å-rab-ic-å</td><td>n. a species of coffee plant producing high-quality coffee beans</td></tr>
 <tr><td>rabbit</td><td>rabbit</td><td>rabb-it</td><td>rabb-it</td><td>n. a small burrowing animal with long ears</td></tr>
 <tr><td>rabble</td><td>rabble</td><td>rabb-le</td><td>rabb-le</td><td>n. disparaging terms for the common people</td></tr>
 <tr><td>rabbits</td><td>rabbits</td><td>rabb-it-s</td><td>rabb-it-s</td><td></td></tr>
 <tr><td>rabbet</td><td>rabbėt</td><td>rabbet</td><td>rabbėt</td><td>n. a rectangular groove made to hold two pieces together<br>v. join with a rabbet joint</td></tr>
 <tr><td>rabbi</td><td>rabbī</td><td>rabbi</td><td>rabbī</td><td>n. a Jewish religious leader</td></tr>
 <tr><td>rabbinate</td><td>rabbināte</td><td>rabbin-ate</td><td>rabbin-āte</td><td>n. the office or function of a rabbi</td></tr>
+<tr><td>rabbinic</td><td>rabbinic</td><td>rabbin-ic</td><td>rabbin-ic</td><td>a. of or relating to rabbis or their teachings</td></tr>
 <tr><td>rabbis</td><td>rabbīṡ</td><td>rabbi-s</td><td>rabbī-ṡ</td><td></td></tr>
 <tr><td>rabbinical</td><td>rabbinicål</td><td>rabbin-ic-al</td><td>rabbin-ic-ål</td><td>a. of or relating to rabbis or their teachings</td></tr>
-<tr><td>rabbinic</td><td>rabbinic</td><td>rabbin-ic</td><td>rabbin-ic</td><td>a. of or relating to rabbis or their teachings</td></tr>
-<tr><td>rabid</td><td>rābid</td><td>rabid</td><td>rābid</td><td>a. of or infected by rabies<br>a. extreme or fanatical in opinion</td></tr>
-<tr><td>rabidly</td><td>rābidlẏ</td><td>rabid-ly</td><td>rābid-lẏ</td><td>adv. in a rabid manner; with extreme violence</td></tr>
-<tr><td>rabies</td><td>rābi𝕖ṡ</td><td>rabies</td><td>rābi𝕖ṡ</td><td>n. an acute viral disease of the nervous system</td></tr>
+<tr><td>kohlrabi</td><td>kō𝕙lràbi</td><td>kohl-rabi</td><td>kō𝕙l-ràbi</td><td>n. plant cultivated for its enlarged fleshy turnip-shaped edible stem</td></tr>
 <tr><td>race</td><td>rāce</td><td>race</td><td>rāce</td><td>n. a competition in speed<br>n. a group of people sharing the same distinct physical characteristics<br>v. to compete in a race</td></tr>
 <tr><td>racial</td><td>rāciål</td><td>raci-al</td><td>rāci-ål</td><td>a. relating to race or races</td></tr>
 <tr><td>racecar</td><td>rāc𝕖càr</td><td>race-car</td><td>rāc𝕖-càr</td><td>n. a fast car used in racing</td></tr>
@@ -48,7 +54,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>racially</td><td>rāciållẏ</td><td>raci-al-ly</td><td>rāci-ål-lẏ</td><td>adv. with respect to race</td></tr>
 <tr><td>raciness</td><td>rācinėss</td><td>rac-i-ness</td><td>rāc-i-nėss</td><td>n. the quality of being lively</td></tr>
 <tr><td>racists</td><td>rācists</td><td>rac-ist-s</td><td>rāc-ist-s</td><td></td></tr>
-<tr><td>racoons</td><td>racoonṡ</td><td>rac-oon-s</td><td>rac-oon-ṡ</td><td></td></tr>
 <tr><td>racialized</td><td>rāciålīz𝕖d</td><td>raci-al-iz-ed</td><td>rāci-ål-īz-𝕖d</td><td>a. categorized or treated according to race</td></tr>
 <tr><td>racialization</td><td>rāciålīzātio̊n</td><td>raci-al-iz-at-ion</td><td>rāci-ål-īz-āt-io̊n</td><td>n. the process of ascribing racial identities to a group or individual</td></tr>
 <tr><td>biracial</td><td>bīrāciål</td><td>bi-raci-al</td><td>bī-rāci-ål</td><td>a. consisting of or combining two races</td></tr>
@@ -58,24 +63,28 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>multiracial</td><td>mûltirāciål</td><td>multi-raci-al</td><td>mûlti-rāci-ål</td><td>a. made up of or involving various races</td></tr>
 <tr><td>nonracist</td><td>nonrācist</td><td>non-rac-ist</td><td>non-rāc-ist</td><td>a. not racist</td></tr>
 <tr><td>raccoon</td><td>raccoon</td><td>raccoon</td><td>raccoon</td><td>n. an omnivorous nocturnal mammal native to North America</td></tr>
+<tr><td>racoon</td><td>racoon</td><td>racoon</td><td>racoon</td><td>n. an omnivorous nocturnal mammal native to North America and Central America</td></tr>
 <tr><td>raccoons</td><td>raccoonṡ</td><td>raccoon-s</td><td>raccoon-ṡ</td><td></td></tr>
+<tr><td>racoons</td><td>racoonṡ</td><td>racoon-s</td><td>racoon-ṡ</td><td></td></tr>
 <tr><td>deracinate</td><td>de̊racināte</td><td>de-racin-ate</td><td>de̊-racin-āte</td><td>vt. to pull up by the roots; to destroy completely</td></tr>
 <tr><td>rack</td><td>rack</td><td>rack</td><td>rack</td><td>n. a framework for holding things<br>vt. cause great pain or suffering</td></tr>
 <tr><td>racket</td><td>rackėt</td><td>rack-et</td><td>rack-ėt</td><td>n. a sports implement used to strike a ball<br>n. a loud and disturbing noise<br>n. an illegal enterprise carried on for profit</td></tr>
+<tr><td>racquet</td><td>racquėt</td><td>racqu-et</td><td>racqu-ėt</td><td>n. a sports implement used to strike a ball in various games</td></tr>
 <tr><td>racks</td><td>racks</td><td>rack-s</td><td>rack-s</td><td></td></tr>
-<tr><td>rackety</td><td>rackėtẏ</td><td>racket-y</td><td>rackėt-ẏ</td><td>a. noisy and disorderly</td></tr>
 <tr><td>racketeer</td><td>rackėtēer</td><td>rack-et-eer</td><td>rack-ėt-ēer</td><td>n. someone who commits crimes for profit<br>v. carry on illegal business activities</td></tr>
 <tr><td>rackets</td><td>rackėts</td><td>rack-et-s</td><td>rack-ėt-s</td><td></td></tr>
 <tr><td>racquets</td><td>racq𝕦ėts</td><td>racqu-et-s</td><td>racq𝕦-ėt-s</td><td></td></tr>
+<tr><td>rackety</td><td>rackėtẏ</td><td>rack-et-y</td><td>rack-ėt-ẏ</td><td>a. noisy and disorderly</td></tr>
 <tr><td>racketeering</td><td>rackėtēering</td><td>rack-et-eer-ing</td><td>rack-ėt-ēer-ing</td><td>n. engaging in a racket</td></tr>
-<tr><td>raclette</td><td>raclette</td><td>raclette</td><td>raclette</td><td>n. a Swiss dish consisting of melted cheese served with boiled potatoes</td></tr>
+<tr><td>raclette</td><td>raclette</td><td>racl-ette</td><td>racl-ette</td><td>n. a Swiss dish consisting of melted cheese served with boiled potatoes</td></tr>
 <tr><td>raconteur</td><td>raconte̊ur</td><td>racont-eur</td><td>racont-e̊ur</td><td>n. a person skilled in telling anecdotes</td></tr>
-<tr><td>racoon</td><td>racoon</td><td>racoon</td><td>racoon</td><td>n. an omnivorous nocturnal mammal native to North America and Central America</td></tr>
-<tr><td>racquet</td><td>racquėt</td><td>racquet</td><td>racquėt</td><td>n. a sports implement used to strike a ball in various games</td></tr>
 <tr><td>cataract</td><td>catåract</td><td>cata-ract</td><td>catå-ract</td><td>n. a large waterfall<br>n. an eye condition causing clouding of the lens</td></tr>
 <tr><td>rad</td><td>rad</td><td>rad</td><td>rad</td><td>n. a unit of absorbed ionizing radiation equal to 100 ergs per gram of irradiated material<br>a. excellent; cool (slang)</td></tr>
 <tr><td>radish</td><td>radish</td><td>rad-ish</td><td>rad-ish</td><td>n. a small edible root with a sharp flavor, usually eaten raw</td></tr>
+<tr><td>radix</td><td>rādix</td><td>rad-ix</td><td>rād-ix</td><td>n. a root or basic value</td></tr>
+<tr><td>radon</td><td>rādon</td><td>rad-on</td><td>rād-on</td><td>n. a radioactive gas</td></tr>
 <tr><td>radical</td><td>rādicål</td><td>rad-ic-al</td><td>rād-ic-ål</td><td>n. a person who has radical ideas or opinions<br>a. markedly new or introducing radical change<br>a. arising from or going to the root or source</td></tr>
+<tr><td>radicchio</td><td>radicc𝕙iō</td><td>rad-ic-chio</td><td>rad-ic-c𝕙iō</td><td>n. prized variety of chicory having globose heads of red leaves</td></tr>
 <tr><td>radicalism</td><td>radicåliṡm</td><td>rad-ic-al-ism</td><td>rad-ic-ål-iṡm</td><td>n. the political orientation favoring revolutionary change in government and society</td></tr>
 <tr><td>radicalize</td><td>radicålīze</td><td>rad-ic-al-ize</td><td>rad-ic-ål-īze</td><td>v. to make more radical in social or political outlook</td></tr>
 <tr><td>radically</td><td>radicållẏ</td><td>rad-ic-al-ly</td><td>rad-ic-ål-lẏ</td><td>adv. in a thorough or fundamental way</td></tr>
@@ -83,10 +92,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>radicalization</td><td>radicålīzātio̊n</td><td>rad-ic-al-iz-at-ion</td><td>rad-ic-ål-īz-āt-io̊n</td><td>n. the process of making someone become more radical in political or religious beliefs</td></tr>
 <tr><td>abrade</td><td>åbrāde</td><td>ab-rade</td><td>åb-rāde</td><td>v. wear away</td></tr>
 <tr><td>abraded</td><td>åbrādėd</td><td>ab-rad-ed</td><td>åb-rād-ėd</td><td>v. wear away by rubbing</td></tr>
+<tr><td>abrasion</td><td>åbrāsio̊n</td><td>ab-ras-ion</td><td>åb-rās-io̊n</td><td>n. an area where the skin is worn off<br>n. erosion by friction</td></tr>
+<tr><td>abrasive</td><td>åbrāsive</td><td>ab-ras-ive</td><td>åb-rās-ive</td><td>n. a substance that abrades or wears down<br>a. causing abrasion</td></tr>
+<tr><td>abrasiveness</td><td>åbrāsiv𝕖nėss</td><td>ab-ras-ive-ness</td><td>åb-rās-iv𝕖-nėss</td><td>n. the quality of being sharply disagreeable</td></tr>
 <tr><td>comrade</td><td>comrāde</td><td>com-rade</td><td>com-rāde</td><td>n. a close companion or fellow member of an organization</td></tr>
 <tr><td>comradely</td><td>comrād𝕖lẏ</td><td>com-rade-ly</td><td>com-rād𝕖-lẏ</td><td>a. heartily friendly and congenial</td></tr>
 <tr><td>comradeship</td><td>comrād𝕖ship</td><td>com-rade-ship</td><td>com-rād𝕖-ship</td><td>n. the quality of affording easy familiarity and sociability</td></tr>
+<tr><td>eradicate</td><td>ėradicāte</td><td>e-rad-ic-ate</td><td>ė-rad-ic-āte</td><td>vt. to destroy completely; to wipe out</td></tr>
+<tr><td>eradication</td><td>ėradicātio̊n</td><td>e-rad-ic-at-ion</td><td>ė-rad-ic-āt-io̊n</td><td>n. the complete destruction of every trace of something</td></tr>
 <tr><td>irradicable</td><td>irrådicåble</td><td>ir-rad-ic-able</td><td>ir-råd-ic-åble</td><td>a. unable to be rooted out</td></tr>
+<tr><td>ineradicable</td><td>inėradicåble</td><td>in-e-rad-ic-able</td><td>in-ė-rad-ic-åble</td><td>a. not able to be destroyed or rooted out</td></tr>
+<tr><td>camaraderie</td><td>camåràde̊rie</td><td>camarad-er-ie</td><td>camåràd-e̊r-ie</td><td>n. the quality of affording easy familiarity and sociability</td></tr>
 <tr><td>radar</td><td>rādàr</td><td>rad-ar</td><td>rād-àr</td><td>n. a system for detecting the presence of objects using radio waves</td></tr>
 <tr><td>radial</td><td>rādiål</td><td>radi-al</td><td>rādi-ål</td><td>a. relating to or moving along or having the direction of a radius</td></tr>
 <tr><td>radian</td><td>rādiån</td><td>radi-an</td><td>rādi-ån</td><td>n. the plane angle subtended at the center by an arc equal to the radius</td></tr>
@@ -102,28 +118,27 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>radiative</td><td>rādiåtive</td><td>radi-at-ive</td><td>rādi-åt-ive</td><td>a. relating to or producing radiation</td></tr>
 <tr><td>radially</td><td>rādiållẏ</td><td>radi-al-ly</td><td>rādi-ål-lẏ</td><td>adv. in a radial manner</td></tr>
 <tr><td>radiantly</td><td>rādiåntlẏ</td><td>radi-ant-ly</td><td>rādi-ånt-lẏ</td><td>adv. in a radiant manner</td></tr>
+<tr><td>radioman</td><td>rādiōman</td><td>radi-o-man</td><td>rādi-ō-man</td><td>n. a person who operates radio equipment, especially in the military</td></tr>
 <tr><td>radiator</td><td>rādiāto̊r</td><td>radi-at-or</td><td>rādi-āt-o̊r</td><td>n. a device for heating rooms<br>n. a mechanism for cooling an engine</td></tr>
 <tr><td>radios</td><td>rādiōṡ</td><td>radi-o-s</td><td>rādi-ō-ṡ</td><td></td></tr>
 <tr><td>radiometer</td><td>rādiomėte̊r</td><td>radi-o-met-er</td><td>rādi-o-mėt-e̊r</td><td>n. an instrument for detecting and measuring radiant energy</td></tr>
 <tr><td>radioactive</td><td>rādiōactive</td><td>radi-o-act-ive</td><td>rādi-ō-act-ive</td><td>a. exhibiting or caused by radioactivity</td></tr>
 <tr><td>radiographic</td><td>rādio̊graphic</td><td>radi-o-graph-ic</td><td>rādi-o̊-graph-ic</td><td>a. relating to or produced by radiography</td></tr>
+<tr><td>radiologist</td><td>rādiolo̊gist</td><td>radi-o-log-ist</td><td>rādi-o-lo̊g-ist</td><td>n. a medical specialist using radioactive substances and X-rays to treat disease</td></tr>
 <tr><td>radiometric</td><td>rādiōmetric</td><td>radi-o-metr-ic</td><td>rādi-ō-metr-ic</td><td>a. of or relating to the measurement of radiant energy</td></tr>
 <tr><td>radiations</td><td>rādiātio̊nṡ</td><td>radi-at-ion-s</td><td>rādi-āt-io̊n-ṡ</td><td></td></tr>
 <tr><td>radioisotope</td><td>rādiōīso̊tōpe</td><td>radi-o-iso-tope</td><td>rādi-ō-īso̊-tōpe</td><td>n. a radioactive isotope of an element; produced either naturally or artificially</td></tr>
+<tr><td>radiology</td><td>rādiolo̊gẏ</td><td>radi-o-log-y</td><td>rādi-o-lo̊g-ẏ</td><td>n. the medical branch dealing with the use of X-rays and other radiation</td></tr>
 <tr><td>radiotherapy</td><td>rādiōtheråpẏ</td><td>radi-o-therap-y</td><td>rādi-ō-theråp-ẏ</td><td>n. the treatment of disease, especially cancer, by exposure to radiation</td></tr>
+<tr><td>radiological</td><td>rādio̊logicål</td><td>radi-o-log-ic-al</td><td>rādi-o̊-log-ic-ål</td><td>a. of or relating to radiology</td></tr>
 <tr><td>radioactivity</td><td>rādiōactivitẏ</td><td>radi-o-act-iv-ity</td><td>rādi-ō-act-iv-itẏ</td><td>n. the spontaneous emission of radiation from atomic nuclei</td></tr>
 <tr><td>radioactively</td><td>rādiōactiv𝕖lẏ</td><td>radi-o-act-ive-ly</td><td>rādi-ō-act-iv𝕖-lẏ</td><td>adv. in a radioactive manner</td></tr>
 <tr><td>radiographically</td><td>rādio̊graphicållẏ</td><td>radi-o-graph-ic-al-ly</td><td>rādi-o̊-graph-ic-ål-lẏ</td><td>adv. by means of radiography</td></tr>
 <tr><td>irradiate</td><td>irrādiāte</td><td>ir-radi-ate</td><td>ir-rādi-āte</td><td>v. cast rays of light upon<br>v. expose to radiation</td></tr>
 <tr><td>irradiated</td><td>irrādiātėd</td><td>ir-radi-at-ed</td><td>ir-rādi-āt-ėd</td><td>v. expose to radiation<br>v. cast rays of light upon</td></tr>
 <tr><td>irradiation</td><td>irrādiātio̊n</td><td>ir-radi-at-ion</td><td>ir-rādi-āt-io̊n</td><td>n. exposure to radiation; the apparent enlargement of a bright object</td></tr>
+<tr><td>nonradioactive</td><td>nonrādiōactive</td><td>non-radi-o-act-ive</td><td>non-rādi-ō-act-ive</td><td>a. not radioactive</td></tr>
 <tr><td>reradiate</td><td>rėrādiāte</td><td>re-radi-ate</td><td>rė-rādi-āte</td><td>vt. to radiate again</td></tr>
-<tr><td>eradicate</td><td>ėradicāte</td><td>e-radic-ate</td><td>ė-radic-āte</td><td>vt. to destroy completely; to wipe out</td></tr>
-<tr><td>eradication</td><td>ėradicātio̊n</td><td>e-radic-at-ion</td><td>ė-radic-āt-io̊n</td><td>n. the complete destruction of every trace of something</td></tr>
-<tr><td>ineradicable</td><td>inėradicåble</td><td>in-e-radic-able</td><td>in-ė-radic-åble</td><td>a. not able to be destroyed or rooted out</td></tr>
-<tr><td>radicchio</td><td>radicc𝕙iō</td><td>radicchio</td><td>radicc𝕙iō</td><td>n. prized variety of chicory having globose heads of red leaves</td></tr>
-<tr><td>radix</td><td>rādix</td><td>radix</td><td>rādix</td><td>n. a root or basic value</td></tr>
-<tr><td>radon</td><td>rādon</td><td>radon</td><td>rādon</td><td>n. a radioactive gas</td></tr>
 <tr><td>raff</td><td>raff</td><td>raff</td><td>raff</td><td>n. a large quantity of things</td></tr>
 <tr><td>raffish</td><td>raffish</td><td>raff-ish</td><td>raff-ish</td><td>a. marked by a carefree unconventionality or disreputableness</td></tr>
 <tr><td>raffle</td><td>raffle</td><td>raff-le</td><td>raff-le</td><td>n. a lottery in which the prizes are goods rather than money<br>v. dispose of in a lottery</td></tr>
@@ -133,20 +148,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rafting</td><td>rafting</td><td>raft-ing</td><td>raft-ing</td><td>n. the sport of traveling down a fast-flowing river on a raft</td></tr>
 <tr><td>rag</td><td>rag</td><td>rag</td><td>rag</td><td>n. a piece of old cloth<br>n. a newspaper of low quality</td></tr>
 <tr><td>rage</td><td>rāge</td><td>rage</td><td>rāge</td><td>n. a strong feeling of violent anger<br>vi. to feel or express violent anger</td></tr>
+<tr><td>raga</td><td>ràgå</td><td>rag-a</td><td>ràg-å</td><td>n. a traditional melodic pattern in Indian classical music</td></tr>
 <tr><td>ragbag</td><td>ragbag</td><td>rag-bag</td><td>rag-bag</td><td>n. a bag in which rags are kept</td></tr>
 <tr><td>ragged</td><td>raggėd</td><td>ragg-ed</td><td>ragg-ėd</td><td>a. being or dressed in clothes that are worn or torn<br>a. having an irregular outline</td></tr>
 <tr><td>raging</td><td>rāging</td><td>rag-ing</td><td>rāg-ing</td><td>a. very severe and violent</td></tr>
-<tr><td>ragout</td><td>ragoū𝕥</td><td>rag-out</td><td>rag-oū𝕥</td><td>n. well-seasoned stew of meat and vegetables</td></tr>
 <tr><td>rages</td><td>rāgėṡ</td><td>rage-s</td><td>rāgė-ṡ</td><td></td></tr>
 <tr><td>rags</td><td>ragṡ</td><td>rag-s</td><td>rag-ṡ</td><td></td></tr>
 <tr><td>ragtag</td><td>ragtag</td><td>rag-tag</td><td>rag-tag</td><td>n. disparaging terms for the common people</td></tr>
+<tr><td>ragtime</td><td>ragtīme</td><td>rag-time</td><td>rag-tīme</td><td>n. music with a syncopated melody, usually for the piano</td></tr>
 <tr><td>ragtop</td><td>ragtop</td><td>rag-top</td><td>rag-top</td><td>n. an automobile with a convertible top</td></tr>
+<tr><td>ragweed</td><td>ragwēed</td><td>rag-weed</td><td>rag-wēed</td><td>n. any of numerous North American weedy plants producing highly allergenic pollen</td></tr>
 <tr><td>raggy</td><td>raggẏ</td><td>ragg-y</td><td>ragg-ẏ</td><td>a. ragged; rough</td></tr>
 <tr><td>raggedly</td><td>raggėdlẏ</td><td>ragg-ed-ly</td><td>ragg-ėd-lẏ</td><td>adv. in a ragged uneven manner</td></tr>
 <tr><td>raggedy</td><td>ragge̊dẏ</td><td>ragg-ed-y</td><td>ragg-e̊d-ẏ</td><td>a. being or dressed in clothes that are ragged or worn out</td></tr>
+<tr><td>ragamuffin</td><td>ragåmûffin</td><td>rag-a-muff-in</td><td>rag-å-mûff-in</td><td>n. a dirty shabbily clothed urchin</td></tr>
 <tr><td>enrage</td><td>enrāge</td><td>en-rage</td><td>en-rāge</td><td>v. put into a rage; make violently angry</td></tr>
 <tr><td>enraged</td><td>enrāg𝕖d</td><td>en-rag-ed</td><td>en-rāg-𝕖d</td><td>a. marked by extreme anger</td></tr>
-<tr><td>raga</td><td>ràgå</td><td>raga</td><td>ràgå</td><td>n. a traditional melodic pattern in Indian classical music</td></tr>
 <tr><td>rah</td><td>rà𝕙</td><td>rah</td><td>rà𝕙</td><td>int. an exclamation of encouragement or excitement</td></tr>
 <tr><td>raid</td><td>rāid</td><td>raid</td><td>rāid</td><td>n. a sudden surprise attack<br>v. to make a raid on</td></tr>
 <tr><td>raider</td><td>rāide̊r</td><td>raid-er</td><td>rāid-e̊r</td><td>n. a corporate investor intending to take over a company by buying control</td></tr>
@@ -163,10 +180,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>railyard</td><td>rāilyàrd</td><td>rail-yard</td><td>rāil-yàrd</td><td>n. a complex of railway tracks for storing and maintaining trains</td></tr>
 <tr><td>derail</td><td>dėrāil</td><td>de-rail</td><td>dė-rāil</td><td>v. to cause a train to run off the tracks<br>v. to obstruct or disrupt a process</td></tr>
 <tr><td>derailed</td><td>dėrāil𝕖d</td><td>de-rail-ed</td><td>dė-rāil-𝕖d</td><td>v. cause to run off the tracks</td></tr>
+<tr><td>derailleur</td><td>dėrāille̊ur</td><td>de-raill-eur</td><td>dė-rāill-e̊ur</td><td>n. a mechanism for shifting gears on a bicycle</td></tr>
 <tr><td>derailment</td><td>dėrāilme̊nt</td><td>de-rail-ment</td><td>dė-rāil-me̊nt</td><td>n. an accident in which a train runs off its track</td></tr>
 <tr><td>monorail</td><td>monōrāil</td><td>mono-rail</td><td>monō-rāil</td><td>n. a railway having a single track</td></tr>
 <tr><td>raillery</td><td>rāille̊rẏ</td><td>raill-er-y</td><td>rāill-e̊r-ẏ</td><td>n. good-humored teasing</td></tr>
-<tr><td>raiment</td><td>rāime̊nt</td><td>raim-ent</td><td>rāim-e̊nt</td><td>n. fine or decorative clothing</td></tr>
 <tr><td>rain</td><td>rāin</td><td>rain</td><td>rāin</td><td>n. water falling in drops from clouds<br>v. fall as rain from the clouds</td></tr>
 <tr><td>rainbow</td><td>rāinbōw</td><td>rain-bow</td><td>rāin-bōw</td><td>n. an arc of colored light in the sky caused by refraction of the sun&#x27;s rays by rain</td></tr>
 <tr><td>raincoat</td><td>rāincōat</td><td>rain-coat</td><td>rāin-cōat</td><td>n. a water-resistant coat</td></tr>
@@ -179,6 +196,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rainout</td><td>rāinòut</td><td>rain-out</td><td>rāin-òut</td><td>n. an event that is rained out</td></tr>
 <tr><td>rainproof</td><td>rāinproof</td><td>rain-proof</td><td>rāin-proof</td><td>a. not allowing rain to pass through</td></tr>
 <tr><td>rains</td><td>rāinṡ</td><td>rain-s</td><td>rāin-ṡ</td><td></td></tr>
+<tr><td>rainstorm</td><td>rāinstorm</td><td>rain-storm</td><td>rāin-storm</td><td>n. a storm with rain</td></tr>
 <tr><td>rainy</td><td>rāinẏ</td><td>rain-y</td><td>rāin-ẏ</td><td>a. (of weather) wet by periods of rain</td></tr>
 <tr><td>rainforest</td><td>rāinforėst</td><td>rain-for-est</td><td>rāin-for-ėst</td><td>n. a forest with heavy annual rainfall</td></tr>
 <tr><td>rainmaker</td><td>rāinmāke̊r</td><td>rain-mak-er</td><td>rāin-māk-e̊r</td><td>n. American Indian medicine man who attempt to make it rain</td></tr>
@@ -196,12 +214,13 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>raita</td><td>rāitå</td><td>raita</td><td>rāitå</td><td>n. an Indian side dish of yogurt and chopped cucumbers and spices</td></tr>
 <tr><td>raja</td><td>ràjå</td><td>raja</td><td>ràjå</td><td>n. a prince or king in India</td></tr>
 <tr><td>rajah</td><td>ràjà𝕙</td><td>rajah</td><td>ràjà𝕙</td><td>n. a prince or king in India</td></tr>
+<tr><td>maharaja</td><td>mahåràjå</td><td>maha-raja</td><td>mahå-ràjå</td><td>n. a great raja; a Hindu prince or king in India ranking above a raja</td></tr>
+<tr><td>maharajah</td><td>mahårajå𝕙</td><td>maha-rajah</td><td>mahå-rajå𝕙</td><td>n. a great raja; a Hindu prince or king in India</td></tr>
 <tr><td>rake</td><td>rāke</td><td>rake</td><td>rāke</td><td>n. a long-handled tool with a row of teeth at its head<br>v. move through with or as if with a rake</td></tr>
 <tr><td>raked</td><td>rāk𝕖ḋ</td><td>rak-ed</td><td>rāk-𝕖ḋ</td><td>v move through with or as if with a rake<br>v level or smooth with a rake<br>v sweep the length of<br>v examine hastily<br>v gather with a rake<br>v scrape gently</td></tr>
 <tr><td>raking</td><td>rāking</td><td>rak-ing</td><td>rāk-ing</td><td>v. move through with or as if with a rake<br>v. sweep the length of</td></tr>
 <tr><td>rakish</td><td>rākish</td><td>rak-ish</td><td>rāk-ish</td><td>a. marked by up-to-dateness in dress and manners<br>a. marked by a carefree unconventionality or disreputableness</td></tr>
 <tr><td>rakishly</td><td>rākishlẏ</td><td>rak-ish-ly</td><td>rāk-ish-lẏ</td><td>adv. in a rakish or dashing manner</td></tr>
-<tr><td>muckrake</td><td>mûckrāke</td><td>muck-rake</td><td>mûck-rāke</td><td>v. to search out and expose corruption</td></tr>
 <tr><td>raki</td><td>raki</td><td>raki</td><td>raki</td><td>n. a Turkish alcoholic drink flavored with anise</td></tr>
 <tr><td>raku</td><td>ràkū</td><td>raku</td><td>ràkū</td><td>n. a type of Japanese pottery traditionally used in tea ceremonies</td></tr>
 <tr><td>rallies</td><td>ralli𝕖ṡ</td><td>rall-ies</td><td>rall-i𝕖ṡ</td><td></td></tr>
@@ -214,7 +233,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>ramble</td><td>ramble</td><td>ramble</td><td>ramble</td><td>n. an aimless amble on a winding course</td></tr>
 <tr><td>rambler</td><td>ramble̊r</td><td>rambl-er</td><td>rambl-e̊r</td><td>n. a person who takes long walks in the country</td></tr>
 <tr><td>rambling</td><td>rambling</td><td>rambl-ing</td><td>rambl-ing</td><td>a. sprawling in various directions; tending to wander from the point</td></tr>
-<tr><td>ramekin</td><td>ramėkin</td><td>ramekin</td><td>ramėkin</td><td>n. a small fireproof dish used for baking and serving individual portions<br>n. a cheese dish made with egg and bread crumbs</td></tr>
+<tr><td>ramekin</td><td>ramėkin</td><td>rame-kin</td><td>ramė-kin</td><td>n. a small fireproof dish used for baking and serving individual portions<br>n. a cheese dish made with egg and bread crumbs</td></tr>
 <tr><td>ramie</td><td>ramie</td><td>ramie</td><td>ramie</td><td>n. tall perennial herb of tropical Asia; cultivated for its flax-like fiber</td></tr>
 <tr><td>ramp</td><td>ramp</td><td>ramp</td><td>ramp</td><td>n. a sloping surface connecting two levels</td></tr>
 <tr><td>rampage</td><td>rampāge</td><td>ramp-age</td><td>ramp-āge</td><td>n. violently angry and destructive behavior<br>v. act violently, recklessly, or destructively</td></tr>
@@ -222,13 +241,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>ramps</td><td>ramps</td><td>ramp-s</td><td>ramp-s</td><td></td></tr>
 <tr><td>rampaging</td><td>rampāging</td><td>ramp-ag-ing</td><td>ramp-āg-ing</td><td>v act violently, recklessly, or destructively</td></tr>
 <tr><td>rampantly</td><td>rampåntlẏ</td><td>ramp-ant-ly</td><td>ramp-ånt-lẏ</td><td>adv. in an uncontrolled and rampant manner</td></tr>
+<tr><td>rampart</td><td>rampàrt</td><td>rampart</td><td>rampàrt</td><td>n. an embankment built around a space for defensive purposes</td></tr>
+<tr><td>ranula</td><td>ranūlå</td><td>ran-ul-a</td><td>ran-ūl-å</td><td>n. a cyst on the underside of the tongue</td></tr>
 <tr><td>rancid</td><td>rancid</td><td>ranc-id</td><td>ranc-id</td><td>a. having a rank smell or taste from decomposition</td></tr>
 <tr><td>rancor</td><td>ranco̊r</td><td>ranc-or</td><td>ranc-o̊r</td><td>n. a feeling of deep and bitter anger and ill-will</td></tr>
 <tr><td>rancour</td><td>ranco̊ur</td><td>ranc-our</td><td>ranc-o̊ur</td><td>n. bitter hostility</td></tr>
 <tr><td>rancorous</td><td>ranco̊ro̊us</td><td>ranc-or-ous</td><td>ranc-o̊r-o̊us</td><td>a. showing deep-seated resentment</td></tr>
 <tr><td>ranch</td><td>rànch</td><td>ranch</td><td>rànch</td><td>n. a large farm for raising animals</td></tr>
 <tr><td>rancher</td><td>rànche̊r</td><td>ranch-er</td><td>rànch-e̊r</td><td>n. a person who owns or operates a ranch</td></tr>
-<tr><td>ranchero</td><td>ràncherō</td><td>ranch-ero</td><td>rànch-erō</td><td>n. a herdsman or peasant employed on a ranch<br>n. the owner and occupant of a ranch</td></tr>
 <tr><td>ranches</td><td>ranchėṡ</td><td>ranch-es</td><td>ranch-ėṡ</td><td></td></tr>
 <tr><td>ranchette</td><td>ranchette</td><td>ranch-ette</td><td>ranch-ette</td><td>n. a small ranch</td></tr>
 <tr><td>ranching</td><td>rànching</td><td>ranch-ing</td><td>rànch-ing</td><td>n. the activity of running a ranch</td></tr>
@@ -236,6 +256,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rancho</td><td>rànchō</td><td>ranch-o</td><td>rànch-ō</td><td>n. a rude hut or shelter for herdsmen or farm laborers<br>n. a large grazing farm</td></tr>
 <tr><td>ranchera</td><td>rànche̊rå</td><td>ranch-er-a</td><td>rànch-e̊r-å</td><td>n. a type of traditional Mexican folk song</td></tr>
 <tr><td>rancheria</td><td>ranchēriå</td><td>ranch-er-ia</td><td>ranch-ēr-iå</td><td>n. a small settlement or village in Spanish-speaking regions</td></tr>
+<tr><td>ranchero</td><td>ràncherō</td><td>ranch-er-o</td><td>rànch-er-ō</td><td>n. a herdsman or peasant employed on a ranch<br>n. the owner and occupant of a ranch</td></tr>
 <tr><td>random</td><td>rando̊m</td><td>rand-om</td><td>rand-o̊m</td><td>a. made or happening without a definite plan or pattern</td></tr>
 <tr><td>randy</td><td>randẏ</td><td>rand-y</td><td>rand-ẏ</td><td>a. feeling great sexual desire</td></tr>
 <tr><td>randomize</td><td>rando̊mīze</td><td>rand-om-ize</td><td>rand-o̊m-īze</td><td>v. to arrange in random order</td></tr>
@@ -275,21 +296,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>ranking</td><td>ranking</td><td>rank-ing</td><td>rank-ing</td><td>n. a position in a scale of achievement or status<br>a. having a specified rank</td></tr>
 <tr><td>rankle</td><td>rankle</td><td>rank-le</td><td>rank-le</td><td>v. to cause resentful anger</td></tr>
 <tr><td>unranked</td><td>ûnrank𝕖ḋ</td><td>un-rank-ed</td><td>ûn-rank-𝕖ḋ</td><td>a. not assigned a rank or position</td></tr>
-<tr><td>ransack</td><td>ransack</td><td>ransack</td><td>ransack</td><td>v. to search thoroughly; to plunder</td></tr>
-<tr><td>ransacked</td><td>ransack𝕖ḋ</td><td>ransack-ed</td><td>ransack-𝕖ḋ</td><td>v. steal goods; take as spoils<br>v. search thoroughly</td></tr>
+<tr><td>ransack</td><td>ransack</td><td>ran-sack</td><td>ran-sack</td><td>v. to search thoroughly; to plunder</td></tr>
+<tr><td>ransacked</td><td>ransack𝕖ḋ</td><td>ran-sack-ed</td><td>ran-sack-𝕖ḋ</td><td>v. steal goods; take as spoils<br>v. search thoroughly</td></tr>
 <tr><td>ransom</td><td>ranso̊m</td><td>ransom</td><td>ranso̊m</td><td>n. money demanded for the release of a captive<br>v. to obtain the release of by paying</td></tr>
 <tr><td>rant</td><td>rant</td><td>rant</td><td>rant</td><td>v. talk in a noisy, excited, or declamatory manner</td></tr>
 <tr><td>ranter</td><td>rante̊r</td><td>rant-er</td><td>rant-e̊r</td><td>n. someone who rants and raves; speaks in a violent or loud manner</td></tr>
 <tr><td>ranting</td><td>ranting</td><td>rant-ing</td><td>rant-ing</td><td>n. a loud bombastic declamation expressed with strong emotion<br>v. talk in a noisy, excited, or declamatory manner</td></tr>
-<tr><td>ranula</td><td>ranūlå</td><td>ranula</td><td>ranūlå</td><td>n. a cyst on the underside of the tongue</td></tr>
 <tr><td>rap</td><td>rap</td><td>rap</td><td>rap</td><td>n. a quick sharp knock or blow<br>n. a type of popular music in which words are spoken rhythmically<br>v. to strike sharply</td></tr>
-<tr><td>raped</td><td>rāp𝕖ḋ</td><td>rap-ed</td><td>rāp-𝕖ḋ</td><td>v. force (someone) to have sex against their will<br>a. having been robbed and destroyed by force and violence</td></tr>
 <tr><td>rapped</td><td>rapp𝕖ḋ</td><td>rapp-ed</td><td>rapp-𝕖ḋ</td><td></td></tr>
 <tr><td>rapper</td><td>rappe̊r</td><td>rapp-er</td><td>rapp-e̊r</td><td>n. a person who performs rap music</td></tr>
 <tr><td>rapid</td><td>rapid</td><td>rap-id</td><td>rap-id</td><td>n. a part of a river where the current is very fast<br>a. done or occurring in a brief period of time<br>a. characterized by speed; moving with or capable of moving with high speed</td></tr>
 <tr><td>rapine</td><td>rapīne</td><td>rap-ine</td><td>rap-īne</td><td>n. the violent seizure of property</td></tr>
-<tr><td>raping</td><td>rāping</td><td>rap-ing</td><td>rāp-ing</td><td>v. present participle of rape</td></tr>
-<tr><td>rapist</td><td>rāpist</td><td>rap-ist</td><td>rāp-ist</td><td>n. someone who forces another to have sexual intercourse</td></tr>
 <tr><td>rapping</td><td>rapping</td><td>rapp-ing</td><td>rapp-ing</td><td>v. strike sharply<br>v. perform rap music</td></tr>
 <tr><td>raps</td><td>raps</td><td>rap-s</td><td>rap-s</td><td></td></tr>
 <tr><td>rapacious</td><td>rapācio̊us</td><td>rap-ac-ious</td><td>rap-āc-io̊us</td><td>a. excessively greedy and grasping</td></tr>
@@ -298,31 +315,31 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rapidly</td><td>rapidlẏ</td><td>rap-id-ly</td><td>rap-id-lẏ</td><td>adv. with rapid movements</td></tr>
 <tr><td>rapids</td><td>rapidṡ</td><td>rap-id-s</td><td>rap-id-ṡ</td><td>n. a fast-flowing part of a river</td></tr>
 <tr><td>rape</td><td>rāpe</td><td>rape</td><td>rāpe</td><td>n. the crime of forcing someone to have sex against their will<br>vt. to force someone to have sex against their will</td></tr>
+<tr><td>raped</td><td>rāp𝕖ḋ</td><td>rap-ed</td><td>rāp-𝕖ḋ</td><td>v. force (someone) to have sex against their will<br>a. having been robbed and destroyed by force and violence</td></tr>
+<tr><td>raping</td><td>rāping</td><td>rap-ing</td><td>rāp-ing</td><td>v. present participle of rape</td></tr>
+<tr><td>rapist</td><td>rāpist</td><td>rap-ist</td><td>rāp-ist</td><td>n. someone who forces another to have sexual intercourse</td></tr>
 <tr><td>raphe</td><td>rāphė</td><td>raphe</td><td>rāphė</td><td>n. a ridge that forms a seam between two parts</td></tr>
 <tr><td>rapier</td><td>rāpie̊r</td><td>rapi-er</td><td>rāpi-e̊r</td><td>n. a straight sword with a narrow blade and two edges</td></tr>
-<tr><td>rapprochement</td><td>rapproċh𝕖men𝕥</td><td>rapproche-ment</td><td>rapproċh𝕖-men𝕥</td><td>n. the reestablishing of cordial relations</td></tr>
-<tr><td>rappel</td><td>rappel</td><td>rappel</td><td>rappel</td><td>n. (mountaineering) descent of a vertical cliff using a doubled rope fixed above</td></tr>
 <tr><td>rapt</td><td>rapt</td><td>rapt</td><td>rapt</td><td>a. feeling great rapture or delight</td></tr>
 <tr><td>raptly</td><td>raptlẏ</td><td>rapt-ly</td><td>rapt-lẏ</td><td>adv. in a rapt manner; with deep attention or interest</td></tr>
 <tr><td>raptor</td><td>rapto̊r</td><td>rapt-or</td><td>rapt-o̊r</td><td>n. a carnivorous bird that hunts and kills other animals</td></tr>
-<tr><td>rapturous</td><td>raptůro̊us</td><td>raptur-ous</td><td>raptůr-o̊us</td><td>a. feeling great rapture or delight</td></tr>
 <tr><td>rapture</td><td>raptůre</td><td>rapt-ure</td><td>rapt-ůre</td><td>n. a state of being carried away by overwhelming emotion</td></tr>
 <tr><td>raptorial</td><td>raptoriål</td><td>rapt-or-ial</td><td>rapt-or-iål</td><td>a. relating to birds of prey</td></tr>
-<tr><td>rapturously</td><td>raptůro̊uslẏ</td><td>raptur-ous-ly</td><td>raptůr-o̊us-lẏ</td><td>adv. in an ecstatic manner</td></tr>
-<tr><td>enraptured</td><td>enraptůr𝕖d</td><td>en-raptur-ed</td><td>en-raptůr-𝕖d</td><td>v. hold spellbound<br>a. feeling great rapture or delight</td></tr>
+<tr><td>rapturous</td><td>raptůro̊us</td><td>rapt-ur-ous</td><td>rapt-ůr-o̊us</td><td>a. feeling great rapture or delight</td></tr>
+<tr><td>rapturously</td><td>raptůro̊uslẏ</td><td>rapt-ur-ous-ly</td><td>rapt-ůr-o̊us-lẏ</td><td>adv. in an ecstatic manner</td></tr>
 <tr><td>enrapture</td><td>enraptůre</td><td>en-rapt-ure</td><td>en-rapt-ůre</td><td>v. hold spellbound</td></tr>
-<tr><td>velociraptor</td><td>ve̊loci̊rapto̊r</td><td>veloci-rapt-or</td><td>ve̊loci̊-rapt-o̊r</td><td>n. a small active carnivorous dinosaur, possibly more closely related to birds</td></tr>
+<tr><td>enraptured</td><td>enraptůr𝕖d</td><td>en-rapt-ur-ed</td><td>en-rapt-ůr-𝕖d</td><td>v. hold spellbound<br>a. feeling great rapture or delight</td></tr>
+<tr><td>velociraptor</td><td>ve̊loci̊rapto̊r</td><td>ve-loc-i-rapt-or</td><td>ve̊-loc-i̊-rapt-o̊r</td><td>n. a small active carnivorous dinosaur, possibly more closely related to birds</td></tr>
 <tr><td>rare</td><td>rāre</td><td>rare</td><td>rāre</td><td>a. not occurring very often<br>a. (of meat) cooked lightly</td></tr>
 <tr><td>rarer</td><td>rāre̊r</td><td>rar-er</td><td>rār-e̊r</td><td>a. more rare</td></tr>
 <tr><td>rarest</td><td>rārėst</td><td>rar-est</td><td>rār-ėst</td><td></td></tr>
 <tr><td>rarefy</td><td>rārėfȳ</td><td>rare-fy</td><td>rārė-fȳ</td><td>v. lessen the density or solidity of<br>v. make more subtle or refined</td></tr>
-<tr><td>raring</td><td>rāring</td><td>rar-ing</td><td>rār-ing</td><td>a. full of eagerness</td></tr>
 <tr><td>rarity</td><td>rāri̊tẏ</td><td>rar-ity</td><td>rār-i̊tẏ</td><td>n. the quality of being rare</td></tr>
 <tr><td>rarely</td><td>rār𝕖lẏ</td><td>rare-ly</td><td>rār𝕖-lẏ</td><td>adv. not often; seldom</td></tr>
 <tr><td>rarefied</td><td>rārėfī𝕖d</td><td>rare-fi-ed</td><td>rārė-fī-𝕖d</td><td>a. having low density<br>a. of high moral or intellectual value; elevated in nature or style</td></tr>
 <tr><td>rarefaction</td><td>rārėfactio̊n</td><td>rare-fact-ion</td><td>rārė-fact-io̊n</td><td>n. a decrease in the density of something</td></tr>
 <tr><td>rarified</td><td>rārifī𝕖d</td><td>rar-i-fi-ed</td><td>rār-i-fī-𝕖d</td><td>a. having low density<br>a. of high moral or intellectual value; elevated in nature or style</td></tr>
-<tr><td>rasa</td><td>ràså</td><td>rasa</td><td>ràså</td><td>n. (Latin) a clean slate; blank tablet (as in tabula rasa)</td></tr>
+<tr><td>rasa</td><td>ràså</td><td>ras-a</td><td>ràs-å</td><td>n. (Latin) a clean slate; blank tablet (as in tabula rasa)</td></tr>
 <tr><td>erase</td><td>ėrāṡe</td><td>e-rase</td><td>ė-rāṡe</td><td>v. to remove something completely<br>v. to rub out written or recorded information</td></tr>
 <tr><td>erasable</td><td>ėrāṡåble</td><td>e-ras-able</td><td>ė-rāṡ-åble</td><td>a. capable of being effaced</td></tr>
 <tr><td>erased</td><td>ėrāṡ𝕖d</td><td>e-ras-ed</td><td>ė-rāṡ-𝕖d</td><td>vt. remove from memory or existence<br>vt. wipe out digitally or magnetically recorded information</td></tr>
@@ -331,6 +348,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>erases</td><td>ėrāṡėṡ</td><td>e-rase-s</td><td>ė-rāṡė-ṡ</td><td></td></tr>
 <tr><td>erasure</td><td>ėrāsůre</td><td>e-ras-ure</td><td>ė-rās-ůre</td><td>n. a correction made by erasing<br>n. a surface area where something has been erased</td></tr>
 <tr><td>rascal</td><td>ràscål</td><td>rasc-al</td><td>ràsc-ål</td><td>n a deceitful and unreliable scoundrel<br>n one who is playfully mischievous</td></tr>
+<tr><td>rapscallion</td><td>rapscallio̊n</td><td>rap-scallion</td><td>rap-scallio̊n</td><td>n. a mischievous or dishonest person</td></tr>
 <tr><td>rascally</td><td>ràscållẏ</td><td>rasc-al-ly</td><td>ràsc-ål-lẏ</td><td>a. lacking principles or scruples</td></tr>
 <tr><td>rash</td><td>rash</td><td>rash</td><td>rash</td><td>a. acting too quickly without careful thought<br>n. a red spot on the skin</td></tr>
 <tr><td>rasher</td><td>rashe̊r</td><td>rash-er</td><td>rash-e̊r</td><td>n. a thin slice of bacon<br>a. more rash or reckless</td></tr>
@@ -341,7 +359,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rasping</td><td>rasping</td><td>rasp-ing</td><td>rasp-ing</td><td>n. uttering in an irritated tone<br>v. scrape with a rasp<br>a. unpleasantly harsh or grating in sound</td></tr>
 <tr><td>raspy</td><td>raspẏ</td><td>rasp-y</td><td>rasp-ẏ</td><td>a. unpleasantly harsh or grating in sound</td></tr>
 <tr><td>raster</td><td>raste̊r</td><td>rast-er</td><td>rast-e̊r</td><td>n. the rectangular formation of parallel scanning lines on a TV or computer screen</td></tr>
-<tr><td>rastafarian</td><td>raståfāriån</td><td>rastafarian</td><td>raståfāriån</td><td>n. a follower of Rastafarianism, a religious and political movement originating in Jamaica<br>a. of or relating to Rastafarianism</td></tr>
 <tr><td>rat</td><td>rat</td><td>rat</td><td>rat</td><td>n. a rodent that resembles a large mouse<br>n. a person who deserts or betrays someone</td></tr>
 <tr><td>rate</td><td>rāte</td><td>rate</td><td>rāte</td><td>n. a measure, quantity, or frequency relative to another<br>n. a fixed price paid for something</td></tr>
 <tr><td>rateable</td><td>rāt𝕖åble</td><td>rate-able</td><td>rāt𝕖-åble</td><td>a. subject to taxation</td></tr>
@@ -360,7 +377,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>ratepayer</td><td>rāt𝕖pāye̊r</td><td>rate-pay-er</td><td>rāt𝕖-pāy-e̊r</td><td>n. a person who pays local rates especially a householder</td></tr>
 <tr><td>rationing</td><td>ratio̊ning</td><td>rat-ion-ing</td><td>rat-io̊n-ing</td><td>n. the act of rationing</td></tr>
 <tr><td>ratings</td><td>rātingṡ</td><td>rat-ing-s</td><td>rāt-ing-ṡ</td><td></td></tr>
-<tr><td>ratifier</td><td>ratifīe̊r</td><td>rat-i-fi-er</td><td>rat-i-fī-e̊r</td><td>n. someone who expresses strong approval</td></tr>
+<tr><td>ratifier</td><td>ratifīe̊r</td><td>rat-if-i-er</td><td>rat-if-ī-e̊r</td><td>n. someone who expresses strong approval</td></tr>
 <tr><td>rationalism</td><td>ratio̊nåliṡm</td><td>rat-ion-al-ism</td><td>rat-io̊n-ål-iṡm</td><td>n. the doctrine that knowledge is acquired by reason</td></tr>
 <tr><td>rationalist</td><td>ratio̊nålist</td><td>rat-ion-al-ist</td><td>rat-io̊n-ål-ist</td><td>n. a person who relies on reason rather than emotion<br>a. of or relating to rationalism</td></tr>
 <tr><td>rationality</td><td>ratio̊nalitẏ</td><td>rat-ion-al-ity</td><td>rat-io̊n-al-itẏ</td><td>n. the quality of being based on reason or good judgment</td></tr>
@@ -368,7 +385,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rationally</td><td>ratio̊nållẏ</td><td>rat-ion-al-ly</td><td>rat-io̊n-ål-lẏ</td><td>adv. in a rational manner; logically</td></tr>
 <tr><td>rationalized</td><td>ratio̊nålīz𝕖d</td><td>rat-ion-al-iz-ed</td><td>rat-io̊n-ål-īz-𝕖d</td><td>v. make rational or justify by reasoning</td></tr>
 <tr><td>ratiocination</td><td>ratiocinātio̊n</td><td>rati-o-cin-at-ion</td><td>rati-o-cin-āt-io̊n</td><td>n. logical and methodical reasoning</td></tr>
-<tr><td>ratification</td><td>ratificātio̊n</td><td>rat-i-fic-at-ion</td><td>rat-i-fic-āt-io̊n</td><td>n. the formal confirmation of an agreement</td></tr>
+<tr><td>ratification</td><td>ratificātio̊n</td><td>rat-if-ic-at-ion</td><td>rat-if-ic-āt-io̊n</td><td>n. the formal confirmation of an agreement</td></tr>
 <tr><td>rationalistic</td><td>ratio̊nålistic</td><td>rat-ion-al-ist-ic</td><td>rat-io̊n-ål-ist-ic</td><td>a. of or relating to the philosophical doctrine of rationalism</td></tr>
 <tr><td>rationalization</td><td>ratio̊nålīzātio̊n</td><td>rat-ion-al-iz-at-ion</td><td>rat-io̊n-ål-īz-āt-io̊n</td><td>n. the cognitive process of making something seem consistent with reason</td></tr>
 <tr><td>berate</td><td>bērāte</td><td>be-rate</td><td>bē-rāte</td><td>v censure severely or angrily</td></tr>
@@ -384,27 +401,28 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>underrated</td><td>ûnde̊rrātėd</td><td>under-rat-ed</td><td>ûnde̊r-rāt-ėd</td><td>v make too low an estimate of</td></tr>
 <tr><td>unrated</td><td>ûnrātėd</td><td>un-rat-ed</td><td>ûn-rāt-ėd</td><td>a. not having a rating or classification</td></tr>
 <tr><td>rata</td><td>ràtå</td><td>rata</td><td>ràtå</td><td>n. a New Zealand forest tree with hard dark red wood</td></tr>
-<tr><td>ratatouille</td><td>ratåtoūille</td><td>ratatouille</td><td>ratåtoūille</td><td>n. a vegetable stew made with tomatoes, eggplant, zucchini, peppers and onion</td></tr>
-<tr><td>ratchet</td><td>ratchėt</td><td>ratchet</td><td>ratchėt</td><td>n. a toothed wheel with a pawl allowing movement in only one direction<br>v. move by degrees in one direction</td></tr>
-<tr><td>ratcheting</td><td>ratchėting</td><td>ratchet-ing</td><td>ratchėt-ing</td><td>v move by degrees in one direction only</td></tr>
+<tr><td>ratatouille</td><td>ratåtoūille</td><td>rata-touille</td><td>ratå-toūille</td><td>n. a vegetable stew made with tomatoes, eggplant, zucchini, peppers and onion</td></tr>
+<tr><td>ratchet</td><td>ratchėt</td><td>ratch-et</td><td>ratch-ėt</td><td>n. a toothed wheel with a pawl allowing movement in only one direction<br>v. move by degrees in one direction</td></tr>
+<tr><td>ratcheting</td><td>ratchėting</td><td>ratch-et-ing</td><td>ratch-ėt-ing</td><td>v move by degrees in one direction only</td></tr>
 <tr><td>rather</td><td>ràṫhe̊r</td><td>ra-ther</td><td>rà-ṫhe̊r</td><td>adv. to a certain extent; somewhat; preferably</td></tr>
-<tr><td>rattled</td><td>rattl𝕖d</td><td>rattl-ed</td><td>rattl-𝕖d</td><td>v. make short successive sounds<br>a. thrown into a state of agitated confusion</td></tr>
-<tr><td>rattler</td><td>rattle̊r</td><td>rattl-er</td><td>rattl-e̊r</td><td>n. a rattlesnake</td></tr>
+<tr><td>druthers</td><td>drûṫhe̊rṡ</td><td>d-ru-ther-s</td><td>d-rû-ṫhe̊r-ṡ</td><td>n. the right or chance to choose</td></tr>
 <tr><td>rattle</td><td>rattle</td><td>ratt-le</td><td>ratt-le</td><td>n. a rapid succession of short sharp sounds<br>v. to make a rapid succession of short sharp sounds</td></tr>
-<tr><td>rattling</td><td>rattling</td><td>ratt-ling</td><td>ratt-ling</td><td>a. extraordinarily good; excellent<br>adv. very; extremely</td></tr>
+<tr><td>rattled</td><td>rattl𝕖d</td><td>ratt-l-ed</td><td>ratt-l-𝕖d</td><td>v. make short successive sounds<br>a. thrown into a state of agitated confusion</td></tr>
+<tr><td>rattler</td><td>rattle̊r</td><td>ratt-l-er</td><td>ratt-l-e̊r</td><td>n. a rattlesnake</td></tr>
+<tr><td>rattling</td><td>rattling</td><td>ratt-l-ing</td><td>ratt-l-ing</td><td>a. extraordinarily good; excellent<br>adv. very; extremely</td></tr>
 <tr><td>rattan</td><td>rattån</td><td>rattan</td><td>rattån</td><td>n. a climbing palm with long stems used for canes and wickerwork<br>n. stems of climbing palms used for furniture and canes</td></tr>
 <tr><td>raucous</td><td>rãuco̊us</td><td>rauc-ous</td><td>rãuc-o̊us</td><td>a. unpleasantly loud and harsh</td></tr>
 <tr><td>raucously</td><td>rãuco̊uslẏ</td><td>rauc-ous-ly</td><td>rãuc-o̊us-lẏ</td><td>adv. with a raucous sound</td></tr>
-<tr><td>raunchy</td><td>rãunchẏ</td><td>raunchy</td><td>rãunchẏ</td><td>a. earthy and sexually explicit</td></tr>
+<tr><td>lebensraum</td><td>lèbe̊nsraum</td><td>leb-en-s-raum</td><td>lèb-e̊n-s-raum</td><td>n space sought for occupation by a nation whose population is expanding</td></tr>
 <tr><td>raunch</td><td>rãunch</td><td>raunch</td><td>rãunch</td><td>n. the quality of lacking taste and refinement</td></tr>
+<tr><td>raunchy</td><td>rãunchẏ</td><td>raunch-y</td><td>rãunch-ẏ</td><td>a. earthy and sexually explicit</td></tr>
+<tr><td>ravage</td><td>ravȧge</td><td>rav-age</td><td>rav-ȧge</td><td>v. to cause severe damage<br>n. destructive damage</td></tr>
+<tr><td>ravaged</td><td>ravȧg𝕖d</td><td>rav-ag-ed</td><td>rav-ȧg-𝕖d</td><td>a. destroyed or damaged severely</td></tr>
+<tr><td>ravages</td><td>ravȧgėṡ</td><td>rav-ag-es</td><td>rav-ȧg-ėṡ</td><td>n (usually plural) a destructive action<br>v make a pillaging or destructive raid on (a place), as in wartimes<br>v cause extensive destruction or ruin utterly</td></tr>
+<tr><td>ravaging</td><td>ravȧging</td><td>rav-ag-ing</td><td>rav-ȧg-ing</td><td>v. cause extensive destruction<br>a. ruinously destructive</td></tr>
+<tr><td>rave</td><td>rāve</td><td>rave</td><td>rāve</td><td>v. to talk wildly or enthusiastically<br>n. an extravagantly enthusiastic review</td></tr>
 <tr><td>raver</td><td>rāve̊r</td><td>rav-er</td><td>rāv-e̊r</td><td>n. a participant in a rave dancing party</td></tr>
 <tr><td>raving</td><td>rāving</td><td>rav-ing</td><td>rāv-ing</td><td>a. talking wildly as if delirious<br>n. wild delirious talk</td></tr>
-<tr><td>ravishment</td><td>ravishme̊nt</td><td>rav-ish-ment</td><td>rav-ish-me̊nt</td><td>n. the act of carrying away by force</td></tr>
-<tr><td>ravage</td><td>ravȧge</td><td>ravage</td><td>ravȧge</td><td>v. to cause severe damage<br>n. destructive damage</td></tr>
-<tr><td>ravaged</td><td>ravȧg𝕖d</td><td>ravag-ed</td><td>ravȧg-𝕖d</td><td>a. destroyed or damaged severely</td></tr>
-<tr><td>ravages</td><td>ravȧgėṡ</td><td>ravag-es</td><td>ravȧg-ėṡ</td><td>n (usually plural) a destructive action<br>v make a pillaging or destructive raid on (a place), as in wartimes<br>v cause extensive destruction or ruin utterly</td></tr>
-<tr><td>ravaging</td><td>ravȧging</td><td>ravag-ing</td><td>ravȧg-ing</td><td>v. cause extensive destruction<br>a. ruinously destructive</td></tr>
-<tr><td>rave</td><td>rāve</td><td>rave</td><td>rāve</td><td>v. to talk wildly or enthusiastically<br>n. an extravagantly enthusiastic review</td></tr>
 <tr><td>ravel</td><td>rave̊l</td><td>ravel</td><td>rave̊l</td><td>v. disentangle or tangle<br>v. become frayed or separated into threads</td></tr>
 <tr><td>raveled</td><td>rave̊l𝕖d</td><td>ravel-ed</td><td>rave̊l-𝕖d</td><td>v. tangle or complicate</td></tr>
 <tr><td>unravel</td><td>ûnrave̊l</td><td>un-ravel</td><td>ûn-rave̊l</td><td>v. become or cause to become undone by separating the fibers or threads of</td></tr>
@@ -414,23 +432,26 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>ravening</td><td>rave̊ning</td><td>raven-ing</td><td>rave̊n-ing</td><td>v. seek or seize as prey or food<br>a. excessively greedy and grasping</td></tr>
 <tr><td>ravenous</td><td>rave̊no̊us</td><td>raven-ous</td><td>rave̊n-o̊us</td><td>a. extremely hungry</td></tr>
 <tr><td>ravenously</td><td>rave̊no̊uslẏ</td><td>raven-ous-ly</td><td>rave̊n-o̊us-lẏ</td><td>adv. in the manner of someone who is very hungry</td></tr>
-<tr><td>ravioli</td><td>raviōli</td><td>ravioli</td><td>raviōli</td><td>n. small cases of dough with savory fillings</td></tr>
-<tr><td>ravine</td><td>råvĩne</td><td>ravine</td><td>råvĩne</td><td>n. a deep narrow valley with steep sides</td></tr>
-<tr><td>ravish</td><td>ravish</td><td>ravish</td><td>ravish</td><td>v. force (someone) to have sex against their will<br>v. hold spellbound</td></tr>
-<tr><td>ravishing</td><td>ravishing</td><td>ravish-ing</td><td>ravish-ing</td><td>a. stunningly beautiful</td></tr>
-<tr><td>ravishingly</td><td>ravishinglẏ</td><td>ravish-ing-ly</td><td>ravish-ing-lẏ</td><td>adv. in a ravishing manner or to a ravishing degree</td></tr>
+<tr><td>ravine</td><td>råvĩne</td><td>rav-ine</td><td>råv-ĩne</td><td>n. a deep narrow valley with steep sides</td></tr>
+<tr><td>ravioli</td><td>raviōli</td><td>raviol-i</td><td>raviōl-i</td><td>n. small cases of dough with savory fillings</td></tr>
+<tr><td>ravish</td><td>ravish</td><td>rav-ish</td><td>rav-ish</td><td>v. force (someone) to have sex against their will<br>v. hold spellbound</td></tr>
+<tr><td>ravishing</td><td>ravishing</td><td>rav-ish-ing</td><td>rav-ish-ing</td><td>a. stunningly beautiful</td></tr>
+<tr><td>ravishment</td><td>ravishme̊nt</td><td>rav-ish-ment</td><td>rav-ish-me̊nt</td><td>n. the act of carrying away by force</td></tr>
+<tr><td>ravishingly</td><td>ravishinglẏ</td><td>rav-ish-ing-ly</td><td>rav-ish-ing-lẏ</td><td>adv. in a ravishing manner or to a ravishing degree</td></tr>
 <tr><td>raw</td><td>rãw</td><td>raw</td><td>rãw</td><td>a. not treated with heat to prepare it for eating<br>a. not processed or refined<br>a. having the surface exposed and painful</td></tr>
 <tr><td>rawer</td><td>rãwe̊r</td><td>raw-er</td><td>rãw-e̊r</td><td></td></tr>
 <tr><td>rawest</td><td>rãwėst</td><td>raw-est</td><td>rãw-ėst</td><td></td></tr>
 <tr><td>rawness</td><td>rãwnėss</td><td>raw-ness</td><td>rãw-nėss</td><td>n. the state of being crude or unprocessed<br>n. a chilly dampness</td></tr>
 <tr><td>rawboned</td><td>rãwbōn𝕖d</td><td>raw-bon-ed</td><td>rãw-bōn-𝕖d</td><td>a. having a lean and bony physique</td></tr>
 <tr><td>ray</td><td>rāy</td><td>ray</td><td>rāy</td><td>n. a narrow beam of light<br>n. a type of sea fish with a flat body</td></tr>
+<tr><td>raiment</td><td>rāime̊nt</td><td>rai-ment</td><td>rāi-me̊nt</td><td>n. fine or decorative clothing</td></tr>
 <tr><td>rayon</td><td>rāyon</td><td>ray-on</td><td>rāy-on</td><td>n. a synthetic silklike fabric</td></tr>
 <tr><td>array</td><td>årrāy</td><td>ar-ray</td><td>år-rāy</td><td>n. an impressive display or range of a particular type of thing<br>vt. to arrange things in an orderly way</td></tr>
 <tr><td>arrayed</td><td>årrāy𝕖d</td><td>ar-ray-ed</td><td>år-rāy-𝕖d</td><td>a. in ceremonial attire and paraphernalia<br>v. arrange in a particular order</td></tr>
 <tr><td>X-ray</td><td>X-rāy</td><td>X-ray</td><td>X-rāy</td><td>n. a type of electromagnetic radiation</td></tr>
 <tr><td>X-rays</td><td>X-rāyṡ</td><td>X-ray-s</td><td>X-rāy-ṡ</td><td></td></tr>
 <tr><td>disarray</td><td>disårrāy</td><td>dis-ar-ray</td><td>dis-år-rāy</td><td>n. untidiness; a state of disorganization</td></tr>
+<tr><td>microarray</td><td>mīcrōårrāy</td><td>micro-ar-ray</td><td>mīcrō-år-rāy</td><td>n. a grid of tiny DNA or protein samples arranged on a solid surface for analysis</td></tr>
 <tr><td>raze</td><td>rāze</td><td>raze</td><td>rāze</td><td>v tear down so as to make flat with the ground</td></tr>
 <tr><td>razing</td><td>rāzing</td><td>raz-ing</td><td>rāz-ing</td><td>n. the event of a structure being completely demolished and leveled<br>v. tear down so as to make flat with the ground</td></tr>
 <tr><td>razor</td><td>rāzo̊r</td><td>raz-or</td><td>rāz-o̊r</td><td>n. edge tool used in shaving<br>v. shave with a razor</td></tr>
@@ -487,7 +508,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>realize</td><td>rēalīze</td><td>real-ize</td><td>rēal-īze</td><td>vt. to become fully aware of something as a fact<br>vt. to make something real or actual</td></tr>
 <tr><td>really</td><td>rēållẏ</td><td>real-ly</td><td>rēål-lẏ</td><td>adv. in fact; truly; genuinely; very</td></tr>
 <tr><td>realness</td><td>rēalnėss</td><td>real-ness</td><td>rēal-nėss</td><td>n. the state of being actual or real</td></tr>
-<tr><td>realpolitik</td><td>rēalpo̊litik</td><td>real-politik</td><td>rēal-po̊litik</td><td>n. politics based on practical rather than moral or ideological considerations</td></tr>
 <tr><td>realtor</td><td>rēalto̊r</td><td>real-tor</td><td>rēal-to̊r</td><td>n. a real estate agent who is a member of the National Association of Realtors</td></tr>
 <tr><td>realty</td><td>rēaltẏ</td><td>real-ty</td><td>rēal-tẏ</td><td>n. property consisting of houses and land</td></tr>
 <tr><td>realizable</td><td>rēalīzåble</td><td>real-iz-able</td><td>rēal-īz-åble</td><td>a. capable of being realized</td></tr>
@@ -498,13 +518,19 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>realizes</td><td>rēalīzėṡ</td><td>real-ize-s</td><td>rēal-īzė-ṡ</td><td></td></tr>
 <tr><td>realization</td><td>rēalīzātio̊n</td><td>real-iz-at-ion</td><td>rēal-īz-āt-io̊n</td><td>n. the act of making something real<br>n. the state of becoming aware of something</td></tr>
 <tr><td>realities</td><td>rėaliti𝕖ṡ</td><td>re-al-it-ies</td><td>rė-al-it-i𝕖ṡ</td><td></td></tr>
+<tr><td>realpolitik</td><td>rēalpo̊litik</td><td>real-pol-it-ik</td><td>rēal-po̊l-it-ik</td><td>n. politics based on practical rather than moral or ideological considerations</td></tr>
 <tr><td>realistically</td><td>rēalisticållẏ</td><td>real-ist-ic-al-ly</td><td>rēal-ist-ic-ål-lẏ</td><td>adv. in a realistic manner</td></tr>
-<tr><td>unreal</td><td>ûnrēal</td><td>un-re-al</td><td>ûn-rē-al</td><td>a. lacking in reality or substance; not actually such</td></tr>
+<tr><td>surreal</td><td>sůrrēal</td><td>sur-real</td><td>sůr-rēal</td><td>a. having a strange dreamlike quality</td></tr>
+<tr><td>surrealism</td><td>sůrrēaliṡm</td><td>sur-real-ism</td><td>sůr-rēal-iṡm</td><td>n. a movement using fantastic images to represent unconscious thoughts and dreams</td></tr>
+<tr><td>surrealist</td><td>sůrrēalist</td><td>sur-real-ist</td><td>sůr-rēal-ist</td><td>n. an artist who is a member of the movement called surrealism</td></tr>
+<tr><td>surreally</td><td>sůrrēållẏ</td><td>sur-real-ly</td><td>sůr-rēål-lẏ</td><td>adv. in a surreal manner</td></tr>
+<tr><td>surrealistic</td><td>sůrrēalistic</td><td>sur-real-ist-ic</td><td>sůr-rēal-ist-ic</td><td>a. characterized by fantastic imagery and incongruous juxtapositions</td></tr>
+<tr><td>unreal</td><td>ûnrēal</td><td>un-real</td><td>ûn-rēal</td><td>a. lacking in reality or substance; not actually such</td></tr>
+<tr><td>unrealizable</td><td>ûnrēalīzåble</td><td>un-real-iz-able</td><td>ûn-rēal-īz-åble</td><td>a. impossible to achieve</td></tr>
+<tr><td>unrealized</td><td>ûnrēalīz𝕖d</td><td>un-real-iz-ed</td><td>ûn-rēal-īz-𝕖d</td><td>a. not realized or achieved</td></tr>
 <tr><td>unreality</td><td>ûnrėalitẏ</td><td>un-re-al-ity</td><td>ûn-rė-al-itẏ</td><td>n. the state of being insubstantial or imaginary; not existing objectively</td></tr>
-<tr><td>unrealizable</td><td>ûnrēalīzåble</td><td>un-re-al-iz-able</td><td>ûn-rē-al-īz-åble</td><td>a. impossible to achieve</td></tr>
-<tr><td>unrealized</td><td>ûnrēalīz𝕖d</td><td>un-re-al-iz-ed</td><td>ûn-rē-al-īz-𝕖d</td><td>a. not realized or achieved</td></tr>
-<tr><td>unrealistic</td><td>ûnrēalistic</td><td>un-re-al-ist-ic</td><td>ûn-rē-al-ist-ic</td><td>a. not realistic</td></tr>
-<tr><td>unrealistically</td><td>ûnrēalisticållẏ</td><td>un-re-al-ist-ic-al-ly</td><td>ûn-rē-al-ist-ic-ål-lẏ</td><td>adv. in an unrealistic manner</td></tr>
+<tr><td>unrealistic</td><td>ûnrēalistic</td><td>un-real-ist-ic</td><td>ûn-rēal-ist-ic</td><td>a. not realistic</td></tr>
+<tr><td>unrealistically</td><td>ûnrēalisticållẏ</td><td>un-real-ist-ic-al-ly</td><td>ûn-rēal-ist-ic-ål-lẏ</td><td>adv. in an unrealistic manner</td></tr>
 <tr><td>realm</td><td>rèalm</td><td>realm</td><td>rèalm</td><td>n. a kingdom; a field or area of activity or knowledge</td></tr>
 <tr><td>ream</td><td>rēam</td><td>ream</td><td>rēam</td><td>n. a quantity of paper; 500 sheets</td></tr>
 <tr><td>reamer</td><td>rēame̊r</td><td>ream-er</td><td>rēam-e̊r</td><td>n. a drill that is used to shape or enlarge holes<br>n. a squeezer used for squeezing juice from citrus fruit</td></tr>
@@ -518,6 +544,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rearward</td><td>rēarwård</td><td>rear-ward</td><td>rēar-wård</td><td>a. directed or moving toward the rear<br>adv. in the direction of the rear</td></tr>
 <tr><td>arrear</td><td>årrēar</td><td>ar-rear</td><td>år-rēar</td><td>n. an unpaid or overdue debt</td></tr>
 <tr><td>arrears</td><td>årrēarṡ</td><td>ar-rear-s</td><td>år-rēar-ṡ</td><td>n. money that is owed and should have been paid earlier</td></tr>
+<tr><td>raring</td><td>rāring</td><td>rar-ing</td><td>rār-ing</td><td>a. full of eagerness</td></tr>
 <tr><td>reason</td><td>rēaṡo̊n</td><td>reas-on</td><td>rēaṡ-o̊n</td><td>n. a cause or explanation for an action or event<br>n. the power of the mind to think and form judgments logically</td></tr>
 <tr><td>reasonable</td><td>rēaso̊nåble</td><td>reas-on-able</td><td>rēas-o̊n-åble</td><td>a. showing reason or sound judgment<br>a. marked by sound judgment</td></tr>
 <tr><td>reasoned</td><td>rēaṡo̊n𝕖d</td><td>reas-on-ed</td><td>rēaṡ-o̊n-𝕖d</td><td>a. logically valid</td></tr>
@@ -538,8 +565,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>bereaved</td><td>bėrēav𝕖d</td><td>be-reav-ed</td><td>bė-rēav-𝕖d</td><td>a. sorrowful through loss or deprivation<br>n. a person who has suffered the death of a loved one</td></tr>
 <tr><td>bereavement</td><td>bėrēav𝕖me̊nt</td><td>be-reave-ment</td><td>bė-rēav𝕖-me̊nt</td><td>n. the state of sorrow over the death of a loved one</td></tr>
 <tr><td>rebbe</td><td>rebbe̊</td><td>rebbe</td><td>rebbe̊</td><td>n. a Jewish religious teacher or leader</td></tr>
+<tr><td>rebus</td><td>rēbůs</td><td>re-bus</td><td>rē-bůs</td><td>n. a puzzle where pictures represent syllables and words</td></tr>
 <tr><td>rec</td><td>rec</td><td>rec</td><td>rec</td><td>n. a recreation area or facility</td></tr>
-<tr><td>recency</td><td>rēce̊ncẏ</td><td>rec-ency</td><td>rēc-e̊ncẏ</td><td>n. a time immediately before the present<br>n. the property of having happened or appeared not long ago</td></tr>
 <tr><td>reck</td><td>reck</td><td>reck</td><td>reck</td><td>v. to take heed or care</td></tr>
 <tr><td>reckless</td><td>recklėss</td><td>reck-less</td><td>reck-lėss</td><td>a. marked by defiant disregard for danger or consequences</td></tr>
 <tr><td>reckon</td><td>recko̊n</td><td>reck-on</td><td>reck-o̊n</td><td>v. take account of<br>v. judge to be probable</td></tr>
@@ -548,20 +575,19 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>recklessly</td><td>recklėsslẏ</td><td>reck-less-ly</td><td>reck-lėss-lẏ</td><td>adv. in a reckless manner</td></tr>
 <tr><td>recklessness</td><td>recklėssnėss</td><td>reck-less-ness</td><td>reck-lėss-nėss</td><td>n. the trait of giving little thought to danger</td></tr>
 <tr><td>reckons</td><td>recko̊nṡ</td><td>reck-on-s</td><td>reck-o̊n-ṡ</td><td></td></tr>
-<tr><td>rectus</td><td>rectůs</td><td>rectus</td><td>rectůs</td><td>n. any of various straight muscles</td></tr>
 <tr><td>rectal</td><td>rectål</td><td>rect-al</td><td>rect-ål</td><td>a. of or involving the rectum</td></tr>
 <tr><td>rectangle</td><td>rectangle</td><td>rect-angle</td><td>rect-angle</td><td>n. a parallelogram with four right angles</td></tr>
 <tr><td>rectify</td><td>rectifȳ</td><td>rect-ify</td><td>rect-ifȳ</td><td>vt. to put right; correct</td></tr>
 <tr><td>rectitude</td><td>rectitūde</td><td>rect-itude</td><td>rect-itūde</td><td>n. righteousness as a consequence of being honorable and honest</td></tr>
+<tr><td>recto</td><td>rectō</td><td>rect-o</td><td>rect-ō</td><td>n. right-hand page</td></tr>
 <tr><td>rector</td><td>recto̊r</td><td>rect-or</td><td>rect-o̊r</td><td>n. a person authorized to conduct religious worship</td></tr>
 <tr><td>rectory</td><td>recto̊rẏ</td><td>rect-ory</td><td>rect-o̊rẏ</td><td>n. an official residence provided by a church for its parson or vicar or rector</td></tr>
 <tr><td>rectum</td><td>rectům</td><td>rect-um</td><td>rect-ům</td><td>n. the terminal section of the alimentary canal</td></tr>
+<tr><td>rectus</td><td>rectůs</td><td>rect-us</td><td>rect-ůs</td><td>n. any of various straight muscles</td></tr>
 <tr><td>rectangular</td><td>rectangūlår</td><td>rect-ang-ul-ar</td><td>rect-ang-ūl-år</td><td>a. having four right angles; shaped like a rectangle</td></tr>
-<tr><td>rectifier</td><td>rectifīe̊r</td><td>rect-i-fi-er</td><td>rect-i-fī-e̊r</td><td>n. electrical device that transforms alternating into direct current</td></tr>
-<tr><td>rectification</td><td>rectificātio̊n</td><td>rect-i-fic-at-ion</td><td>rect-i-fic-āt-io̊n</td><td>n. (chemistry) the process of refinement or purification of a substance by distillation<br>n. the conversion of alternating current to direct current<br>n. finding a straight line equal in length to a given curve</td></tr>
-<tr><td>anorectal</td><td>ānōrectål</td><td>ano-rect-al</td><td>ānō-rect-ål</td><td>a. pertaining to the anus and rectum considered together</td></tr>
+<tr><td>rectifier</td><td>rectifīe̊r</td><td>rect-if-i-er</td><td>rect-if-ī-e̊r</td><td>n. electrical device that transforms alternating into direct current</td></tr>
+<tr><td>rectification</td><td>rectificātio̊n</td><td>rect-if-ic-at-ion</td><td>rect-if-ic-āt-io̊n</td><td>n. (chemistry) the process of refinement or purification of a substance by distillation<br>n. the conversion of alternating current to direct current<br>n. finding a straight line equal in length to a given curve</td></tr>
 <tr><td>correct</td><td>co̊rrect</td><td>cor-rect</td><td>co̊r-rect</td><td>a. free from error; in accordance with fact or truth<br>v. put right; amend</td></tr>
-<tr><td>colorectal</td><td>côlo̊rectål</td><td>colo-rect-al</td><td>côlo̊-rect-ål</td><td>a. relating to or affecting the colon and the rectum</td></tr>
 <tr><td>correctable</td><td>co̊rrectåble</td><td>cor-rect-able</td><td>co̊r-rect-åble</td><td>a. capable of being corrected or set right</td></tr>
 <tr><td>corrected</td><td>co̊rrectėd</td><td>cor-rect-ed</td><td>co̊r-rect-ėd</td><td>a. having been made right or accurate</td></tr>
 <tr><td>correcting</td><td>co̊rrecting</td><td>cor-rect-ing</td><td>co̊r-rect-ing</td><td>v. make right or correct</td></tr>
@@ -594,22 +620,25 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>directorship</td><td>dīrecto̊rship</td><td>di-rect-or-ship</td><td>dī-rect-o̊r-ship</td><td>n. the position of a director of a business concern</td></tr>
 <tr><td>directionality</td><td>dīrectio̊nalitẏ</td><td>di-rect-ion-al-ity</td><td>dī-rect-io̊n-al-itẏ</td><td>n. the property of being directional or maintaining a direction</td></tr>
 <tr><td>erect</td><td>ėrect</td><td>e-rect</td><td>ė-rect</td><td>a. standing straight up<br>v. to build or construct something</td></tr>
+<tr><td>erectile</td><td>ėrectile</td><td>e-rect-ile</td><td>ė-rect-ile</td><td>a. capable of being raised to an upright position</td></tr>
 <tr><td>erection</td><td>ėrectio̊n</td><td>e-rect-ion</td><td>ė-rect-io̊n</td><td>n. a building or structure that has been erected</td></tr>
 <tr><td>erector</td><td>ėrecto̊r</td><td>e-rect-or</td><td>ė-rect-o̊r</td><td>n. a muscle that raises a body part<br>n. a device or person that erects something</td></tr>
 <tr><td>erectus</td><td>ėrectůs</td><td>e-rect-us</td><td>ė-rect-ůs</td><td>a. upright; standing</td></tr>
 <tr><td>erections</td><td>ėrectio̊nṡ</td><td>e-rect-ion-s</td><td>ė-rect-io̊n-ṡ</td><td></td></tr>
+<tr><td>anorectal</td><td>ānōrectål</td><td>an-o-rect-al</td><td>ān-ō-rect-ål</td><td>a. pertaining to the anus and rectum considered together</td></tr>
 <tr><td>bidirectional</td><td>bīdīrectio̊nål</td><td>bi-di-rect-ion-al</td><td>bī-dī-rect-io̊n-ål</td><td>a. functioning or allowing movement in two opposite directions</td></tr>
+<tr><td>colorectal</td><td>côlo̊rectål</td><td>col-o-rect-al</td><td>côl-o̊-rect-ål</td><td>a. relating to or affecting the colon and the rectum</td></tr>
 <tr><td>incorrect</td><td>inco̊rrect</td><td>in-cor-rect</td><td>in-co̊r-rect</td><td>a. not correct; not in conformity with fact or truth</td></tr>
 <tr><td>incorrectly</td><td>inco̊rrectlẏ</td><td>in-cor-rect-ly</td><td>in-co̊r-rect-lẏ</td><td>adv. in an inaccurate manner</td></tr>
 <tr><td>incorrectness</td><td>inco̊rrectnėss</td><td>in-cor-rect-ness</td><td>in-co̊r-rect-nėss</td><td>n. lack of conformity to social expectations<br>n. the quality of not conforming to fact or truth</td></tr>
 <tr><td>indirect</td><td>indirect</td><td>in-di-rect</td><td>in-di-rect</td><td>a. not direct; avoiding clear reference</td></tr>
 <tr><td>indirection</td><td>indīrectio̊n</td><td>in-di-rect-ion</td><td>in-dī-rect-io̊n</td><td>n. indirect procedure or action<br>n. deceitful action that is not straightforward</td></tr>
 <tr><td>indirectly</td><td>indīrectlẏ</td><td>in-di-rect-ly</td><td>in-dī-rect-lẏ</td><td>adv. not directly; in a roundabout way</td></tr>
-<tr><td>insurrectionary</td><td>insůrrectio̊nårẏ</td><td>in-sur-rect-ion-ary</td><td>in-sůr-rect-io̊n-årẏ</td><td>a. of or relating to or given to insurrection</td></tr>
 <tr><td>misdirect</td><td>misdīrect</td><td>mis-di-rect</td><td>mis-dī-rect</td><td>v. put a wrong address on</td></tr>
 <tr><td>misdirected</td><td>misdīrectėd</td><td>mis-di-rect-ed</td><td>mis-dī-rect-ėd</td><td>vt. lead someone in the wrong direction<br>vt. put a wrong address on</td></tr>
 <tr><td>misdirection</td><td>misdīrectio̊n</td><td>mis-di-rect-ion</td><td>mis-dī-rect-io̊n</td><td>n. an incorrect direction or instruction</td></tr>
 <tr><td>multidirectional</td><td>mûltidīrectio̊nål</td><td>multi-di-rect-ion-al</td><td>mûlti-dī-rect-io̊n-ål</td><td>a. involving or moving in many directions</td></tr>
+<tr><td>other-directed</td><td>ôṫhe̊r-dīrectėd</td><td>other-di-rect-ed</td><td>ôṫhe̊r-dī-rect-ėd</td><td>a. guided by others&#x27; opinions rather than one&#x27;s own</td></tr>
 <tr><td>omnidirectional</td><td>omnidīrectio̊nål</td><td>omni-di-rect-ion-al</td><td>omni-dī-rect-io̊n-ål</td><td>a. not directional</td></tr>
 <tr><td>redirect</td><td>rēdīrect</td><td>re-di-rect</td><td>rē-dī-rect</td><td>v. to change the direction or destination of</td></tr>
 <tr><td>redirected</td><td>rēdīrectėd</td><td>re-di-rect-ed</td><td>rē-dī-rect-ėd</td><td>v. channel into a new direction</td></tr>
@@ -617,7 +646,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>uncorrected</td><td>ûnco̊rrectėd</td><td>un-cor-rect-ed</td><td>ûn-co̊r-rect-ėd</td><td>a. not corrected or adjusted<br>a. not subjected to discipline</td></tr>
 <tr><td>undirected</td><td>ûndīrectėd</td><td>un-di-rect-ed</td><td>ûn-dī-rect-ėd</td><td>a. aimlessly drifting<br>a. not administered or directed</td></tr>
 <tr><td>unidirectional</td><td>ūnidīrectio̊nål</td><td>uni-di-rect-ion-al</td><td>ūni-dī-rect-io̊n-ål</td><td>a. operating or moving in one direction only</td></tr>
-<tr><td>recto</td><td>rectō</td><td>recto</td><td>rectō</td><td>n. right-hand page</td></tr>
 <tr><td>red</td><td>red</td><td>red</td><td>red</td><td>a. of a color at the end of the spectrum, resembling blood or fire<br>n. red color or pigment</td></tr>
 <tr><td>redbrick</td><td>redbrick</td><td>red-brick</td><td>red-brick</td><td>a. relating to newer British universities</td></tr>
 <tr><td>redden</td><td>redde̊n</td><td>redd-en</td><td>redd-e̊n</td><td>v. turn red or redder</td></tr>
@@ -627,18 +655,27 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>reddish</td><td>reddish</td><td>redd-ish</td><td>redd-ish</td><td>a. of a color resembling red</td></tr>
 <tr><td>redly</td><td>redlẏ</td><td>red-ly</td><td>red-lẏ</td><td>adv. displaying a red color</td></tr>
 <tr><td>redness</td><td>rednėss</td><td>red-ness</td><td>red-nėss</td><td>n. the quality or state of being red</td></tr>
-<tr><td>redox</td><td>rėdox</td><td>red-ox</td><td>rėd-ox</td><td>n. a reversible reaction where one is oxidation and the reverse is reduction</td></tr>
+<tr><td>redware</td><td>redwāre</td><td>red-ware</td><td>red-wāre</td><td>n. a reddish-brown earthenware</td></tr>
 <tr><td>redwing</td><td>redwing</td><td>red-wing</td><td>red-wing</td><td>n. a European thrush with red flanks</td></tr>
+<tr><td>redwood</td><td>redwood</td><td>red-wood</td><td>red-wood</td><td>n. a very tall evergreen tree; its reddish wood</td></tr>
 <tr><td>reddened</td><td>redde̊n𝕖d</td><td>redd-en-ed</td><td>redd-e̊n-𝕖d</td><td>v. turn red, as if in embarrassment or shame<br>a. having a red or flushed color</td></tr>
 <tr><td>reddening</td><td>redde̊ning</td><td>redd-en-ing</td><td>redd-e̊n-ing</td><td>v. turn red</td></tr>
 <tr><td>infrared</td><td>infråred</td><td>infra-red</td><td>infrå-red</td><td>a. relating to electromagnetic radiation with wavelengths longer than visible light<br>n. the infrared region of the spectrum</td></tr>
 <tr><td>redd</td><td>redd</td><td>redd</td><td>redd</td><td>v. put in order or tidy</td></tr>
-<tr><td>irredeemably</td><td>irrėdēemåblẏ</td><td>ir-redeem-ab-ly</td><td>ir-rėdēem-åb-lẏ</td><td>adv. in a manner that cannot be remedied or corrected</td></tr>
+<tr><td>redeem</td><td>rėdēem</td><td>red-eem</td><td>rėd-ēem</td><td>vt. to make up for; to buy back; to exchange for goods</td></tr>
+<tr><td>redeemable</td><td>rėdēemåble</td><td>red-eem-able</td><td>rėd-ēem-åble</td><td>a. recoverable upon payment or fulfilling a condition<br>a. susceptible to improvement or reform</td></tr>
+<tr><td>redeemed</td><td>rėdēem𝕖d</td><td>red-eem-ed</td><td>rėd-ēem-𝕖d</td><td>v. save from sins<br>v. restore the honor or worth of</td></tr>
+<tr><td>redeemer</td><td>rėdēeme̊r</td><td>red-eem-er</td><td>rėd-ēem-e̊r</td><td>n. someone who redeems or buys back promissory notes or merchandise</td></tr>
+<tr><td>redeeming</td><td>rėdēeming</td><td>red-eem-ing</td><td>rėd-ēem-ing</td><td>a. compensating for some fault or defect</td></tr>
+<tr><td>redemption</td><td>rėdemptio̊n</td><td>red-empt-ion</td><td>rėd-empt-io̊n</td><td>n. the act of purchasing back something previously sold</td></tr>
+<tr><td>redemptive</td><td>rėdemptive</td><td>red-empt-ive</td><td>rėd-empt-ive</td><td>a. bringing about salvation or redemption</td></tr>
+<tr><td>irredeemable</td><td>irrėdēemåble</td><td>ir-red-eem-able</td><td>ir-rėd-ēem-åble</td><td>a. impossible to redeem or make good</td></tr>
+<tr><td>irredeemably</td><td>irrėdēemåblẏ</td><td>ir-red-eem-ab-ly</td><td>ir-rėd-ēem-åb-lẏ</td><td>adv. in a manner that cannot be remedied or corrected</td></tr>
+<tr><td>unredeemable</td><td>ûnrėdēemåble</td><td>un-red-eem-able</td><td>ûn-rėd-ēem-åble</td><td>a. insusceptible of reform</td></tr>
+<tr><td>unredeemed</td><td>ûnrėdēem𝕖d</td><td>un-red-eem-ed</td><td>ûn-rėd-ēem-𝕖d</td><td>a. in danger of the eternal punishment of Hell<br>a. not redeemed or recovered</td></tr>
 <tr><td>irredentism</td><td>irrėdentiṡm</td><td>ir-redent-ism</td><td>ir-rėdent-iṡm</td><td>n. the doctrine that territory should be controlled by its ethnic or historical country</td></tr>
 <tr><td>irredentist</td><td>irrēdentist</td><td>ir-redent-ist</td><td>ir-rēdent-ist</td><td>n. an advocate of irredentism</td></tr>
-<tr><td>redolence</td><td>redo̊le̊nce</td><td>redol-ence</td><td>redo̊l-e̊nce</td><td>n. a pleasingly sweet olfactory property</td></tr>
-<tr><td>redolent</td><td>redo̊le̊nt</td><td>redol-ent</td><td>redo̊l-e̊nt</td><td>a. (used with of or with) noticeably odorous<br>a. serving to bring to mind</td></tr>
-<tr><td>reductio</td><td></td><td>reductio</td><td></td><td>n. a method of disproving by absurdity</td></tr>
+<tr><td>redox</td><td>rėdox</td><td>red-ox</td><td>rėd-ox</td><td>n. a reversible reaction where one is oxidation and the reverse is reduction</td></tr>
 <tr><td>reed</td><td>rēed</td><td>reed</td><td>rēed</td><td>n. a tall, slender plant growing in wet places; a thin strip that vibrates</td></tr>
 <tr><td>reedy</td><td>rēedẏ</td><td>reed-y</td><td>rēed-ẏ</td><td>a. having a tone of a reed instrument<br>a. resembling a reed in being upright and slender</td></tr>
 <tr><td>reef</td><td>rēef</td><td>reef</td><td>rēef</td><td>n. a ridge of rock or coral near the surface of the water</td></tr>
@@ -652,8 +689,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>newsreel</td><td>new̄ṡrēel</td><td>new-s-reel</td><td>new̄-ṡ-rēel</td><td>n. a short film and commentary about current events</td></tr>
 <tr><td>ref</td><td>ref</td><td>ref</td><td>ref</td><td>n. the chief official in sports, expected to ensure fair play</td></tr>
 <tr><td>reflet</td><td>re̊flè𝕥</td><td>reflet</td><td>re̊flè𝕥</td><td>n. a lustrous finish on pottery</td></tr>
-<tr><td>irrefutable</td><td>irrėfūtåble</td><td>ir-refut-able</td><td>ir-rėfūt-åble</td><td>a. impossible to deny or disprove</td></tr>
-<tr><td>irrefutably</td><td>irrėfūtåblẏ</td><td>ir-refut-ab-ly</td><td>ir-rėfūt-åb-lẏ</td><td>adv. in an irrefutable manner</td></tr>
 <tr><td>regal</td><td>rēgål</td><td>reg-al</td><td>rēg-ål</td><td>a. belonging to or befitting a supreme ruler</td></tr>
 <tr><td>regency</td><td>rēge̊ncẏ</td><td>reg-ency</td><td>rēg-e̊ncẏ</td><td>n. the period during which a regent governs<br>n. the office of a regent</td></tr>
 <tr><td>regent</td><td>rēge̊nt</td><td>reg-ent</td><td>rēg-e̊nt</td><td>n. someone who rules during the absence of a monarch</td></tr>
@@ -661,23 +696,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>regimen</td><td>regime̊n</td><td>reg-imen</td><td>reg-ime̊n</td><td>n. a systematic plan for therapy (often including diet)</td></tr>
 <tr><td>region</td><td>rēgio̊n</td><td>reg-ion</td><td>rēg-io̊n</td><td>n. an area of a country or the world; a district</td></tr>
 <tr><td>regional</td><td>rēgio̊nål</td><td>reg-ion-al</td><td>rēg-io̊n-ål</td><td>a. relating to a particular region or area</td></tr>
-<tr><td>registrant</td><td>registrånt</td><td>reg-istr-ant</td><td>reg-istr-ånt</td><td>n. a person who is formally entered in a register</td></tr>
-<tr><td>registrar</td><td>registràr</td><td>reg-istr-ar</td><td>reg-istr-àr</td><td>n. someone responsible for keeping records</td></tr>
 <tr><td>regular</td><td>regūlår</td><td>reg-ul-ar</td><td>reg-ūl-år</td><td>a. arranged in a constant or predictable pattern<br>a. happening or done frequently</td></tr>
 <tr><td>regulate</td><td>regūlāte</td><td>reg-ul-ate</td><td>reg-ūl-āte</td><td>vt. to control or supervise by means of rules and regulations</td></tr>
 <tr><td>regiment</td><td>regime̊nt</td><td>reg-im-ent</td><td>reg-im-e̊nt</td><td>n. a military unit consisting of a large number of soldiers<br>v. to control tightly and strictly</td></tr>
 <tr><td>register</td><td>registe̊r</td><td>reg-ist-er</td><td>reg-ist-e̊r</td><td>n. an official written record of names or events or transactions<br>n. a book in which names and transactions are listed<br>v. record in writing; enter into a book of names or events</td></tr>
+<tr><td>regalia</td><td>rėgāliå</td><td>reg-al-ia</td><td>rėg-āl-iå</td><td>n. paraphernalia indicative of royalty</td></tr>
 <tr><td>regally</td><td>rēgållẏ</td><td>reg-al-ly</td><td>rēg-ål-lẏ</td><td>adv. in a regal manner</td></tr>
 <tr><td>regions</td><td>rēgio̊nṡ</td><td>reg-ion-s</td><td>rēg-io̊n-ṡ</td><td></td></tr>
-<tr><td>registry</td><td>registrẏ</td><td>reg-istr-y</td><td>reg-istr-ẏ</td><td>n. an official written record of names or events or transactions</td></tr>
 <tr><td>regimental</td><td>regimentål</td><td>reg-im-ent-al</td><td>reg-im-ent-ål</td><td>a. belonging to or concerning a regiment</td></tr>
+<tr><td>registrant</td><td>registrånt</td><td>reg-ist-r-ant</td><td>reg-ist-r-ånt</td><td>n. a person who is formally entered in a register</td></tr>
+<tr><td>registrar</td><td>registràr</td><td>reg-ist-r-ar</td><td>reg-ist-r-àr</td><td>n. someone responsible for keeping records</td></tr>
 <tr><td>regulated</td><td>regūlātėd</td><td>reg-ul-at-ed</td><td>reg-ūl-āt-ėd</td><td>a. controlled or governed according to rules</td></tr>
 <tr><td>regimented</td><td>regime̊ntėd</td><td>reg-im-ent-ed</td><td>reg-im-e̊nt-ėd</td><td>a. strictly controlled</td></tr>
 <tr><td>registered</td><td>registe̊r𝕖d</td><td>reg-ist-er-ed</td><td>reg-ist-e̊r-𝕖d</td><td>a. officially recorded or listed</td></tr>
 <tr><td>regionalism</td><td>rēgio̊nåliṡm</td><td>reg-ion-al-ism</td><td>rēg-io̊n-ål-iṡm</td><td>n. loyalty to the interests of a particular region</td></tr>
 <tr><td>regionalist</td><td>rēgio̊nålist</td><td>reg-ion-al-ist</td><td>rēg-io̊n-ål-ist</td><td>n. an advocate of regionalism</td></tr>
 <tr><td>regionalize</td><td>rēgio̊nålīze</td><td>reg-ion-al-ize</td><td>rēg-io̊n-ål-īze</td><td>v. to divide into regions or districts</td></tr>
-<tr><td>registration</td><td>registrātio̊n</td><td>reg-istr-at-ion</td><td>reg-istr-āt-io̊n</td><td>n. the action of registering<br>n. a document certifying an act of registering</td></tr>
 <tr><td>regularity</td><td>regūlaritẏ</td><td>reg-ul-ar-ity</td><td>reg-ūl-ar-itẏ</td><td>n. the quality of being characterized by a fixed principle or rate</td></tr>
 <tr><td>regularize</td><td>regūlårīze</td><td>reg-ul-ar-ize</td><td>reg-ūl-år-īze</td><td>v. make regular or more regular</td></tr>
 <tr><td>regulating</td><td>regūlāting</td><td>reg-ul-at-ing</td><td>reg-ūl-āt-ing</td><td>n. the act of controlling or directing according to rules<br>v. fix or adjust the time, amount, degree, or rate of</td></tr>
@@ -689,12 +723,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>regulator</td><td>regūlāto̊r</td><td>reg-ul-at-or</td><td>reg-ūl-āt-o̊r</td><td>n. a device for controlling the rate or power of a mechanism<br>n. an official who supervises a particular activity</td></tr>
 <tr><td>regulatory</td><td>regūlāto̊rẏ</td><td>reg-ul-at-ory</td><td>reg-ūl-āt-o̊rẏ</td><td>a. relating to the control or regulation of an activity</td></tr>
 <tr><td>registers</td><td>registe̊rṡ</td><td>reg-ist-er-s</td><td>reg-ist-e̊r-ṡ</td><td></td></tr>
+<tr><td>registry</td><td>registrẏ</td><td>reg-ist-r-y</td><td>reg-ist-r-ẏ</td><td>n. an official written record of names or events or transactions</td></tr>
 <tr><td>regionalized</td><td>rēgio̊nålīz𝕖d</td><td>reg-ion-al-iz-ed</td><td>rēg-io̊n-ål-īz-𝕖d</td><td>a. divided or organized into regions</td></tr>
 <tr><td>regularized</td><td>regūlårīz𝕖d</td><td>reg-ul-ar-iz-ed</td><td>reg-ūl-år-īz-𝕖d</td><td>v. bring into conformity with rules or principles (regularize的过去式和过去分词)</td></tr>
 <tr><td>regimentation</td><td>regime̊ntātio̊n</td><td>reg-im-ent-at-ion</td><td>reg-im-e̊nt-āt-io̊n</td><td>n. the imposition of strict order or discipline</td></tr>
-<tr><td>registrations</td><td>registrātio̊nṡ</td><td>reg-istr-at-ion-s</td><td>reg-istr-āt-io̊n-ṡ</td><td></td></tr>
+<tr><td>registration</td><td>registrātio̊n</td><td>reg-ist-r-at-ion</td><td>reg-ist-r-āt-io̊n</td><td>n. the action of registering<br>n. a document certifying an act of registering</td></tr>
 <tr><td>regionalization</td><td>rēgio̊nålīzātio̊n</td><td>reg-ion-al-iz-at-ion</td><td>rēg-io̊n-ål-īz-āt-io̊n</td><td>n. the division of an area into regions for administrative purposes</td></tr>
 <tr><td>regularization</td><td>regūlårīzātio̊n</td><td>reg-ul-ar-iz-at-ion</td><td>reg-ūl-år-īz-āt-io̊n</td><td>n. the condition of having been made regular (or more regular)</td></tr>
+<tr><td>registrations</td><td>registrātio̊nṡ</td><td>reg-ist-r-at-ion-s</td><td>reg-ist-r-āt-io̊n-ṡ</td><td></td></tr>
 <tr><td>bioregion</td><td>bīōrēgio̊n</td><td>bio-reg-ion</td><td>bīō-rēg-io̊n</td><td>n. an area constituting a natural ecological community</td></tr>
 <tr><td>bioregional</td><td>bīōrēgio̊nål</td><td>bio-reg-ion-al</td><td>bīō-rēg-io̊n-ål</td><td>a. of or relating to a bioregion</td></tr>
 <tr><td>deregulate</td><td>dēregūlāte</td><td>de-reg-ul-ate</td><td>dē-reg-ūl-āte</td><td>v. lift the regulations on</td></tr>
@@ -702,8 +738,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>deregulation</td><td>dēregūlātio̊n</td><td>de-reg-ul-at-ion</td><td>dē-reg-ūl-āt-io̊n</td><td>n. the act of freeing from regulation (especially from governmental regulations)</td></tr>
 <tr><td>dysregulation</td><td>dẏsrėgūlātio̊n</td><td>dys-reg-ul-at-ion</td><td>dẏs-rėg-ūl-āt-io̊n</td><td>n. impairment of a physiological regulatory mechanism</td></tr>
 <tr><td>deregulatory</td><td>dēregūlāto̊rẏ</td><td>de-reg-ul-at-ory</td><td>dē-reg-ūl-āt-o̊rẏ</td><td>a. relating to the removal of government controls from an industry or activity</td></tr>
-<tr><td>ecoregion</td><td>ēcōrēgio̊n</td><td>eco-reg-ion</td><td>ēcō-rēg-io̊n</td><td>n. a region defined by its ecology and environmental conditions</td></tr>
-<tr><td>ecoregional</td><td>ēcōrēgio̊nål</td><td>eco-reg-ion-al</td><td>ēcō-rēg-io̊n-ål</td><td>a. of or relating to an ecoregion</td></tr>
 <tr><td>interregional</td><td>inte̊rrēgio̊nål</td><td>inter-reg-ion-al</td><td>inte̊r-rēg-io̊n-ål</td><td>a. relating to or occurring between different regions</td></tr>
 <tr><td>irregular</td><td>irregūlår</td><td>ir-reg-ul-ar</td><td>ir-reg-ūl-år</td><td>a. contrary to rule or accepted order or general practice<br>a. not occurring at expected times</td></tr>
 <tr><td>irregularity</td><td>irregūlaritẏ</td><td>ir-reg-ul-ar-ity</td><td>ir-reg-ūl-ar-itẏ</td><td>n. not characterized by a fixed principle or rate; an irregular spatial pattern</td></tr>
@@ -712,64 +746,56 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>subregional</td><td>sûbrēgio̊nål</td><td>sub-reg-ion-al</td><td>sûb-rēg-io̊n-ål</td><td>a. of or relating to a subregion</td></tr>
 <tr><td>unregulated</td><td>ûnregūlātėd</td><td>un-reg-ul-at-ed</td><td>ûn-reg-ūl-āt-ėd</td><td>a. not regulated or controlled</td></tr>
 <tr><td>unregistered</td><td>ûnregiste̊r𝕖d</td><td>un-reg-ist-er-ed</td><td>ûn-reg-ist-e̊r-𝕖d</td><td>a. not registered or recorded</td></tr>
-<tr><td>regalia</td><td>rėgāliå</td><td>regal-ia</td><td>rėgāl-iå</td><td>n. paraphernalia indicative of royalty</td></tr>
+<tr><td>ecoregion</td><td>ēcōrēgio̊n</td><td>ec-o-reg-ion</td><td>ēc-ō-rēg-io̊n</td><td>n. a region defined by its ecology and environmental conditions</td></tr>
+<tr><td>ecoregional</td><td>ēcōrēgio̊nål</td><td>ec-o-reg-ion-al</td><td>ēc-ō-rēg-io̊n-ål</td><td>a. of or relating to an ecoregion</td></tr>
 <tr><td>Regan</td><td>Rēgån</td><td>Regan</td><td>Rēgån</td><td>n. a surname</td></tr>
 <tr><td>reggae</td><td>reggaē</td><td>reggae</td><td>reggaē</td><td>n. West Indian popular music with repetitive bass riffs and off-beat guitar chords</td></tr>
 <tr><td>regnant</td><td>regnånt</td><td>regn-ant</td><td>regn-ånt</td><td>a. exercising power or authority</td></tr>
 <tr><td>interregnum</td><td>inte̊rregnům</td><td>inter-regn-um</td><td>inte̊r-regn-ům</td><td>n. the time between two reigns, governments, etc.</td></tr>
+<tr><td>reiki</td><td>rèikĩ</td><td>rei-ki</td><td>rèi-kĩ</td><td>n. a healing technique based on the principle of channeling energy through touch</td></tr>
+<tr><td>reishi</td><td>rèishi</td><td>rei-shi</td><td>rèi-shi</td><td>n. a type of mushroom used in traditional Asian medicine</td></tr>
 <tr><td>reign</td><td>rèign</td><td>reign</td><td>rèign</td><td>n. the period during which a monarch rules<br>v. hold royal office</td></tr>
 <tr><td>reigning</td><td>rèi𝕘ning</td><td>reign-ing</td><td>rèi𝕘n-ing</td><td>a. currently holding power or authority</td></tr>
-<tr><td>reiki</td><td>rèikĩ</td><td>reiki</td><td>rèikĩ</td><td>n. a healing technique based on the principle of channeling energy through touch</td></tr>
 <tr><td>rein</td><td>rèin</td><td>rein</td><td>rèin</td><td>n. one of a pair of long straps used to control a horse<br>v. stop or slow up one&#x27;s horse by pulling the reins</td></tr>
-<tr><td>reishi</td><td>rèishi</td><td>reishi</td><td>rèishi</td><td>n. a type of mushroom used in traditional Asian medicine</td></tr>
-<tr><td>relacion</td><td>rėlàcio̊n</td><td>relac-ion</td><td>rėlàc-io̊n</td><td>n. (Spanish) a relation or account</td></tr>
-<tr><td>irrelevance</td><td>irrelėvånce</td><td>ir-relev-ance</td><td>ir-relėv-ånce</td><td>n. the lack of a relation of something to the matter at hand</td></tr>
-<tr><td>irrelevant</td><td>irrelėvånt</td><td>ir-relev-ant</td><td>ir-relėv-ånt</td><td>a. not connected with or relevant to something</td></tr>
-<tr><td>irrelevantly</td><td>irrelėvåntlẏ</td><td>ir-relev-ant-ly</td><td>ir-relėv-ånt-lẏ</td><td>adv. in an irrelevant manner</td></tr>
-<tr><td>irrelevancy</td><td>irrelėvåncẏ</td><td>ir-relev-anc-y</td><td>ir-relėv-ånc-ẏ</td><td>n. the lack of a relation of something to the matter at hand</td></tr>
-<tr><td>relic</td><td>relic</td><td>relic</td><td>relic</td><td>n. an antiquity that has survived from the distant past</td></tr>
-<tr><td>derelict</td><td>derėlict</td><td>de-relict</td><td>de-rėlict</td><td>n. a person without a home or job<br>a. failing in what duty requires</td></tr>
-<tr><td>dereliction</td><td>derėlictio̊n</td><td>de-relict-ion</td><td>de-rėlict-io̊n</td><td>n. willful negligence</td></tr>
-<tr><td>relievo</td><td>rėliēvō</td><td>relievo</td><td>rėliēvō</td><td>n. sculpture in which forms stand out</td></tr>
-<tr><td>irreligion</td><td>irrėligio̊n</td><td>ir-relig-ion</td><td>ir-rėlig-io̊n</td><td>n. the quality of not being devout</td></tr>
+<tr><td>relic</td><td>relic</td><td>re-lic</td><td>re-lic</td><td>n. an antiquity that has survived from the distant past</td></tr>
+<tr><td>reliquary</td><td>rėliquårẏ</td><td>re-liqu-ary</td><td>rė-liqu-årẏ</td><td>n. a container where religious relics are stored or displayed</td></tr>
 <tr><td>relish</td><td>relish</td><td>relish</td><td>relish</td><td>n. the taste experience when a savoury condiment is taken into the mouth<br>v. enjoy with pleasure</td></tr>
 <tr><td>rem</td><td>rem</td><td>rem</td><td>rem</td><td>n. a unit of radiation dosage</td></tr>
 <tr><td>remnant</td><td>remnånt</td><td>remn-ant</td><td>remn-ånt</td><td>n. a small remaining part of something</td></tr>
-<tr><td>renminbi</td><td>renminbĩ</td><td>renminbi</td><td>renminbĩ</td><td>n. the basic unit of money in China</td></tr>
 <tr><td>renal</td><td>rēnål</td><td>ren-al</td><td>rēn-ål</td><td>a. of or relating to the kidneys</td></tr>
-<tr><td>adrenal</td><td>ådrēnål</td><td>ad-renal</td><td>åd-rēnål</td><td>a. of or pertaining to the adrenal glands or their secretions<br>a. near the kidneys</td></tr>
-<tr><td>adrenaline</td><td>ådrenåline</td><td>ad-renal-ine</td><td>åd-renål-ine</td><td>n. a hormone produced by the body in times of stress or excitement</td></tr>
+<tr><td>renminbi</td><td>renminbĩ</td><td>ren-min-bi</td><td>ren-min-bĩ</td><td>n. the basic unit of money in China</td></tr>
+<tr><td>adrenal</td><td>ådrēnål</td><td>ad-ren-al</td><td>åd-rēn-ål</td><td>a. of or pertaining to the adrenal glands or their secretions<br>a. near the kidneys</td></tr>
+<tr><td>adrenaline</td><td>ådrenåline</td><td>ad-ren-al-ine</td><td>åd-ren-ål-ine</td><td>n. a hormone produced by the body in times of stress or excitement</td></tr>
+<tr><td>noradrenaline</td><td>norådrenåline</td><td>nor-ad-ren-al-ine</td><td>nor-åd-ren-ål-ine</td><td>n. a catecholamine precursor of epinephrine secreted by the adrenal medulla</td></tr>
 <tr><td>rend</td><td>rend</td><td>rend</td><td>rend</td><td>v. tear or be torn violently</td></tr>
 <tr><td>render</td><td>rende̊r</td><td>rend-er</td><td>rend-e̊r</td><td>vt. to provide or give something; to cause to be or become<br>vt. to translate or perform</td></tr>
 <tr><td>rending</td><td>rending</td><td>rend-ing</td><td>rend-ing</td><td>v. tear or pull apart violently<br>a. extremely distressing or harsh-sounding</td></tr>
 <tr><td>rendering</td><td>rende̊ring</td><td>rend-er-ing</td><td>rend-e̊r-ing</td><td>n. a performance or interpretation<br>n. a translation into another language</td></tr>
 <tr><td>rendition</td><td>renditio̊n</td><td>rend-it-ion</td><td>rend-it-io̊n</td><td>n. a performance or interpretation of a piece of music or drama</td></tr>
+<tr><td>rendezvous</td><td>rendė𝕫voū𝕤</td><td>rend-ez-vous</td><td>rend-ė𝕫-voū𝕤</td><td>n. a meeting planned at a certain time and place<br>v. meet at a rendezvous</td></tr>
 <tr><td>surrender</td><td>sůrrende̊r</td><td>sur-rend-er</td><td>sůr-rend-e̊r</td><td>v. to cease resistance and submit to authority<br>v. to give up or hand over something</td></tr>
 <tr><td>surrendered</td><td>sůrrende̊r𝕖d</td><td>sur-rend-er-ed</td><td>sůr-rend-e̊r-𝕖d</td><td>v. give up to the power or possession of another</td></tr>
 <tr><td>surrendering</td><td>sůrrende̊ring</td><td>sur-rend-er-ing</td><td>sůr-rend-e̊r-ing</td><td></td></tr>
 <tr><td>surrenders</td><td>surrende̊rṡ</td><td>sur-rend-er-s</td><td>sur-rend-e̊r-ṡ</td><td></td></tr>
-<tr><td>rendezvous</td><td>rendė𝕫voū𝕤</td><td>rendezv-ous</td><td>rendė𝕫v-oū𝕤</td><td>n. a meeting planned at a certain time and place<br>v. meet at a rendezvous</td></tr>
-<tr><td>rennin</td><td>rennin</td><td>rennin</td><td>rennin</td><td>n. an enzyme that curdles milk</td></tr>
+<tr><td>rennin</td><td>rennin</td><td>renn-in</td><td>renn-in</td><td>n. an enzyme that curdles milk</td></tr>
 <tr><td>rennet</td><td>rennėt</td><td>rennet</td><td>rennėt</td><td>n. a substance that curdles milk in making cheese and junket</td></tr>
 <tr><td>rent</td><td>rent</td><td>rent</td><td>rent</td><td>n. a payment made for the use of property<br>v. to pay for the use of something</td></tr>
-<tr><td>rentier</td><td>rentie̊r</td><td>rentier</td><td>rentie̊r</td><td>n. someone whose income is from property rents or bond interest and other investments</td></tr>
 <tr><td>rentable</td><td>rentåble</td><td>rent-able</td><td>rent-åble</td><td>a. capable of being rented</td></tr>
 <tr><td>rental</td><td>rentål</td><td>rent-al</td><td>rent-ål</td><td>n. the action of renting something<br>a. available to rent or lease</td></tr>
 <tr><td>rented</td><td>rentėd</td><td>rent-ed</td><td>rent-ėd</td><td>a. occupied or used in return for payment</td></tr>
 <tr><td>renter</td><td>rente̊r</td><td>rent-er</td><td>rent-e̊r</td><td>n. someone who rents property</td></tr>
+<tr><td>rentier</td><td>rentie̊r</td><td>rent-ier</td><td>rent-ie̊r</td><td>n. someone whose income is from property rents or bond interest and other investments</td></tr>
 <tr><td>renting</td><td>renting</td><td>rent-ing</td><td>rent-ing</td><td></td></tr>
 <tr><td>rents</td><td>rents</td><td>rent-s</td><td>rent-s</td><td></td></tr>
 <tr><td>rep</td><td>rep</td><td>rep</td><td>rep</td><td>n. a representative</td></tr>
 <tr><td>reps</td><td>reps</td><td>rep-s</td><td>rep-s</td><td></td></tr>
-<tr><td>irreparable</td><td>irrepåråble</td><td>ir-repar-able</td><td>ir-repår-åble</td><td>a. impossible to repair, rectify, or amend</td></tr>
-<tr><td>irreparably</td><td>irrepåråblẏ</td><td>ir-repar-ab-ly</td><td>ir-repår-åb-lẏ</td><td>adv. in an irreparable manner or to an irreparable degree</td></tr>
 <tr><td>repo</td><td>rēpō</td><td>repo</td><td>rēpō</td><td>n. repurchase agreement; also repossessed vehicle (informal)</td></tr>
 <tr><td>repp</td><td>repp</td><td>repp</td><td>repp</td><td>n a fabric with prominent rounded crosswise ribs</td></tr>
 <tr><td>reptile</td><td>reptīle</td><td>rept-ile</td><td>rept-īle</td><td>n. a cold-blooded vertebrate such as a snake or lizard</td></tr>
 <tr><td>reptilian</td><td>reptiliån</td><td>rept-il-ian</td><td>rept-il-iån</td><td>a. of or relating to the class Reptilia</td></tr>
 <tr><td>subreption</td><td>sûbreptio̊n</td><td>sub-rept-ion</td><td>sûb-rept-io̊n</td><td>n. a deliberate misrepresentation</td></tr>
-<tr><td>disreputable</td><td>disrepūtåble</td><td>dis-reput-able</td><td>dis-repūt-åble</td><td>a. lacking respectability in character or behavior or appearance</td></tr>
-<tr><td>disrepute</td><td>disrėpūte</td><td>dis-repute</td><td>dis-rėpūte</td><td>n. the state of being held in low esteem</td></tr>
+<tr><td>surreptitious</td><td>sůrrėptitio̊us</td><td>sur-rept-it-ious</td><td>sůr-rėpt-it-io̊us</td><td>a. marked by quiet and caution and secrecy<br>a. conducted with hidden aims or methods</td></tr>
+<tr><td>surreptitiously</td><td>sůrrėptitio̊uslẏ</td><td>sur-rept-it-ious-ly</td><td>sůr-rėpt-it-io̊us-lẏ</td><td>adv. in a surreptitious manner</td></tr>
 <tr><td>res</td><td></td><td>res</td><td></td><td>n. (Latin) a thing, object, matter, or affair</td></tr>
 <tr><td>reservior</td><td>reṡe̊rvio̊r</td><td></td><td></td><td></td></tr>
 <tr><td>resin</td><td>reṡin</td><td>resin</td><td>reṡin</td><td>n. a solid or semisolid substance obtained from certain plants or by chemical processes</td></tr>
@@ -797,28 +823,31 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>arrests</td><td>årrests</td><td>ar-rest-s</td><td>år-rest-s</td><td></td></tr>
 <tr><td>arrestingly</td><td>årrestinglẏ</td><td>ar-rest-ing-ly</td><td>år-rest-ing-lẏ</td><td>adv. in a striking or eye-catching manner</td></tr>
 <tr><td>unrest</td><td>ûnrest</td><td>un-rest</td><td>ûn-rest</td><td>n. a state of dissatisfaction, disturbance, and agitation</td></tr>
-<tr><td>resveratrol</td><td>reṡveråtrol</td><td>resv-er-atrol</td><td>reṡv-er-åtrol</td><td>n. a compound found in grapes and red wine with antioxidant properties</td></tr>
 <tr><td>ret</td><td>ret</td><td>ret</td><td>ret</td><td>v. place flax, hemp, or jute in liquid to loosen the fibers from the woody tissue</td></tr>
 <tr><td>reticle</td><td>reticle</td><td>ret-ic-le</td><td>ret-ic-le</td><td>n. a network of fine lines in the focal plane of the eyepiece of an optical instrument</td></tr>
 <tr><td>reticule</td><td>reticūle</td><td>ret-ic-ule</td><td>ret-ic-ūle</td><td>n. a woman&#x27;s drawstring handbag, used in the 18th and 19th centuries</td></tr>
 <tr><td>reticular</td><td>reticūlår</td><td>ret-ic-ul-ar</td><td>ret-ic-ūl-år</td><td>a. resembling or forming a network</td></tr>
 <tr><td>reticulum</td><td>reticūlům</td><td>ret-ic-ul-um</td><td>ret-ic-ūl-ům</td><td>n. any fine network in the body<br>n. the second compartment of a ruminant&#x27;s stomach</td></tr>
 <tr><td>reticulated</td><td>reticūlātėd</td><td>ret-ic-ul-at-ed</td><td>ret-ic-ūl-āt-ėd</td><td>a. resembling a network</td></tr>
+<tr><td>reticulation</td><td>reticūlātio̊n</td><td>ret-ic-ul-at-ion</td><td>ret-ic-ūl-āt-io̊n</td><td>n. a network of lines or wires</td></tr>
 <tr><td>retch</td><td>retch</td><td>retch</td><td>retch</td><td>v. to make an unsuccessful effort to vomit<br>n. an involuntary spasm of ineffectual vomiting</td></tr>
 <tr><td>retching</td><td>retching</td><td>retch-ing</td><td>retch-ing</td><td>v. make an unsuccessful effort to vomit</td></tr>
+<tr><td>retina</td><td>retinå</td><td>retin-a</td><td>retin-å</td><td>n. the light-sensitive layer at the back of the eye</td></tr>
+<tr><td>retinal</td><td>retinål</td><td>retin-al</td><td>retin-ål</td><td>a. in or relating to the retina of the eye</td></tr>
 <tr><td>retinitis</td><td>retinītis</td><td>retin-itis</td><td>retin-ītis</td><td>n. inflammation of the retina</td></tr>
+<tr><td>retinoid</td><td>retinoid</td><td>retin-oid</td><td>retin-oid</td><td>a. relating to or derived from vitamin A or similar compounds</td></tr>
+<tr><td>retinol</td><td>retinol</td><td>retin-ol</td><td>retin-ol</td><td>n. a form of vitamin A found in animal foods</td></tr>
 <tr><td>subretinal</td><td>sûbretinål</td><td>sub-retin-al</td><td>sûb-retin-ål</td><td>a. situated beneath the retina of the eye</td></tr>
-<tr><td>retina</td><td>retinå</td><td>retina</td><td>retinå</td><td>n. the light-sensitive layer at the back of the eye</td></tr>
 <tr><td>retro</td><td>retrō</td><td>retro</td><td>retrō</td><td>a. imitative of a style from the recent past<br>n. a style reminiscent of the past</td></tr>
+<tr><td>keiretsu</td><td>kèiretsū</td><td>kei-retsu</td><td>kèi-retsū</td><td>n. a Japanese corporate conglomerate</td></tr>
 <tr><td>rev</td><td>rev</td><td>rev</td><td>rev</td><td>n. rate of revolution of a motor<br>v. increase the number of rotations per minute</td></tr>
-<tr><td>irreverence</td><td>irreve̊re̊nce</td><td>ir-rever-ence</td><td>ir-reve̊r-e̊nce</td><td>n. an irreverent mental attitude<br>n. a disrespectful act</td></tr>
-<tr><td>irreverent</td><td>irreve̊re̊nt</td><td>ir-rever-ent</td><td>ir-reve̊r-e̊nt</td><td>a. showing lack of due respect or veneration</td></tr>
-<tr><td>irreverently</td><td>irreve̊re̊ntlẏ</td><td>ir-rever-ent-ly</td><td>ir-reve̊r-e̊nt-lẏ</td><td>adv. without respect</td></tr>
+<tr><td>reverie</td><td>reve̊rie</td><td>rever-ie</td><td>reve̊r-ie</td><td>n. a state of being pleasantly lost in one&#x27;s thoughts</td></tr>
+<tr><td>revery</td><td>reve̊rẏ</td><td>rever-y</td><td>reve̊r-ẏ</td><td>n. absentminded dreaming while awake</td></tr>
 <tr><td>T-Rex</td><td></td><td>T-Rex</td><td></td><td>n. Tyrannosaurus Rex</td></tr>
-<tr><td>Reykjavik</td><td></td><td>Reykjavik</td><td></td><td>n. the capital of Iceland</td></tr>
-<tr><td>rhapsodic</td><td>r𝕙apsodic</td><td>rhapsod-ic</td><td>r𝕙apsod-ic</td><td>a. feeling great rapture or delight</td></tr>
-<tr><td>rhapsodize</td><td>r𝕙apso̊dīze</td><td>rhapsod-ize</td><td>r𝕙apso̊d-īze</td><td>v. say (something) with great enthusiasm</td></tr>
-<tr><td>rhapsody</td><td>r𝕙apso̊dẏ</td><td>rhapsod-y</td><td>r𝕙apso̊d-ẏ</td><td>n. an epic poem adapted for recitation</td></tr>
+<tr><td>Reykjavik</td><td></td><td>Reyk-ja-vik</td><td></td><td>n. the capital of Iceland</td></tr>
+<tr><td>rhapsodic</td><td>r𝕙apsodic</td><td>rhaps-od-ic</td><td>r𝕙aps-od-ic</td><td>a. feeling great rapture or delight</td></tr>
+<tr><td>rhapsodize</td><td>r𝕙apso̊dīze</td><td>rhaps-od-ize</td><td>r𝕙aps-o̊d-īze</td><td>v. say (something) with great enthusiasm</td></tr>
+<tr><td>rhapsody</td><td>r𝕙apso̊dẏ</td><td>rhaps-od-y</td><td>r𝕙aps-o̊d-ẏ</td><td>n. an epic poem adapted for recitation</td></tr>
 <tr><td>rhea</td><td>r𝕙ēa</td><td>rhea</td><td>r𝕙ēa</td><td>n. a large South American flightless bird similar to an ostrich</td></tr>
 <tr><td>rhenish</td><td>r𝕙ēnish</td><td>rhen-ish</td><td>r𝕙ēn-ish</td><td>a. of or relating to the Rhine River or the region around it</td></tr>
 <tr><td>rhesus</td><td>r𝕙ēsůs</td><td>rhesus</td><td>r𝕙ēsůs</td><td>n. a small brown monkey of southern Asia used in medical research</td></tr>
@@ -834,11 +863,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rheumatology</td><td>r𝕙eūmåtolo̊gẏ</td><td>rheumat-o-log-y</td><td>r𝕙eūmåt-o-lo̊g-ẏ</td><td>n. the branch of medicine dealing with pathologies of muscles, tendons and joints</td></tr>
 <tr><td>rhinitis</td><td>r𝕙īnītis</td><td>rhin-itis</td><td>r𝕙īn-ītis</td><td>n. an inflammation of the mucous membrane lining the nose</td></tr>
 <tr><td>rhinoceros</td><td>r𝕙īnoce̊ro̊s</td><td>rhin-o-ceros</td><td>r𝕙īn-o-ce̊ro̊s</td><td>n. a large herbivorous mammal of Africa and Asia with thick skin and horns</td></tr>
-<tr><td>rhinovirus</td><td>r𝕙īno̊vīrůs</td><td>rhin-o-virus</td><td>r𝕙īn-o̊-vīrůs</td><td>n. any of a group of picornaviruses responsible for many upper respiratory infections</td></tr>
 <tr><td>entorhinal</td><td>entōr𝕙īnål</td><td>ento-rhin-al</td><td>entō-r𝕙īn-ål</td><td>a. of or relating to the entorhinal cortex (an area of the brain)</td></tr>
 <tr><td>rhino</td><td>r𝕙īnō</td><td>rhino</td><td>r𝕙īnō</td><td>n. massive herbivorous ungulate with thick skin and one or two horns</td></tr>
 <tr><td>rhizome</td><td>r𝕙īzōme</td><td>rhiz-ome</td><td>r𝕙īz-ōme</td><td>n. a horizontal stem with shoots above and roots below for reproduction</td></tr>
-<tr><td>rhizomatous</td><td>r𝕙īzo̊mato̊us</td><td>rhizom-at-ous</td><td>r𝕙īzo̊m-at-o̊us</td><td>a. producing or possessing or resembling rhizomes</td></tr>
+<tr><td>rhizomatous</td><td>r𝕙īzo̊mato̊us</td><td>rhiz-om-at-ous</td><td>r𝕙īz-o̊m-at-o̊us</td><td>a. producing or possessing or resembling rhizomes</td></tr>
 <tr><td>rho</td><td>r𝕙ō</td><td>rho</td><td>r𝕙ō</td><td>n. the 17th letter of the Greek alphabet</td></tr>
 <tr><td>rhodesian</td><td>r𝕙ōdēṡiån</td><td>rhodes-ian</td><td>r𝕙ōdēṡ-iån</td><td>a. of or relating to the former country of Rhodesia (now Zimbabwe)</td></tr>
 <tr><td>rhodium</td><td>r𝕙ōdiům</td><td>rhod-ium</td><td>r𝕙ōd-iům</td><td>n. a white hard metallic element of the platinum group</td></tr>
@@ -846,36 +874,36 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rhodopsin</td><td>r𝕙ōdopsin</td><td>rhod-ops-in</td><td>r𝕙ōd-ops-in</td><td>n. a red photopigment in retinal rods; dissociates into retinene when exposed to light</td></tr>
 <tr><td>rhomboid</td><td>r𝕙omboid</td><td>rhomb-oid</td><td>r𝕙omb-oid</td><td>n. a parallelogram with adjacent sides of unequal lengths<br>a. shaped like a rhombus or rhomboid</td></tr>
 <tr><td>rhombus</td><td>r𝕙ombůs</td><td>rhomb-us</td><td>r𝕙omb-ůs</td><td>n. a shape with four equal sides</td></tr>
-<tr><td>rhubarb</td><td>r𝕙ūbàrb</td><td>rhubarb</td><td>r𝕙ūbàrb</td><td>n. a plant with long acidic leafstalks; stems edible when cooked; leaves poisonous</td></tr>
+<tr><td>rhubarb</td><td>r𝕙ūbàrb</td><td>rhu-barb</td><td>r𝕙ū-bàrb</td><td>n. a plant with long acidic leafstalks; stems edible when cooked; leaves poisonous</td></tr>
 <tr><td>rhumba</td><td>r𝕙ūmbå</td><td>rhumba</td><td>r𝕙ūmbå</td><td>n. a ballroom dance of Cuban origin<br>v. dance the rhumba</td></tr>
+<tr><td>rhyolite</td><td>r𝕙ȳo̊līte</td><td>rhy-o-lite</td><td>r𝕙ȳ-o̊-līte</td><td>n. a volcanic rock</td></tr>
 <tr><td>rhymed</td><td>r𝕙ȳm𝕖d</td><td>rhym-ed</td><td>r𝕙ȳm-𝕖d</td><td>a. having corresponding sounds especially terminal sounds</td></tr>
 <tr><td>rhyming</td><td>r𝕙ȳming</td><td>rhym-ing</td><td>r𝕙ȳm-ing</td><td>n. the use of words that sound alike<br>a. having corresponding terminal sounds</td></tr>
 <tr><td>rhyme</td><td>r𝕙ȳme</td><td>rhy-me</td><td>r𝕙ȳ-me</td><td>n. correspondence in the sounds of two or more lines<br>v. compose rhymes</td></tr>
 <tr><td>rhymes</td><td>r𝕙ȳm𝕖ṡ</td><td>rhy-me-s</td><td>r𝕙ȳ-m𝕖-ṡ</td><td></td></tr>
-<tr><td>rhyolite</td><td>r𝕙ȳo̊līte</td><td>rhyol-ite</td><td>r𝕙ȳo̊l-īte</td><td>n. a volcanic rock</td></tr>
 <tr><td>rhythm</td><td>r𝕙ẏṫhm</td><td>rhy-thm</td><td>r𝕙ẏ-ṫhm</td><td>n. a strong regular repeated pattern of sounds or movements</td></tr>
 <tr><td>rhythmic</td><td>r𝕙ẏṫhmic</td><td>rhy-thm-ic</td><td>r𝕙ẏ-ṫhm-ic</td><td>a. recurring with measured regularity</td></tr>
 <tr><td>rhythms</td><td>r𝕙ẏṫhmṡ</td><td>rhy-thm-s</td><td>r𝕙ẏ-ṫhm-ṡ</td><td></td></tr>
 <tr><td>rhythmical</td><td>r𝕙ẏṫhmicål</td><td>rhy-thm-ic-al</td><td>r𝕙ẏ-ṫhm-ic-ål</td><td>a. recurring with measured regularity</td></tr>
 <tr><td>rhythmically</td><td>r𝕙ẏṫhmicållẏ</td><td>rhy-thm-ic-al-ly</td><td>r𝕙ẏ-ṫhm-ic-ål-lẏ</td><td>adv. in a rhythmic manner</td></tr>
-<tr><td>arrhythmia</td><td>årr𝕙ẏthmiå</td><td>ar-rhythm-ia</td><td>år-r𝕙ẏthm-iå</td><td>n. an abnormal rate of muscle contractions in the heart</td></tr>
-<tr><td>arrhythmic</td><td>årr𝕙ẏthmic</td><td>ar-rhythm-ic</td><td>år-r𝕙ẏthm-ic</td><td>a. lacking a steady rhythm<br>a. without regard for rhythm</td></tr>
-<tr><td>biorhythm</td><td>bīōr𝕙ẏṫhm</td><td>bio-rhythm</td><td>bīō-r𝕙ẏṫhm</td><td>n. an innate periodic biological rhythm that affects behavior or activity</td></tr>
-<tr><td>eurhythmic</td><td>eūr𝕙ẏṫhmic</td><td>eu-rhythm-ic</td><td>eū-r𝕙ẏṫhm-ic</td><td>a. relating to rhythmic movement and dance</td></tr>
-<tr><td>eurhythmics</td><td>eūr𝕙ẏṫhmics</td><td>eu-rhythm-ic-s</td><td>eū-r𝕙ẏṫhm-ic-s</td><td>n. the interpretation in harmonious bodily movements of the rhythm of musical compositions</td></tr>
+<tr><td>biorhythm</td><td>bīōr𝕙ẏṫhm</td><td>bio-rhy-thm</td><td>bīō-r𝕙ẏ-ṫhm</td><td>n. an innate periodic biological rhythm that affects behavior or activity</td></tr>
+<tr><td>eurhythmic</td><td>eūr𝕙ẏṫhmic</td><td>eu-rhy-thm-ic</td><td>eū-r𝕙ẏ-ṫhm-ic</td><td>a. relating to rhythmic movement and dance</td></tr>
+<tr><td>eurhythmics</td><td>eūr𝕙ẏṫhmics</td><td>eu-rhy-thm-ic-s</td><td>eū-r𝕙ẏ-ṫhm-ic-s</td><td>n. the interpretation in harmonious bodily movements of the rhythm of musical compositions</td></tr>
+<tr><td>polyrhythmic</td><td>polẏr𝕙ẏṫhmic</td><td>poly-rhy-thm-ic</td><td>polẏ-r𝕙ẏ-ṫhm-ic</td><td>a. having or using multiple rhythms simultaneously</td></tr>
+<tr><td>arrhythmia</td><td>årr𝕙ẏthmiå</td><td>a-rrhy-thm-ia</td><td>å-rr𝕙ẏ-thm-iå</td><td>n. an abnormal rate of muscle contractions in the heart</td></tr>
+<tr><td>arrhythmic</td><td>årr𝕙ẏthmic</td><td>a-rrhy-thm-ic</td><td>å-rr𝕙ẏ-thm-ic</td><td>a. lacking a steady rhythm<br>a. without regard for rhythm</td></tr>
+<tr><td>lariat</td><td>lariåt</td><td>la-riat</td><td>la-riåt</td><td>n a long noosed rope used to catch animals</td></tr>
 <tr><td>rib</td><td>rib</td><td>rib</td><td>rib</td><td>n. one of the curved bones in the chest<br>n. a cut of meat including a rib</td></tr>
 <tr><td>ribbed</td><td>ribb𝕖d</td><td>ribb-ed</td><td>ribb-𝕖d</td><td>a. furnished or strengthened with ribs</td></tr>
 <tr><td>ribbing</td><td>ribbing</td><td>ribb-ing</td><td>ribb-ing</td><td>n. a framework of ribs</td></tr>
+<tr><td>ribose</td><td>rībōse</td><td>rib-ose</td><td>rīb-ōse</td><td>n. a pentose sugar important as a component of ribonucleic acid</td></tr>
 <tr><td>ribs</td><td>ribṡ</td><td>rib-s</td><td>rib-ṡ</td><td></td></tr>
-<tr><td>ribosome</td><td>rībo̊sōme</td><td>rib-o-some</td><td>rīb-o̊-sōme</td><td>n. an organelle in the cytoplasm that synthesizes proteins</td></tr>
 <tr><td>ribald</td><td>ribãld</td><td>ribald</td><td>ribãld</td><td>n. a ribald person; someone who uses vulgar and offensive language</td></tr>
 <tr><td>ribaldry</td><td>ribåldrẏ</td><td>ribald-ry</td><td>ribåld-rẏ</td><td>n. coarse and indecent language</td></tr>
-<tr><td>ribavirin</td><td>rībåvīrin</td><td>ribav-ir-in</td><td>rībåv-īr-in</td><td>n. an antiviral drug used to treat viral infections</td></tr>
 <tr><td>ribbon</td><td>ribbo̊n</td><td>ribb-on</td><td>ribb-o̊n</td><td>n. a long, narrow strip of fabric used for tying things or for decoration<br>n. something resembling a ribbon in form</td></tr>
 <tr><td>ribboned</td><td>ribbo̊n𝕖d</td><td>ribb-on-ed</td><td>ribb-o̊n-𝕖d</td><td>a. decorated or tied with ribbons</td></tr>
 <tr><td>ribbons</td><td>ribbo̊nṡ</td><td>ribb-on-s</td><td>ribb-o̊n-ṡ</td><td></td></tr>
 <tr><td>beribboned</td><td>bėribbo̊n𝕖d</td><td>be-ribb-on-ed</td><td>bė-ribb-o̊n-𝕖d</td><td>a. decorated with ribbons</td></tr>
-<tr><td>ribose</td><td>rībōse</td><td>ribose</td><td>rībōse</td><td>n. a pentose sugar important as a component of ribonucleic acid</td></tr>
 <tr><td>rice</td><td>rīce</td><td>rice</td><td>rīce</td><td>n. grains used as food either unpolished or more often polished<br>n. annual or perennial rhizomatous marsh grasses; seed used for food</td></tr>
 <tr><td>ricer</td><td>rīce̊r</td><td>ric-er</td><td>rīc-e̊r</td><td>n. a kitchen utensil used for ricing soft foods by extruding them through small holes</td></tr>
 <tr><td>rices</td><td>rīcėṡ</td><td>rice-s</td><td>rīcė-ṡ</td><td></td></tr>
@@ -893,18 +921,18 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>ricin</td><td>rīcin</td><td>ricin</td><td>rīcin</td><td>n. a toxic protein extracted from castor beans</td></tr>
 <tr><td>rickshaw</td><td>rickshãw</td><td>rick-shaw</td><td>rick-shãw</td><td>n. a small two-wheeled cart pulled by one person</td></tr>
 <tr><td>rickets</td><td>rickėts</td><td>rick-et-s</td><td>rick-ėt-s</td><td>n. a childhood disease caused by vitamin D deficiency, leading to soft and deformed bones</td></tr>
-<tr><td>rickety</td><td>rickėtẏ</td><td>ricket-y</td><td>rickėt-ẏ</td><td>a. likely to collapse or shake<br>a. suffering from rickets</td></tr>
+<tr><td>rickety</td><td>rickėtẏ</td><td>rick-et-y</td><td>rick-ėt-ẏ</td><td>a. likely to collapse or shake<br>a. suffering from rickets</td></tr>
 <tr><td>ricochet</td><td>rico̊ċhè𝕥</td><td>rico-chet</td><td>rico̊-ċhè𝕥</td><td>n. a glancing rebound</td></tr>
 <tr><td>ricocheting</td><td>rico̊ċhè𝕥ing</td><td>rico-chet-ing</td><td>rico̊-ċhè𝕥-ing</td><td>v. spring back; spring away from an impact</td></tr>
-<tr><td>ricotta</td><td>ricottå</td><td>ricotta</td><td>ricottå</td><td>n. soft Italian cheese like cottage cheese</td></tr>
-<tr><td>rictus</td><td>rictůs</td><td>rictus</td><td>rictůs</td><td>n. a gaping grimace</td></tr>
+<tr><td>rictus</td><td>rictůs</td><td>rict-us</td><td>rict-ůs</td><td>n. a gaping grimace</td></tr>
 <tr><td>rid</td><td>rid</td><td>rid</td><td>rid</td><td>v. relieve from</td></tr>
-<tr><td>ridden</td><td>ridde̊n</td><td>ridden</td><td>ridde̊n</td><td></td></tr>
 <tr><td>ride</td><td>rīde</td><td>ride</td><td>rīde</td><td>n. a journey made on horseback, by bicycle, or in a vehicle<br>v. sit on and control a horse or bicycle, or travel in a vehicle</td></tr>
-<tr><td>riddance</td><td>riddånce</td><td>rid-dance</td><td>rid-dånce</td><td>n. the act of removing or getting rid of something</td></tr>
+<tr><td>riddance</td><td>riddånce</td><td>ridd-ance</td><td>ridd-ånce</td><td>n. the act of removing or getting rid of something</td></tr>
 <tr><td>ridded</td><td>riddėd</td><td>ridd-ed</td><td>ridd-ėd</td><td></td></tr>
+<tr><td>ridden</td><td>ridde̊n</td><td>ridd-en</td><td>ridd-e̊n</td><td></td></tr>
 <tr><td>rider</td><td>rīde̊r</td><td>rid-er</td><td>rīd-e̊r</td><td>n. a person who rides a horse, bicycle, or motorcycle<br>n. an additional clause added to a legal document</td></tr>
 <tr><td>riding</td><td>rīding</td><td>rid-ing</td><td>rīd-ing</td><td>n. the sport or activity of riding horses</td></tr>
+<tr><td>risible</td><td>riṡible</td><td>ris-ible</td><td>riṡ-ible</td><td>a. arousing or provoking laughter</td></tr>
 <tr><td>ridley</td><td>ridlėy</td><td>rid-ley</td><td>rid-lėy</td><td>n. a small marine turtle</td></tr>
 <tr><td>rides</td><td>rīd𝕖ṡ</td><td>ride-s</td><td>rīd𝕖-ṡ</td><td></td></tr>
 <tr><td>rids</td><td>ridṡ</td><td>rid-s</td><td>rid-ṡ</td><td></td></tr>
@@ -921,14 +949,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>derided</td><td>dėrīdėd</td><td>de-rid-ed</td><td>dė-rīd-ėd</td><td>v treat or speak of with contempt</td></tr>
 <tr><td>derision</td><td>dėrisio̊n</td><td>de-ris-ion</td><td>dė-ris-io̊n</td><td>n. contemptuous laughter</td></tr>
 <tr><td>derisive</td><td>dėrīsive</td><td>de-ris-ive</td><td>dė-rīs-ive</td><td>a. abusing vocally; expressing contempt or ridicule</td></tr>
+<tr><td>derisory</td><td>dėrīṡo̊rẏ</td><td>de-ris-ory</td><td>dė-rīṡ-o̊rẏ</td><td>a. incongruous; inviting ridicule</td></tr>
 <tr><td>derisively</td><td>dėrīsiv𝕖lẏ</td><td>de-ris-ive-ly</td><td>dė-rīs-iv𝕖-lẏ</td><td>adv. in a disrespectful and mocking manner</td></tr>
 <tr><td>joyride</td><td>joẏrīde</td><td>joy-ride</td><td>joẏ-rīde</td><td>n. a ride in a car taken solely for pleasure<br>v. ride in a car with no particular goal and just for the pleasure of it</td></tr>
-<tr><td>joyriding</td><td>joẏrīding</td><td>joy-riding</td><td>joẏ-rīding</td><td>v. ride in a car with no particular goal and just for the pleasure of it</td></tr>
+<tr><td>joyriding</td><td>joẏrīding</td><td>joy-rid-ing</td><td>joẏ-rīd-ing</td><td>v. ride in a car with no particular goal and just for the pleasure of it</td></tr>
 <tr><td>override</td><td>ōve̊rrīde</td><td>over-ride</td><td>ōve̊r-rīde</td><td>vt. to use authority to reject or cancel; to prevail over</td></tr>
 <tr><td>overriding</td><td>ōve̊rrīding</td><td>over-rid-ing</td><td>ōve̊r-rīd-ing</td><td>a. having superior power and influence; more important than anything else</td></tr>
 <tr><td>rode</td><td>rōde</td><td>rode</td><td>rōde</td><td>v. past tense of ride</td></tr>
-<tr><td>riddled</td><td>riddl𝕖d</td><td>riddl-ed</td><td>riddl-𝕖d</td><td>a. (often followed by &#x27;with&#x27;) damaged throughout by numerous perforations or holes<br>a. spread throughout</td></tr>
 <tr><td>riddle</td><td>riddle</td><td>ridd-le</td><td>ridd-le</td><td>n. a puzzling question or problem<br>v. to fill with holes</td></tr>
+<tr><td>riddled</td><td>riddl𝕖d</td><td>ridd-l-ed</td><td>ridd-l-𝕖d</td><td>a. (often followed by &#x27;with&#x27;) damaged throughout by numerous perforations or holes<br>a. spread throughout</td></tr>
 <tr><td>ridge</td><td>ridge</td><td>ridge</td><td>ridge</td><td>n. a long, narrow hilltop or mountain range<br>n. a long, narrow elevation</td></tr>
 <tr><td>ridged</td><td>ridg𝕖d</td><td>ridg-ed</td><td>ridg-𝕖d</td><td>a. having a ridge or shaped like a ridge</td></tr>
 <tr><td>ridgeline</td><td>ridg𝕖līne</td><td>ridge-line</td><td>ridg𝕖-līne</td><td>n. a long narrow mountain crest</td></tr>
@@ -939,14 +968,13 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>riff</td><td>riff</td><td>riff</td><td>riff</td><td>n. a short repeated phrase in jazz or rock music</td></tr>
 <tr><td>riffle</td><td>riffle</td><td>riff-le</td><td>riff-le</td><td>n. a shallow part of a stream where water flows swiftly<br>v. shuffle playing cards by riffling</td></tr>
 <tr><td>riffraff</td><td>riffraff</td><td>riff-raff</td><td>riff-raff</td><td>n. disparaging terms for the common people</td></tr>
-<tr><td>rifled</td><td>rīfl𝕖d</td><td>rifl-ed</td><td>rīfl-𝕖d</td><td>a. of a firearm; having rifling or internal spiral grooves inside the barrel</td></tr>
-<tr><td>riflery</td><td>rīfle̊rẏ</td><td>rifl-ery</td><td>rīfl-e̊rẏ</td><td>n. the sport of shooting at targets with a rifle</td></tr>
 <tr><td>rifle</td><td>rīfle</td><td>rif-le</td><td>rīf-le</td><td>n. a shoulder firearm with a long barrel and a rifled bore<br>v. go through in search of something; search through belongings in an unauthorized way</td></tr>
-<tr><td>rifling</td><td>rīfling</td><td>rif-ling</td><td>rīf-ling</td><td>n. the cutting of spiral grooves on the inside of the barrel of a firearm</td></tr>
+<tr><td>rifled</td><td>rīfl𝕖d</td><td>rif-l-ed</td><td>rīf-l-𝕖d</td><td>a. of a firearm; having rifling or internal spiral grooves inside the barrel</td></tr>
+<tr><td>rifling</td><td>rīfling</td><td>rif-l-ing</td><td>rīf-l-ing</td><td>n. the cutting of spiral grooves on the inside of the barrel of a firearm</td></tr>
 <tr><td>rifleman</td><td>rīfl𝕖mån</td><td>rif-le-man</td><td>rīf-l𝕖-mån</td><td>n. someone skilled in the use of a rifle<br>n. a soldier whose weapon is a rifle</td></tr>
+<tr><td>riflery</td><td>rīfle̊rẏ</td><td>rif-le-ry</td><td>rīf-le̊-rẏ</td><td>n. the sport of shooting at targets with a rifle</td></tr>
 <tr><td>riflescope</td><td>rīfl𝕖scōpe</td><td>rif-le-scope</td><td>rīf-l𝕖-scōpe</td><td>n. a telescopic sight mounted on a rifle</td></tr>
 <tr><td>rift</td><td>rift</td><td>rift</td><td>rift</td><td>n. a narrow fissure or gap<br>n. a serious disagreement in relations</td></tr>
-<tr><td>adrift</td><td>ådrift</td><td>ad-rift</td><td>åd-rift</td><td>a. floating freely without direction<br>adv. floating without anchor</td></tr>
 <tr><td>rig</td><td>rig</td><td>rig</td><td>rig</td><td>n. gear (including necessary machinery) for a particular enterprise<br>v. arrange the outcome of by means of deceit</td></tr>
 <tr><td>rigged</td><td>rigg𝕖d</td><td>rigg-ed</td><td>rigg-𝕖d</td><td>a. fitted or equipped with necessary rigging (sails and shrouds and stays etc)</td></tr>
 <tr><td>rigger</td><td>rigge̊r</td><td>rigg-er</td><td>rigg-e̊r</td><td>n. someone who rigs ships<br>n. someone who works on an oil rig</td></tr>
@@ -958,6 +986,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rigidity</td><td>rigiditẏ</td><td>rig-id-ity</td><td>rig-id-itẏ</td><td>n. the quality of being stiff and not bending</td></tr>
 <tr><td>rigidly</td><td>rigidlẏ</td><td>rig-id-ly</td><td>rig-id-lẏ</td><td>adv. in a rigid manner</td></tr>
 <tr><td>rigorous</td><td>rigo̊ro̊us</td><td>rig-or-ous</td><td>rig-o̊r-o̊us</td><td>a. strictly applied or enforced; severe<br>a. thorough and careful</td></tr>
+<tr><td>rigatoni</td><td>rigåtōni</td><td>rig-at-on-i</td><td>rig-åt-ōn-i</td><td>n. a type of pasta in the form of short ribbed tubes</td></tr>
 <tr><td>rigorously</td><td>rigo̊ro̊uslẏ</td><td>rig-or-ous-ly</td><td>rig-o̊r-o̊us-lẏ</td><td>adv. in a rigorous manner</td></tr>
 <tr><td>corrigendum</td><td>corrigendům</td><td>cor-rig-end-um</td><td>cor-rig-end-ům</td><td>n. a correction to be made in a printed text</td></tr>
 <tr><td>downrigger</td><td>dòwnrigge̊r</td><td>down-rigg-er</td><td>dòwn-rigg-e̊r</td><td>n. a device used in fishing to lower bait to a specific depth</td></tr>
@@ -966,10 +995,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>irrigated</td><td>irrigātėd</td><td>ir-rig-at-ed</td><td>ir-rig-āt-ėd</td><td>v. to supply with water, as with channels or ditches</td></tr>
 <tr><td>irrigation</td><td>irrigātio̊n</td><td>ir-rig-at-ion</td><td>ir-rig-āt-io̊n</td><td>n. supplying dry land with water by means of ditches or pipes</td></tr>
 <tr><td>irrigator</td><td>irrigāto̊r</td><td>ir-rig-at-or</td><td>ir-rig-āt-o̊r</td><td>n. a device used for irrigation or washing out a body cavity</td></tr>
+<tr><td>incorrigible</td><td>incorrigi̊ble</td><td>in-cor-rig-ible</td><td>in-cor-rig-i̊ble</td><td>a. impervious to correction by punishment</td></tr>
 <tr><td>incorrigibility</td><td>incorrigi̊bilitẏ</td><td>in-cor-rig-ib-ility</td><td>in-cor-rig-i̊b-ilitẏ</td><td>n. the state of being beyond correction</td></tr>
 <tr><td>incorrigibly</td><td>incorrigi̊blẏ</td><td>in-cor-rig-ib-ly</td><td>in-cor-rig-i̊b-lẏ</td><td>adv. in an incorrigible manner</td></tr>
 <tr><td>overirrigation</td><td>ōve̊rirrigātio̊n</td><td>over-ir-rig-at-ion</td><td>ōve̊r-ir-rig-āt-io̊n</td><td>n. excessive irrigation of land</td></tr>
-<tr><td>rigatoni</td><td>rigåtōni</td><td>rigatoni</td><td>rigåtōni</td><td>n. a type of pasta in the form of short ribbed tubes</td></tr>
 <tr><td>right</td><td>rī𝕘𝕙t</td><td>right</td><td>rī𝕘𝕙t</td><td>a. correct; morally good; appropriate; on the right side<br>adv. correctly; completely; toward the right<br>n. a moral or legal entitlement; the right side<br>vt. to correct or restore</td></tr>
 <tr><td>righteous</td><td>rī𝕘𝕙t𝕖o̊us</td><td>right-eous</td><td>rī𝕘𝕙t-𝕖o̊us</td><td>a. morally right or justifiable</td></tr>
 <tr><td>rightfield</td><td>rī𝕘𝕙tfiēld</td><td>right-field</td><td>rī𝕘𝕙t-fiēld</td><td>n. the piece of ground in the outfield on the catcher&#x27;s right</td></tr>
@@ -982,6 +1011,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rights</td><td>rī𝕘𝕙ts</td><td>right-s</td><td>rī𝕘𝕙t-s</td><td></td></tr>
 <tr><td>right-wing</td><td>rī𝕘𝕙t-wing</td><td>right-wing</td><td>rī𝕘𝕙t-wing</td><td>a. holding conservative political views</td></tr>
 <tr><td>rightward</td><td>rī𝕘𝕙twård</td><td>right-ward</td><td>rī𝕘𝕙t-wård</td><td>adv. toward the right<br>a. moving or directed to the right</td></tr>
+<tr><td>righty</td><td>rī𝕘𝕙tẏ</td><td>right-y</td><td>rī𝕘𝕙t-ẏ</td><td></td></tr>
 <tr><td>righteously</td><td>rī𝕘𝕙t𝕖o̊uslẏ</td><td>right-eous-ly</td><td>rī𝕘𝕙t-𝕖o̊us-lẏ</td><td>adv. in a righteous manner</td></tr>
 <tr><td>rightfully</td><td>rī𝕘𝕙tfůllẏ</td><td>right-ful-ly</td><td>rī𝕘𝕙t-fůl-lẏ</td><td>adv. by right; justly</td></tr>
 <tr><td>righteousness</td><td>rī𝕘𝕙t𝕖o̊usnėss</td><td>right-eous-ness</td><td>rī𝕘𝕙t-𝕖o̊us-nėss</td><td>n. adhering to moral principles</td></tr>
@@ -992,23 +1022,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unrighteous</td><td>ûnrī𝕘𝕙t𝕖o̊us</td><td>un-right-eous</td><td>ûn-rī𝕘𝕙t-𝕖o̊us</td><td>a. not righteous; morally wrong</td></tr>
 <tr><td>copyright</td><td>copẏrī𝕘𝕙t</td><td>cop-y-right</td><td>cop-ẏ-rī𝕘𝕙t</td><td>n. the exclusive legal right to publish or sell a creative work</td></tr>
 <tr><td>copyrighted</td><td>copẏrī𝕘𝕙tėd</td><td>cop-y-right-ed</td><td>cop-ẏ-rī𝕘𝕙t-ėd</td><td>a. protected by copyright</td></tr>
-<tr><td>righty</td><td>rī𝕘𝕙tẏ</td><td>righty</td><td>rī𝕘𝕙tẏ</td><td></td></tr>
 <tr><td>rigmarole</td><td>rigmårōle</td><td>rigmarole</td><td>rigmårōle</td><td>n. a set of confused and meaningless statements<br>n. a long and complicated and confusing procedure</td></tr>
 <tr><td>rile</td><td>rīle</td><td>rile</td><td>rīle</td><td>v cause annoyance in; disturb, especially by minor irritations<br>v make turbid by stirring up the sediments of</td></tr>
 <tr><td>riled</td><td>rīl𝕖d</td><td>ril-ed</td><td>rīl-𝕖d</td><td>v. cause annoyance in; disturb<br>a. aroused to impatience or anger</td></tr>
 <tr><td>rill</td><td>rill</td><td>rill</td><td>rill</td><td>n. a small channel (as one formed by soil erosion)</td></tr>
 <tr><td>rille</td><td>rille</td><td>rille</td><td>rille</td><td>n. one of certain narrow, crooked valleys on the surface of the moon</td></tr>
 <tr><td>rim</td><td>rim</td><td>rim</td><td>rim</td><td>n. the outer edge of something<br>vt. form an edge around</td></tr>
+<tr><td>rima</td><td>rĩmå</td><td>rim-a</td><td>rĩm-å</td><td>n. a narrow elongated opening or fissure between two symmetrical parts</td></tr>
 <tr><td>rimmed</td><td>rimm𝕖d</td><td>rimm-ed</td><td>rimm-𝕖d</td><td>a. having a rim or a rim of a specified kind</td></tr>
 <tr><td>rimless</td><td>rimlėss</td><td>rim-less</td><td>rim-lėss</td><td>a. lacking a rim or frame</td></tr>
 <tr><td>rimose</td><td>rīmōse</td><td>rim-ose</td><td>rīm-ōse</td><td>a. full of cracks or fissures</td></tr>
 <tr><td>rimrock</td><td>rimrock</td><td>rim-rock</td><td>rim-rock</td><td>n. a cliff formed by the outcrop of a hard layer of rock</td></tr>
-<tr><td>rima</td><td>rĩmå</td><td>rima</td><td>rĩmå</td><td>n. a narrow elongated opening or fissure between two symmetrical parts</td></tr>
+<tr><td>marimba</td><td>marimbå</td><td>ma-rimba</td><td>ma-rimbå</td><td>n. a percussion instrument with wooden bars tuned to a chromatic scale, played with mallet</td></tr>
 <tr><td>rime</td><td>rīme</td><td>rime</td><td>rīme</td><td>n. frost formed on cold surfaces</td></tr>
-<tr><td>acrimonious</td><td>acrimōnio̊us</td><td>ac-rimon-ious</td><td>ac-rimōn-io̊us</td><td>a. marked by strong resentment or cynicism</td></tr>
-<tr><td>acrimony</td><td>acrimo̊nẏ</td><td>ac-rimon-y</td><td>ac-rimo̊n-ẏ</td><td>n. a rough and bitter manner</td></tr>
 <tr><td>rind</td><td>rīnd</td><td>rind</td><td>rīnd</td><td>n. the natural outer covering of food</td></tr>
-<tr><td>rinderpest</td><td>rinde̊rpest</td><td>rinder-pest</td><td>rinde̊r-pest</td><td>n. an acute infectious viral disease of cattle (usually fatal)</td></tr>
+<tr><td>rinderpest</td><td>rinde̊rpest</td><td>rind-er-pest</td><td>rind-e̊r-pest</td><td>n. an acute infectious viral disease of cattle (usually fatal)</td></tr>
 <tr><td>ring</td><td>ring</td><td>ring</td><td>ring</td><td>n. a small circular band, typically made of metal, worn on the finger<br>n. a circular band or sound<br>v. make a clear resonant or vibrating sound</td></tr>
 <tr><td>ringed</td><td>ring𝕖d</td><td>ring-ed</td><td>ring-𝕖d</td><td>a. having colored rings around the body<br>a. wearing a wedding ring; lawfully married</td></tr>
 <tr><td>ringer</td><td>ringe̊r</td><td>ring-er</td><td>ring-e̊r</td><td>n. a person who is almost identical to another<br>n. a contestant entered under false pretenses</td></tr>
@@ -1052,11 +1080,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rip-offs</td><td>rip-offs</td><td>rip-off-s</td><td>rip-off-s</td><td></td></tr>
 <tr><td>overripe</td><td>ōve̊rrīpe</td><td>over-ripe</td><td>ōve̊r-rīpe</td><td>a. too ripe and beginning to turn soft</td></tr>
 <tr><td>unripe</td><td>ûnrīpe</td><td>un-ripe</td><td>ûn-rīpe</td><td>a. not fully developed or prepared; not ripe</td></tr>
-<tr><td>rippled</td><td>rippl𝕖d</td><td>rippl-ed</td><td>rippl-𝕖d</td><td>a. shaken into waves or undulations as by wind</td></tr>
 <tr><td>ripple</td><td>ripple</td><td>ripp-le</td><td>ripp-le</td><td>n. a small wave on the surface of a liquid<br>v. stir up (water) so as to form ripples</td></tr>
-<tr><td>rippling</td><td>rippling</td><td>ripp-ling</td><td>ripp-ling</td><td>n a small wave on the surface of a liquid<br>v stir up (water) so as to form ripples<br>v flow in an irregular current with a bubbling noise</td></tr>
-<tr><td>risible</td><td>riṡible</td><td>ris-ible</td><td>riṡ-ible</td><td>a. arousing or provoking laughter</td></tr>
-<tr><td>derisory</td><td>dėrīṡo̊rẏ</td><td>de-ris-ory</td><td>dė-rīṡ-o̊rẏ</td><td>a. incongruous; inviting ridicule</td></tr>
+<tr><td>rippled</td><td>rippl𝕖d</td><td>ripp-l-ed</td><td>ripp-l-𝕖d</td><td>a. shaken into waves or undulations as by wind</td></tr>
+<tr><td>rippling</td><td>rippling</td><td>ripp-l-ing</td><td>ripp-l-ing</td><td>n a small wave on the surface of a liquid<br>v stir up (water) so as to form ripples<br>v flow in an irregular current with a bubbling noise</td></tr>
+<tr><td>risotto</td><td>risottō</td><td>ris-ott-o</td><td>ris-ott-ō</td><td>n. rice cooked with broth and sprinkled with grated cheese</td></tr>
 <tr><td>rise</td><td>rīse</td><td>rise</td><td>rīse</td><td>v. to move from a lower to a higher position; to increase<br>n. an upward movement; an increase</td></tr>
 <tr><td>risen</td><td>riṡe̊n</td><td>ris-en</td><td>riṡ-e̊n</td><td>a. (of celestial bodies) above the horizon</td></tr>
 <tr><td>riser</td><td>rīṡe̊r</td><td>ris-er</td><td>rīṡ-e̊r</td><td>n. a person who rises early<br>n. the vertical part of a stair step</td></tr>
@@ -1064,6 +1091,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rises</td><td>rīṡėṡ</td><td>rise-s</td><td>rīṡė-ṡ</td><td></td></tr>
 <tr><td>arise</td><td>årīṡe</td><td>a-rise</td><td>å-rīṡe</td><td>v. originate or come into being<br>v. rise to one&#x27;s feet<br>v. result or issue</td></tr>
 <tr><td>uprising</td><td>ûprīṡing</td><td>up-ris-ing</td><td>ûp-rīṡ-ing</td><td>n. an act of resistance or rebellion</td></tr>
+<tr><td>maharishi</td><td>mahàrĩshi</td><td>maha-rishi</td><td>mahà-rĩshi</td><td>n. a Hindu sage or spiritual teacher</td></tr>
 <tr><td>risk</td><td>risk</td><td>risk</td><td>risk</td><td>n. a situation involving exposure to danger or harm<br>vt. to expose someone or something to danger</td></tr>
 <tr><td>risked</td><td>risk𝕖ḋ</td><td>risk-ed</td><td>risk-𝕖ḋ</td><td></td></tr>
 <tr><td>risking</td><td>risking</td><td>risk-ing</td><td>risk-ing</td><td></td></tr>
@@ -1073,9 +1101,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>riskier</td><td>riskie̊r</td><td>risk-i-er</td><td>risk-i-e̊r</td><td></td></tr>
 <tr><td>riskiest</td><td>riskiėst</td><td>risk-i-est</td><td>risk-i-ėst</td><td></td></tr>
 <tr><td>riskiness</td><td>riskinėss</td><td>risk-i-ness</td><td>risk-i-nėss</td><td>n. a state of danger involving risk</td></tr>
-<tr><td>risotto</td><td>risottō</td><td>risotto</td><td>risottō</td><td>n. rice cooked with broth and sprinkled with grated cheese</td></tr>
 <tr><td>risque</td><td>risquè</td><td>risque</td><td>risquè</td><td>a. suggestive of sexual impropriety</td></tr>
 <tr><td>risqué</td><td>risqué</td><td>risqué</td><td>risqué</td><td>a. slightly indecent</td></tr>
+<tr><td>rite</td><td>rīte</td><td>rite</td><td>rīte</td><td>n. a religious or other solemn ceremony</td></tr>
 <tr><td>ritual</td><td>ritūål</td><td>rit-u-al</td><td>rit-ū-ål</td><td>n. a ceremony or series of actions performed in a prescribed order<br>a. relating to or done as a ritual</td></tr>
 <tr><td>ritualize</td><td>ritūålīze</td><td>rit-u-al-ize</td><td>rit-ū-ål-īze</td><td>v. make or evolve into a ritual</td></tr>
 <tr><td>ritually</td><td>ritūållẏ</td><td>rit-u-al-ly</td><td>rit-ū-ål-lẏ</td><td>adv. in a ceremonial manner</td></tr>
@@ -1093,42 +1121,50 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>irritation</td><td>irritātio̊n</td><td>ir-rit-at-ion</td><td>ir-rit-āt-io̊n</td><td>n. the state of feeling annoyed; a thing that annoys</td></tr>
 <tr><td>irritably</td><td>irritåblẏ</td><td>ir-rit-ab-ly</td><td>ir-rit-åb-lẏ</td><td>adv. in an irritable manner</td></tr>
 <tr><td>irritatingly</td><td>irritātinglẏ</td><td>ir-rit-at-ing-ly</td><td>ir-rit-āt-ing-lẏ</td><td>adv. in an irritating manner</td></tr>
-<tr><td>rite</td><td>rīte</td><td>rite</td><td>rīte</td><td>n. a religious or other solemn ceremony</td></tr>
+<tr><td>algorithm</td><td>algo̊riṫhm</td><td>algo-rithm</td><td>algo̊-riṫhm</td><td>n. a precise rule (or set of rules) specifying how to solve some problem</td></tr>
+<tr><td>algorithmic</td><td>algo̊riṫhmic</td><td>algo-rithm-ic</td><td>algo̊-riṫhm-ic</td><td>a. of or relating to or having the characteristics of an algorithm</td></tr>
 <tr><td>arithmetic</td><td>årithme̊tic</td><td>a-rith-met-ic</td><td>å-rith-me̊t-ic</td><td>n. the branch of mathematics dealing with numerical calculations</td></tr>
+<tr><td>arithmetical</td><td>arithmeticål</td><td>a-rith-met-ic-al</td><td>a-rith-met-ic-ål</td><td>a. relating to or involving arithmetic</td></tr>
+<tr><td>arithmetically</td><td>arithmeticållẏ</td><td>a-rith-met-ic-al-ly</td><td>a-rith-met-ic-ål-lẏ</td><td>adv. with respect to arithmetic</td></tr>
+<tr><td>logarithm</td><td>logåriṫhm</td><td>log-a-rithm</td><td>log-å-riṫhm</td><td>n. the exponent required to produce a given number</td></tr>
+<tr><td>logarithmic</td><td>logåriṫhmic</td><td>log-a-rithm-ic</td><td>log-å-riṫhm-ic</td><td>a. of or relating to or using logarithms</td></tr>
+<tr><td>logarithmically</td><td>logåriṫhmicållẏ</td><td>log-a-rithm-ic-al-ly</td><td>log-å-riṫhm-ic-ål-lẏ</td><td>adv. in a logarithmic manner</td></tr>
+<tr><td>antilogarithm</td><td>antilogårithm</td><td>anti-log-a-rithm</td><td>anti-log-å-rithm</td><td>n. the number whose logarithm is a given value</td></tr>
 <tr><td>ritzy</td><td>ritzẏ</td><td>ritz-y</td><td>ritz-ẏ</td><td>a. luxuriously elegant</td></tr>
 <tr><td>rive</td><td>rīve</td><td>rive</td><td>rīve</td><td>v. tear or be torn violently<br>v. separate or cut with a sharp instrument</td></tr>
 <tr><td>rival</td><td>rīvål</td><td>riv-al</td><td>rīv-ål</td><td>n. a person competing with another<br>v. compete with</td></tr>
 <tr><td>riven</td><td>rive̊n</td><td>riv-en</td><td>riv-e̊n</td><td>a. torn apart or split</td></tr>
 <tr><td>river</td><td>rive̊r</td><td>riv-er</td><td>riv-e̊r</td><td>n. a large natural stream of water (larger than a creek)</td></tr>
-<tr><td>riverine</td><td>rive̊rĩne</td><td>river-ine</td><td>rive̊r-ĩne</td><td>a. of or relating to or located on the banks of a river</td></tr>
-<tr><td>rivalrous</td><td>rīvålro̊us</td><td>rivalr-ous</td><td>rīvålr-o̊us</td><td>a. eager to surpass others</td></tr>
 <tr><td>riverbank</td><td>rive̊rbank</td><td>riv-er-bank</td><td>riv-e̊r-bank</td><td>n. the bank of a river</td></tr>
 <tr><td>riverbed</td><td>rive̊rbed</td><td>riv-er-bed</td><td>riv-e̊r-bed</td><td>n. a channel occupied by a river</td></tr>
 <tr><td>riverboat</td><td>rive̊rbōat</td><td>riv-er-boat</td><td>riv-e̊r-bōat</td><td>n. a boat used on rivers</td></tr>
 <tr><td>rivulet</td><td>rivūlėt</td><td>riv-ul-et</td><td>riv-ūl-ėt</td><td>n. a small stream</td></tr>
 <tr><td>riverfront</td><td>rive̊rfrônt</td><td>riv-er-front</td><td>riv-e̊r-frônt</td><td>n. the land or district along a river</td></tr>
+<tr><td>riverine</td><td>rive̊rĩne</td><td>riv-er-ine</td><td>riv-e̊r-ĩne</td><td>a. of or relating to or located on the banks of a river</td></tr>
 <tr><td>rivalry</td><td>rīvålrẏ</td><td>riv-al-ry</td><td>rīv-ål-rẏ</td><td>n. competition for the same objective or superiority</td></tr>
 <tr><td>rivers</td><td>rive̊rṡ</td><td>riv-er-s</td><td>riv-e̊r-ṡ</td><td></td></tr>
 <tr><td>riverside</td><td>rive̊rsīde</td><td>riv-er-side</td><td>riv-e̊r-sīde</td><td>n. a bank of a river</td></tr>
 <tr><td>riverway</td><td>rive̊rwāy</td><td>riv-er-way</td><td>riv-e̊r-wāy</td><td>n. a river or a section of a river used as a waterway</td></tr>
+<tr><td>rivalrous</td><td>rīvålro̊us</td><td>riv-al-r-ous</td><td>rīv-ål-r-o̊us</td><td>a. eager to surpass others</td></tr>
 <tr><td>arrive</td><td>årrīve</td><td>ar-rive</td><td>år-rīve</td><td>vi. to reach a place at the end of a journey or stage of a journey</td></tr>
 <tr><td>archrival</td><td>àrchrīvål</td><td>arch-riv-al</td><td>àrch-rīv-ål</td><td>n. a chief rival</td></tr>
 <tr><td>arrival</td><td>årrīvål</td><td>ar-riv-al</td><td>år-rīv-ål</td><td>n. the act of reaching a place<br>n. a person or thing that has arrived</td></tr>
 <tr><td>arrived</td><td>årrīv𝕖d</td><td>ar-riv-ed</td><td>år-rīv-𝕖d</td><td></td></tr>
 <tr><td>arriving</td><td>årrīving</td><td>ar-riv-ing</td><td>år-rīv-ing</td><td>v. reach a destination; arrive by movement or progress</td></tr>
+<tr><td>arriviste</td><td>årrivĩste</td><td>ar-riv-iste</td><td>år-riv-ĩste</td><td>n. a person who has suddenly risen in wealth but not gained social acceptance</td></tr>
 <tr><td>arrives</td><td>årrīv𝕖ṡ</td><td>ar-rive-s</td><td>år-rīv𝕖-ṡ</td><td></td></tr>
 <tr><td>arrivals</td><td>årrīvålṡ</td><td>ar-riv-al-s</td><td>år-rīv-ål-ṡ</td><td></td></tr>
 <tr><td>derive</td><td>dėrīve</td><td>de-rive</td><td>dė-rīve</td><td>v. obtain<br>v. come from<br>v. come from; be connected by a relationship of blood</td></tr>
 <tr><td>derived</td><td>dėrīv𝕖d</td><td>de-riv-ed</td><td>dė-rīv-𝕖d</td><td>a. formed or developed from something else; not original</td></tr>
 <tr><td>derivation</td><td>derivātio̊n</td><td>de-riv-at-ion</td><td>de-riv-āt-io̊n</td><td>n. the source of derivation; the process of forming new words from existing ones</td></tr>
 <tr><td>derivative</td><td>dėrivåtive</td><td>de-riv-at-ive</td><td>dė-riv-åt-ive</td><td>n. something derived from another thing<br>a. imitative of the work of others</td></tr>
-<tr><td>unrivalled</td><td>ûnrīvåll𝕖d</td><td>un-rivall-ed</td><td>ûn-rīvåll-𝕖d</td><td>a. eminent beyond or above comparison</td></tr>
 <tr><td>upriver</td><td>ûprive̊r</td><td>up-riv-er</td><td>ûp-riv-e̊r</td><td>adv. toward the source or against the current</td></tr>
 <tr><td>unrivaled</td><td>ûnrīvål𝕖d</td><td>un-riv-al-ed</td><td>ûn-rīv-ål-𝕖d</td><td>a. eminent beyond or above comparison</td></tr>
-<tr><td>rivet</td><td>rivėt</td><td>rivet</td><td>rivėt</td><td>n. a metal pin used to fasten plates together<br>vt. to fix firmly in one&#x27;s attention</td></tr>
-<tr><td>riveted</td><td>rivėtėd</td><td>rivet-ed</td><td>rivėt-ėd</td><td>a. held firmly in place<br>v. fasten with a rivet</td></tr>
-<tr><td>riveter</td><td>rivete̊r</td><td>rivet-er</td><td>rivet-e̊r</td><td>n. a worker who inserts and hammers rivets</td></tr>
-<tr><td>riveting</td><td>rivėting</td><td>rivet-ing</td><td>rivėt-ing</td><td>a. capable of arousing and holding the attention</td></tr>
+<tr><td>unrivalled</td><td>ûnrīvåll𝕖d</td><td>un-riv-all-ed</td><td>ûn-rīv-åll-𝕖d</td><td>a. eminent beyond or above comparison</td></tr>
+<tr><td>rivet</td><td>rivėt</td><td>riv-et</td><td>riv-ėt</td><td>n. a metal pin used to fasten plates together<br>vt. to fix firmly in one&#x27;s attention</td></tr>
+<tr><td>riveted</td><td>rivėtėd</td><td>riv-et-ed</td><td>riv-ėt-ėd</td><td>a. held firmly in place<br>v. fasten with a rivet</td></tr>
+<tr><td>riveter</td><td>rivete̊r</td><td>riv-et-er</td><td>riv-et-e̊r</td><td>n. a worker who inserts and hammers rivets</td></tr>
+<tr><td>riveting</td><td>rivėting</td><td>riv-et-ing</td><td>riv-ėt-ing</td><td>a. capable of arousing and holding the attention</td></tr>
 <tr><td>rna</td><td></td><td>rna</td><td></td><td>n. ribonucleic acid, a nucleic acid present in all living cells</td></tr>
 <tr><td>roach</td><td>rōach</td><td>roach</td><td>rōach</td><td>n. a cockroach; the butt of a marijuana cigarette</td></tr>
 <tr><td>road</td><td>rōad</td><td>road</td><td>rōad</td><td>n. a wide way leading from one place to another<br>n. a way or means of achieving something</td></tr>
@@ -1154,8 +1190,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>roar</td><td>rōar</td><td>roar</td><td>rōar</td><td>n. a loud deep sound<br>v. to make a loud deep sound<br>v. to laugh unrestrainedly</td></tr>
 <tr><td>roaring</td><td>rōaring</td><td>roar-ing</td><td>rōar-ing</td><td>a. very lively or noisy<br>n. a deep loud sound</td></tr>
 <tr><td>rip-roaring</td><td>rip-rōaring</td><td>rip-roar-ing</td><td>rip-rōar-ing</td><td>a. very lively and exciting</td></tr>
-<tr><td>uproarious</td><td>ûprōario̊us</td><td>up-roar-ious</td><td>ûp-rōar-io̊us</td><td>a. uncontrollably noisy<br>a. marked by or causing boisterous merriment or convulsive laughter</td></tr>
-<tr><td>uproariously</td><td>ûprōario̊uslẏ</td><td>up-roar-ious-ly</td><td>ûp-rōar-io̊us-lẏ</td><td>adv. in a hilarious manner</td></tr>
 <tr><td>roast</td><td>rōast</td><td>roast</td><td>rōast</td><td>n. a piece of meat roasted or for roasting<br>v. cook with dry heat, usually in an oven</td></tr>
 <tr><td>roasted</td><td>rōastėd</td><td>roast-ed</td><td>rōast-ėd</td><td>a. (meat) cooked by dry heat in an oven</td></tr>
 <tr><td>roaster</td><td>rōaste̊r</td><td>roast-er</td><td>rōast-e̊r</td><td>n. a cook who roasts food<br>n. flesh of a large young chicken suitable for roasting</td></tr>
@@ -1180,9 +1214,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>robotics</td><td>rōbotics</td><td>ro-bot-ic-s</td><td>rō-bot-ic-s</td><td>n. the area of AI concerned with the practical use of robots</td></tr>
 <tr><td>robotically</td><td>rōboticållẏ</td><td>ro-bot-ic-al-ly</td><td>rō-bot-ic-ål-lẏ</td><td>adv. in a mechanical or automated manner, lacking emotion or individuality</td></tr>
 <tr><td>disrobe</td><td>disrōbe</td><td>dis-robe</td><td>dis-rōbe</td><td>v. get undressed</td></tr>
-<tr><td>acrobat</td><td>acro̊bat</td><td>ac-robat</td><td>ac-ro̊bat</td><td>n. an athlete who performs acts requiring skill and agility</td></tr>
-<tr><td>acrobatic</td><td>acro̊batic</td><td>ac-robat-ic</td><td>ac-ro̊bat-ic</td><td>a. relating to acrobatics</td></tr>
-<tr><td>acrobatics</td><td>acro̊batics</td><td>ac-robat-ic-s</td><td>ac-ro̊bat-ic-s</td><td>n. the gymnastic moves of an acrobat</td></tr>
 <tr><td>corroborant</td><td>co̊rrobo̊rånt</td><td>cor-robor-ant</td><td>co̊r-robo̊r-ånt</td><td>a. strengthening; corroborating</td></tr>
 <tr><td>corroborate</td><td>co̊rrobo̊rāte</td><td>cor-robor-ate</td><td>co̊r-robo̊r-āte</td><td>v. to confirm or support with evidence</td></tr>
 <tr><td>corroborating</td><td>co̊rrobo̊rāting</td><td>cor-robor-at-ing</td><td>co̊r-robo̊r-āt-ing</td><td>v. establish or strengthen as with new evidence or facts</td></tr>
@@ -1214,6 +1245,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rococo</td><td>ro̊cōcō</td><td>rococo</td><td>ro̊cōcō</td><td>n. fanciful asymmetric ornamentation in art and architecture from 18th century France<br>a. having excessive ornamentation</td></tr>
 <tr><td>rod</td><td>rod</td><td>rod</td><td>rod</td><td>n. a long thin straight piece of wood or metal</td></tr>
 <tr><td>rodent</td><td>rōde̊nt</td><td>rod-ent</td><td>rōd-e̊nt</td><td>n. a small mammal with large incisor teeth specialized for gnawing</td></tr>
+<tr><td>Roderick</td><td>Rode̊rick</td><td>Rode-rick</td><td>Rode̊-rick</td><td>n. a male given name</td></tr>
 <tr><td>rods</td><td>rodṡ</td><td>rod-s</td><td>rod-ṡ</td><td></td></tr>
 <tr><td>corrode</td><td>co̊rrōde</td><td>cor-rode</td><td>co̊r-rōde</td><td>v. to cause to deteriorate due to the action of water, air, or acid</td></tr>
 <tr><td>corroded</td><td>co̊rrōdėd</td><td>cor-rod-ed</td><td>co̊r-rōd-ėd</td><td>a. eaten away as by acid or oxidation</td></tr>
@@ -1223,9 +1255,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>ramrod</td><td>ramrod</td><td>ram-rod</td><td>ram-rod</td><td>n. a rod used to clean the barrel of a firearm<br>n. a harshly demanding overseer</td></tr>
 <tr><td>rodeo</td><td>rōdėō</td><td>rodeo</td><td>rōdėō</td><td>n. an exhibition of cowboy skills</td></tr>
 <tr><td>rodeos</td><td>rōdėōṡ</td><td>rodeo-s</td><td>rōdėō-ṡ</td><td></td></tr>
-<tr><td>Roderick</td><td>Rode̊rick</td><td>Roderick</td><td>Rode̊rick</td><td>n. a male given name</td></tr>
 <tr><td>roe</td><td>rōe</td><td>roe</td><td>rōe</td><td>n. fish eggs or egg-filled ovary</td></tr>
-<tr><td>roentgen</td><td>rōentge̊n</td><td>roent-gen</td><td>rōent-ge̊n</td><td>n. a unit of radiation exposure</td></tr>
+<tr><td>roentgen</td><td>rōentge̊n</td><td>roentgen</td><td>rōentge̊n</td><td>n. a unit of radiation exposure</td></tr>
 <tr><td>abrogate</td><td>abro̊gāte</td><td>ab-rog-ate</td><td>ab-ro̊g-āte</td><td>v. revoke formally</td></tr>
 <tr><td>arrogance</td><td>arro̊gånce</td><td>ar-rog-ance</td><td>ar-ro̊g-ånce</td><td>n. overbearing pride evidenced by a superior manner toward inferiors</td></tr>
 <tr><td>arrogant</td><td>arro̊gånt</td><td>ar-rog-ant</td><td>ar-ro̊g-ånt</td><td>a. having or showing an exaggerated sense of one&#x27;s importance</td></tr>
@@ -1243,6 +1274,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>prorogue</td><td>prōrōgue</td><td>pro-rogue</td><td>prō-rōgue</td><td>vt. to discontinue a parliamentary session</td></tr>
 <tr><td>prerogative</td><td>prėrogåtive</td><td>pre-rog-at-ive</td><td>prė-rog-åt-ive</td><td>n. a right reserved exclusively by a particular person or group</td></tr>
 <tr><td>prorogation</td><td>prōro̊gātio̊n</td><td>pro-rog-at-ion</td><td>prō-ro̊g-āt-io̊n</td><td>n. the discontinuing of a session</td></tr>
+<tr><td>surrogacy</td><td>sûrro̊gåcẏ</td><td>sur-rog-acy</td><td>sûr-ro̊g-åcẏ</td><td>n. the arrangement by which a woman carries and delivers a baby for another person</td></tr>
+<tr><td>surrogate</td><td>sûrro̊gāte</td><td>sur-rog-ate</td><td>sûr-ro̊g-āte</td><td>n. a person or thing that takes the place of another<br>a. acting as a substitute</td></tr>
+<tr><td>supererogatory</td><td>sūpe̊rėrogåto̊rẏ</td><td>super-e-rog-at-ory</td><td>sūpe̊r-ė-rog-åt-o̊rẏ</td><td>a. beyond what is required</td></tr>
 <tr><td>roger</td><td>roge̊r</td><td>roger</td><td>roge̊r</td><td>int. message received and understood</td></tr>
 <tr><td>rogue</td><td>rōgue</td><td>rogue</td><td>rōgue</td><td>n. a deceitful and unreliable scoundrel</td></tr>
 <tr><td>roguish</td><td>rōguish</td><td>rogu-ish</td><td>rōgu-ish</td><td>a. playful in an appealingly bold way<br>a. lacking principles or scruples</td></tr>
@@ -1274,15 +1308,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unrolled</td><td>ûnrōll𝕖d</td><td>un-roll-ed</td><td>ûn-rōll-𝕖d</td><td>v. unfold or spread out from a furled state</td></tr>
 <tr><td>jellyroll</td><td>jellẏrōll</td><td>jell-y-roll</td><td>jell-ẏ-rōll</td><td>n. thin sponge cake spread with jelly and rolled into a cylinder</td></tr>
 <tr><td>rollicking</td><td>rollicking</td><td>rollick-ing</td><td>rollick-ing</td><td>a. given to merry frolicking; boisterous and cheerful</td></tr>
-<tr><td>rolodex</td><td>rōlo̊dex</td><td>rolo-dex</td><td>rōlo̊-dex</td><td>n. a desktop card index used for storing contact information</td></tr>
 <tr><td>Rome</td><td>Rōme</td><td>Rome</td><td>Rōme</td><td>n. the capital of Italy</td></tr>
+<tr><td>romaine</td><td>rōmāine</td><td>rom-aine</td><td>rōm-āine</td><td>n. lettuce with long dark-green leaves in a loosely packed elongated head</td></tr>
 <tr><td>romance</td><td>rōmånce</td><td>rom-ance</td><td>rōm-ånce</td><td>n. a feeling of excitement and mystery associated with love<br>n. a love story or adventure</td></tr>
 <tr><td>romanian</td><td>rōmāniån</td><td>roman-ian</td><td>rōmān-iån</td><td>n. a native or inhabitant of Romania<br>a. of or relating to Romania</td></tr>
 <tr><td>Roman</td><td>Rōmån</td><td>Ro-man</td><td>Rō-mån</td><td>a. relating to ancient Rome or its people<br>n. a citizen of ancient Rome</td></tr>
 <tr><td>romancer</td><td>rōmance̊r</td><td>rom-anc-er</td><td>rōm-anc-e̊r</td><td>n. a writer of romances</td></tr>
-<tr><td>romanesque</td><td>rōmånesque</td><td>rom-an-esque</td><td>rōm-ån-esque</td><td>a. of a style of architecture prevailing in Europe from the 11th to 13th centuries</td></tr>
-<tr><td>romanize</td><td>rōmånīze</td><td>rom-an-ize</td><td>rōm-ån-īze</td><td>vt. to write in Roman characters</td></tr>
+<tr><td>romanesque</td><td>rōmånesque</td><td>ro-man-esque</td><td>rō-mån-esque</td><td>a. of a style of architecture prevailing in Europe from the 11th to 13th centuries</td></tr>
 <tr><td>romantic</td><td>rōmantic</td><td>rom-ant-ic</td><td>rōm-ant-ic</td><td>n. a soulful or amorous idealist<br>a. belonging to or characteristic of Romanticism or the Romantic Movement in the arts</td></tr>
+<tr><td>romanize</td><td>rōmånīze</td><td>ro-man-ize</td><td>rō-mån-īze</td><td>vt. to write in Roman characters</td></tr>
 <tr><td>romances</td><td>rōmåncėṡ</td><td>rom-ance-s</td><td>rōm-åncė-ṡ</td><td></td></tr>
 <tr><td>romanticism</td><td>rōmanticiṡm</td><td>rom-ant-ic-ism</td><td>rōm-ant-ic-iṡm</td><td>n. a movement in literature and art during the late 18th and early 19th centuries</td></tr>
 <tr><td>romanticist</td><td>rōmanticist</td><td>rom-ant-ic-ist</td><td>rōm-ant-ic-ist</td><td>n. an artist of the Romantic Movement or someone influenced by Romanticism</td></tr>
@@ -1292,13 +1326,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>romanticization</td><td>rōmanticīzātio̊n</td><td>rom-ant-ic-iz-at-ion</td><td>rōm-ant-ic-īz-āt-io̊n</td><td>n. the act of romanticizing something</td></tr>
 <tr><td>unromantic</td><td>ûnrōmantic</td><td>un-rom-ant-ic</td><td>ûn-rōm-ant-ic</td><td>a. neither expressive of nor exciting sexual love or romance</td></tr>
 <tr><td>rumanian</td><td>rūmāniån</td><td>ruman-ian</td><td>rūmān-iån</td><td>a. of or relating to or characteristic of Romania</td></tr>
-<tr><td>romaine</td><td>rōmāine</td><td>romaine</td><td>rōmāine</td><td>n. lettuce with long dark-green leaves in a loosely packed elongated head</td></tr>
 <tr><td>roman</td><td>rōmån</td><td></td><td></td><td>a. relating to ancient Rome or its people<br>n. a citizen of ancient Rome</td></tr>
 <tr><td>romp</td><td>romp</td><td>romp</td><td>romp</td><td>n. noisy play<br>v. to run easily and fairly fast</td></tr>
 <tr><td>romper</td><td>rompe̊r</td><td>romp-er</td><td>romp-e̊r</td><td>n. a person who romps or frolics<br>n. a one-piece garment for children; lower part shaped like bloomers</td></tr>
 <tr><td>romulan</td><td>romūlan</td><td>romul-an</td><td>romūl-an</td><td>n. a fictional alien species in Star Trek</td></tr>
 <tr><td>rondo</td><td>rondō</td><td>rondo</td><td>rondō</td><td>n. a musical form that is often the last movement of a sonata</td></tr>
-<tr><td>roo</td><td>roo</td><td>roo</td><td>roo</td><td>n. a kangaroo (Australian informal)</td></tr>
 <tr><td>rood</td><td>rood</td><td>rood</td><td>rood</td><td>n. representation of the cross on which Jesus died</td></tr>
 <tr><td>roof</td><td>roof</td><td>roof</td><td>roof</td><td>n. the covering on top of a building or vehicle<br>v. cover with a roof</td></tr>
 <tr><td>roofer</td><td>roofe̊r</td><td>roof-er</td><td>roof-e̊r</td><td>n. a craftsman who lays or repairs roofs</td></tr>
@@ -1308,8 +1340,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>roofs</td><td>roofs</td><td>roof-s</td><td>roof-s</td><td></td></tr>
 <tr><td>rooftop</td><td>rooftop</td><td>roof-top</td><td>roof-top</td><td>n. the top of a (usually flat) roof</td></tr>
 <tr><td>rook</td><td>rook</td><td>rook</td><td>rook</td><td>n. common gregarious Old World bird about the size and color of the American crow</td></tr>
-<tr><td>rookery</td><td>rooke̊rẏ</td><td>rook-ery</td><td>rook-e̊rẏ</td><td>n. a breeding ground for gregarious birds (such as rooks)</td></tr>
 <tr><td>rookie</td><td>rookie</td><td>rook-ie</td><td>rook-ie</td><td>n. a new and inexperienced member of a group or profession</td></tr>
+<tr><td>rookery</td><td>rooke̊rẏ</td><td>rook-er-y</td><td>rook-e̊r-ẏ</td><td>n. a breeding ground for gregarious birds (such as rooks)</td></tr>
 <tr><td>room</td><td>room</td><td>room</td><td>room</td><td>n. a space within a building; space for movement; opportunity</td></tr>
 <tr><td>roomful</td><td>roomfůl</td><td>room-ful</td><td>room-fůl</td><td>n. the quantity a room will hold</td></tr>
 <tr><td>roomie</td><td>roomie</td><td>room-ie</td><td>room-ie</td><td>n. an associate who shares a room with you</td></tr>
@@ -1357,31 +1389,32 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>roping</td><td>rōping</td><td>rop-ing</td><td>rōp-ing</td><td>n. capturing cattle or horses with a lasso</td></tr>
 <tr><td>ropes</td><td>rōp𝕖s</td><td>rope-s</td><td>rōp𝕖-s</td><td></td></tr>
 <tr><td>ropeway</td><td>rōp𝕖wāy</td><td>rope-way</td><td>rōp𝕖-wāy</td><td>n. a transportation system using cables</td></tr>
-<tr><td>ropy</td><td>rōpẏ</td><td>rop-y</td><td>rōp-ẏ</td><td>a. of or resembling rope in being long and strong<br>a. forming viscous or glutinous threads</td></tr>
 <tr><td>ropey</td><td>rōpėy</td><td>rope-y</td><td>rōpė-y</td><td>a. (British informal) very poor in quality</td></tr>
+<tr><td>ropy</td><td>rōpẏ</td><td>rop-y</td><td>rōp-ẏ</td><td>a. of or resembling rope in being long and strong<br>a. forming viscous or glutinous threads</td></tr>
 <tr><td>rose</td><td>rōṡe</td><td>rose</td><td>rōṡe</td><td>n. a fragrant flowering shrub of the genus Rosa<br>n. a light pink color</td></tr>
-<tr><td>rosacea</td><td>rōṡācėå</td><td>ros-acea</td><td>rōṡ-ācėå</td><td>n. a skin disease of adults in which blood vessels of the face enlarge</td></tr>
 <tr><td>rosary</td><td>rōṡårẏ</td><td>ros-ary</td><td>rōṡ-årẏ</td><td>n. a string of beads used in praying (especially by Roman Catholics)</td></tr>
 <tr><td>roseate</td><td>rōṡėåte</td><td>rose-ate</td><td>rōṡė-åte</td><td>a. having a dusty purplish pink color</td></tr>
 <tr><td>rosebud</td><td>rōṡ𝕖bûd</td><td>rose-bud</td><td>rōṡ𝕖-bûd</td><td>n. the bud of a rose</td></tr>
 <tr><td>rosebush</td><td>rōṡ𝕖bùsh</td><td>rose-bush</td><td>rōṡ𝕖-bùsh</td><td>n. any of many shrubs of the genus Rosa that bear roses</td></tr>
 <tr><td>rosette</td><td>rōṡette</td><td>ros-ette</td><td>rōṡ-ette</td><td>n. an ornament resembling a rose; leaves growing in circles from a common center</td></tr>
+<tr><td>Rosalyn</td><td>Rōṡålẏn</td><td>Rosa-lyn</td><td>Rōṡå-lẏn</td><td>n. a female given name</td></tr>
 <tr><td>rosemary</td><td>rōṡ𝕖mårẏ</td><td>rose-mary</td><td>rōṡ𝕖-mårẏ</td><td>n. a fragrant herb used in cooking</td></tr>
 <tr><td>roses</td><td>rōṡėṡ</td><td>rose-s</td><td>rōṡė-ṡ</td><td></td></tr>
 <tr><td>rosewood</td><td>rōṡ𝕖wood</td><td>rose-wood</td><td>rōṡ𝕖-wood</td><td>n. a valuable dark reddish wood used for making furniture</td></tr>
 <tr><td>rosy</td><td>rōṡẏ</td><td>ros-y</td><td>rōṡ-ẏ</td><td>a. having the pinkish flush of health<br>a. reflecting optimism</td></tr>
+<tr><td>rosacea</td><td>rōṡācėå</td><td>ros-ace-a</td><td>rōṡ-ācė-å</td><td>n. a skin disease of adults in which blood vessels of the face enlarge</td></tr>
+<tr><td>rosicrucian</td><td>rōṡicrūciån</td><td>ros-i-cruc-ian</td><td>rōṡ-i-crūc-iån</td><td>n. a member of a secret society devoted to metaphysical and mystical study</td></tr>
 <tr><td>corrosion</td><td>co̊rrōsio̊n</td><td>cor-ros-ion</td><td>co̊r-rōs-io̊n</td><td>n. the process of gradual destruction by chemical action</td></tr>
 <tr><td>corrosive</td><td>co̊rrōsive</td><td>cor-ros-ive</td><td>co̊r-rōs-ive</td><td>n. a substance that causes corrosion<br>a. eating away gradually; sarcastic</td></tr>
 <tr><td>erose</td><td>ėrōse</td><td>e-rose</td><td>ė-rōse</td><td></td></tr>
 <tr><td>erosion</td><td>ėrōsio̊n</td><td>e-ros-ion</td><td>ė-rōs-io̊n</td><td>n. the gradual wearing away of land by water or wind<br>n. a gradual decline of something</td></tr>
 <tr><td>erosive</td><td>ėrōsive</td><td>e-ros-ive</td><td>ė-rōs-ive</td><td>a. wearing away by friction</td></tr>
 <tr><td>erosional</td><td>ėrōsio̊nål</td><td>e-ros-ion-al</td><td>ė-rōs-io̊n-ål</td><td>a. relating to or caused by erosion</td></tr>
-<tr><td>Rosalyn</td><td>Rōṡålẏn</td><td>Rosalyn</td><td>Rōṡålẏn</td><td>n. a female given name</td></tr>
-<tr><td>rosicrucian</td><td>rōṡicrūciån</td><td>rosi-cruc-ian</td><td>rōṡi-crūc-iån</td><td>n. a member of a secret society devoted to metaphysical and mystical study</td></tr>
 <tr><td>rosin</td><td>roṡin</td><td>rosin</td><td>roṡin</td><td>v. rub rosin onto</td></tr>
 <tr><td>roster</td><td>roste̊r</td><td>rost-er</td><td>rost-e̊r</td><td>n. a list of people&#x27;s names</td></tr>
 <tr><td>rostrum</td><td>rostrům</td><td>rostr-um</td><td>rostr-ům</td><td>n. a platform raised above the surrounding level to give prominence to the person on it</td></tr>
 <tr><td>rot</td><td>rot</td><td>rot</td><td>rot</td><td>n. the process of decaying<br>v. decay or cause to decay</td></tr>
+<tr><td>rota</td><td>rōtå</td><td>rot-a</td><td>rōt-å</td><td>n. a roster of names showing the order in which people should perform certain duties</td></tr>
 <tr><td>rotary</td><td>rōtårẏ</td><td>rot-ary</td><td>rōt-årẏ</td><td>a. relating to or characterized by rotation<br>n. a machine that rotates</td></tr>
 <tr><td>rotate</td><td>rōtāte</td><td>rot-ate</td><td>rōt-āte</td><td>v. to turn around a central point or axis<br>v. to take turns in a regular order</td></tr>
 <tr><td>rotted</td><td>rottėd</td><td>rott-ed</td><td>rott-ėd</td><td>a. damaged by decay; unsound and useless</td></tr>
@@ -1396,19 +1429,19 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rottener</td><td>rotte̊ne̊r</td><td>rott-en-er</td><td>rott-e̊n-e̊r</td><td></td></tr>
 <tr><td>rottenest</td><td>rotte̊nėst</td><td>rott-en-est</td><td>rott-e̊n-ėst</td><td></td></tr>
 <tr><td>rotisserie</td><td>rōtisse̊rie</td><td>rot-iss-erie</td><td>rōt-iss-e̊rie</td><td>n. an oven equipped with a rotating spit on which meat cooks as it turns</td></tr>
-<tr><td>rototiller</td><td>rōto̊tille̊r</td><td>roto-till-er</td><td>rōto̊-till-e̊r</td><td>n. a motorized cultivator with rotating blades for breaking up soil</td></tr>
 <tr><td>rotifer</td><td>rōtife̊r</td><td>rot-i-fer</td><td>rōt-i-fe̊r</td><td>n. a minute aquatic organism with a ciliated wheel-like organ for feeding and locomotion</td></tr>
 <tr><td>rotating</td><td>rōtāting</td><td>rot-at-ing</td><td>rōt-āt-ing</td><td>a. turning on or around an axis</td></tr>
 <tr><td>rotation</td><td>rōtātio̊n</td><td>rot-at-ion</td><td>rōt-āt-io̊n</td><td>n. the action of rotating around an axis or center<br>n. a regular cycle or sequence</td></tr>
 <tr><td>rottenness</td><td>rotte̊nnėss</td><td>rott-en-ness</td><td>rott-e̊n-nėss</td><td>n. the quality of rotting and becoming putrid</td></tr>
 <tr><td>rotator</td><td>rōtāto̊r</td><td>rot-at-or</td><td>rōt-āt-o̊r</td><td>n. something that rotates or causes rotation</td></tr>
 <tr><td>rotational</td><td>rōtātio̊nål</td><td>rot-at-ion-al</td><td>rōt-āt-io̊n-ål</td><td>a. of or pertaining to rotation</td></tr>
-<tr><td>rota</td><td>rōtå</td><td>rota</td><td>rōtå</td><td>n. a roster of names showing the order in which people should perform certain duties</td></tr>
+<tr><td>rototiller</td><td>rōto̊tille̊r</td><td>rot-o-till-er</td><td>rōt-o̊-till-e̊r</td><td>n. a motorized cultivator with rotating blades for breaking up soil</td></tr>
 <tr><td>rote</td><td>rōte</td><td>rote</td><td>rōte</td><td>n. memorization by repetition</td></tr>
-<tr><td>rotenone</td><td>rōte̊nōne</td><td>rotenone</td><td>rōte̊nōne</td><td>n. a white crystalline insecticide extracted from the roots of derris and cube</td></tr>
-<tr><td>rottweiler</td><td>rottweīle̊r</td><td>rottweil-er</td><td>rottweīl-e̊r</td><td>n. a breed of large powerful dog</td></tr>
-<tr><td>rotund</td><td>rōtûnd</td><td>rotund</td><td>rōtûnd</td><td>a. spherical in shape</td></tr>
-<tr><td>rotunda</td><td>rōtûndå</td><td>rotund-a</td><td>rōtûnd-å</td><td>n. a large circular room or building</td></tr>
+<tr><td>rotenone</td><td>rōte̊nōne</td><td>roten-one</td><td>rōte̊n-ōne</td><td>n. a white crystalline insecticide extracted from the roots of derris and cube</td></tr>
+<tr><td>rottweiler</td><td>rottweīle̊r</td><td>rott-weil-er</td><td>rott-weīl-e̊r</td><td>n. a breed of large powerful dog</td></tr>
+<tr><td>rotund</td><td>rōtûnd</td><td>rot-und</td><td>rōt-ûnd</td><td>a. spherical in shape</td></tr>
+<tr><td>rotunda</td><td>rōtûndå</td><td>rot-und-a</td><td>rōt-ûnd-å</td><td>n. a large circular room or building</td></tr>
+<tr><td>orotund</td><td>oro̊tûnd</td><td>o-rotund</td><td>o-ro̊tûnd</td><td>a. having a loud and impressive voice</td></tr>
 <tr><td>rouge</td><td>roūge</td><td>rouge</td><td>roūge</td><td>n. makeup consisting of a pink or red powder applied to the cheeks<br>v. redden by applying rouge to</td></tr>
 <tr><td>rouged</td><td>roūg𝕖d</td><td>roug-ed</td><td>roūg-𝕖d</td><td>a. marked by the use of red makeup</td></tr>
 <tr><td>rough</td><td>rôugh</td><td>rough</td><td>rôugh</td><td>a. having or caused by an irregular surface<br>a. (of persons or behavior) lacking refinement or finesse<br>n. the part of a golf course bordering the fairway where the grass is not cut short<br>v. prepare in preliminary or sketchy form</td></tr>
@@ -1426,7 +1459,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>roulade</td><td>roūlāde</td><td>roul-ade</td><td>roūl-āde</td><td>n. a dish consisting of a slice of meat rolled around a filling<br>n. an elaborate run of several notes sung to one syllable</td></tr>
 <tr><td>roulette</td><td>roūlette</td><td>roul-ette</td><td>roūl-ette</td><td>n. a line generated by a point on one figure rolling around another<br>n. a wheel with teeth for making perforations<br>n. a gambling game betting on where a ball lands in a revolving wheel</td></tr>
 <tr><td>round</td><td>ròund</td><td>round</td><td>ròund</td><td>n. a charge of ammunition for a single shot<br>n. a regular journey for some purpose<br>prep. so as to form a circle<br>a. having a circular shape</td></tr>
-<tr><td>roundabout</td><td>ròundåbòut</td><td>round-about</td><td>ròund-åbòut</td><td>n. a road junction at which traffic flows circularly around a central island<br>a. not direct; deviating from a straight course</td></tr>
 <tr><td>rounded</td><td>ròundėd</td><td>round-ed</td><td>ròund-ėd</td><td>a. curving and somewhat round in shape rather than jagged</td></tr>
 <tr><td>roundel</td><td>ròunde̊l</td><td>round-el</td><td>ròund-e̊l</td><td>n. English form of rondeau having three triplets with a refrain after the first and third<br>n. round piece of armor plate that protects the armpit</td></tr>
 <tr><td>rounder</td><td>ròunde̊r</td><td>round-er</td><td>ròund-e̊r</td><td>n. a tool for rounding corners or edges</td></tr>
@@ -1440,8 +1472,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>roundup</td><td>ròundûp</td><td>round-up</td><td>ròund-ûp</td><td>n. a gathering of scattered things; a summary of news</td></tr>
 <tr><td>roundworm</td><td>ròundwo̊rm</td><td>round-worm</td><td>ròund-wo̊rm</td><td>n. unsegmented worms with elongated rounded body pointed at both ends; some are parasitic</td></tr>
 <tr><td>roundtable</td><td>ròundtāble</td><td>round-tab-le</td><td>ròund-tāb-le</td><td>n. a meeting of people for discussion on equal terms</td></tr>
+<tr><td>roundabout</td><td>ròundåbòut</td><td>round-ab-out</td><td>ròund-åb-òut</td><td>n. a road junction at which traffic flows circularly around a central island<br>a. not direct; deviating from a straight course</td></tr>
 <tr><td>rounders</td><td>ròunde̊rṡ</td><td>round-er-s</td><td>ròund-e̊r-ṡ</td><td>n. an English ball game similar to baseball</td></tr>
 <tr><td>around</td><td>åròund</td><td>a-round</td><td>å-ròund</td><td>prep. on all sides of; about; approximately<br>adv. in a circle; nearby; in the vicinity</td></tr>
+<tr><td>arrondissement</td><td>arro̊ndiss𝕖me̊nt</td><td>ar-rond-iss-e-ment</td><td>ar-ro̊nd-iss-𝕖-me̊nt</td><td>n. an administrative division of a French department</td></tr>
 <tr><td>surround</td><td>sůrròund</td><td>sur-round</td><td>sůr-ròund</td><td>v. extend on all sides of simultaneously; encircle</td></tr>
 <tr><td>surrounded</td><td>sůrròundėd</td><td>sur-round-ed</td><td>sůr-ròund-ėd</td><td>a. confined on all sides</td></tr>
 <tr><td>surrounding</td><td>sůrròunding</td><td>sur-round-ing</td><td>sůr-ròund-ing</td><td>a. that is around something<br>n. the area around a place</td></tr>
@@ -1455,7 +1489,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>aroused</td><td>åròuṡ𝕖d</td><td>a-rous-ed</td><td>å-ròuṡ-𝕖d</td><td>a. awakened or stimulated to action<br>a. brought to a state of tension</td></tr>
 <tr><td>arousing</td><td>åròuṡing</td><td>a-rous-ing</td><td>å-ròuṡ-ing</td><td>v. call forth emotions or responses<br>v. stimulate or excite</td></tr>
 <tr><td>roust</td><td>ròust</td><td>roust</td><td>ròust</td><td>v. to drive or force out; to rouse</td></tr>
-<tr><td>roustabout</td><td>ròuståbòut</td><td>roust-about</td><td>ròust-åbòut</td><td>n. a member of a ship&#x27;s crew who performs manual labor</td></tr>
+<tr><td>roustabout</td><td>ròuståbòut</td><td>roust-ab-out</td><td>ròust-åb-òut</td><td>n. a member of a ship&#x27;s crew who performs manual labor</td></tr>
 <tr><td>rout</td><td>ròut</td><td>rout</td><td>ròut</td><td>n. an overwhelming defeat<br>v. to cause to flee</td></tr>
 <tr><td>route</td><td>roūte</td><td>route</td><td>roūte</td><td>n. a way or course taken to get from one place to another<br>v. send along a specified course</td></tr>
 <tr><td>routed</td><td>ròutėd</td><td>rout-ed</td><td>ròut-ėd</td><td>v. defeat disastrously</td></tr>
@@ -1489,15 +1523,16 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>royalist</td><td>roẏålist</td><td>roy-al-ist</td><td>roẏ-ål-ist</td><td>n. an advocate of the principles of monarchy</td></tr>
 <tr><td>royally</td><td>roẏållẏ</td><td>roy-al-ly</td><td>roẏ-ål-lẏ</td><td>adv. in a royal manner</td></tr>
 <tr><td>royalty</td><td>roẏåltẏ</td><td>roy-al-ty</td><td>roẏ-ål-tẏ</td><td>n. members of a royal family<br>n. a payment made for the right to use property</td></tr>
-<tr><td>haemorrhagic</td><td>h𝕒emo̊rr𝕙agic</td><td>haem-o-rrhag-ic</td><td>h𝕒em-o̊-rr𝕙ag-ic</td><td>a. of or relating to a hemorrhage</td></tr>
+<tr><td>catarrh</td><td>cåtàrr𝕙</td><td>cata-rrh</td><td>cåtà-rr𝕙</td><td>n. inflammation of the nose and throat with increased mucus</td></tr>
 <tr><td>diarrhea</td><td>dīårr𝕙ēå</td><td>di-a-rrhea</td><td>dī-å-rr𝕙ēå</td><td>n. frequent and watery bowel movements</td></tr>
+<tr><td>diarrhoea</td><td>dīårr𝕙oēå</td><td>di-a-rrhoea</td><td>dī-å-rr𝕙oēå</td><td>n. frequent and watery bowel movements; a symptom of infection, food poisoning or colitis</td></tr>
 <tr><td>diarrheal</td><td>dīårr𝕙ēål</td><td>di-a-rrhe-al</td><td>dī-å-rr𝕙ē-ål</td><td>a. of or relating to diarrhea</td></tr>
 <tr><td>diarrheas</td><td>dīårr𝕙ēåṡ</td><td>di-a-rrhea-s</td><td>dī-å-rr𝕙ēå-ṡ</td><td></td></tr>
 <tr><td>gonorrhea</td><td>gono̊rr𝕙ēå</td><td>gon-o-rrhea</td><td>gon-o̊-rr𝕙ēå</td><td>n. a venereal disease caused by the bacterium Neisseria gonorrhoeae</td></tr>
+<tr><td>gonorrhoea</td><td>gono̊rr𝕙oēå</td><td>gon-o-rrhoea</td><td>gon-o̊-rr𝕙oēå</td><td>n. a sexually transmitted infection</td></tr>
 <tr><td>otorrhea</td><td>ōto̊rr𝕙ēå</td><td>ot-o-rrhea</td><td>ōt-o̊-rr𝕙ēå</td><td>n. discharge from the external ear</td></tr>
 <tr><td>rhinorrhea</td><td>r𝕙īno̊rr𝕙ēå</td><td>rhin-o-rrhea</td><td>r𝕙īn-o̊-rr𝕙ēå</td><td>n. persistent watery mucus discharge from the nose</td></tr>
 <tr><td>RSVP</td><td></td><td>RSVP</td><td></td><td>abbr. please reply (French)</td></tr>
-<tr><td>ruination</td><td>rūinātio̊n</td><td>ru-in-at-ion</td><td>rū-in-āt-io̊n</td><td>n. an irrecoverable state of devastation and destruction</td></tr>
 <tr><td>rub</td><td>rûb</td><td>rub</td><td>rûb</td><td>n. the act of rubbing or wiping<br>v. move over something with pressure<br>v. cause friction</td></tr>
 <tr><td>rubdown</td><td>rûbdòwn</td><td>rub-down</td><td>rûb-dòwn</td><td>n. the act of rubbing down, usually for relaxation or medicinal purposes</td></tr>
 <tr><td>rubbed</td><td>rûbb𝕖d</td><td>rubb-ed</td><td>rûbb-𝕖d</td><td></td></tr>
@@ -1508,16 +1543,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rubs</td><td>rûbṡ</td><td>rub-s</td><td>rûb-ṡ</td><td></td></tr>
 <tr><td>ruby</td><td>rūbẏ</td><td>rub-y</td><td>rūb-ẏ</td><td>n. a deep red precious stone<br>a. of a deep red color</td></tr>
 <tr><td>rubella</td><td>rūbellå</td><td>rub-ell-a</td><td>rūb-ell-å</td><td>n. a contagious viral disease, a milder form of measles</td></tr>
+<tr><td>rubicund</td><td>rūbicûnd</td><td>rub-i-cund</td><td>rūb-i-cûnd</td><td>a. having a healthy reddish color</td></tr>
+<tr><td>rubidium</td><td>rūbidiům</td><td>rub-id-ium</td><td>rūb-id-iům</td><td>n. a soft silvery metallic element of the alkali metal group</td></tr>
 <tr><td>rubberneck</td><td>rûbbe̊rneck</td><td>rubb-er-neck</td><td>rûbb-e̊r-neck</td><td>n. a person who stares inquisitively<br>v. strain to watch; stare curiously</td></tr>
+<tr><td>rubato</td><td>rūbàtō</td><td>rub-at-o</td><td>rūb-àt-ō</td><td>n. a flexible tempo; not strictly on the beat</td></tr>
 <tr><td>rubbers</td><td>rûbbe̊rṡ</td><td>rubb-er-s</td><td>rûbb-e̊r-ṡ</td><td></td></tr>
-<tr><td>rubicund</td><td>rūbicûnd</td><td>rub-ic-und</td><td>rūb-ic-ûnd</td><td>a. having a healthy reddish color</td></tr>
 <tr><td>rubbery</td><td>rûbbe̊rẏ</td><td>rubb-er-y</td><td>rûbb-e̊r-ẏ</td><td>a. having an elastic texture resembling rubber</td></tr>
 <tr><td>rubberized</td><td>rûbbe̊rīz𝕖d</td><td>rubb-er-iz-ed</td><td>rûbb-e̊r-īz-𝕖d</td><td>v coat or impregnate with rubber</td></tr>
 <tr><td>rubbernecker</td><td>rûbbe̊rnecke̊r</td><td>rubb-er-neck-er</td><td>rûbb-e̊r-neck-e̊r</td><td>n. a person who stares inquisitively</td></tr>
-<tr><td>rubefacient</td><td>rūbėfācie̊nt</td><td>rub-ef-ac-i-ent</td><td>rūb-ėf-āc-i-e̊nt</td><td>a. causing redness of the skin</td></tr>
-<tr><td>rubato</td><td>rūbàtō</td><td>rubato</td><td>rūbàtō</td><td>n. a flexible tempo; not strictly on the beat</td></tr>
+<tr><td>rubefacient</td><td>rūbėfācie̊nt</td><td>rub-e-fac-i-ent</td><td>rūb-ė-fāc-i-e̊nt</td><td>a. causing redness of the skin</td></tr>
 <tr><td>rube</td><td>rūbe</td><td>rube</td><td>rūbe</td><td>n. an awkward, unsophisticated person</td></tr>
-<tr><td>rubidium</td><td>rūbidiům</td><td>rubid-ium</td><td>rūbid-iům</td><td>n. a soft silvery metallic element of the alkali metal group</td></tr>
+<tr><td>doxorubicin</td><td>doxorūbicin</td><td>doxo-rub-icin</td><td>doxo-rūb-icin</td><td>n. an antibiotic used as an anticancer drug</td></tr>
 <tr><td>rubric</td><td>rūbric</td><td>rubr-ic</td><td>rūbr-ic</td><td>n. a title or heading printed in a special style<br>n. an authoritative rule</td></tr>
 <tr><td>rubrum</td><td>rūbrům</td><td>rubr-um</td><td>rūbr-ům</td><td>n. a Latin word meaning red, used in biological nomenclature</td></tr>
 <tr><td>ruched</td><td>rūċh𝕖ḋ</td><td>ruch-ed</td><td>rūċh-𝕖ḋ</td><td>a. having a gathered ruffle or pleat</td></tr>
@@ -1533,6 +1569,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rudiments</td><td>rūdime̊nts</td><td>rudi-ment-s</td><td>rūdi-me̊nt-s</td><td>n. the first principles of a subject</td></tr>
 <tr><td>erudite</td><td>erūdīte</td><td>e-rud-ite</td><td>e-rūd-īte</td><td>a. having or showing profound knowledge</td></tr>
 <tr><td>erudition</td><td>erūditio̊n</td><td>e-rud-it-ion</td><td>e-rūd-it-io̊n</td><td>n. profound scholarly knowledge</td></tr>
+<tr><td>rudbeckia</td><td>rûdbeckiå</td><td>rud-beck-ia</td><td>rûd-beck-iå</td><td>n. North American perennial herbs with showy cone-shaped flower heads</td></tr>
 <tr><td>rudder</td><td>rûdde̊r</td><td>rudd-er</td><td>rûdd-e̊r</td><td>n. a hinged airfoil at the tail of an aircraft for horizontal course changes<br>n. a hinged vertical plate at the stern for steering a vessel</td></tr>
 <tr><td>ruddy</td><td>rûddẏ</td><td>rudd-y</td><td>rûdd-ẏ</td><td>a. inclined to a healthy reddish color</td></tr>
 <tr><td>rudderless</td><td>rûdde̊rlėss</td><td>rudd-er-less</td><td>rûdd-e̊r-lėss</td><td>a. aimlessly drifting</td></tr>
@@ -1541,11 +1578,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>ruefully</td><td>rū𝕖fůllẏ</td><td>rue-ful-ly</td><td>rū𝕖-fůl-lẏ</td><td>adv. in a rueful manner</td></tr>
 <tr><td>ruff</td><td>rûff</td><td>ruff</td><td>rûff</td><td>n. an ornamental frilled collar worn in the 16th and 17th centuries<br>n. (in card games) the act of playing a trump card</td></tr>
 <tr><td>ruffed</td><td>rûff𝕖ḋ</td><td>ruff-ed</td><td>rûff-𝕖ḋ</td><td>a. having a frill or ruff around the neck</td></tr>
-<tr><td>ruffled</td><td>rûffl𝕖d</td><td>ruffl-ed</td><td>rûffl-𝕖d</td><td>v. to disturb the smoothness of; to become irritated<br>a. having decorative ruffles</td></tr>
 <tr><td>ruffian</td><td>rûffiån</td><td>ruff-ian</td><td>rûff-iån</td><td>n. a cruel and brutal fellow</td></tr>
 <tr><td>ruffle</td><td>rûffle</td><td>ruff-le</td><td>rûff-le</td><td>n. a strip of gathered or pleated material<br>v. to disturb the smoothness of</td></tr>
-<tr><td>ruffly</td><td>rûfflẏ</td><td>ruff-ly</td><td>rûff-lẏ</td><td>a. covered with or resembling ruffles</td></tr>
-<tr><td>unruffled</td><td>ûnrûffl𝕖d</td><td>un-ruffl-ed</td><td>ûn-rûffl-𝕖d</td><td>a. free from emotional agitation or nervous tension<br>a. (of a body of water) free from disturbance by heavy waves</td></tr>
+<tr><td>ruffled</td><td>rûffl𝕖d</td><td>ruff-l-ed</td><td>rûff-l-𝕖d</td><td>v. to disturb the smoothness of; to become irritated<br>a. having decorative ruffles</td></tr>
+<tr><td>ruffly</td><td>rûfflẏ</td><td>ruff-l-y</td><td>rûff-l-ẏ</td><td>a. covered with or resembling ruffles</td></tr>
+<tr><td>unruffled</td><td>ûnrûffl𝕖d</td><td>un-ruff-l-ed</td><td>ûn-rûff-l-𝕖d</td><td>a. free from emotional agitation or nervous tension<br>a. (of a body of water) free from disturbance by heavy waves</td></tr>
 <tr><td>rug</td><td>rûg</td><td>rug</td><td>rûg</td><td>n. floor covering consisting of a piece of thick heavy fabric (usually with nap or pile)</td></tr>
 <tr><td>rugby</td><td>rûgbẏ</td><td>rug-by</td><td>rûg-bẏ</td><td>n. a form of football played with an oval ball</td></tr>
 <tr><td>rugged</td><td>rûggėd</td><td>rugg-ed</td><td>rûgg-ėd</td><td>a. having a rough uneven surface<br>a. strong and sturdy; able to endure difficult conditions</td></tr>
@@ -1557,12 +1594,13 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>corrugate</td><td>corrůgāte</td><td>cor-rug-ate</td><td>cor-růg-āte</td><td>v. to fold or wrinkle into alternating ridges and grooves</td></tr>
 <tr><td>corrugated</td><td>corrůgātėd</td><td>cor-rug-at-ed</td><td>cor-růg-āt-ėd</td><td>a. shaped into parallel folds or ridges</td></tr>
 <tr><td>corrugation</td><td>corrūgātio̊n</td><td>cor-rug-at-ion</td><td>cor-rūg-āt-io̊n</td><td>n. a ridge on a corrugated surface</td></tr>
-<tr><td>ruined</td><td>rūin𝕖d</td><td>ruin-ed</td><td>rūin-𝕖d</td><td>a. destroyed; brought to ruin</td></tr>
 <tr><td>ruin</td><td>rūin</td><td>ru-in</td><td>rū-in</td><td>n. the state of being destroyed<br>vt. cause great damage to</td></tr>
-<tr><td>ruinous</td><td>rūino̊us</td><td>ruin-ous</td><td>rūin-o̊us</td><td>a. extremely harmful; bringing physical or financial ruin</td></tr>
+<tr><td>ruined</td><td>rūin𝕖d</td><td>ru-in-ed</td><td>rū-in-𝕖d</td><td>a. destroyed; brought to ruin</td></tr>
 <tr><td>ruining</td><td>rūining</td><td>ru-in-ing</td><td>rū-in-ing</td><td></td></tr>
-<tr><td>ruinously</td><td>rūino̊uslẏ</td><td>ruin-ous-ly</td><td>rūin-o̊us-lẏ</td><td>adv. in a ruinous manner or to a ruinous degree</td></tr>
+<tr><td>ruinous</td><td>rūino̊us</td><td>ru-in-ous</td><td>rū-in-o̊us</td><td>a. extremely harmful; bringing physical or financial ruin</td></tr>
 <tr><td>ruins</td><td>rūinṡ</td><td>ru-in-s</td><td>rū-in-ṡ</td><td></td></tr>
+<tr><td>ruination</td><td>rūinātio̊n</td><td>ru-in-at-ion</td><td>rū-in-āt-io̊n</td><td>n. an irrecoverable state of devastation and destruction</td></tr>
+<tr><td>ruinously</td><td>rūino̊uslẏ</td><td>ru-in-ous-ly</td><td>rū-in-o̊us-lẏ</td><td>adv. in a ruinous manner or to a ruinous degree</td></tr>
 <tr><td>rule</td><td>rūle</td><td>rule</td><td>rūle</td><td>n. a principle or regulation governing conduct or procedure<br>v. to exercise authority over; to control</td></tr>
 <tr><td>rulebook</td><td>rūl𝕖book</td><td>rule-book</td><td>rūl𝕖-book</td><td>n. a collection of rules or prescribed standards</td></tr>
 <tr><td>ruled</td><td>rūl𝕖d</td><td>rul-ed</td><td>rūl-𝕖d</td><td>a. subject to a ruling authority<br>a. marked with lines</td></tr>
@@ -1577,12 +1615,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rum</td><td>rûm</td><td>rum</td><td>rûm</td><td>n. a strong alcoholic drink made from sugar cane</td></tr>
 <tr><td>rummage</td><td>rûmmȧge</td><td>rumm-age</td><td>rûmm-ȧge</td><td>v. to search thoroughly by moving things around<br>n. a thorough search</td></tr>
 <tr><td>rumble</td><td>rûmble</td><td>rumb-le</td><td>rûmb-le</td><td>n. a loud low dull continuous noise<br>v. make a low noise</td></tr>
-<tr><td>rumbling</td><td>rûmbling</td><td>rumb-ling</td><td>rûmb-ling</td><td>n. a loud low dull continuous noise</td></tr>
 <tr><td>rumor</td><td>rūmo̊r</td><td>rum-or</td><td>rūm-o̊r</td><td>n. an unverified piece of information spread by word of mouth<br>vt. to spread a rumor</td></tr>
 <tr><td>rumour</td><td>rūmo̊ur</td><td>rum-our</td><td>rūm-o̊ur</td><td>n. an unverified story</td></tr>
 <tr><td>rums</td><td>rûmṡ</td><td>rum-s</td><td>rûm-ṡ</td><td></td></tr>
 <tr><td>rummy</td><td>rûmmẏ</td><td>rumm-y</td><td>rûmm-ẏ</td><td>n. a card game based on collecting sets and sequences<br>a. relating to or resembling rum</td></tr>
 <tr><td>rumored</td><td>rūmo̊r𝕖d</td><td>rum-or-ed</td><td>rūm-o̊r-𝕖d</td><td>v. tell or spread rumors</td></tr>
+<tr><td>rumbling</td><td>rûmbling</td><td>rumb-l-ing</td><td>rûmb-l-ing</td><td>n. a loud low dull continuous noise</td></tr>
 <tr><td>rumors</td><td>rūmo̊rṡ</td><td>rum-or-s</td><td>rūm-o̊r-ṡ</td><td></td></tr>
 <tr><td>rumba</td><td>rûmbå</td><td>rumba</td><td>rûmbå</td><td>n. a ballroom dance based on the Cuban folk dance<br>n. syncopated music for dancing the rumba</td></tr>
 <tr><td>rumen</td><td>rūme̊n</td><td>rumen</td><td>rūme̊n</td><td>n. the first stomach of a ruminant, where food is collected and returned as cud</td></tr>
@@ -1591,20 +1629,19 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rumination</td><td>rūminātio̊n</td><td>rumin-at-ion</td><td>rūmin-āt-io̊n</td><td>n. deep or careful thought<br>n. the act of chewing the cud</td></tr>
 <tr><td>ruminative</td><td>rūminåtive</td><td>rumin-at-ive</td><td>rūmin-åt-ive</td><td>a. deeply or seriously thoughtful</td></tr>
 <tr><td>rump</td><td>rûmp</td><td>rump</td><td>rûmp</td><td>n. fleshy hindquarters; behind the loin and above the round</td></tr>
-<tr><td>rumpled</td><td>rûmpl𝕖d</td><td>rumpl-ed</td><td>rûmpl-𝕖d</td><td>a. in disarray; extremely disorderly</td></tr>
 <tr><td>rumple</td><td>rûmple</td><td>rump-le</td><td>rûmp-le</td><td>v. to become wrinkled or crumpled</td></tr>
+<tr><td>rumpled</td><td>rûmpl𝕖d</td><td>rump-l-ed</td><td>rûmp-l-𝕖d</td><td>a. in disarray; extremely disorderly</td></tr>
 <tr><td>rumpus</td><td>rûmpůs</td><td>rumpus</td><td>rûmpůs</td><td>n. a disturbance; a noisy argument</td></tr>
 <tr><td>run</td><td>rûn</td><td>run</td><td>rûn</td><td>v. to move swiftly on foot; to operate; to manage; to flow<br>n. an act of running; a continuous period</td></tr>
 <tr><td>rundown</td><td>rûndòwn</td><td>run-down</td><td>rûn-dòwn</td><td>n. a concluding summary</td></tr>
+<tr><td>runnel</td><td>rûnne̊l</td><td>runn-el</td><td>rûnn-e̊l</td><td>n. a small stream</td></tr>
 <tr><td>runner</td><td>rûnne̊r</td><td>runn-er</td><td>rûnn-e̊r</td><td>n. a person who runs, especially in races</td></tr>
-<tr><td>runic</td><td>rūnic</td><td>run-ic</td><td>rūn-ic</td><td>a. relating to or consisting of runes</td></tr>
 <tr><td>running</td><td>rûnning</td><td>runn-ing</td><td>rûnn-ing</td><td>n. the act or state of moving fast on foot<br>a. happening continuously; in operation</td></tr>
 <tr><td>runoff</td><td>rûnoff</td><td>run-off</td><td>rûn-off</td><td>n. water that flows away from an area<br>n. a final election to resolve an earlier one</td></tr>
 <tr><td>runs</td><td>rûnṡ</td><td>run-s</td><td>rûn-ṡ</td><td></td></tr>
-<tr><td>runty</td><td>rûntẏ</td><td>run-ty</td><td>rûn-tẏ</td><td>a. well below average height</td></tr>
 <tr><td>runway</td><td>rûnwāy</td><td>run-way</td><td>rûn-wāy</td><td>n. a strip of paved surface where planes take off and land</td></tr>
 <tr><td>runny</td><td>rûnnẏ</td><td>runn-y</td><td>rûnn-ẏ</td><td>a. liquid; flowing easily</td></tr>
-<tr><td>runabout</td><td>rûnåbòut</td><td>run-a-bout</td><td>rûn-å-bòut</td><td>n. a small light automobile</td></tr>
+<tr><td>runabout</td><td>rûnåbòut</td><td>run-ab-out</td><td>rûn-åb-òut</td><td>n. a small light automobile</td></tr>
 <tr><td>runaround</td><td>rûnåròund</td><td>run-a-round</td><td>rûn-å-ròund</td><td>n. an evasive or ambiguous reply</td></tr>
 <tr><td>runners</td><td>rûnne̊rṡ</td><td>runn-er-s</td><td>rûnn-e̊r-ṡ</td><td></td></tr>
 <tr><td>runways</td><td>rûnwāyṡ</td><td>run-way-s</td><td>rûn-wāy-ṡ</td><td></td></tr>
@@ -1615,8 +1652,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rerun</td><td>rėrûn</td><td>re-run</td><td>rė-rûn</td><td>n. a program that is broadcast again<br>v. to broadcast again or run again</td></tr>
 <tr><td>ran</td><td>ran</td><td>ran</td><td>ran</td><td></td></tr>
 <tr><td>rune</td><td>rūne</td><td>rune</td><td>rūne</td><td>n. a character from an ancient Germanic alphabet used in Scandinavia until the Middle Ages</td></tr>
-<tr><td>runnel</td><td>rûnne̊l</td><td>runn-el</td><td>rûnn-e̊l</td><td>n. a small stream</td></tr>
+<tr><td>runic</td><td>rūnic</td><td>run-ic</td><td>rūn-ic</td><td>a. relating to or consisting of runes</td></tr>
 <tr><td>runt</td><td>rûnt</td><td>runt</td><td>rûnt</td><td>n. disparaging terms for small people</td></tr>
+<tr><td>runty</td><td>rûntẏ</td><td>runt-y</td><td>rûnt-ẏ</td><td>a. well below average height</td></tr>
 <tr><td>rupture</td><td>rûptůre</td><td>rupt-ure</td><td>rûpt-ůre</td><td>n. a break or tear<br>v. to break or burst</td></tr>
 <tr><td>ruptured</td><td>rûptůr𝕖d</td><td>rupt-ur-ed</td><td>rûpt-ůr-𝕖d</td><td>a. broken or burst</td></tr>
 <tr><td>abrupt</td><td>åbrûpt</td><td>ab-rupt</td><td>åb-rûpt</td><td>a. markedly sudden and unexpected<br>a. extremely steep</td></tr>
@@ -1642,7 +1680,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>eruptive</td><td>ėrûptive</td><td>e-rupt-ive</td><td>ė-rûpt-ive</td><td>a. producing or characterized by eruptions<br>a. actively spewing out lava</td></tr>
 <tr><td>irruption</td><td>irrûptio̊n</td><td>ir-rupt-ion</td><td>ir-rûpt-io̊n</td><td>n. a sudden violent entrance; a bursting in<br>n. a sudden sharp increase in the relative numbers of a population</td></tr>
 <tr><td>incorruptible</td><td>inco̊rrûptible</td><td>in-cor-rupt-ible</td><td>in-co̊r-rûpt-ible</td><td>a. incapable of being morally corrupted</td></tr>
-<tr><td>incorruptibility</td><td>inco̊rrûpti̊bilitẏ</td><td>in-cor-rupt-ibil-ity</td><td>in-co̊r-rûpt-i̊bil-itẏ</td><td>n. the incapability of being corrupted</td></tr>
+<tr><td>incorruptibility</td><td>inco̊rrûpti̊bilitẏ</td><td>in-cor-rupt-ib-ility</td><td>in-co̊r-rûpt-i̊b-ilitẏ</td><td>n. the incapability of being corrupted</td></tr>
 <tr><td>interrupt</td><td>inte̊rrûpt</td><td>in-ter-rupt</td><td>in-te̊r-rûpt</td><td>v. to stop someone from continuing what they are saying or doing</td></tr>
 <tr><td>interrupted</td><td>inte̊rrûptėd</td><td>in-ter-rupt-ed</td><td>in-te̊r-rûpt-ėd</td><td>a. discontinued temporarily</td></tr>
 <tr><td>interrupter</td><td>inte̊rrûpte̊r</td><td>in-ter-rupt-er</td><td>in-te̊r-rûpt-e̊r</td><td>n. a device for automatically interrupting an electric current</td></tr>
@@ -1663,29 +1701,31 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>rushing</td><td>rûshing</td><td>rush-ing</td><td>rûsh-ing</td><td>a. moving with great speed</td></tr>
 <tr><td>onrush</td><td>onrûsh</td><td>on-rush</td><td>on-rûsh</td><td>n. a forceful forward rush or flow</td></tr>
 <tr><td>onrushing</td><td>onrûshing</td><td>on-rush-ing</td><td>on-rûsh-ing</td><td>a. moving with great speed and force</td></tr>
-<tr><td>Russia</td><td>Rûssiå</td><td>Russia</td><td>Rûssiå</td><td>n. a country in eastern Europe and Asia</td></tr>
+<tr><td>Russia</td><td>Rûssiå</td><td>Russ-ia</td><td>Rûss-iå</td><td>n. a country in eastern Europe and Asia</td></tr>
 <tr><td>Russian</td><td>Rûssiån</td><td>Russ-ian</td><td>Rûss-iån</td><td>a. relating to Russia or its people or language<br>n. the language of Russia<br>n. a native or inhabitant of Russia</td></tr>
 <tr><td>Russians</td><td>Rûssiånṡ</td><td>Russ-ian-s</td><td>Rûss-iån-ṡ</td><td></td></tr>
 <tr><td>byelorussian</td><td>bȳėlōrûssiån</td><td>byelo-russ-ian</td><td>bȳėlō-rûss-iån</td><td>a. of or relating to Belarus or its people<br>n. a native or inhabitant of Belarus</td></tr>
-<tr><td>russet</td><td>rûsset</td><td>russet</td><td>rûsset</td><td>n. a reddish brown homespun fabric<br>a. of brown with a reddish tinge</td></tr>
+<tr><td>belarusian</td><td>belårūsiån</td><td>bel-a-rus-ian</td><td>bel-å-rūs-iån</td><td>n. a native or inhabitant of Belarus<br>a. of or relating to Belarus or its people</td></tr>
+<tr><td>belarussian</td><td>belårūssiån</td><td>bel-a-russ-ian</td><td>bel-å-rūss-iån</td><td>a. of or relating to Belarus or its people<br>n. a native of Belarus</td></tr>
+<tr><td>russet</td><td>rûsset</td><td>russ-et</td><td>rûss-et</td><td>n. a reddish brown homespun fabric<br>a. of brown with a reddish tinge</td></tr>
 <tr><td>russian</td><td>rûssiån</td><td></td><td></td><td>a. relating to Russia or its people or language<br>n. the language of Russia<br>n. a native or inhabitant of Russia</td></tr>
 <tr><td>rust</td><td>rûst</td><td>rust</td><td>rûst</td><td>n. a reddish-brown coating on iron caused by oxidation<br>v. become coated with rust</td></tr>
 <tr><td>rusted</td><td>rûstėd</td><td>rust-ed</td><td>rûst-ėd</td><td>a. covered with rust; corroded</td></tr>
-<tr><td>rustler</td><td>rûs𝕥le̊r</td><td>rustl-er</td><td>rûs𝕥l-e̊r</td><td>n. someone who steals livestock (especially cattle)</td></tr>
 <tr><td>rustic</td><td>rûstic</td><td>rust-ic</td><td>rûst-ic</td><td>n. an unsophisticated country person<br>a. of or relating to the countryside</td></tr>
 <tr><td>rusting</td><td>rûsting</td><td>rust-ing</td><td>rûst-ing</td><td>n. formation of reddish-brown ferric oxides on iron through oxidation in water</td></tr>
 <tr><td>rustle</td><td>rûs𝕥le</td><td>rust-le</td><td>rûs𝕥-le</td><td>n. a light noise like the noise of leaves blowing in the wind<br>v. make a dry crackling sound</td></tr>
-<tr><td>rustling</td><td>rûs𝕥ling</td><td>rust-ling</td><td>rûs𝕥-ling</td><td>n. a light noise like the noise of silk clothing moving<br>n. the stealing of cattle</td></tr>
 <tr><td>rustproof</td><td>rûstproof</td><td>rust-proof</td><td>rûst-proof</td><td>a. treated against rusting</td></tr>
 <tr><td>rusty</td><td>rûstẏ</td><td>rust-y</td><td>rûst-ẏ</td><td>a. covered with rust; impaired by neglect or disuse</td></tr>
 <tr><td>rusticate</td><td>rûsticāte</td><td>rust-ic-ate</td><td>rûst-ic-āte</td><td>v. to go to live in the country</td></tr>
 <tr><td>rustier</td><td>rûstie̊r</td><td>rust-i-er</td><td>rûst-i-e̊r</td><td></td></tr>
 <tr><td>rustiest</td><td>rûstiėst</td><td>rust-i-est</td><td>rûst-i-ėst</td><td></td></tr>
+<tr><td>rustler</td><td>rûs𝕥le̊r</td><td>rust-l-er</td><td>rûs𝕥-l-e̊r</td><td>n. someone who steals livestock (especially cattle)</td></tr>
 <tr><td>rusticity</td><td>rûsticitẏ</td><td>rust-ic-ity</td><td>rûst-ic-itẏ</td><td>n. the quality of being rustic or gauche</td></tr>
+<tr><td>rustling</td><td>rûs𝕥ling</td><td>rust-l-ing</td><td>rûs𝕥-l-ing</td><td>n. a light noise like the noise of silk clothing moving<br>n. the stealing of cattle</td></tr>
 <tr><td>rut</td><td>rût</td><td>rut</td><td>rût</td><td>n. a deep track made by wheels; a fixed boring routine</td></tr>
 <tr><td>rutted</td><td>rûttėd</td><td>rutt-ed</td><td>rûtt-ėd</td><td>a. full of ruts</td></tr>
 <tr><td>rutting</td><td>rûtting</td><td>rutt-ing</td><td>rûtt-ing</td><td>v. be in a state of sexual excitement; of male mammals</td></tr>
-<tr><td>rutabaga</td><td>rūtåbàgå</td><td>rutabaga</td><td>rūtåbàgå</td><td>n. the large yellow root of a rutabaga plant used as food</td></tr>
+<tr><td>rutabaga</td><td>rūtåbàgå</td><td>ruta-baga</td><td>rūtå-bàgå</td><td>n. the large yellow root of a rutabaga plant used as food</td></tr>
 <tr><td>ruth</td><td>rūth</td><td>ruth</td><td>rūth</td><td></td></tr>
 <tr><td>ruthless</td><td>rūthlėss</td><td>ruth-less</td><td>rūth-lėss</td><td>a. having no pity or compassion</td></tr>
 <tr><td>ruthlessly</td><td>rūthlėsslẏ</td><td>ruth-less-ly</td><td>rūth-lėss-lẏ</td><td>adv. in a ruthless manner</td></tr>

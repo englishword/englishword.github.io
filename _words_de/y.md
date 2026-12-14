@@ -47,7 +47,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>lumberyard</td><td>lûmbe̊ryàrd</td><td>lumb-er-yard</td><td>lûmb-e̊r-yàrd</td><td>n. a workplace where lumber is stocked for sale</td></tr>
 <tr><td>yarmulke</td><td>yàrmůlke̊</td><td>yarmulke</td><td>yàrmůlke̊</td><td>n. a skullcap worn by religious Jews especially at prayer</td></tr>
 <tr><td>yarn</td><td>yàrn</td><td>yarn</td><td>yàrn</td><td>n. a thread used for knitting or weaving; a long story<br>v. to tell a story</td></tr>
-<tr><td>yarrow</td><td>yarrōw</td><td>yarrow</td><td>yarrōw</td><td>n. a strong-scented Eurasian herb with small white flowers</td></tr>
+<tr><td>yarrow</td><td>yarrōw</td><td>yarr-ow</td><td>yarr-ōw</td><td>n. a strong-scented Eurasian herb with small white flowers</td></tr>
 <tr><td>yaw</td><td>yãw</td><td>yaw</td><td>yãw</td><td>v. deviate erratically from a set course<br>n. an erratic deflection from an intended course</td></tr>
 <tr><td>yawl</td><td>yãwl</td><td>yawl</td><td>yãwl</td><td>n. a ship&#x27;s small boat (usually rowed by 4 or 6 oars)<br>n. a sailing vessel with two masts; a small mizzen is aft of the rudderpost</td></tr>
 <tr><td>yawn</td><td>yãwn</td><td>yawn</td><td>yãwn</td><td>v. to involuntarily open the mouth wide and breathe deeply<br>n. an act of yawning</td></tr>
@@ -89,7 +89,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>yemeni</td><td>yemeni</td><td>yemen-i</td><td>yemen-i</td><td>n. a native or inhabitant of Yemen<br>a. of or relating to Yemen</td></tr>
 <tr><td>yemenite</td><td>yeme̊nīte</td><td>yemen-ite</td><td>yeme̊n-īte</td><td>n. a native or inhabitant of Yemen<br>a. of or relating to Yemen</td></tr>
 <tr><td>yen</td><td>yen</td><td>yen</td><td>yen</td><td>n. the basic unit of money in Japan<br>n. a strong desire or craving</td></tr>
-<tr><td>yeoman</td><td>yeōmån</td><td>yeoman</td><td>yeōmån</td><td>n. officer in the (ceremonial) bodyguard of the British monarch<br>n. in former times was free and cultivated his own land</td></tr>
+<tr><td>yeoman</td><td>yeōmån</td><td>yeo-man</td><td>yeō-mån</td><td>n. officer in the (ceremonial) bodyguard of the British monarch<br>n. in former times was free and cultivated his own land</td></tr>
 <tr><td>yep</td><td>yep</td><td>yep</td><td>yep</td><td>adv. yes (informal)</td></tr>
 <tr><td>yer</td><td>ye̊r</td><td>yer</td><td>ye̊r</td><td>pron. your (informal)</td></tr>
 <tr><td>yerba</td><td>ye̊rbå</td><td>yerba</td><td>ye̊rbå</td><td>n. an herb, especially yerba mate</td></tr>
@@ -98,7 +98,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>yet</td><td>yet</td><td>yet</td><td>yet</td><td>adv. up to the present time; eventually; nevertheless<br>conj. however; but</td></tr>
 <tr><td>yeti</td><td>yeti</td><td>yeti</td><td>yeti</td><td>n. a large hairy humanoid creature said to live in the Himalayas</td></tr>
 <tr><td>yew</td><td>yew̄</td><td>yew</td><td>yew̄</td><td>n. an evergreen tree with red berries and flat needlelike leaves</td></tr>
-<tr><td>yiddish</td><td>yiddish</td><td>yiddish</td><td>yiddish</td><td>n. a language used by Jewish people of central and eastern Europe</td></tr>
+<tr><td>yiddish</td><td>yiddish</td><td>yidd-ish</td><td>yidd-ish</td><td>n. a language used by Jewish people of central and eastern Europe</td></tr>
 <tr><td>yield</td><td>yiēld</td><td>yield</td><td>yiēld</td><td>n. an amount of a product<br>v. be the cause or source of<br>v. give in, as to influence or pressure<br>v. bring in</td></tr>
 <tr><td>yielder</td><td>yiēlde̊r</td><td>yield-er</td><td>yiēld-e̊r</td><td>n. a person who yields or surrenders</td></tr>
 <tr><td>yielding</td><td>yiēlding</td><td>yield-ing</td><td>yiēld-ing</td><td>a. inclined to yield to argument or influence or control<br>a. lacking stiffness and giving way to pressure</td></tr>
@@ -147,7 +147,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>yttrium</td><td>ẏttriům</td><td>yttr-ium</td><td>ẏttr-iům</td><td>n. a silvery metallic element common in rare-earth minerals; used in alloys</td></tr>
 <tr><td>yuan</td><td>yūån</td><td>yuan</td><td>yūån</td><td>n. the basic monetary unit of China</td></tr>
 <tr><td>Yucatan</td><td>Yūcatån</td><td>Yucat-an</td><td>Yūcat-ån</td><td>n. a peninsula in southeastern Mexico</td></tr>
-<tr><td>yucatecan</td><td>yūcåtecån</td><td>yucatec-an</td><td>yūcåtec-ån</td><td>a. of or relating to Yucatan or its people</td></tr>
+<tr><td>yucatecan</td><td>yūcåtecån</td><td>yucat-ec-an</td><td>yūcåt-ec-ån</td><td>a. of or relating to Yucatan or its people</td></tr>
 <tr><td>yucca</td><td>yûccå</td><td>yucca</td><td>yûccå</td><td>n. an evergreen plant with tall stems and white flowers, native to warm North America</td></tr>
 <tr><td>yuck</td><td>yûck</td><td>yuck</td><td>yûck</td><td>int. used to express disgust or rejection</td></tr>
 <tr><td>yucky</td><td>yûckẏ</td><td>yuck-y</td><td>yûck-ẏ</td><td>a. highly offensive; arousing aversion or disgust</td></tr>

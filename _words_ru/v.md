@@ -2,8 +2,8 @@
 title: "Слова на букву V"
 letter: v
 lang: ru
-count: 1623
-description: "1623 английских слов на букву V, с произношением IPS, разбором морфем ISM и нотацией IPSM."
+count: 1673
+description: "1673 английских слов на букву V, с произношением IPS, разбором морфем ISM и нотацией IPSM."
 back_label: "← Назад к индексу слов"
 hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 ---
@@ -11,7 +11,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <nav class="az-nav" aria-label="A-Z">
 <a href="/ru/words/a/">A</a> <a href="/ru/words/b/">B</a> <a href="/ru/words/c/">C</a> <a href="/ru/words/d/">D</a> <a href="/ru/words/e/">E</a> <a href="/ru/words/f/">F</a> <a href="/ru/words/g/">G</a> <a href="/ru/words/h/">H</a> <a href="/ru/words/i/">I</a> <a href="/ru/words/j/">J</a> <a href="/ru/words/k/">K</a> <a href="/ru/words/l/">L</a> <a href="/ru/words/m/">M</a> <a href="/ru/words/n/">N</a> <a href="/ru/words/o/">O</a> <a href="/ru/words/p/">P</a> <a href="/ru/words/q/">Q</a> <a href="/ru/words/r/">R</a> <a href="/ru/words/s/">S</a> <a href="/ru/words/t/">T</a> <a href="/ru/words/u/">U</a> <strong>V</strong> <a href="/ru/words/w/">W</a> <a href="/ru/words/x/">X</a> <a href="/ru/words/y/">Y</a> <a href="/ru/words/z/">Z</a>
 </nav>
-<p>1623 слов</p>
+<p>1673 слов</p>
 
 <div class="word-table-scroll" tabindex="0" role="region" aria-label="Слова на букву V">
 <table>
@@ -19,38 +19,39 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><th>Слово</th><th>IPS</th><th>ISM</th><th>IPSM</th><th>Значение</th></tr>
 </thead>
 <tbody>
+<tr><td>nirvana</td><td>ni̊rvànå</td><td>nir-va-na</td><td>ni̊r-và-nå</td><td>n. in Buddhism, the state transcending reincarnation, marked by extinction of desire</td></tr>
 <tr><td>vac</td><td>vac</td><td>vac</td><td>vac</td><td>n. informal term for vacation</td></tr>
-<tr><td>vacua</td><td>vacūå</td><td>vacua</td><td>vacūå</td><td></td></tr>
 <tr><td>vacant</td><td>vācånt</td><td>vac-ant</td><td>vāc-ånt</td><td>a. not occupied; empty<br>a. showing no interest or thought</td></tr>
 <tr><td>vacate</td><td>vācāte</td><td>vac-ate</td><td>vāc-āte</td><td>v. leave a job or position; leave behind empty</td></tr>
-<tr><td>vacancy</td><td>vācåncẏ</td><td>vacanc-y</td><td>vācånc-ẏ</td><td>n. an unoccupied position or job<br>n. an empty area or space</td></tr>
+<tr><td>vacua</td><td>vacūå</td><td>vac-u-a</td><td>vac-ū-å</td><td></td></tr>
 <tr><td>vacated</td><td>vācātėd</td><td>vac-at-ed</td><td>vāc-āt-ėd</td><td>v. leave a job, post, or position voluntarily<br>v. leave behind empty; move out of</td></tr>
 <tr><td>vacation</td><td>våcātio̊n</td><td>vac-at-ion</td><td>våc-āt-io̊n</td><td>n. leisure time away from work devoted to rest or pleasure<br>v. spend or take a vacation</td></tr>
 <tr><td>vacuity</td><td>vacūitẏ</td><td>vac-u-ity</td><td>vac-ū-itẏ</td><td>n. total lack of meaning or ideas<br>n. the absence of matter</td></tr>
 <tr><td>vacantly</td><td>vācåntlẏ</td><td>vac-ant-ly</td><td>vāc-ånt-lẏ</td><td>adv. in a vacant manner</td></tr>
 <tr><td>vacuous</td><td>vacūo̊us</td><td>vac-u-ous</td><td>vac-ū-o̊us</td><td>a. devoid of matter</td></tr>
 <tr><td>vacuum</td><td>vacūům</td><td>vac-u-um</td><td>vac-ū-ům</td><td>n. a space devoid of matter<br>n. a vacuum cleaner<br>v. to clean with a vacuum cleaner</td></tr>
+<tr><td>vacancy</td><td>vācåncẏ</td><td>vac-anc-y</td><td>vāc-ånc-ẏ</td><td>n. an unoccupied position or job<br>n. an empty area or space</td></tr>
 <tr><td>vacationer</td><td>vācātio̊ne̊r</td><td>vac-at-ion-er</td><td>vāc-āt-io̊n-e̊r</td><td>n. someone on vacation</td></tr>
 <tr><td>vacationing</td><td>vācātio̊ning</td><td>vac-at-ion-ing</td><td>vāc-āt-io̊n-ing</td><td>n. the act of taking a vacation</td></tr>
 <tr><td>vacuuming</td><td>vacūůming</td><td>vac-u-um-ing</td><td>vac-ū-ům-ing</td><td>v. clean with a vacuum cleaner (vacuum的现在分词)<br>n. vacuum cleaning</td></tr>
 <tr><td>vacations</td><td>vācātio̊nṡ</td><td>vac-at-ion-s</td><td>vāc-āt-io̊n-ṡ</td><td></td></tr>
 <tr><td>vacuums</td><td>vacūůmṡ</td><td>vac-u-um-s</td><td>vac-ū-ům-ṡ</td><td></td></tr>
-<tr><td>evacuee</td><td>ėvacūēe</td><td>e-vac-uee</td><td>ė-vac-ūēe</td><td>n. a person who has been evacuated from a dangerous place</td></tr>
 <tr><td>evacuate</td><td>ėvacūāte</td><td>e-vac-u-ate</td><td>ė-vac-ū-āte</td><td>v. to move people from a dangerous place to safety<br>v. to empty completely</td></tr>
+<tr><td>evacuee</td><td>ėvacūēe</td><td>e-vac-u-ee</td><td>ė-vac-ū-ēe</td><td>n. a person who has been evacuated from a dangerous place</td></tr>
 <tr><td>evacuated</td><td>ėvacūātėd</td><td>e-vac-u-at-ed</td><td>ė-vac-ū-āt-ėd</td><td>v. move out of an unsafe location into safety<br>v. empty completely</td></tr>
 <tr><td>evacuation</td><td>ėvacūātio̊n</td><td>e-vac-u-at-ion</td><td>ė-vac-ū-āt-io̊n</td><td>n. the act of evacuating; leaving a place in an orderly fashion</td></tr>
+<tr><td>medevac</td><td>medėvac</td><td>med-e-vac</td><td>med-ė-vac</td><td>n. evacuation of persons (usually by air) to a place where they can receive medical care</td></tr>
 <tr><td>vaccine</td><td>vaccĩne</td><td>vac-cine</td><td>vac-cĩne</td><td>n. a substance used to protect against disease</td></tr>
 <tr><td>vaccinate</td><td>vaccināte</td><td>vac-cin-ate</td><td>vac-cin-āte</td><td>v perform vaccinations or produce immunity in by inoculation</td></tr>
+<tr><td>vaccinia</td><td>vacciniå</td><td>vac-cin-ia</td><td>vac-cin-iå</td><td>n. a local infection induced in humans by inoculation with the virus causing cowpox</td></tr>
 <tr><td>vaccinated</td><td>vaccinātėd</td><td>vac-cin-at-ed</td><td>vac-cin-āt-ėd</td><td>vt. perform vaccinations or produce immunity by inoculation<br>a. having been rendered unsusceptible to a disease</td></tr>
 <tr><td>vaccination</td><td>vaccinātio̊n</td><td>vac-cin-at-ion</td><td>vac-cin-āt-io̊n</td><td>n. the act of giving a vaccine to protect against disease</td></tr>
 <tr><td>unvaccinated</td><td>ûnvaccinātėd</td><td>un-vac-cin-at-ed</td><td>ûn-vac-cin-āt-ėd</td><td>a. not vaccinated</td></tr>
-<tr><td>vaccinia</td><td>vacciniå</td><td>vaccin-ia</td><td>vaccin-iå</td><td>n. a local infection induced in humans by inoculation with the virus causing cowpox</td></tr>
 <tr><td>vacillate</td><td>vacillāte</td><td>vacill-ate</td><td>vacill-āte</td><td>v be undecided about something; waver between conflicting positions or courses of action<br>v move or sway in a rising and falling or wavelike pattern</td></tr>
 <tr><td>vacillating</td><td>vacillāting</td><td>vacill-at-ing</td><td>vacill-āt-ing</td><td>v. be undecided about something; waver<br>a. uncertain in purpose or action</td></tr>
 <tr><td>vacillation</td><td>vacillātio̊n</td><td>vacill-at-ion</td><td>vacill-āt-io̊n</td><td>n indecision in speech or action<br>n changing location by moving back and forth</td></tr>
 <tr><td>evade</td><td>ėvāde</td><td>e-vade</td><td>ė-vāde</td><td>v. to escape or avoid by cleverness</td></tr>
 <tr><td>evader</td><td>ėvāde̊r</td><td>e-vad-er</td><td>ė-vād-e̊r</td><td>n. a person who avoids or escapes from something</td></tr>
-<tr><td>evasion</td><td>ėvāsio̊n</td><td>e-vas-ion</td><td>ė-vās-io̊n</td><td>n. the act of avoiding or escaping</td></tr>
 <tr><td>invade</td><td>invāde</td><td>in-vade</td><td>in-vāde</td><td>vt. enter a country with armed forces<br>vt. intrude on</td></tr>
 <tr><td>invaded</td><td>invādėd</td><td>in-vad-ed</td><td>in-vād-ėd</td><td>v. march aggressively into another&#x27;s territory by military force<br>v. intrude upon, infringe, encroach on</td></tr>
 <tr><td>invader</td><td>invāde̊r</td><td>in-vad-er</td><td>in-vād-e̊r</td><td>n. someone who enters by force in order to conquer</td></tr>
@@ -58,8 +59,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>invades</td><td>invād𝕖ṡ</td><td>in-vade-s</td><td>in-vād𝕖-ṡ</td><td></td></tr>
 <tr><td>pervade</td><td>pe̊rvāde</td><td>per-vade</td><td>pe̊r-vāde</td><td>v. spread or diffuse through</td></tr>
 <tr><td>pervading</td><td>pe̊rvāding</td><td>per-vad-ing</td><td>pe̊r-vād-ing</td><td>v spread or diffuse through</td></tr>
-<tr><td>vagabond</td><td>vagåbond</td><td>vagabond</td><td>vagåbond</td><td>n. a person who wanders from place to place without a home<br>a. wandering from place to place</td></tr>
 <tr><td>vagal</td><td>vāgål</td><td>vag-al</td><td>vāg-ål</td><td>a. of or relating to the vagus nerve</td></tr>
+<tr><td>vagus</td><td>vāgůs</td><td>vag-us</td><td>vāg-ůs</td><td>n. a mixed nerve supplying the pharynx, larynx, heart, lungs and stomach</td></tr>
+<tr><td>vagabond</td><td>vagåbond</td><td>vag-a-bond</td><td>vag-å-bond</td><td>n. a person who wanders from place to place without a home<br>a. wandering from place to place</td></tr>
 <tr><td>divagate</td><td>dīvågāte</td><td>di-vag-ate</td><td>dī-våg-āte</td><td>vi. to wander from the main subject</td></tr>
 <tr><td>extravagance</td><td>extravågånce</td><td>extra-vag-ance</td><td>extra-våg-ånce</td><td>n. the quality of exceeding the appropriate limits of decorum or probability or truth<br>n. the trait of spending extravagantly<br>n. excessive spending</td></tr>
 <tr><td>extravagant</td><td>ėxtravågånt</td><td>extra-vag-ant</td><td>ėxtra-våg-ånt</td><td>a. spending much more than is necessary<br>a. exceeding reasonable limits</td></tr>
@@ -67,20 +69,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>extravagantly</td><td>extravågåntlẏ</td><td>extra-vag-ant-ly</td><td>extra-våg-ånt-lẏ</td><td>adv. in a wasteful and extravagant manner</td></tr>
 <tr><td>vagaries</td><td>vāgåri𝕖ṡ</td><td>vagar-ies</td><td>vāgår-i𝕖ṡ</td><td>n. an unexpected and inexplicable change in something</td></tr>
 <tr><td>vagary</td><td>vāgårẏ</td><td>vagar-y</td><td>vāgår-ẏ</td><td>n. an unexpected and inexplicable action</td></tr>
+<tr><td>vagina</td><td>vågīnå</td><td>vagin-a</td><td>vågīn-å</td><td>n. the female reproductive canal</td></tr>
+<tr><td>vaginae</td><td>vågīnāe</td><td>vagin-ae</td><td>vågīn-āe</td><td></td></tr>
 <tr><td>vaginal</td><td>vaginål</td><td>vagin-al</td><td>vagin-ål</td><td>a. of or relating to the vagina</td></tr>
-<tr><td>vagina</td><td>vågīnå</td><td>vagina</td><td>vågīnå</td><td>n. the female reproductive canal</td></tr>
-<tr><td>vaginae</td><td>vågīnāe</td><td>vaginae</td><td>vågīnāe</td><td></td></tr>
-<tr><td>vaginas</td><td>vågīnåṡ</td><td>vagina-s</td><td>vågīnå-ṡ</td><td></td></tr>
+<tr><td>vaginas</td><td>vågīnåṡ</td><td>vagin-a-s</td><td>vågīn-å-ṡ</td><td></td></tr>
 <tr><td>vagrant</td><td>vāgrånt</td><td>vagr-ant</td><td>vāgr-ånt</td><td>n. a wanderer who has no established residence or visible means of support</td></tr>
-<tr><td>vagrancy</td><td>vāgråncẏ</td><td>vagranc-y</td><td>vāgrånc-ẏ</td><td>n. wandering from place to place with no permanent home or means of livelihood</td></tr>
+<tr><td>vagrancy</td><td>vāgråncẏ</td><td>vagr-anc-y</td><td>vāgr-ånc-ẏ</td><td>n. wandering from place to place with no permanent home or means of livelihood</td></tr>
 <tr><td>vague</td><td>vāgue</td><td>vague</td><td>vāgue</td><td>a. not clearly expressed or defined<br>a. not clearly understood or felt</td></tr>
 <tr><td>vaguest</td><td>vāg𝕦ėst</td><td>vagu-est</td><td>vāg𝕦-ėst</td><td>a. superlative of vague</td></tr>
 <tr><td>vaguely</td><td>vāgu𝕖lẏ</td><td>vague-ly</td><td>vāgu𝕖-lẏ</td><td>adv. in a way that is not clearly expressed<br>adv. somewhat; a little</td></tr>
 <tr><td>vagueness</td><td>vāgu𝕖nėss</td><td>vague-ness</td><td>vāgu𝕖-nėss</td><td>n. unclearness by virtue of being poorly expressed or not coherent in meaning<br>n. indistinctness of shape or character</td></tr>
-<tr><td>vagus</td><td>vāgůs</td><td>vagus</td><td>vāgůs</td><td>n. a mixed nerve supplying the pharynx, larynx, heart, lungs and stomach</td></tr>
 <tr><td>avail</td><td>åvāil</td><td>a-vail</td><td>å-vāil</td><td>n. benefit or advantage<br>v. to be of use or help</td></tr>
 <tr><td>available</td><td>åvāilåble</td><td>a-vail-able</td><td>å-vāil-åble</td><td>a. able to be used or obtained; at someone&#x27;s disposal</td></tr>
 <tr><td>availability</td><td>åvāilåbilitẏ</td><td>a-vail-abil-ity</td><td>å-vāil-åbil-itẏ</td><td>n. the quality of being able to be used or obtained</td></tr>
+<tr><td>countervail</td><td>còunte̊rvāil</td><td>counter-vail</td><td>còunte̊r-vāil</td><td>v compensate for or counterbalance<br>v oppose and mitigate the effects of by contrary actions</td></tr>
+<tr><td>countervailing</td><td>còunte̊rvāiling</td><td>counter-vail-ing</td><td>còunte̊r-vāil-ing</td><td>v. to compensate for or counterbalance</td></tr>
 <tr><td>prevail</td><td>prėvāil</td><td>pre-vail</td><td>prė-vāil</td><td>v. to prove more powerful than opposing forces; be victorious<br>v. to be current or widespread</td></tr>
 <tr><td>prevailing</td><td>prėvāiling</td><td>pre-vail-ing</td><td>prė-vāil-ing</td><td>a. most common or frequent; current</td></tr>
 <tr><td>bioavailability</td><td>bīōåvāilåbilitẏ</td><td>bio-a-vail-abil-ity</td><td>bīō-å-vāil-åbil-itẏ</td><td>n. the degree and rate at which a substance is absorbed into a living system</td></tr>
@@ -91,40 +94,42 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>vainglory</td><td>vāinglorẏ</td><td>vain-glory</td><td>vāin-glorẏ</td><td>n. excessive pride</td></tr>
 <tr><td>vainly</td><td>vāinlẏ</td><td>vain-ly</td><td>vāin-lẏ</td><td>adv. to no avail; without success</td></tr>
 <tr><td>vainglorious</td><td>vāinglorio̊us</td><td>vain-glori-ous</td><td>vāin-glori-o̊us</td><td>a. feeling self-importance</td></tr>
-<tr><td>vervain</td><td>ve̊rvāin</td><td>ver-vain</td><td>ve̊r-vāin</td><td>n. any of numerous tropical or subtropical American plants of the genus Verbena</td></tr>
 <tr><td>value</td><td>valūe</td><td>value</td><td>valūe</td><td>n. the regard that something is held to deserve; importance or worth<br>vt. to consider someone or something to be important</td></tr>
 <tr><td>valance</td><td>valånce</td><td>val-ance</td><td>val-ånce</td><td>n. a decorative framework to conceal curtain fixtures at the top of a window</td></tr>
-<tr><td>value-added</td><td>valūe-addėd</td><td>value-added</td><td>valūe-addėd</td><td>n. an amount added to the value</td></tr>
 <tr><td>valence</td><td>vāle̊nce</td><td>val-ence</td><td>vāl-e̊nce</td><td>n. the combining power of an element, measured by hydrogen atoms it can combine with</td></tr>
 <tr><td>valet</td><td>valè𝕥</td><td>val-et</td><td>val-è𝕥</td><td>n. a manservant who acts as a personal attendant<br>v. serve as a personal attendant to</td></tr>
 <tr><td>valued</td><td>valū𝕖d</td><td>valu-ed</td><td>valū-𝕖d</td><td>a. highly regarded; esteemed</td></tr>
-<tr><td>values</td><td>valū𝕖ṡ</td><td>valu-es</td><td>valū-𝕖ṡ</td><td>n. principles or standards (plural of value)</td></tr>
 <tr><td>valid</td><td>valid</td><td>val-id</td><td>val-id</td><td>a. having legal force<br>a. based on truth or reason</td></tr>
 <tr><td>valuing</td><td>valūing</td><td>valu-ing</td><td>valū-ing</td><td>v. fix or determine the value of<br>v. regard highly; think much of</td></tr>
 <tr><td>valueless</td><td>valū𝕖lėss</td><td>value-less</td><td>valū𝕖-lėss</td><td>a. of no value</td></tr>
 <tr><td>valor</td><td>valo̊r</td><td>val-or</td><td>val-o̊r</td><td>n. great courage, especially in battle</td></tr>
 <tr><td>valour</td><td>valo̊ur</td><td>val-our</td><td>val-o̊ur</td><td>n. great courage</td></tr>
+<tr><td>values</td><td>valū𝕖ṡ</td><td>value-s</td><td>valū𝕖-ṡ</td><td>n. principles or standards (plural of value)</td></tr>
 <tr><td>valiant</td><td>valiånt</td><td>val-i-ant</td><td>val-i-ånt</td><td>a. having or showing valor</td></tr>
 <tr><td>validate</td><td>validāte</td><td>val-id-ate</td><td>val-id-āte</td><td>v. prove valid; confirm the validity of</td></tr>
 <tr><td>valuable</td><td>valūåble</td><td>val-u-able</td><td>val-ū-åble</td><td>n. something of value<br>a. having great material or monetary value especially for use or exchange</td></tr>
+<tr><td>value-added</td><td>valūe-addėd</td><td>value-add-ed</td><td>valūe-add-ėd</td><td>n. an amount added to the value</td></tr>
 <tr><td>valuation</td><td>valūātio̊n</td><td>valu-at-ion</td><td>valū-āt-io̊n</td><td>n. an assessment of the worth of something</td></tr>
+<tr><td>valentine</td><td>vale̊ntīne</td><td>val-ent-ine</td><td>val-e̊nt-īne</td><td>n. a sweetheart chosen on Saint Valentine&#x27;s Day; a card sent on that day</td></tr>
 <tr><td>valerian</td><td>valēriån</td><td>val-er-ian</td><td>val-ēr-iån</td><td>n. a plant of the genus Valeriana having lobed leaves and cymose white or pink flowers</td></tr>
 <tr><td>validity</td><td>våliditẏ</td><td>val-id-ity</td><td>vål-id-itẏ</td><td>n. the quality of being legally or logically acceptable</td></tr>
 <tr><td>validly</td><td>validlẏ</td><td>val-id-ly</td><td>val-id-lẏ</td><td>adv. with validity; in a valid manner</td></tr>
-<tr><td>valedictory</td><td>valėdicto̊rẏ</td><td>vale-dict-ory</td><td>valė-dict-o̊rẏ</td><td>a. of or relating to an occasion of farewell<br>n. a farewell speech</td></tr>
 <tr><td>valorous</td><td>valo̊ro̊us</td><td>val-or-ous</td><td>val-o̊r-o̊us</td><td>a. having or showing valor</td></tr>
-<tr><td>valentine</td><td>vale̊ntīne</td><td>val-en-tine</td><td>val-e̊n-tīne</td><td>n. a sweetheart chosen on Saint Valentine&#x27;s Day; a card sent on that day</td></tr>
 <tr><td>validated</td><td>validātėd</td><td>val-id-at-ed</td><td>val-id-āt-ėd</td><td>a. declared or made legally valid</td></tr>
 <tr><td>validating</td><td>validāting</td><td>val-id-at-ing</td><td>val-id-āt-ing</td><td>v. declare or make legally valid<br>v. prove valid</td></tr>
 <tr><td>validation</td><td>validātio̊n</td><td>val-id-at-ion</td><td>val-id-āt-io̊n</td><td>n. the act of confirming the accuracy of something</td></tr>
-<tr><td>valedictorian</td><td>valėdictoriån</td><td>vale-dict-or-ian</td><td>valė-dict-or-iån</td><td>n. the student with the best grades who delivers the farewell address at graduation</td></tr>
 <tr><td>valiantly</td><td>valiåntlẏ</td><td>val-i-ant-ly</td><td>val-i-ånt-lẏ</td><td>adv. with valor; bravely</td></tr>
 <tr><td>valuables</td><td>valūåbl𝕖ṡ</td><td>val-u-able-s</td><td>val-ū-åbl𝕖-ṡ</td><td>n. something of value</td></tr>
 <tr><td>valentines</td><td>vale̊ntīn𝕖ṡ</td><td>val-ent-ine-s</td><td>val-e̊nt-īn𝕖-ṡ</td><td></td></tr>
+<tr><td>valorization</td><td>valo̊rīzātio̊n</td><td>val-or-iz-at-ion</td><td>val-o̊r-īz-āt-io̊n</td><td>n. the act of giving official approval or sanction</td></tr>
+<tr><td>valetudinarian</td><td>valėtūdināriån</td><td>val-e-tudin-ar-ian</td><td>val-ė-tūdin-ār-iån</td><td>a. in poor health</td></tr>
 <tr><td>ambivalence</td><td>ambivåle̊nce</td><td>ambi-val-ence</td><td>ambi-vål-e̊nce</td><td>n. mixed feelings or emotions</td></tr>
 <tr><td>ambivalent</td><td>ambivåle̊nt</td><td>ambi-val-ent</td><td>ambi-vål-e̊nt</td><td>a. having mixed feelings about something</td></tr>
 <tr><td>ambivalently</td><td>ambivåle̊ntlẏ</td><td>ambi-val-ent-ly</td><td>ambi-vål-e̊nt-lẏ</td><td>adv. in an ambivalent manner</td></tr>
+<tr><td>convalesce</td><td>convålesce</td><td>con-val-esce</td><td>con-vål-esce</td><td>v. recover gradually from an illness</td></tr>
 <tr><td>covalent</td><td>cōvåle̊nt</td><td>co-val-ent</td><td>cō-vål-e̊nt</td><td>a. of or relating to or characterized by covalence</td></tr>
+<tr><td>convalescence</td><td>convålesce̊nce</td><td>con-val-esc-ence</td><td>con-vål-esc-e̊nce</td><td>n. gradual healing (through rest) after sickness or injury</td></tr>
+<tr><td>convalescent</td><td>convålesce̊nt</td><td>con-val-esc-ent</td><td>con-vål-esc-e̊nt</td><td>n. a person who is recovering from illness<br>a. returning to health after illness</td></tr>
 <tr><td>devalue</td><td>dēvalūe</td><td>de-value</td><td>dē-valūe</td><td>v. to reduce the value of a currency<br>v. to cause to seem less valuable</td></tr>
 <tr><td>devalued</td><td>dēvalū𝕖d</td><td>de-valu-ed</td><td>dē-valū-𝕖d</td><td>v. lower the value or quality of<br>a. lowered in value</td></tr>
 <tr><td>devaluing</td><td>dēvalūing</td><td>de-valu-ing</td><td>dē-valū-ing</td><td>v. lower the value or quality of<br>v. lose in value</td></tr>
@@ -137,16 +142,17 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>evaluative</td><td>ėvalūåtive</td><td>e-val-u-at-ive</td><td>ė-val-ū-åt-ive</td><td>a. exercising or involving careful evaluations</td></tr>
 <tr><td>evaluator</td><td>ėvalūāto̊r</td><td>e-val-u-at-or</td><td>ė-val-ū-āt-o̊r</td><td>n. an authority who is able to estimate worth or quality</td></tr>
 <tr><td>interval</td><td>inte̊rvål</td><td>inter-val</td><td>inte̊r-vål</td><td>n. a period of time between events<br>n. the distance between things<br>n. the difference in pitch between two notes</td></tr>
-<tr><td>invalidate</td><td>invalidāte</td><td>in-valid-ate</td><td>in-valid-āte</td><td>vt. to make something invalid or no longer valid</td></tr>
 <tr><td>invalid</td><td>invalid</td><td>in-val-id</td><td>in-val-id</td><td>n. someone who is incapacitated by a chronic illness or injury<br>a. having no cogency or legal force</td></tr>
+<tr><td>invalidate</td><td>invalidāte</td><td>in-val-id-ate</td><td>in-val-id-āte</td><td>vt. to make something invalid or no longer valid</td></tr>
 <tr><td>invaluable</td><td>invalūåble</td><td>in-val-u-able</td><td>in-val-ū-åble</td><td>a. having incalculable worth</td></tr>
-<tr><td>invalidation</td><td>invalidātio̊n</td><td>in-valid-at-ion</td><td>in-valid-āt-io̊n</td><td>n. a formal termination of a relationship or a judicial proceeding</td></tr>
 <tr><td>invalidity</td><td>invåliditẏ</td><td>in-val-id-ity</td><td>in-vål-id-itẏ</td><td>n. the state of being invalid or not valid</td></tr>
+<tr><td>invalidation</td><td>invalidātio̊n</td><td>in-val-id-at-ion</td><td>in-val-id-āt-io̊n</td><td>n. a formal termination of a relationship or a judicial proceeding</td></tr>
 <tr><td>multivalent</td><td>mûltivāle̊nt</td><td>multi-val-ent</td><td>mûlti-vāl-e̊nt</td><td>a. having many values, meanings, or appeals</td></tr>
 <tr><td>oval</td><td>ōvål</td><td>o-val</td><td>ō-vål</td><td>n. a shape that is rounded like an egg<br>a. having the shape of an egg</td></tr>
 <tr><td>overvalue</td><td>ōve̊rvalūe</td><td>over-value</td><td>ōve̊r-valūe</td><td>v. to assign too high a value to</td></tr>
 <tr><td>overvalued</td><td>ōve̊rvalū𝕖d</td><td>over-valu-ed</td><td>ōve̊r-valū-𝕖d</td><td>a. assigned too high a value</td></tr>
 <tr><td>overvaluation</td><td>ōve̊rvalūātio̊n</td><td>over-valu-at-ion</td><td>ōve̊r-valū-āt-io̊n</td><td>n. too high a value or price assigned to something</td></tr>
+<tr><td>polyvalent</td><td>polẏvāle̊nt</td><td>poly-val-ent</td><td>polẏ-vāl-e̊nt</td><td>a. containing several antibodies each capable of counteracting a specific antigen<br>a. having more than one valence</td></tr>
 <tr><td>prevalence</td><td>prevåle̊nce</td><td>pre-val-ence</td><td>pre-vål-e̊nce</td><td>n. the quality of being widespread</td></tr>
 <tr><td>prevalent</td><td>prevåle̊nt</td><td>pre-val-ent</td><td>pre-vål-e̊nt</td><td>a. widespread in a particular area at a particular time</td></tr>
 <tr><td>revalue</td><td>rėvalūe</td><td>re-value</td><td>rė-valūe</td><td>v. value anew</td></tr>
@@ -156,43 +162,36 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>undervalue</td><td>ûnde̊rvalūe</td><td>under-value</td><td>ûnde̊r-valūe</td><td>v. to value below the true worth</td></tr>
 <tr><td>undervalued</td><td>ûnde̊rvalū𝕖d</td><td>under-valu-ed</td><td>ûnde̊r-valū-𝕖d</td><td>v. assign too low a value to<br>v. lose in value</td></tr>
 <tr><td>undervaluation</td><td>ûnde̊rvalūātio̊n</td><td>under-valu-at-ion</td><td>ûnde̊r-valū-āt-io̊n</td><td>n. too low a value or price assigned to something</td></tr>
-<tr><td>nonequivalent</td><td>nonėquivåle̊nt</td><td>non-equi-val-ent</td><td>non-ėqui-vål-e̊nt</td><td>a. not equal or interchangeable in value, quantity, or significance</td></tr>
 <tr><td>vale</td><td>vāle</td><td>vale</td><td>vāle</td><td>n. a long depression in the surface of the land that usually contains a river</td></tr>
-<tr><td>valencian</td><td>vålenciån</td><td>valencian</td><td>vålenciån</td><td>a. of or relating to Valencia or its people<br>n. a native or inhabitant of Valencia</td></tr>
-<tr><td>convalescence</td><td>convålesce̊nce</td><td>con-valesc-ence</td><td>con-vålesc-e̊nce</td><td>n. gradual healing (through rest) after sickness or injury</td></tr>
-<tr><td>convalescent</td><td>convålesce̊nt</td><td>con-valesc-ent</td><td>con-vålesc-e̊nt</td><td>n. a person who is recovering from illness<br>a. returning to health after illness</td></tr>
-<tr><td>convalesce</td><td>convålesce</td><td>con-valesce</td><td>con-vålesce</td><td>v. recover gradually from an illness</td></tr>
-<tr><td>valetudinarian</td><td>valėtūdināriån</td><td>valetudin-ar-ian</td><td>valėtūdin-ār-iån</td><td>a. in poor health</td></tr>
+<tr><td>valencian</td><td>vålenciån</td><td>valenc-ian</td><td>vålenc-iån</td><td>a. of or relating to Valencia or its people<br>n. a native or inhabitant of Valencia</td></tr>
 <tr><td>valise</td><td>vålĩse</td><td>valise</td><td>vålĩse</td><td>n. a small overnight bag for short trips</td></tr>
 <tr><td>valley</td><td>vallėy</td><td>vall-ey</td><td>vall-ėy</td><td>n. a long depression in the surface of the land that usually contains a river</td></tr>
 <tr><td>valleys</td><td>vallėyṡ</td><td>vall-ey-s</td><td>vall-ėy-ṡ</td><td></td></tr>
-<tr><td>valorization</td><td>valo̊rīzātio̊n</td><td>valor-iz-at-ion</td><td>valo̊r-īz-āt-io̊n</td><td>n. the act of giving official approval or sanction</td></tr>
 <tr><td>valse</td><td>vàlse</td><td>valse</td><td>vàlse</td><td>n. a waltz</td></tr>
 <tr><td>valve</td><td>valve</td><td>valve</td><td>valve</td><td>n. a device for controlling the flow of liquid or gas<br>n. a structure in the heart that controls blood flow</td></tr>
 <tr><td>valvular</td><td>valvūlår</td><td>valv-ul-ar</td><td>valv-ūl-år</td><td>a. relating to or operating by means of valves</td></tr>
 <tr><td>bivalve</td><td>bīvalve</td><td>bi-valve</td><td>bī-valve</td><td>n. a mollusk with a hinged shell, such as a clam<br>a. having two shells hinged together</td></tr>
+<tr><td>vamoose</td><td>våmoose</td><td>va-moose</td><td>vå-moose</td><td>v. to leave quickly</td></tr>
 <tr><td>vamp</td><td>vamp</td><td>vamp</td><td>vamp</td><td>n. piece of leather forming the front part of the upper of a shoe<br>v. make up or patch together</td></tr>
 <tr><td>vampire</td><td>vampīre</td><td>vamp-ire</td><td>vamp-īre</td><td>n. a corpse said to rise at night to drink the blood of the living</td></tr>
 <tr><td>vampiric</td><td>vampiric</td><td>vampir-ic</td><td>vampir-ic</td><td>a. relating to or resembling a vampire</td></tr>
+<tr><td>vampirism</td><td>vampīriṡm</td><td>vampir-ism</td><td>vampīr-iṡm</td><td>n. belief in the existence of vampires<br>n. the actions or practices of a vampire</td></tr>
 <tr><td>vampy</td><td>vampẏ</td><td>vamp-y</td><td>vamp-ẏ</td><td></td></tr>
 <tr><td>vampires</td><td>vampīr𝕖ṡ</td><td>vamp-ire-s</td><td>vamp-īr𝕖-ṡ</td><td></td></tr>
 <tr><td>revamp</td><td>rėvamp</td><td>re-vamp</td><td>rė-vamp</td><td>v. to patch up or renovate; repair or restore</td></tr>
 <tr><td>revamped</td><td>rėvamp𝕖ḋ</td><td>re-vamp-ed</td><td>rė-vamp-𝕖ḋ</td><td>a. renovated or improved</td></tr>
 <tr><td>revamping</td><td>rėvamping</td><td>re-vamp-ing</td><td>rė-vamp-ing</td><td>v. renovate or improve something</td></tr>
-<tr><td>vampirism</td><td>vampīriṡm</td><td>vampir-ism</td><td>vampīr-iṡm</td><td>n. belief in the existence of vampires<br>n. the actions or practices of a vampire</td></tr>
 <tr><td>van</td><td>van</td><td>van</td><td>van</td><td>n. a vehicle used for carrying goods or people</td></tr>
 <tr><td>vanish</td><td>vanish</td><td>van-ish</td><td>van-ish</td><td>vi. to disappear suddenly and completely</td></tr>
 <tr><td>vanity</td><td>vanitẏ</td><td>van-ity</td><td>van-itẏ</td><td>n. excessive pride in one&#x27;s appearance</td></tr>
-<tr><td>vanquish</td><td>vanquish</td><td>van-quish</td><td>van-quish</td><td>v. come out better in a competition, race, or conflict</td></tr>
 <tr><td>vans</td><td>vanṡ</td><td>van-s</td><td>van-ṡ</td><td></td></tr>
-<tr><td>vantage</td><td>vantȧge</td><td>van-tage</td><td>van-tȧge</td><td>n. a position giving a good view or advantage</td></tr>
 <tr><td>vanished</td><td>vanish𝕖ḋ</td><td>van-ish-ed</td><td>van-ish-𝕖ḋ</td><td>a. having passed out of existence</td></tr>
-<tr><td>vanquished</td><td>vanquish𝕖ḋ</td><td>van-quish-ed</td><td>van-quish-𝕖ḋ</td><td>a. defeated</td></tr>
-<tr><td>vanadium</td><td>vanādiům</td><td>van-ad-ium</td><td>van-ād-iům</td><td>n. a soft silvery white toxic metallic element used in steel alloys</td></tr>
 <tr><td>vanishing</td><td>vanishing</td><td>van-ish-ing</td><td>van-ish-ing</td><td>a. disappearing quickly or mysteriously<br>n. the act of disappearing</td></tr>
-<tr><td>vancomycin</td><td>vanco̊mȳcin</td><td>van-com-ycin</td><td>van-co̊m-ȳcin</td><td>n. an antibiotic effective against some bacterial infections</td></tr>
 <tr><td>vanishingly</td><td>vanishinglẏ</td><td>van-ish-ing-ly</td><td>van-ish-ing-lẏ</td><td>adv. so as to disappear or approach zero</td></tr>
+<tr><td>evanescence</td><td>evånesce̊nce</td><td>e-van-esc-ence</td><td>e-vån-esc-e̊nce</td><td>n. the event of fading and gradually vanishing from sight</td></tr>
+<tr><td>evanescent</td><td>evånesce̊nt</td><td>e-van-esc-ent</td><td>e-vån-esc-e̊nt</td><td>a. tending to vanish like vapor</td></tr>
 <tr><td>minivan</td><td>minivan</td><td>mini-van</td><td>mini-van</td><td>n. a small box-shaped passenger van; usually has removable seats; used as a family car</td></tr>
+<tr><td>vanadium</td><td>vanādiům</td><td>vanad-ium</td><td>vanād-iům</td><td>n. a soft silvery white toxic metallic element used in steel alloys</td></tr>
 <tr><td>advance</td><td>ådvance</td><td>ad-vance</td><td>åd-vance</td><td>v. move forward or make progress<br>n. a forward movement<br>a. made before the proper time</td></tr>
 <tr><td>advanced</td><td>ådvanc𝕖ḋ</td><td>ad-vanc-ed</td><td>åd-vanc-𝕖ḋ</td><td>a. farther along in physical or mental development<br>a. comparatively late in a course of development<br>a. ahead of the times<br>a. at a higher level in training or knowledge or skill</td></tr>
 <tr><td>advancer</td><td>ådvance̊r</td><td>ad-vanc-er</td><td>åd-vanc-e̊r</td><td>n. someone who advances</td></tr>
@@ -205,11 +204,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>vandalize</td><td>vandålīze</td><td>vandal-ize</td><td>vandål-īze</td><td>v. destroy wantonly, as through acts of vandalism</td></tr>
 <tr><td>vandalized</td><td>vandålīz𝕖d</td><td>vandal-iz-ed</td><td>vandål-īz-𝕖d</td><td>v. destroy wantonly, as through acts of vandalism (vandalize的过去式和过去分词)</td></tr>
 <tr><td>vane</td><td>vāne</td><td>vane</td><td>vāne</td><td>n. a fin attached to the tail of a missile to stabilize it<br>n. the flattened part of a feather</td></tr>
-<tr><td>evanescence</td><td>evånesce̊nce</td><td>e-vanesc-ence</td><td>e-vånesc-e̊nce</td><td>n. the event of fading and gradually vanishing from sight</td></tr>
-<tr><td>evanescent</td><td>evånesce̊nt</td><td>e-vanesc-ent</td><td>e-vånesc-e̊nt</td><td>a. tending to vanish like vapor</td></tr>
-<tr><td>televangelist</td><td>telėvangėlist</td><td>tele-vangel-ist</td><td>telė-vangėl-ist</td><td>n. an evangelist who conducts services on television</td></tr>
-<tr><td>vanilla</td><td>vånillå</td><td>vanilla</td><td>vånillå</td><td>n. a substance obtained from vanilla beans and used to flavor food</td></tr>
-<tr><td>vanillas</td><td>vånillåṡ</td><td>vanilla-s</td><td>vånillå-ṡ</td><td></td></tr>
+<tr><td>vanilla</td><td>vånillå</td><td>van-ill-a</td><td>vån-ill-å</td><td>n. a substance obtained from vanilla beans and used to flavor food</td></tr>
+<tr><td>vanillas</td><td>vånillåṡ</td><td>van-ill-a-s</td><td>vån-ill-å-ṡ</td><td></td></tr>
+<tr><td>vanquish</td><td>vanquish</td><td>vanqu-ish</td><td>vanqu-ish</td><td>v. come out better in a competition, race, or conflict</td></tr>
+<tr><td>vanquished</td><td>vanquish𝕖ḋ</td><td>vanqu-ish-ed</td><td>vanqu-ish-𝕖ḋ</td><td>a. defeated</td></tr>
+<tr><td>vantage</td><td>vantȧge</td><td>vant-age</td><td>vant-ȧge</td><td>n. a position giving a good view or advantage</td></tr>
 <tr><td>advantage</td><td>ådvantȧge</td><td>ad-vant-age</td><td>åd-vant-ȧge</td><td>n. a condition or circumstance that puts one in a favourable position<br>v. give an advantage to</td></tr>
 <tr><td>advantaged</td><td>ådvantȧg𝕖d</td><td>ad-vant-ag-ed</td><td>åd-vant-ȧg-𝕖d</td><td>v give an advantage to</td></tr>
 <tr><td>advantageous</td><td>advåntāg𝕖o̊us</td><td>ad-vant-age-ous</td><td>ad-vånt-āg𝕖-o̊us</td><td>a. giving an advantage; favorable</td></tr>
@@ -218,23 +217,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>disadvantage</td><td>disådvantȧge</td><td>dis-ad-vant-age</td><td>dis-åd-vant-ȧge</td><td>n. an unfavorable condition or quality</td></tr>
 <tr><td>disadvantaged</td><td>disådvantȧg𝕖d</td><td>dis-ad-vant-ag-ed</td><td>dis-åd-vant-ȧg-𝕖d</td><td>a. lacking basic resources or advantages compared to others</td></tr>
 <tr><td>disadvantageous</td><td>disådvantāg𝕖o̊us</td><td>dis-ad-vant-age-ous</td><td>dis-åd-vant-āg𝕖-o̊us</td><td>a. constituting a disadvantage</td></tr>
+<tr><td>vapid</td><td>vapid</td><td>vap-id</td><td>vap-id</td><td>a. lacking significance or liveliness or spirit or zest</td></tr>
 <tr><td>vapor</td><td>vāpo̊r</td><td>vap-or</td><td>vāp-o̊r</td><td>n. a visible suspension in the air of particles of some substance</td></tr>
 <tr><td>vapour</td><td>vāpo̊ur</td><td>vap-our</td><td>vāp-o̊ur</td><td>n. a substance in the gaseous state</td></tr>
+<tr><td>vaporetto</td><td>vàpōrettō</td><td>vap-or-etto</td><td>vàp-ōr-ettō</td><td>n. a motorboat serving as public transport on the canals of Venice</td></tr>
 <tr><td>vaporize</td><td>vāpo̊rīze</td><td>vap-or-ize</td><td>vāp-o̊r-īze</td><td>v. to convert into vapor</td></tr>
 <tr><td>vaporous</td><td>vāpo̊ro̊us</td><td>vap-or-ous</td><td>vāp-o̊r-o̊us</td><td>a. resembling or characteristic of vapor</td></tr>
 <tr><td>vaporized</td><td>vāpo̊rīz𝕖d</td><td>vap-or-iz-ed</td><td>vāp-o̊r-īz-𝕖d</td><td>v. turn into gas<br>a. converted into a gas or vapor</td></tr>
+<tr><td>vaporizer</td><td>vāpo̊rīze̊r</td><td>vap-or-iz-er</td><td>vāp-o̊r-īz-e̊r</td><td>n. a device that puts out a substance as vapor, especially for medicinal inhalation</td></tr>
 <tr><td>vaporization</td><td>vāpo̊rīzātio̊n</td><td>vap-or-iz-at-ion</td><td>vāp-o̊r-īz-āt-io̊n</td><td>n. the process of becoming a vapor</td></tr>
 <tr><td>evaporate</td><td>ėvapo̊rāte</td><td>e-vap-or-ate</td><td>ė-vap-o̊r-āte</td><td>v. change into a vapor<br>v. lose liquid by vaporization</td></tr>
 <tr><td>evaporated</td><td>ėvapo̊rātėd</td><td>e-vap-or-at-ed</td><td>ė-vap-o̊r-āt-ėd</td><td>a. drawn off in the form of vapor</td></tr>
 <tr><td>evaporation</td><td>ėvapo̊rātio̊n</td><td>e-vap-or-at-ion</td><td>ė-vap-o̊r-āt-io̊n</td><td>n. the process of becoming a vapor</td></tr>
 <tr><td>evaporative</td><td>ėvapo̊råtive</td><td>e-vap-or-at-ive</td><td>ė-vap-o̊r-åt-ive</td><td>a. relating to or causing or being caused by evaporation</td></tr>
 <tr><td>evaporator</td><td>ėvaporāto̊r</td><td>e-vap-or-at-or</td><td>ė-vap-or-āt-o̊r</td><td>n. an apparatus for converting a liquid into vapor</td></tr>
-<tr><td>vapid</td><td>vapid</td><td>vapid</td><td>vapid</td><td>a. lacking significance or liveliness or spirit or zest</td></tr>
-<tr><td>vaporetto</td><td>vàpōrettō</td><td>vap-or-etto</td><td>vàp-ōr-ettō</td><td>n. a motorboat serving as public transport on the canals of Venice</td></tr>
-<tr><td>vaporizer</td><td>vāpo̊rīze̊r</td><td>vap-or-iz-er</td><td>vāp-o̊r-īz-e̊r</td><td>n. a device that puts out a substance as vapor, especially for medicinal inhalation</td></tr>
-<tr><td>vaquero</td><td>vaquerō</td><td>vaquero</td><td>vaquerō</td><td>n. a cowboy, especially in Spanish-speaking regions</td></tr>
+<tr><td>vaquero</td><td>vaquerō</td><td>vaqu-er-o</td><td>vaqu-er-ō</td><td>n. a cowboy, especially in Spanish-speaking regions</td></tr>
 <tr><td>var</td><td>vàr</td><td>var</td><td>vàr</td><td>n. (statistics) a variable whose value is not fixed<br>n. (electricity) a unit of electrical reactive power</td></tr>
-<tr><td>varmint</td><td>vàrmint</td><td>varmint</td><td>vàrmint</td><td>n. any usually predatory wild animal considered undesirable</td></tr>
 <tr><td>variable</td><td>vāriåble</td><td>vari-able</td><td>vāri-åble</td><td>n. a quantity that may change in value<br>a. able to be changed or adapted</td></tr>
 <tr><td>varietal</td><td>vārīe̊tål</td><td>variet-al</td><td>vārīe̊t-ål</td><td>n. a wine made principally from one grape and carrying the name of that grape<br>a. of or relating to a biological variety</td></tr>
 <tr><td>various</td><td>vārio̊us</td><td>vari-ous</td><td>vāri-o̊us</td><td>a. of different kinds; diverse</td></tr>
@@ -243,45 +241,45 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>variance</td><td>vāriånce</td><td>var-i-ance</td><td>vār-i-ånce</td><td>n. the fact or quality of being different or inconsistent</td></tr>
 <tr><td>variant</td><td>vāriånt</td><td>var-i-ant</td><td>vār-i-ånt</td><td>a. differing from a standard or type<br>n. a form or version that differs from others</td></tr>
 <tr><td>variate</td><td>vāriāte</td><td>var-i-ate</td><td>vār-i-āte</td><td>n. a variable quantity that is random</td></tr>
-<tr><td>variegated</td><td>vāriegātėd</td><td>varieg-at-ed</td><td>vārieg-āt-ėd</td><td>a. having a variety of colors</td></tr>
 <tr><td>varicolored</td><td>varicôlo̊r𝕖d</td><td>vari-color-ed</td><td>vari-côlo̊r-𝕖d</td><td>a. of various colors</td></tr>
 <tr><td>varied</td><td>vāri𝕖d</td><td>var-i-ed</td><td>vār-i-𝕖d</td><td>a. showing or consisting of many different kinds</td></tr>
 <tr><td>variability</td><td>vāriåbilitẏ</td><td>vari-abil-ity</td><td>vāri-åbil-itẏ</td><td>n. the quality of being subject to variation</td></tr>
 <tr><td>variation</td><td>vāriātio̊n</td><td>vari-at-ion</td><td>vāri-āt-io̊n</td><td>n. an instance of change; the rate or magnitude of change<br>n. an activity that varies from a norm or standard<br>n. something a little different from others of the same type</td></tr>
-<tr><td>variegation</td><td>vāriegātio̊n</td><td>varieg-at-ion</td><td>vārieg-āt-io̊n</td><td>n. variability in coloration</td></tr>
-<tr><td>varsity</td><td>vàrsitẏ</td><td>var-s-ity</td><td>vàr-s-itẏ</td><td>n. the main team representing a university or school</td></tr>
 <tr><td>varying</td><td>vārẏing</td><td>var-y-ing</td><td>vār-ẏ-ing</td><td>a. marked by diversity or difference</td></tr>
 <tr><td>variably</td><td>vāriåblẏ</td><td>vari-ab-ly</td><td>vāri-åb-lẏ</td><td>adv. with variation; in a variable manner</td></tr>
 <tr><td>variously</td><td>vārio̊uslẏ</td><td>vari-ous-ly</td><td>vāri-o̊us-lẏ</td><td>adv. in diverse ways</td></tr>
 <tr><td>variety</td><td>vårīe̊tẏ</td><td>vari-e-ty</td><td>vårī-e̊-tẏ</td><td>n. the quality of being diverse<br>n. a particular type of something</td></tr>
+<tr><td>variegated</td><td>vāriegātėd</td><td>vari-eg-at-ed</td><td>vāri-eg-āt-ėd</td><td>a. having a variety of colors</td></tr>
+<tr><td>variegation</td><td>vāriegātio̊n</td><td>vari-eg-at-ion</td><td>vāri-eg-āt-io̊n</td><td>n. variability in coloration</td></tr>
 <tr><td>varieties</td><td>vårīe̊ti𝕖ṡ</td><td>vari-e-t-ies</td><td>vårī-e̊-t-i𝕖ṡ</td><td></td></tr>
 <tr><td>bivariate</td><td>bīvāriāte</td><td>bi-var-i-ate</td><td>bī-vār-i-āte</td><td>a. having two variables</td></tr>
 <tr><td>covariance</td><td>covāriånce</td><td>co-var-i-ance</td><td>co-vār-i-ånce</td><td>n. the mean value of the product of deviations of two variates from their respective means</td></tr>
 <tr><td>covariate</td><td>co̊vāriāte</td><td>co-var-i-ate</td><td>co̊-vār-i-āte</td><td>n. a variable that is possibly predictive of the outcome under study</td></tr>
-<tr><td>covariation</td><td>covāriātio̊n</td><td>co-var-i-at-ion</td><td>co-vār-i-āt-io̊n</td><td>n. correlated variation between two or more variables</td></tr>
+<tr><td>covariation</td><td>covāriātio̊n</td><td>co-vari-at-ion</td><td>co-vāri-āt-io̊n</td><td>n. correlated variation between two or more variables</td></tr>
 <tr><td>divaricate</td><td>dīvaricāte</td><td>di-var-ic-ate</td><td>dī-var-ic-āte</td><td>v. to divide into two branches</td></tr>
 <tr><td>invariable</td><td>invāriåble</td><td>in-vari-able</td><td>in-vāri-åble</td><td>a. not liable to or capable of change</td></tr>
 <tr><td>invariance</td><td>invāriånce</td><td>in-vari-ance</td><td>in-vāri-ånce</td><td>n. a property of a quantity that remains unchanged under a given transformation</td></tr>
 <tr><td>invariant</td><td>invāriånt</td><td>in-vari-ant</td><td>in-vāri-ånt</td><td>n. a feature that remains unchanged when a particular transformation is applied</td></tr>
 <tr><td>invariably</td><td>invāriåblẏ</td><td>in-vari-ab-ly</td><td>in-vāri-åb-lẏ</td><td>adv. in every case; always</td></tr>
 <tr><td>multivariate</td><td>mûltivāriāte</td><td>multi-var-i-ate</td><td>mûlti-vār-i-āte</td><td>a. pertaining to any procedure involving two or more variables</td></tr>
-<tr><td>prevaricate</td><td>prėvaricāte</td><td>pre-varic-ate</td><td>prė-varic-āte</td><td>v be deliberately ambiguous or unclear in order to mislead or withhold information</td></tr>
-<tr><td>prevarication</td><td>prėvaricātio̊n</td><td>pre-varic-at-ion</td><td>prė-varic-āt-io̊n</td><td>n. a statement that deviates from or perverts the truth<br>n. the deliberate act of deviating from the truth</td></tr>
+<tr><td>prevaricate</td><td>prėvaricāte</td><td>pre-var-ic-ate</td><td>prė-var-ic-āte</td><td>v be deliberately ambiguous or unclear in order to mislead or withhold information</td></tr>
+<tr><td>prevarication</td><td>prėvaricātio̊n</td><td>pre-var-ic-at-ion</td><td>prė-var-ic-āt-io̊n</td><td>n. a statement that deviates from or perverts the truth<br>n. the deliberate act of deviating from the truth</td></tr>
 <tr><td>unvarying</td><td>ûnvārẏing</td><td>un-var-y-ing</td><td>ûn-vār-ẏ-ing</td><td>a. always the same; unchanging</td></tr>
 <tr><td>cultivar</td><td>cûltivàr</td><td>cult-i-var</td><td>cûlt-i-vàr</td><td>n. a variety of a plant developed from a natural species and maintained under cultivation</td></tr>
-<tr><td>varicella</td><td>varicellå</td><td>varicella</td><td>varicellå</td><td>n. an acute contagious disease caused by varicella zoster virus with a vesicular rash</td></tr>
 <tr><td>varicose</td><td>varicōse</td><td>varic-ose</td><td>varic-ōse</td><td>a. abnormally swollen or knotty</td></tr>
+<tr><td>varicella</td><td>varicellå</td><td>varicella</td><td>varicellå</td><td>n. an acute contagious disease caused by varicella zoster virus with a vesicular rash</td></tr>
 <tr><td>aardvark</td><td>àardvàrk</td><td>aard-vark</td><td>àard-vàrk</td><td>n. a nocturnal African mammal that feeds on termites</td></tr>
-<tr><td>varnish</td><td>vàrnish</td><td>varnish</td><td>vàrnish</td><td>n. a coating that provides a hard, lustrous, transparent finish to a surface<br>v. cover with varnish</td></tr>
-<tr><td>varnished</td><td>vàrnish𝕖ḋ</td><td>varnish-ed</td><td>vàrnish-𝕖ḋ</td><td>v. covered with a coating of varnish<br>a. having a surface coating</td></tr>
-<tr><td>unvarnished</td><td>ûnvàrnish𝕖ḋ</td><td>un-varnish-ed</td><td>ûn-vàrnish-𝕖ḋ</td><td>a. not having a coating of stain or varnish<br>a. free from any effort to soften or disguise</td></tr>
+<tr><td>varmint</td><td>vàrmint</td><td>varmint</td><td>vàrmint</td><td>n. any usually predatory wild animal considered undesirable</td></tr>
+<tr><td>varnish</td><td>vàrnish</td><td>varn-ish</td><td>vàrn-ish</td><td>n. a coating that provides a hard, lustrous, transparent finish to a surface<br>v. cover with varnish</td></tr>
+<tr><td>varnished</td><td>vàrnish𝕖ḋ</td><td>varn-ish-ed</td><td>vàrn-ish-𝕖ḋ</td><td>v. covered with a coating of varnish<br>a. having a surface coating</td></tr>
+<tr><td>unvarnished</td><td>ûnvàrnish𝕖ḋ</td><td>un-varn-ish-ed</td><td>ûn-vàrn-ish-𝕖ḋ</td><td>a. not having a coating of stain or varnish<br>a. free from any effort to soften or disguise</td></tr>
 <tr><td>varve</td><td>vàrve</td><td>varve</td><td>vàrve</td><td>n. a pair of thin sedimentary layers</td></tr>
 <tr><td>vas</td><td>vas</td><td>vas</td><td>vas</td><td>n. a tube in which a body fluid circulates</td></tr>
 <tr><td>vase</td><td>vāse</td><td>vase</td><td>vāse</td><td>n. an open container used for holding flowers</td></tr>
 <tr><td>vases</td><td>vàsėṡ</td><td>vase-s</td><td>vàsė-ṡ</td><td></td></tr>
 <tr><td>vasectomy</td><td>vasecto̊mẏ</td><td>vas-ec-tom-y</td><td>vas-ec-to̊m-ẏ</td><td>n. surgical removal of the vas deferens as a means of sterilization</td></tr>
-<tr><td>vasodilation</td><td>vaso̊dilātio̊n</td><td>vas-o-dil-at-ion</td><td>vas-o̊-dil-āt-io̊n</td><td>n. dilation of blood vessels (especially the arteries)</td></tr>
 <tr><td>avascular</td><td>åvascūlår</td><td>a-vas-cul-ar</td><td>å-vas-cūl-år</td><td>a. without blood vessels</td></tr>
+<tr><td>evasion</td><td>ėvāsio̊n</td><td>e-vas-ion</td><td>ė-vās-io̊n</td><td>n. the act of avoiding or escaping</td></tr>
 <tr><td>evasive</td><td>ėvāsive</td><td>e-vas-ive</td><td>ė-vās-ive</td><td>a. deliberately vague or ambiguous<br>a. avoiding or escaping from difficulty or danger</td></tr>
 <tr><td>evasively</td><td>ėvāsiv𝕖lẏ</td><td>e-vas-ive-ly</td><td>ė-vās-iv𝕖-lẏ</td><td>adv. with evasion; in an evasive manner</td></tr>
 <tr><td>evasiveness</td><td>ėvāsiv𝕖nėss</td><td>e-vas-ive-ness</td><td>ė-vās-iv𝕖-nėss</td><td>n. intentionally vague or ambiguous</td></tr>
@@ -293,14 +291,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>pervasively</td><td>pe̊rvāsiv𝕖lẏ</td><td>per-vas-ive-ly</td><td>pe̊r-vās-iv𝕖-lẏ</td><td>adv. in a pervasive manner</td></tr>
 <tr><td>pervasiveness</td><td>pe̊rvāsiv𝕖nėss</td><td>per-vas-ive-ness</td><td>pe̊r-vās-iv𝕖-nėss</td><td>n. the quality of filling or spreading throughout</td></tr>
 <tr><td>noninvasive</td><td>noninvāsive</td><td>non-in-vas-ive</td><td>non-in-vās-ive</td><td>a. not involving puncturing the skin or entering a body cavity</td></tr>
-<tr><td>vascular</td><td>vascūlår</td><td>vascular</td><td>vascūlår</td><td>a. of or relating to vessels that conduct and circulate fluids</td></tr>
+<tr><td>vascular</td><td>vascūlår</td><td>vascul-ar</td><td>vascūl-år</td><td>a. of or relating to vessels that conduct and circulate fluids</td></tr>
 <tr><td>vasculitis</td><td>vascūlītis</td><td>vascul-itis</td><td>vascūl-ītis</td><td>n. inflammation of a blood vessel</td></tr>
 <tr><td>vascularity</td><td>vascūlaritẏ</td><td>vascul-ar-ity</td><td>vascūl-ar-itẏ</td><td>n. the quality of being vascular</td></tr>
 <tr><td>vasculature</td><td>vascūlåtůre</td><td>vascul-at-ure</td><td>vascūl-åt-ůre</td><td>n. the arrangement of blood vessels in the body</td></tr>
 <tr><td>intravascular</td><td>intråvascūlår</td><td>intra-vascul-ar</td><td>intrå-vascūl-år</td><td>a. situated or occurring within a blood vessel</td></tr>
 <tr><td>microvascular</td><td>mīcrōvascūlår</td><td>micro-vascul-ar</td><td>mīcrō-vascūl-år</td><td>a. relating to very small blood vessels</td></tr>
 <tr><td>cerebrovascular</td><td>ce̊rēbro̊vascūlår</td><td>cerebr-o-vascul-ar</td><td>ce̊rēbr-o̊-vascūl-år</td><td>a. of or relating to the brain and the blood vessels that supply it</td></tr>
-<tr><td>neurovascular</td><td>neūro̊vascūlår</td><td>neur-o-vascular</td><td>neūr-o̊-vascūlår</td><td>a. relating to or affecting both nerves and blood vessels</td></tr>
+<tr><td>neurovascular</td><td>neūro̊vascūlår</td><td>neur-o-vascul-ar</td><td>neūr-o̊-vascūl-år</td><td>a. relating to or affecting both nerves and blood vessels</td></tr>
 <tr><td>vassal</td><td>vassål</td><td>vass-al</td><td>vass-ål</td><td>n. a person holding a fief; a person who owes allegiance and service to a feudal lord</td></tr>
 <tr><td>vast</td><td>vàst</td><td>vast</td><td>vàst</td><td>a. of very great size or extent</td></tr>
 <tr><td>vastly</td><td>vàstlẏ</td><td>vast-ly</td><td>vàst-lẏ</td><td>adv. to an exceedingly great extent or degree</td></tr>
@@ -330,7 +328,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>revealed</td><td>rėvēal𝕖d</td><td>re-veal-ed</td><td>rė-vēal-𝕖d</td><td>v. past tense and past participle of reveal</td></tr>
 <tr><td>revealing</td><td>rėvēaling</td><td>re-veal-ing</td><td>rė-vēal-ing</td><td>a. making known something that was previously secret</td></tr>
 <tr><td>reveals</td><td>rėvēalṡ</td><td>re-veal-s</td><td>rė-vēal-ṡ</td><td></td></tr>
+<tr><td>revelation</td><td>revėlātio̊n</td><td>re-vel-at-ion</td><td>re-vėl-āt-io̊n</td><td>n. a surprising and previously unknown fact</td></tr>
 <tr><td>revealingly</td><td>rėvēalinglẏ</td><td>re-veal-ing-ly</td><td>rė-vēal-ing-lẏ</td><td>adv. in a revealing manner</td></tr>
+<tr><td>revelatory</td><td>revėlåto̊rẏ</td><td>re-vel-at-ory</td><td>re-vėl-åt-o̊rẏ</td><td>a. pointing out or revealing clearly</td></tr>
+<tr><td>revelational</td><td>revėlātio̊nål</td><td>re-vel-at-ion-al</td><td>re-vėl-āt-io̊n-ål</td><td>a. of or relating to a revelation</td></tr>
 <tr><td>unrevealed</td><td>ûnrėvēal𝕖d</td><td>un-re-veal-ed</td><td>ûn-rė-vēal-𝕖d</td><td>a. not made known</td></tr>
 <tr><td>unrevealing</td><td>ûnrėvēaling</td><td>un-re-veal-ing</td><td>ûn-rė-vēal-ing</td><td>a. not revealing or disclosing anything</td></tr>
 <tr><td>vector</td><td>vecto̊r</td><td>vect-or</td><td>vect-o̊r</td><td>n. a quantity having direction as well as magnitude<br>n. an organism that transmits a disease</td></tr>
@@ -338,15 +339,16 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>convective</td><td>co̊nvective</td><td>con-vect-ive</td><td>co̊n-vect-ive</td><td>a. relating to convection</td></tr>
 <tr><td>invective</td><td>invective</td><td>in-vect-ive</td><td>in-vect-ive</td><td>n. abusive language used to express blame or bitter ill will</td></tr>
 <tr><td>vedic</td><td>vedic</td><td>ved-ic</td><td>ved-ic</td><td>a. relating to the Vedas or the ancient Hindu scriptures</td></tr>
+<tr><td>ayurvedic</td><td>aȳůrvèdic</td><td>ayur-ved-ic</td><td>aȳůr-vèd-ic</td><td>a. relating to Ayurveda, a traditional Indian system of medicine</td></tr>
 <tr><td>vee</td><td>vēe</td><td>vee</td><td>vēe</td><td>n. something shaped like the letter V</td></tr>
 <tr><td>veep</td><td>vēep</td><td>veep</td><td>vēep</td><td>n. informal term for vice president</td></tr>
 <tr><td>veer</td><td>vēer</td><td>veer</td><td>vēer</td><td>v. shift to a clockwise direction</td></tr>
 <tr><td>veg</td><td>veg</td><td>veg</td><td>veg</td><td>n. (informal) a vegetable</td></tr>
-<tr><td>veggie</td><td>veggie</td><td>veggie</td><td>veggie</td><td>n. a vegetarian<br>n. a vegetable</td></tr>
 <tr><td>vegan</td><td>vēgån</td><td>veg-an</td><td>vēg-ån</td><td>n. a strict vegetarian who eats no animal products</td></tr>
 <tr><td>vegetable</td><td>vegėtåble</td><td>veget-able</td><td>vegėt-åble</td><td>n. a plant cultivated for food<br>n. the edible part of such a plant</td></tr>
 <tr><td>vegetal</td><td>vegetål</td><td>veget-al</td><td>veget-ål</td><td>a. composed of or relating to plants or vegetation</td></tr>
 <tr><td>vegetate</td><td>vegėtāte</td><td>veget-ate</td><td>vegėt-āte</td><td>v. lead a passive existence without using one&#x27;s body or mind</td></tr>
+<tr><td>veggie</td><td>veggie</td><td>vegg-ie</td><td>vegg-ie</td><td>n. a vegetarian<br>n. a vegetable</td></tr>
 <tr><td>vegetated</td><td>vegėtātėd</td><td>veget-at-ed</td><td>vegėt-āt-ėd</td><td>v. lead a passive existence without using one&#x27;s body or mind<br>v. establish vegetation on</td></tr>
 <tr><td>vegetarian</td><td>vegėtāriån</td><td>veget-ar-ian</td><td>vegėt-ār-iån</td><td>n. a person who does not eat meat</td></tr>
 <tr><td>vegetation</td><td>vegėtātio̊n</td><td>veget-at-ion</td><td>vegėt-āt-io̊n</td><td>n. plants in general; the plant life of a region</td></tr>
@@ -360,8 +362,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>vehicular</td><td>vehicūlår</td><td>veh-ic-ul-ar</td><td>veh-ic-ūl-år</td><td>a. of or relating to or intended for (motor) vehicles</td></tr>
 <tr><td>vehicles</td><td>vēhicl𝕖ṡ</td><td>veh-ic-le-s</td><td>vēh-ic-l𝕖-ṡ</td><td></td></tr>
 <tr><td>vehemence</td><td>vē𝕙e̊me̊nce</td><td>vehem-ence</td><td>vē𝕙e̊m-e̊nce</td><td>n. intensity or forcefulness of expression</td></tr>
-<tr><td>vehement</td><td>vē𝕙e̊me̊nt</td><td>vehe-ment</td><td>vē𝕙e̊-me̊nt</td><td>a. characterized by great force or energy</td></tr>
-<tr><td>vehemently</td><td>vē𝕙e̊me̊ntlẏ</td><td>vehe-ment-ly</td><td>vē𝕙e̊-me̊nt-lẏ</td><td>adv. in a vehement manner</td></tr>
+<tr><td>vehement</td><td>vē𝕙e̊me̊nt</td><td>vehem-ent</td><td>vē𝕙e̊m-e̊nt</td><td>a. characterized by great force or energy</td></tr>
+<tr><td>vehemently</td><td>vē𝕙e̊me̊ntlẏ</td><td>vehem-ent-ly</td><td>vē𝕙e̊m-e̊nt-lẏ</td><td>adv. in a vehement manner</td></tr>
 <tr><td>inveigh</td><td>invèi𝕘𝕙</td><td>in-veigh</td><td>in-vèi𝕘𝕙</td><td>vi. complain bitterly<br>vi. speak against in an impassioned manner</td></tr>
 <tr><td>veil</td><td>vèil</td><td>veil</td><td>vèil</td><td>n. a piece of cloth worn over the head and face<br>v. to conceal or cover</td></tr>
 <tr><td>veiled</td><td>vèil𝕖d</td><td>veil-ed</td><td>vèil-𝕖d</td><td>a. hidden or obscured as if by a veil<br>a. not openly expressed</td></tr>
@@ -379,9 +381,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>reveler</td><td>reve̊le̊r</td><td>re-vel-er</td><td>re-ve̊l-e̊r</td><td>n. a celebrant who shares in a noisy party</td></tr>
 <tr><td>reveller</td><td>reve̊lle̊r</td><td>re-vell-er</td><td>re-ve̊ll-e̊r</td><td>n. a celebrant who shares in a noisy party</td></tr>
 <tr><td>revelry</td><td>reve̊lrẏ</td><td>re-vel-ry</td><td>re-ve̊l-rẏ</td><td>n. unrestrained merrymaking</td></tr>
-<tr><td>revelation</td><td>revėlātio̊n</td><td>re-vel-at-ion</td><td>re-vėl-āt-io̊n</td><td>n. a surprising and previously unknown fact</td></tr>
-<tr><td>revelatory</td><td>revėlåto̊rẏ</td><td>re-vel-at-ory</td><td>re-vėl-åt-o̊rẏ</td><td>a. pointing out or revealing clearly</td></tr>
-<tr><td>revelational</td><td>revėlātio̊nål</td><td>re-vel-at-ion-al</td><td>re-vėl-āt-io̊n-ål</td><td>a. of or relating to a revelation</td></tr>
 <tr><td>velcro</td><td>velcrō</td><td>velcro</td><td>velcrō</td><td>n. nylon fabric used as a fastening<br>v. fasten with Velcro</td></tr>
 <tr><td>veld</td><td>veld</td><td>veld</td><td>veld</td><td>n. elevated open grassland in southern Africa</td></tr>
 <tr><td>veldt</td><td>vel𝕕t</td><td>veldt</td><td>vel𝕕t</td><td>n elevated open grassland in southern Africa</td></tr>
@@ -411,61 +410,62 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>underdevelopment</td><td>ûnde̊rdėvelo̊pme̊nt</td><td>under-de-velop-ment</td><td>ûnde̊r-dė-velo̊p-me̊nt</td><td>n. state of inadequate development</td></tr>
 <tr><td>velour</td><td>veloùr</td><td>velour</td><td>veloùr</td><td>n. heavy fabric that resembles velvet</td></tr>
 <tr><td>velvet</td><td>velvėt</td><td>velv-et</td><td>velv-ėt</td><td>n. a soft, thick fabric with a smooth surface</td></tr>
-<tr><td>velveteen</td><td>velvėtēen</td><td>velvet-een</td><td>velvėt-ēen</td><td>n. a usually cotton fabric with a short pile imitating velvet</td></tr>
+<tr><td>velveteen</td><td>velvėtēen</td><td>velv-et-een</td><td>velv-ėt-ēen</td><td>n. a usually cotton fabric with a short pile imitating velvet</td></tr>
 <tr><td>velvety</td><td>velvėtẏ</td><td>velv-et-y</td><td>velv-ėt-ẏ</td><td>a. smooth and soft to sight or hearing or touch or taste<br>a. resembling velvet in having a smooth soft surface</td></tr>
+<tr><td>venue</td><td>venūe</td><td>venue</td><td>venūe</td><td>n. the place where an event or meeting happens</td></tr>
 <tr><td>Venus</td><td>Vēnůs</td><td>Venus</td><td>Vēnůs</td><td>n. the second planet from the sun; goddess of love</td></tr>
+<tr><td>vena</td><td>vēnå</td><td>ven-a</td><td>vēn-å</td><td>n. a blood vessel that carries blood toward the heart</td></tr>
 <tr><td>venal</td><td>vēnål</td><td>ven-al</td><td>vēn-ål</td><td>a. capable of being corrupted</td></tr>
-<tr><td>venereal</td><td>venērėål</td><td>venere-al</td><td>venērė-ål</td><td>a. of or relating to sexual intercourse or sexually transmitted diseases</td></tr>
+<tr><td>venusian</td><td>vėnūṡiån</td><td>venus-ian</td><td>vėnūṡ-iån</td><td>a. of or relating to the planet Venus</td></tr>
 <tr><td>venous</td><td>vēno̊us</td><td>ven-ous</td><td>vēn-o̊us</td><td>a. of or relating to the veins</td></tr>
 <tr><td>venial</td><td>vēniål</td><td>ven-i-al</td><td>vēn-i-ål</td><td>a. easily excused or forgiven<br>a. warranting only temporal punishment</td></tr>
 <tr><td>venality</td><td>venalitẏ</td><td>ven-al-ity</td><td>ven-al-itẏ</td><td>n. prostitution of talents or offices or services for reward</td></tr>
+<tr><td>venereal</td><td>venērėål</td><td>ven-er-e-al</td><td>ven-ēr-ė-ål</td><td>a. of or relating to sexual intercourse or sexually transmitted diseases</td></tr>
 <tr><td>avenue</td><td>ave̊nūe</td><td>a-venue</td><td>a-ve̊nūe</td><td>n. a wide street, often with trees<br>n. a way of approaching something</td></tr>
 <tr><td>avenues</td><td>ave̊nū𝕖ṡ</td><td>a-venue-s</td><td>a-ve̊nū𝕖-ṡ</td><td></td></tr>
+<tr><td>contravene</td><td>contråvēne</td><td>contra-vene</td><td>contrå-vēne</td><td>v. go against, as of rules and laws</td></tr>
 <tr><td>convene</td><td>co̊nvēne</td><td>con-vene</td><td>co̊n-vēne</td><td>v. meet formally</td></tr>
 <tr><td>convener</td><td>co̊nvēne̊r</td><td>con-ven-er</td><td>co̊n-vēn-e̊r</td><td>n. the member of a group whose duty it is to convene meetings</td></tr>
 <tr><td>convenience</td><td>co̊nvēnie̊nce</td><td>con-veni-ence</td><td>co̊n-vēni-e̊nce</td><td>n. the state of being able to proceed with something with little effort or difficulty<br>n. a thing that contributes to an easy and efficient way of life</td></tr>
 <tr><td>convenient</td><td>co̊nvēnie̊nt</td><td>con-veni-ent</td><td>co̊n-vēni-e̊nt</td><td>a. fitting in well with a person&#x27;s needs or plans</td></tr>
+<tr><td>contravention</td><td>contråventio̊n</td><td>contra-vent-ion</td><td>contrå-vent-io̊n</td><td>n coming into conflict with</td></tr>
 <tr><td>convening</td><td>co̊nvēning</td><td>con-ven-ing</td><td>co̊n-vēn-ing</td><td>v. call together or meet formally</td></tr>
 <tr><td>conveniently</td><td>co̊nvēnie̊ntlẏ</td><td>con-veni-ent-ly</td><td>co̊n-vēni-e̊nt-lẏ</td><td>adv. in a convenient manner</td></tr>
 <tr><td>conveniences</td><td>co̊nvēnie̊ncėṡ</td><td>con-veni-ence-s</td><td>co̊n-vēni-e̊ncė-ṡ</td><td></td></tr>
 <tr><td>intervene</td><td>inte̊rvēne</td><td>inter-vene</td><td>inte̊r-vēne</td><td>v. to come between other things or events<br>v. to become involved in a situation to alter or prevent something</td></tr>
 <tr><td>intervener</td><td>inte̊rvēne̊r</td><td>inter-ven-er</td><td>inte̊r-vēn-e̊r</td><td>n. one who intervenes</td></tr>
 <tr><td>intervening</td><td>inte̊rvēning</td><td>inter-ven-ing</td><td>inte̊r-vēn-ing</td><td>a. occurring or falling between events or points in time</td></tr>
+<tr><td>intervention</td><td>inte̊rventio̊n</td><td>inter-vent-ion</td><td>inte̊r-vent-io̊n</td><td>n. the action of becoming involved in a situation to improve or prevent it</td></tr>
 <tr><td>intervenor</td><td>inte̊rvēno̊r</td><td>inter-ven-or</td><td>inte̊r-vēn-o̊r</td><td>n. (law) a party who interposes in a pending proceeding</td></tr>
 <tr><td>intravenous</td><td>intråvēno̊us</td><td>intra-ven-ous</td><td>intrå-vēn-o̊us</td><td>a. within or by means of a vein</td></tr>
-<tr><td>intervention</td><td>inte̊rventio̊n</td><td>inter-ven-tion</td><td>inte̊r-ven-tio̊n</td><td>n. the action of becoming involved in a situation to improve or prevent it</td></tr>
-<tr><td>interventional</td><td>inte̊rventio̊nål</td><td>inter-ven-tion-al</td><td>inte̊r-ven-tio̊n-ål</td><td>a. relating to or involving medical intervention</td></tr>
-<tr><td>interventionism</td><td>inte̊rventio̊niṡm</td><td>inter-ven-tion-ism</td><td>inte̊r-ven-tio̊n-iṡm</td><td>n. the policy of intervening in the affairs of another country</td></tr>
-<tr><td>interventionist</td><td>inte̊rventio̊nist</td><td>inter-ven-tion-ist</td><td>inte̊r-ven-tio̊n-ist</td><td>n. an advocate of intervention<br>a. favoring intervention</td></tr>
+<tr><td>interventional</td><td>inte̊rventio̊nål</td><td>inter-vent-ion-al</td><td>inte̊r-vent-io̊n-ål</td><td>a. relating to or involving medical intervention</td></tr>
+<tr><td>interventionism</td><td>inte̊rventio̊niṡm</td><td>inter-vent-ion-ism</td><td>inte̊r-vent-io̊n-iṡm</td><td>n. the policy of intervening in the affairs of another country</td></tr>
+<tr><td>interventionist</td><td>inte̊rventio̊nist</td><td>inter-vent-ion-ist</td><td>inte̊r-vent-io̊n-ist</td><td>n. an advocate of intervention<br>a. favoring intervention</td></tr>
 <tr><td>intravenously</td><td>intråvēno̊uslẏ</td><td>intra-ven-ous-ly</td><td>intrå-vēn-o̊us-lẏ</td><td>adv. in an intravenous manner</td></tr>
-<tr><td>interventions</td><td>inte̊rventio̊nṡ</td><td>inter-ven-tion-s</td><td>inte̊r-ven-tio̊n-ṡ</td><td></td></tr>
+<tr><td>interventions</td><td>inte̊rventio̊nṡ</td><td>inter-vent-ion-s</td><td>inte̊r-vent-io̊n-ṡ</td><td></td></tr>
+<tr><td>parvenu</td><td>pàrve̊nū</td><td>par-venu</td><td>pàr-ve̊nū</td><td>n. a person of obscure origin who has gained wealth or influence<br>a. of or characteristic of a parvenu</td></tr>
 <tr><td>provenance</td><td>prove̊nånce</td><td>pro-ven-ance</td><td>pro-ve̊n-ånce</td><td>n where something originated or was nurtured in its early existence</td></tr>
 <tr><td>provenience</td><td>pro̊vēnie̊nce</td><td>pro-veni-ence</td><td>pro̊-vēni-e̊nce</td><td>n where something originated or was nurtured in its early existence</td></tr>
 <tr><td>revenue</td><td>revėnūe</td><td>re-venue</td><td>re-vėnūe</td><td>n. the total income produced by a given source<br>n. the government&#x27;s income from taxes</td></tr>
 <tr><td>revenant</td><td>reve̊nånt</td><td>re-ven-ant</td><td>re-ve̊n-ånt</td><td>n. a person who returns after a lengthy absence<br>n. someone who has returned from the dead<br>a. of or relating to or typical of a revenant</td></tr>
-<tr><td>subvention</td><td>sůbventio̊n</td><td>sub-ven-tion</td><td>sůb-ven-tio̊n</td><td>n. grant of financial aid as from a government to an educational institution</td></tr>
-<tr><td>contravene</td><td>contråvēne</td><td>con-tra-vene</td><td>con-trå-vēne</td><td>v. go against, as of rules and laws</td></tr>
-<tr><td>contravention</td><td>contråventio̊n</td><td>con-tra-vent-ion</td><td>con-trå-vent-io̊n</td><td>n coming into conflict with</td></tr>
+<tr><td>subvention</td><td>sůbventio̊n</td><td>sub-vent-ion</td><td>sůb-vent-io̊n</td><td>n. grant of financial aid as from a government to an educational institution</td></tr>
 <tr><td>inconvenience</td><td>inco̊nvēnie̊nce</td><td>in-con-veni-ence</td><td>in-co̊n-vēni-e̊nce</td><td>n. a state of discomfort or trouble<br>v. to cause trouble or difficulty to someone</td></tr>
 <tr><td>inconvenient</td><td>inco̊nvēnie̊nt</td><td>in-con-veni-ent</td><td>in-co̊n-vēni-e̊nt</td><td>a. not suited to your comfort, purpose or needs</td></tr>
 <tr><td>inconveniently</td><td>inco̊nvēnie̊ntlẏ</td><td>in-con-veni-ent-ly</td><td>in-co̊n-vēni-e̊nt-lẏ</td><td>adv. in an inconvenient manner</td></tr>
 <tr><td>reconvene</td><td>rēco̊nvēne</td><td>re-con-vene</td><td>rē-co̊n-vēne</td><td>v. meet again</td></tr>
-<tr><td>vena</td><td>vēnå</td><td>vena</td><td>vēnå</td><td>n. a blood vessel that carries blood toward the heart</td></tr>
 <tr><td>provencal</td><td>prōve̊ncàl</td><td>pro-venc-al</td><td>prō-ve̊nc-àl</td><td>a. of or relating to Provence or its people or language or culture<br>n. a native or inhabitant of Provence</td></tr>
 <tr><td>vend</td><td>vend</td><td>vend</td><td>vend</td><td>v. to sell or offer for sale</td></tr>
-<tr><td>vendetta</td><td>vendettå</td><td>vendetta</td><td>vendettå</td><td>n. a feud in which members of opposing parties murder each other</td></tr>
 <tr><td>vender</td><td>vende̊r</td><td>vend-er</td><td>vend-e̊r</td><td>n. someone who promotes or exchanges goods or services for money</td></tr>
 <tr><td>vending</td><td>vending</td><td>vend-ing</td><td>vend-ing</td><td>n. the act of selling goods</td></tr>
 <tr><td>vendor</td><td>vendo̊r</td><td>vend-or</td><td>vend-o̊r</td><td>n. someone who sells goods or services</td></tr>
-<tr><td>provender</td><td>prove̊nde̊r</td><td>pro-vend-er</td><td>pro-ve̊nd-e̊r</td><td>n. food for domestic livestock</td></tr>
-<tr><td>venetian</td><td>vėnētiån</td><td>venetian</td><td>vėnētiån</td><td>a. of or relating to Venice<br>n. a native or inhabitant of Venice</td></tr>
-<tr><td>venezuelan</td><td>venėzuèlån</td><td>venezuelan</td><td>venėzuèlån</td><td>n. a native or inhabitant of Venezuela<br>a. of or relating to Venezuela</td></tr>
+<tr><td>vendetta</td><td>vendettå</td><td>vend-ett-a</td><td>vend-ett-å</td><td>n. a feud in which members of opposing parties murder each other</td></tr>
 <tr><td>veneer</td><td>venēer</td><td>veneer</td><td>venēer</td><td>n. a thin layer of superior wood glued to a base of inferior wood<br>v. cover with veneer</td></tr>
 <tr><td>veneered</td><td>venēer𝕖d</td><td>veneer-ed</td><td>venēer-𝕖d</td><td>v. cover with veneer</td></tr>
 <tr><td>venerable</td><td>vene̊råble</td><td>vener-able</td><td>vene̊r-åble</td><td>a. accorded a great deal of respect, especially because of age or wisdom</td></tr>
 <tr><td>venerate</td><td>vene̊rāte</td><td>vener-ate</td><td>vene̊r-āte</td><td>v. regard with feelings of respect and reverence</td></tr>
 <tr><td>venerated</td><td>vene̊rātėd</td><td>vener-at-ed</td><td>vene̊r-āt-ėd</td><td>a. regarded with feelings of respect and reverence</td></tr>
 <tr><td>veneration</td><td>vene̊rātio̊n</td><td>vener-at-ion</td><td>vene̊r-āt-io̊n</td><td>n. a feeling of profound respect for someone or something</td></tr>
+<tr><td>venezuelan</td><td>venėzuèlån</td><td>venezuel-an</td><td>venėzuèl-ån</td><td>n. a native or inhabitant of Venezuela<br>a. of or relating to Venezuela</td></tr>
 <tr><td>vengeance</td><td>veng𝕖ånce</td><td>venge-ance</td><td>veng𝕖-ånce</td><td>n. the act of taking revenge</td></tr>
 <tr><td>vengeful</td><td>veng𝕖fůl</td><td>venge-ful</td><td>veng𝕖-fůl</td><td>a. disposed to seek revenge</td></tr>
 <tr><td>vengefully</td><td>veng𝕖fůllẏ</td><td>venge-ful-ly</td><td>veng𝕖-fůl-lẏ</td><td>adv. in a vindictive, revengeful manner</td></tr>
@@ -476,14 +476,15 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>revenge</td><td>rėvenge</td><td>re-venge</td><td>rė-venge</td><td>n. the action of inflicting harm in return for an injury or wrong<br>v. to take revenge for a wrong</td></tr>
 <tr><td>revengeful</td><td>rėveng𝕖fůl</td><td>re-venge-ful</td><td>rė-veng𝕖-fůl</td><td>a. disposed to seek revenge</td></tr>
 <tr><td>revenges</td><td>rėvengėṡ</td><td>re-venge-s</td><td>rė-vengė-ṡ</td><td></td></tr>
-<tr><td>venison</td><td>veniso̊n</td><td>venison</td><td>veniso̊n</td><td>n. meat from a deer used as food</td></tr>
 <tr><td>Venice</td><td>Venice</td><td>Venice</td><td>Venice</td><td>n. a city in northeastern Italy</td></tr>
-<tr><td>antivenin</td><td>antivenin</td><td>anti-venin</td><td>anti-venin</td><td>n. an antitoxin that counteracts the effects of venom from a snake or insect bite</td></tr>
+<tr><td>venetian</td><td>vėnētiån</td><td>venet-ian</td><td>vėnēt-iån</td><td>a. of or relating to Venice<br>n. a native or inhabitant of Venice</td></tr>
+<tr><td>venison</td><td>veniso̊n</td><td>venis-on</td><td>venis-o̊n</td><td>n. meat from a deer used as food</td></tr>
 <tr><td>venom</td><td>veno̊m</td><td>venom</td><td>veno̊m</td><td>n. a poisonous substance secreted by animals such as snakes</td></tr>
 <tr><td>venenous</td><td>vene̊no̊us</td><td>venen-ous</td><td>vene̊n-o̊us</td><td>a. poisonous</td></tr>
 <tr><td>venomous</td><td>veno̊mo̊us</td><td>venom-ous</td><td>veno̊m-o̊us</td><td>a. producing venom; extremely poisonous</td></tr>
 <tr><td>venomously</td><td>veno̊mo̊uslẏ</td><td>venom-ous-ly</td><td>veno̊m-o̊us-lẏ</td><td>adv. in a very malevolent manner</td></tr>
 <tr><td>anti-venom</td><td></td><td>anti-venom</td><td></td><td>n. a medicine that counteracts venom or poison</td></tr>
+<tr><td>antivenin</td><td>antivenin</td><td>anti-venin</td><td>anti-venin</td><td>n. an antitoxin that counteracts the effects of venom from a snake or insect bite</td></tr>
 <tr><td>vent</td><td>vent</td><td>vent</td><td>vent</td><td>n. a hole for the escape of gas or air<br>v. give free expression to</td></tr>
 <tr><td>vented</td><td>ventėd</td><td>vent-ed</td><td>vent-ėd</td><td>a. supplied with a vent or vents for intake of air or discharge of gases</td></tr>
 <tr><td>venting</td><td>venting</td><td>vent-ing</td><td>vent-ing</td><td>n. the act of venting<br>v. give expression or utterance to</td></tr>
@@ -492,7 +493,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>ventilate</td><td>ventilāte</td><td>vent-il-ate</td><td>vent-il-āte</td><td>v. to expose to fresh air; to circulate air through</td></tr>
 <tr><td>venturing</td><td>ventůring</td><td>vent-ur-ing</td><td>vent-ůr-ing</td><td>v. proceed somewhere despite the risk of possible dangers<br>v. put at risk</td></tr>
 <tr><td>venturesome</td><td>ventůr𝕖sôme</td><td>vent-ure-some</td><td>vent-ůr𝕖-sôme</td><td>a. disposed to venture or take risks</td></tr>
-<tr><td>ventricular</td><td>ventricūlår</td><td>ventr-ic-ul-ar</td><td>ventr-ic-ūl-år</td><td>a. of or relating to a ventricle (of the heart or brain)</td></tr>
 <tr><td>ventilated</td><td>ventilātėd</td><td>vent-il-at-ed</td><td>vent-il-āt-ėd</td><td>a. exposed to air</td></tr>
 <tr><td>ventilation</td><td>ventilātio̊n</td><td>vent-il-at-ion</td><td>vent-il-āt-io̊n</td><td>n. the act of supplying fresh air and getting rid of foul air<br>n. a mechanical system in a building that provides fresh air</td></tr>
 <tr><td>ventilator</td><td>ventilāto̊r</td><td>vent-il-at-or</td><td>vent-il-āt-o̊r</td><td>n. a device that introduces fresh air or expels foul air</td></tr>
@@ -525,6 +525,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>eventful</td><td>ėventfůl</td><td>e-vent-ful</td><td>ė-vent-fůl</td><td>a. full of events or incidents</td></tr>
 <tr><td>events</td><td>ėvents</td><td>e-vent-s</td><td>ė-vent-s</td><td></td></tr>
 <tr><td>eventual</td><td>ėventūål</td><td>e-vent-u-al</td><td>ė-vent-ū-ål</td><td>a. occurring at an unspecified time in the future</td></tr>
+<tr><td>eventuate</td><td>ėventūāte</td><td>e-vent-u-ate</td><td>ė-vent-ū-āte</td><td>v. come out in the end</td></tr>
 <tr><td>eventuality</td><td>ėventūalitẏ</td><td>e-vent-u-al-ity</td><td>ė-vent-ū-al-itẏ</td><td>n. a possible event or occurrence or result</td></tr>
 <tr><td>eventually</td><td>ėventūållẏ</td><td>e-vent-u-al-ly</td><td>ė-vent-ū-ål-lẏ</td><td>adv. in the end; at some future time</td></tr>
 <tr><td>hyperventilate</td><td>hȳpe̊rventilāte</td><td>hyper-vent-il-ate</td><td>hȳpe̊r-vent-il-āte</td><td>v. to breathe excessively hard and fast</td></tr>
@@ -565,13 +566,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>uneventfully</td><td>ûnėventfůllẏ</td><td>un-e-vent-ful-ly</td><td>ûn-ė-vent-fůl-lẏ</td><td>adv. in an uneventful manner</td></tr>
 <tr><td>ventral</td><td>ventrål</td><td>ventr-al</td><td>ventr-ål</td><td>a. toward or on or near the belly</td></tr>
 <tr><td>ventricle</td><td>ventricle</td><td>ventr-ic-le</td><td>ventr-ic-le</td><td>n. a heart chamber receiving blood from an atrium and pumping to arteries; a brain cavity</td></tr>
-<tr><td>atrioventricular</td><td>ātriōve̊ntricūlår</td><td>atrio-ventr-ic-ul-ar</td><td>ātriō-ve̊ntr-ic-ūl-år</td><td>a. relating to or affecting the atria and ventricles of the heart</td></tr>
+<tr><td>ventricular</td><td>ventricūlår</td><td>ventr-ic-ul-ar</td><td>ventr-ic-ūl-år</td><td>a. of or relating to a ventricle (of the heart or brain)</td></tr>
 <tr><td>supraventricular</td><td>sūpråve̊ntricūlår</td><td>supra-ventr-ic-ul-ar</td><td>sūprå-ve̊ntr-ic-ūl-år</td><td>a. situated or occurring above a ventricle especially of the heart</td></tr>
-<tr><td>parvenu</td><td>pàrve̊nū</td><td>par-venu</td><td>pàr-ve̊nū</td><td>n. a person of obscure origin who has gained wealth or influence<br>a. of or characteristic of a parvenu</td></tr>
-<tr><td>venue</td><td>venūe</td><td>venue</td><td>venūe</td><td>n. the place where an event or meeting happens</td></tr>
-<tr><td>venusian</td><td>vėnūṡiån</td><td>venus-ian</td><td>vėnūṡ-iån</td><td>a. of or relating to the planet Venus</td></tr>
+<tr><td>atrioventricular</td><td>ātriōve̊ntricūlår</td><td>atri-o-ventr-ic-ul-ar</td><td>ātri-ō-ve̊ntr-ic-ūl-år</td><td>a. relating to or affecting the atria and ventricles of the heart</td></tr>
 <tr><td>venus</td><td>vēnůs</td><td></td><td></td><td>n. the second planet from the sun; goddess of love</td></tr>
-<tr><td>verve</td><td>ve̊rve</td><td>verve</td><td>ve̊rve</td><td>n. an energetic style</td></tr>
 <tr><td>very</td><td>verẏ</td><td>very</td><td>verẏ</td><td>adv. in a high degree; extremely; truly<br>a. exact; particular; mere</td></tr>
 <tr><td>verdict</td><td>ve̊rdict</td><td>ver-dict</td><td>ve̊r-dict</td><td>n. a decision made by a jury</td></tr>
 <tr><td>verify</td><td>verifȳ</td><td>ver-ify</td><td>ver-ifȳ</td><td>v. to make sure that something is true or accurate</td></tr>
@@ -583,8 +581,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>verisimilitude</td><td>verisimilitūde</td><td>veri-simil-itude</td><td>veri-simil-itūde</td><td>n. the appearance of truth; the quality of seeming to be true</td></tr>
 <tr><td>verily</td><td>verilẏ</td><td>ver-i-ly</td><td>ver-i-lẏ</td><td>adv. in truth; certainly</td></tr>
 <tr><td>verdicts</td><td>ve̊rdicts</td><td>ver-dict-s</td><td>ve̊r-dict-s</td><td></td></tr>
+<tr><td>veridical</td><td>veridicål</td><td>ver-i-dic-al</td><td>ver-i-dic-ål</td><td>a. truthful, honest</td></tr>
 <tr><td>verifiable</td><td>verifīåble</td><td>ver-if-i-able</td><td>ver-if-ī-åble</td><td>a. capable of being verified</td></tr>
-<tr><td>vernacular</td><td>ve̊rnacūlår</td><td>vern-ac-ul-ar</td><td>ve̊rn-ac-ūl-år</td><td>n. the everyday speech of the people</td></tr>
 <tr><td>verified</td><td>verifī𝕖d</td><td>ver-i-fi-ed</td><td>ver-i-fī-𝕖d</td><td>a. proved to be true</td></tr>
 <tr><td>verifier</td><td>verifīe̊r</td><td>ver-i-fi-er</td><td>ver-i-fī-e̊r</td><td>n someone who vouches for another or for the correctness of a statement</td></tr>
 <tr><td>veritably</td><td>veritåblẏ</td><td>ver-it-ab-ly</td><td>ver-it-åb-lẏ</td><td>adv. in a truthful manner</td></tr>
@@ -594,6 +592,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>aver</td><td>åve̊r</td><td>a-ver</td><td>å-ve̊r</td><td>v. to declare or affirm solemnly as true</td></tr>
 <tr><td>average</td><td>ave̊rȧge</td><td>a-ver-age</td><td>a-ve̊r-ȧge</td><td>n. a number expressing the central or typical value in a set of data<br>a. typical or usual<br>v. amount to an average</td></tr>
 <tr><td>averaged</td><td>ave̊rȧg𝕖d</td><td>a-ver-ag-ed</td><td>a-ve̊r-ȧg-𝕖d</td><td>v. to compute the average of; to amount to an average</td></tr>
+<tr><td>averaging</td><td>ave̊rȧging</td><td>a-ver-ag-ing</td><td>a-ve̊r-ȧg-ing</td><td>n. the process of calculating an average</td></tr>
 <tr><td>averageness</td><td>ave̊rȧg𝕖nėss</td><td>a-ver-age-ness</td><td>a-ve̊r-ȧg𝕖-nėss</td><td>n. the state of being average</td></tr>
 <tr><td>averages</td><td>ave̊rȧgėṡ</td><td>a-ver-age-s</td><td>a-ve̊r-ȧgė-ṡ</td><td></td></tr>
 <tr><td>revere</td><td>rėvēre</td><td>re-vere</td><td>rė-vēre</td><td>v. to feel deep respect or admiration for</td></tr>
@@ -601,28 +600,29 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>reverence</td><td>reve̊re̊nce</td><td>re-ver-ence</td><td>re-ve̊r-e̊nce</td><td>n. a feeling of deep respect or awe<br>v. to regard with deep respect</td></tr>
 <tr><td>reverend</td><td>reve̊rend</td><td>re-ver-end</td><td>re-ve̊r-end</td><td>n. a title of respect for a clergyman<br>a. worthy of reverence</td></tr>
 <tr><td>reverent</td><td>reve̊re̊nt</td><td>re-ver-ent</td><td>re-ve̊r-e̊nt</td><td>a. feeling or showing profound respect or veneration</td></tr>
-<tr><td>reverie</td><td>reve̊rie</td><td>re-ver-ie</td><td>re-ve̊r-ie</td><td>n. a state of being pleasantly lost in one&#x27;s thoughts</td></tr>
-<tr><td>revery</td><td>reve̊rẏ</td><td>re-ver-y</td><td>re-ve̊r-ẏ</td><td>n. absentminded dreaming while awake</td></tr>
 <tr><td>reverential</td><td>reve̊rentiål</td><td>re-ver-ent-ial</td><td>re-ve̊r-ent-iål</td><td>a. feeling or showing deep respect and awe</td></tr>
 <tr><td>reverently</td><td>reve̊re̊ntlẏ</td><td>re-ver-ent-ly</td><td>re-ve̊r-e̊nt-lẏ</td><td>adv. with reverence; in a reverent manner</td></tr>
 <tr><td>reverends</td><td>reve̊rendṡ</td><td>re-ver-end-s</td><td>re-ve̊r-end-ṡ</td><td></td></tr>
 <tr><td>reverentially</td><td>reve̊rentiållẏ</td><td>re-ver-ent-ial-ly</td><td>re-ve̊r-ent-iål-lẏ</td><td>adv. with reverence; in a reverent manner</td></tr>
 <tr><td>severe</td><td>sėvēre</td><td>se-vere</td><td>sė-vēre</td><td>a. very great; intense<br>a. strict or harsh</td></tr>
-<tr><td>severed</td><td>seve̊r𝕖d</td><td>se-ver-ed</td><td>se-ve̊r-𝕖d</td><td>a. detached by cutting</td></tr>
 <tr><td>severer</td><td>sėvēre̊r</td><td>se-ver-er</td><td>sė-vēr-e̊r</td><td></td></tr>
 <tr><td>severest</td><td>sėvērėst</td><td>se-ver-est</td><td>sė-vēr-ėst</td><td></td></tr>
 <tr><td>severity</td><td>se̊veritẏ</td><td>se-ver-ity</td><td>se̊-ver-itẏ</td><td>n. the quality of being severe; harshness</td></tr>
 <tr><td>severely</td><td>sėvēr𝕖lẏ</td><td>se-vere-ly</td><td>sė-vēr𝕖-lẏ</td><td>adv. to a severe or serious degree<br>adv. in a strict or harsh manner</td></tr>
 <tr><td>unverifiable</td><td>ûnverifīåble</td><td>un-ver-if-i-able</td><td>ûn-ver-if-ī-åble</td><td>a. (of e.g. evidence) not objective or easily verified</td></tr>
 <tr><td>unverified</td><td>ûnverifī𝕖d</td><td>un-ver-i-fi-ed</td><td>ûn-ver-i-fī-𝕖d</td><td>a. lacking proof or substantiation</td></tr>
+<tr><td>asseverate</td><td>åsseve̊rāte</td><td>as-se-ver-ate</td><td>ås-se-ve̊r-āte</td><td>vt. to make a solemn declaration or assertion</td></tr>
+<tr><td>irreverence</td><td>irreve̊re̊nce</td><td>ir-re-ver-ence</td><td>ir-re-ve̊r-e̊nce</td><td>n. an irreverent mental attitude<br>n. a disrespectful act</td></tr>
+<tr><td>irreverent</td><td>irreve̊re̊nt</td><td>ir-re-ver-ent</td><td>ir-re-ve̊r-e̊nt</td><td>a. showing lack of due respect or veneration</td></tr>
+<tr><td>irreverently</td><td>irreve̊re̊ntlẏ</td><td>ir-re-ver-ent-ly</td><td>ir-re-ve̊r-e̊nt-lẏ</td><td>adv. without respect</td></tr>
 <tr><td>persevere</td><td>pe̊rsėvēre</td><td>per-se-vere</td><td>pe̊r-sė-vēre</td><td>v. to persist in spite of difficulties</td></tr>
 <tr><td>perseverance</td><td>pe̊rsėvērånce</td><td>per-se-ver-ance</td><td>pe̊r-sė-vēr-ånce</td><td>n. the act of persisting or persevering; continuing or repeating behavior</td></tr>
 <tr><td>persevering</td><td>pe̊rsėvēring</td><td>per-se-ver-ing</td><td>pe̊r-sė-vēr-ing</td><td>v. be persistent, refuse to stop<br>a. quietly and steadily persevering</td></tr>
 <tr><td>veranda</td><td>ve̊randå</td><td>veranda</td><td>ve̊randå</td><td>n. a porch along the outside of a building</td></tr>
 <tr><td>verandah</td><td>verandå𝕙</td><td>verandah</td><td>verandå𝕙</td><td>n. a porch along the outside of a building sometimes partly enclosed</td></tr>
+<tr><td>resveratrol</td><td>reṡveråtrol</td><td>res-veratr-ol</td><td>reṡ-veråtr-ol</td><td>n. a compound found in grapes and red wine with antioxidant properties</td></tr>
 <tr><td>verb</td><td>ve̊rb</td><td>verb</td><td>ve̊rb</td><td>n. a word used to describe an action or state</td></tr>
 <tr><td>verbal</td><td>ve̊rbål</td><td>verb-al</td><td>ve̊rb-ål</td><td>a. relating to words or speech<br>a. relating to verbs</td></tr>
-<tr><td>verbena</td><td>ve̊rbēnå</td><td>verb-ena</td><td>ve̊rb-ēnå</td><td>n. a plant with showy spikes of variously colored flowers</td></tr>
 <tr><td>verbose</td><td>ve̊rbōse</td><td>verb-ose</td><td>ve̊rb-ōse</td><td>a. using or containing too many words</td></tr>
 <tr><td>verbiage</td><td>ve̊rbiȧge</td><td>verb-i-age</td><td>ve̊rb-i-ȧge</td><td>n. overabundance of words</td></tr>
 <tr><td>verbalize</td><td>ve̊rbålīze</td><td>verb-al-ize</td><td>ve̊rb-ål-īze</td><td>v. express in speech or writing<br>v. convert into a verb</td></tr>
@@ -639,15 +639,16 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>proverb</td><td>prove̊rb</td><td>pro-verb</td><td>pro-ve̊rb</td><td>n. a short popular saying expressing a general truth</td></tr>
 <tr><td>proverbial</td><td>pro̊ve̊rbiål</td><td>pro-verb-i-al</td><td>pro̊-ve̊rb-i-ål</td><td>a. of or relating to a proverb<br>a. widely known</td></tr>
 <tr><td>proverbially</td><td>pro̊ve̊rbiållẏ</td><td>pro-verb-i-al-ly</td><td>pro̊-ve̊rb-i-ål-lẏ</td><td>adv. in the manner of something that has become a byword</td></tr>
+<tr><td>verbena</td><td>ve̊rbēnå</td><td>verben-a</td><td>ve̊rbēn-å</td><td>n. a plant with showy spikes of variously colored flowers</td></tr>
 <tr><td>reverb</td><td>rėve̊rb</td><td>re-verb</td><td>rė-ve̊rb</td><td>n. an electronic effect that reproduces the sound of reverberation<br>v. echo</td></tr>
 <tr><td>reverberant</td><td>rėve̊rbe̊rånt</td><td>re-verb-er-ant</td><td>rė-ve̊rb-e̊r-ånt</td><td>a. having a tendency to reverberate or be repeatedly reflected</td></tr>
 <tr><td>reverberate</td><td>rėve̊rbe̊rāte</td><td>re-verb-er-ate</td><td>rė-ve̊rb-e̊r-āte</td><td>v. be reflected as heat, sound, or light; have a long or continuing effect</td></tr>
 <tr><td>reverberating</td><td>rėve̊rbe̊rāting</td><td>re-verb-er-at-ing</td><td>rė-ve̊rb-e̊r-āt-ing</td><td>v. ring or echo with sound<br>v. have a long or continuing effect (reverberate的现在分词)</td></tr>
 <tr><td>reverberation</td><td>rėve̊rbe̊rātio̊n</td><td>re-verb-er-at-ion</td><td>rė-ve̊rb-e̊r-āt-io̊n</td><td>n the repetition of a sound resulting from reflection of the sound waves<br>n a remote or indirect consequence of some action</td></tr>
 <tr><td>verboten</td><td>ve̊rbōte̊n</td><td>verbot-en</td><td>ve̊rbōt-e̊n</td><td>a. forbidden (German)</td></tr>
-<tr><td>verdigris</td><td>ve̊rdigris</td><td>verdigris</td><td>ve̊rdigris</td><td>n. a green patina that forms on copper or brass exposed to air or water for long periods</td></tr>
 <tr><td>verdant</td><td>ve̊rdånt</td><td>verd-ant</td><td>ve̊rd-ånt</td><td>a. green with growing plants</td></tr>
 <tr><td>verdure</td><td>ve̊rdūre</td><td>verd-ure</td><td>ve̊rd-ūre</td><td>n. green foliage<br>n. the lush appearance of flourishing vegetation</td></tr>
+<tr><td>verdigris</td><td>ve̊rdigris</td><td>verd-i-gris</td><td>ve̊rd-i-gris</td><td>n. a green patina that forms on copper or brass exposed to air or water for long periods</td></tr>
 <tr><td>verge</td><td>ve̊rge</td><td>verge</td><td>ve̊rge</td><td>n. the edge or border of something<br>v. to approach or border on something</td></tr>
 <tr><td>converge</td><td>co̊nve̊rge</td><td>con-verge</td><td>co̊n-ve̊rge</td><td>v. come together from different directions so as eventually to meet</td></tr>
 <tr><td>convergence</td><td>co̊nve̊rge̊nce</td><td>con-verg-ence</td><td>co̊n-ve̊rg-e̊nce</td><td>n. the occurrence of two or more things coming together<br>n. the act of converging</td></tr>
@@ -657,20 +658,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>divergence</td><td>dīve̊rge̊nce</td><td>di-verg-ence</td><td>dī-ve̊rg-e̊nce</td><td>n. the act of moving away in different directions from a common point</td></tr>
 <tr><td>divergent</td><td>dīve̊rge̊nt</td><td>di-verg-ent</td><td>dī-ve̊rg-e̊nt</td><td>a. tending to move apart in different directions; differing from each other</td></tr>
 <tr><td>diverging</td><td>dīve̊rging</td><td>di-verg-ing</td><td>dī-ve̊rg-ing</td><td>a. tending to move apart in different directions</td></tr>
-<tr><td>veridical</td><td>veridicål</td><td>verid-ic-al</td><td>verid-ic-ål</td><td>a. truthful, honest</td></tr>
-<tr><td>vermicelli</td><td>ve̊rmicelli</td><td>vermicelli</td><td>ve̊rmicelli</td><td>n. pasta in strings thinner than spaghetti</td></tr>
+<tr><td>vermin</td><td>ve̊rmin</td><td>verm-in</td><td>ve̊rm-in</td><td>n. an irritating person; small animals or insects that are pests</td></tr>
 <tr><td>vermicide</td><td>ve̊rmicīde</td><td>verm-i-cide</td><td>ve̊rm-i-cīde</td><td>n. a medicine for destroying worms</td></tr>
+<tr><td>vermicelli</td><td>ve̊rmicelli</td><td>verm-ic-ell-i</td><td>ve̊rm-ic-ell-i</td><td>n. pasta in strings thinner than spaghetti</td></tr>
 <tr><td>vermiculite</td><td>ve̊rmicūlīte</td><td>verm-ic-ul-ite</td><td>ve̊rm-ic-ūl-īte</td><td>n. a mineral used in insulation and gardening</td></tr>
 <tr><td>vermeil</td><td>ve̊rmèil</td><td>vermeil</td><td>ve̊rmèil</td><td>n. silver gilt or gilt bronze<br>n. a bright red color</td></tr>
 <tr><td>vermilion</td><td>ve̊rmilio̊n</td><td>vermil-ion</td><td>ve̊rmil-io̊n</td><td>a. of a vivid red to reddish-orange color<br>n. a vivid red color</td></tr>
-<tr><td>vermin</td><td>ve̊rmin</td><td>vermin</td><td>ve̊rmin</td><td>n. an irritating person; small animals or insects that are pests</td></tr>
+<tr><td>vermouth</td><td>ve̊rmo̊uth</td><td>vermouth</td><td>ve̊rmo̊uth</td><td>n. a white wine flavored with herbs, used as an aperitif or in mixed drinks</td></tr>
 <tr><td>vernal</td><td>ve̊rnål</td><td>vern-al</td><td>ve̊rn-ål</td><td>a. of or characteristic of or occurring in spring</td></tr>
+<tr><td>vernacular</td><td>ve̊rnacūlår</td><td>vern-ac-ul-ar</td><td>ve̊rn-ac-ūl-år</td><td>n. the everyday speech of the people</td></tr>
 <tr><td>vernier</td><td>ve̊rnie̊r</td><td>verni-er</td><td>ve̊rni-e̊r</td><td>n. a small auxiliary scale used for fine measurement</td></tr>
 <tr><td>verse</td><td>ve̊rse</td><td>verse</td><td>ve̊rse</td><td>n. writing arranged with a rhythm; poetry<br>v. to write in verse</td></tr>
-<tr><td>verso</td><td>ve̊rsō</td><td>verso</td><td>ve̊rsō</td><td>n. the left-hand page of a book</td></tr>
 <tr><td>versant</td><td>ve̊rsånt</td><td>vers-ant</td><td>ve̊rs-ånt</td><td>a. familiar with, skilled in</td></tr>
 <tr><td>versed</td><td>ve̊rs𝕖ḋ</td><td>vers-ed</td><td>ve̊rs-𝕖ḋ</td><td>a. skilled or knowledgeable</td></tr>
 <tr><td>version</td><td>ve̊rsio̊n</td><td>vers-ion</td><td>ve̊rs-io̊n</td><td>n. a particular form of something<br>n. an account from a particular point of view</td></tr>
+<tr><td>verso</td><td>ve̊rsō</td><td>vers-o</td><td>ve̊rs-ō</td><td>n. the left-hand page of a book</td></tr>
 <tr><td>versus</td><td>ve̊rsůs</td><td>vers-us</td><td>ve̊rs-ůs</td><td>prep. against; in contrast to</td></tr>
 <tr><td>versemonger</td><td>ve̊rs𝕖mônge̊r</td><td>verse-mong-er</td><td>ve̊rs𝕖-mông-e̊r</td><td>n. a writer of inferior verse</td></tr>
 <tr><td>versatile</td><td>ve̊rsåtīle</td><td>vers-at-ile</td><td>ve̊rs-åt-īle</td><td>a. competent in many areas and able to turn with ease from one thing to another</td></tr>
@@ -684,7 +686,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>aversion</td><td>åve̊rsio̊n</td><td>a-vers-ion</td><td>å-ve̊rs-io̊n</td><td>n. a feeling of intense dislike; the act of turning yourself away</td></tr>
 <tr><td>aversive</td><td>åve̊rsive</td><td>a-vers-ive</td><td>å-ve̊rs-ive</td><td>a. tending to repel or dissuade</td></tr>
 <tr><td>adversely</td><td>adve̊rs𝕖lẏ</td><td>ad-verse-ly</td><td>ad-ve̊rs𝕖-lẏ</td><td>adv. in an adverse manner</td></tr>
-<tr><td>adversarial</td><td>adve̊rsāriål</td><td>ad-versar-i-al</td><td>ad-ve̊rsār-i-ål</td><td>a. involving opposition or conflict</td></tr>
+<tr><td>adversarial</td><td>adve̊rsāriål</td><td>ad-vers-ar-i-al</td><td>ad-ve̊rs-ār-i-ål</td><td>a. involving opposition or conflict</td></tr>
 <tr><td>converse</td><td>conve̊rse</td><td>con-verse</td><td>con-ve̊rse</td><td>v. to engage in conversation<br>a. reversed in order or relation<br>n. the opposite</td></tr>
 <tr><td>conversant</td><td>co̊nve̊rsånt</td><td>con-vers-ant</td><td>co̊n-ve̊rs-ånt</td><td>a. (usually followed by &#x27;with&#x27;) well informed about or knowing thoroughly</td></tr>
 <tr><td>conversion</td><td>co̊nve̊rsio̊n</td><td>con-vers-ion</td><td>co̊n-ve̊rs-io̊n</td><td>n. the act or process of changing from one form to another<br>n. a change of religion or beliefs</td></tr>
@@ -725,7 +727,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>reversing</td><td>rėve̊rsing</td><td>re-vers-ing</td><td>rė-ve̊rs-ing</td><td>v. change to the contrary<br>v. turn inside out or upside down</td></tr>
 <tr><td>reversion</td><td>rėve̊rsio̊n</td><td>re-vers-ion</td><td>rė-ve̊rs-io̊n</td><td>n. turning in the opposite direction<br>n. a return to a former state or condition</td></tr>
 <tr><td>reverses</td><td>rėve̊rsėṡ</td><td>re-verse-s</td><td>rė-ve̊rsė-ṡ</td><td></td></tr>
-<tr><td>reversibility</td><td>rėve̊rsi̊bilitẏ</td><td>re-vers-ib-il-ity</td><td>rė-ve̊rs-i̊b-il-itẏ</td><td>n. the quality of being reversible in either direction</td></tr>
+<tr><td>reversibility</td><td>rėve̊rsi̊bilitẏ</td><td>re-vers-ib-ility</td><td>rė-ve̊rs-i̊b-ilitẏ</td><td>n. the quality of being reversible in either direction</td></tr>
 <tr><td>subversion</td><td>sůbve̊rsio̊n</td><td>sub-vers-ion</td><td>sůb-ve̊rs-io̊n</td><td>n. the act of subverting; overthrowing or destroying a legally constituted government</td></tr>
 <tr><td>subversive</td><td>sůbve̊rsive</td><td>sub-vers-ive</td><td>sůb-ve̊rs-ive</td><td>a. seeking or intended to subvert an established system<br>n. a person who tries to subvert the system</td></tr>
 <tr><td>subversively</td><td>sůbve̊rsiv𝕖lẏ</td><td>sub-vers-ive-ly</td><td>sůb-ve̊rs-iv𝕖-lẏ</td><td>adv. in a subversive manner</td></tr>
@@ -750,33 +752,36 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>universalizing</td><td>ūnive̊rsålīzing</td><td>uni-vers-al-iz-ing</td><td>ūni-ve̊rs-ål-īz-ing</td><td>v. make universal</td></tr>
 <tr><td>universalization</td><td>ūnive̊rsålīzātio̊n</td><td>uni-vers-al-iz-at-ion</td><td>ūni-ve̊rs-ål-īz-āt-io̊n</td><td>n. the process of making something universal</td></tr>
 <tr><td>animadversion</td><td>animådve̊rsio̊n</td><td>anim-ad-vers-ion</td><td>anim-åd-ve̊rs-io̊n</td><td>n. a critical remark or censure</td></tr>
+<tr><td>biodiverse</td><td>bīōdīve̊rse</td><td>bio-di-verse</td><td>bīō-dī-ve̊rse</td><td>a. having a wide variety of plant and animal species</td></tr>
+<tr><td>biodiversity</td><td>bīōdīve̊rsitẏ</td><td>bio-di-vers-ity</td><td>bīō-dī-ve̊rs-itẏ</td><td>n. the diversity of plant and animal life in a particular habitat or in the world</td></tr>
 <tr><td>controversy</td><td>contro̊ve̊rsẏ</td><td>con-tro-vers-y</td><td>con-tro̊-ve̊rs-ẏ</td><td>n. a contentious speech act; a dispute where there is strong disagreement</td></tr>
 <tr><td>controversial</td><td>contro̊ve̊rsiål</td><td>con-tro-vers-i-al</td><td>con-tro̊-ve̊rs-i-ål</td><td>a. marked by or capable of arousing controversy</td></tr>
 <tr><td>controversially</td><td>contro̊ve̊rsiållẏ</td><td>con-tro-vers-i-al-ly</td><td>con-tro̊-ve̊rs-i-ål-lẏ</td><td>adv. in a manner involving controversy</td></tr>
 <tr><td>irreversible</td><td>irrėve̊rsible</td><td>ir-re-vers-ible</td><td>ir-rė-ve̊rs-ible</td><td>a. incapable of being reversed</td></tr>
+<tr><td>irreversibility</td><td>irrėve̊rsi̊bilitẏ</td><td>ir-re-vers-ib-ility</td><td>ir-rė-ve̊rs-i̊b-ilitẏ</td><td>n. the quality of being impossible to reverse</td></tr>
 <tr><td>irreversibly</td><td>irrėve̊rsiblẏ</td><td>ir-re-vers-ib-ly</td><td>ir-rė-ve̊rs-ib-lẏ</td><td>adv. in an irreversible manner</td></tr>
-<tr><td>irreversibility</td><td>irrėve̊rsi̊bilitẏ</td><td>ir-re-vers-ib-il-ity</td><td>ir-rė-ve̊rs-i̊b-il-itẏ</td><td>n. the quality of being impossible to reverse</td></tr>
 <tr><td>reconversion</td><td>rēco̊nve̊rsio̊n</td><td>re-con-vers-ion</td><td>rē-co̊n-ve̊rs-io̊n</td><td>n. the act of converting again</td></tr>
 <tr><td>uncontroversial</td><td>ûncontro̊ve̊rsiål</td><td>un-con-tro-vers-i-al</td><td>ûn-con-tro̊-ve̊rs-i-ål</td><td>a. not likely to arouse controversy</td></tr>
+<tr><td>varsity</td><td>vàrsitẏ</td><td>vars-ity</td><td>vàrs-itẏ</td><td>n. the main team representing a university or school</td></tr>
 <tr><td>vert</td><td>ve̊rt</td><td>vert</td><td>ve̊rt</td><td>n. green vegetation in a forest<br>n. the color green in heraldry</td></tr>
-<tr><td>vertebral</td><td>ve̊rtėbrål</td><td>vertebr-al</td><td>ve̊rtėbr-ål</td><td>a. of or relating to the vertebrae</td></tr>
-<tr><td>vertebrate</td><td>ve̊rtėbrāte</td><td>vertebr-ate</td><td>ve̊rtėbr-āte</td><td>n. an animal with a backbone<br>a. having a backbone</td></tr>
-<tr><td>vertebra</td><td>ve̊rtėbrå</td><td>vert-ebra</td><td>ve̊rt-ėbrå</td><td>n. one of the small bones forming the backbone</td></tr>
 <tr><td>vertex</td><td>ve̊rtex</td><td>vert-ex</td><td>ve̊rt-ex</td><td>n. the point of intersection of lines or the point opposite the base of a figure<br>n. the highest point (of something)</td></tr>
 <tr><td>vertigo</td><td>ve̊rtigō</td><td>vert-igo</td><td>ve̊rt-igō</td><td>n. a sensation of spinning or dizziness</td></tr>
-<tr><td>vertiginous</td><td>ve̊rtigino̊us</td><td>vertigin-ous</td><td>ve̊rtigin-o̊us</td><td>a. having or causing a whirling sensation; liable to falling</td></tr>
+<tr><td>vertebra</td><td>ve̊rtėbrå</td><td>vert-ebr-a</td><td>ve̊rt-ėbr-å</td><td>n. one of the small bones forming the backbone</td></tr>
+<tr><td>vertebral</td><td>ve̊rtėbrål</td><td>vert-ebr-al</td><td>ve̊rt-ėbr-ål</td><td>a. of or relating to the vertebrae</td></tr>
+<tr><td>vertebrate</td><td>ve̊rtėbrāte</td><td>vert-ebr-ate</td><td>ve̊rt-ėbr-āte</td><td>n. an animal with a backbone<br>a. having a backbone</td></tr>
 <tr><td>vertical</td><td>ve̊rticål</td><td>vert-ic-al</td><td>ve̊rt-ic-ål</td><td>a. at right angles to the horizontal; upright<br>n. a vertical line or position</td></tr>
 <tr><td>verticality</td><td>ve̊rticalitẏ</td><td>vert-ic-al-ity</td><td>ve̊rt-ic-al-itẏ</td><td>n. position at right angles to the horizon</td></tr>
 <tr><td>vertically</td><td>ve̊rticållẏ</td><td>vert-ic-al-ly</td><td>ve̊rt-ic-ål-lẏ</td><td>adv. in a vertical direction</td></tr>
+<tr><td>vertiginous</td><td>ve̊rtigino̊us</td><td>vert-ig-in-ous</td><td>ve̊rt-ig-in-o̊us</td><td>a. having or causing a whirling sensation; liable to falling</td></tr>
 <tr><td>advert</td><td>adve̊rt</td><td>ad-vert</td><td>ad-ve̊rt</td><td>n. a public promotion of some product or service<br>v. give heed to; make reference to</td></tr>
 <tr><td>avert</td><td>åve̊rt</td><td>a-vert</td><td>å-ve̊rt</td><td>v. turn away or aside<br>v. prevent or ward off</td></tr>
 <tr><td>averted</td><td>åve̊rtėd</td><td>a-vert-ed</td><td>å-ve̊rt-ėd</td><td>v. prevent the occurrence of; prevent from happening<br>v. turn away or aside</td></tr>
 <tr><td>advertise</td><td>adve̊rtīse</td><td>ad-vert-ise</td><td>ad-ve̊rt-īse</td><td>v. to draw attention to a product or service in various media</td></tr>
 <tr><td>advertised</td><td>adve̊rtīṡ𝕖d</td><td>ad-vert-is-ed</td><td>ad-ve̊rt-īṡ-𝕖d</td><td>a. called to public attention</td></tr>
+<tr><td>advertiser</td><td>adve̊rtīṡe̊r</td><td>ad-vert-is-er</td><td>ad-ve̊rt-īṡ-e̊r</td><td>n. someone whose business is advertising</td></tr>
 <tr><td>advertising</td><td>adve̊rtīṡing</td><td>ad-vert-is-ing</td><td>ad-ve̊rt-īṡ-ing</td><td>n. the business of drawing public attention to goods and services</td></tr>
 <tr><td>advertisement</td><td>ådve̊rtis𝕖me̊nt</td><td>ad-vert-ise-ment</td><td>åd-ve̊rt-is𝕖-me̊nt</td><td>n. a public notice promoting a product or service</td></tr>
 <tr><td>advertizement</td><td>adve̊rtīz𝕖me̊nt</td><td>ad-vert-ize-ment</td><td>ad-ve̊rt-īz𝕖-me̊nt</td><td></td></tr>
-<tr><td>advertiser</td><td>adve̊rtīṡe̊r</td><td>ad-vert-ise-r</td><td>ad-ve̊rt-īṡe̊-r</td><td>n. someone whose business is advertising</td></tr>
 <tr><td>advertises</td><td>adve̊rtīṡėṡ</td><td>ad-vert-ise-s</td><td>ad-ve̊rt-īṡė-ṡ</td><td></td></tr>
 <tr><td>advertisements</td><td>adve̊rtīṡ𝕖me̊nts</td><td>ad-vert-ise-ment-s</td><td>ad-ve̊rt-īṡ𝕖-me̊nt-s</td><td></td></tr>
 <tr><td>advertizements</td><td>adve̊rtīz𝕖me̊nts</td><td>ad-vert-ize-ment-s</td><td>ad-ve̊rt-īz𝕖-me̊nt-s</td><td></td></tr>
@@ -786,24 +791,25 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>convertible</td><td>co̊nve̊rtible</td><td>con-vert-ible</td><td>co̊n-ve̊rt-ible</td><td>a. capable of being changed in form or nature<br>n. a car with a folding roof</td></tr>
 <tr><td>converting</td><td>co̊nve̊rting</td><td>con-vert-ing</td><td>co̊n-ve̊rt-ing</td><td></td></tr>
 <tr><td>converts</td><td>co̊nve̊rts</td><td>con-vert-s</td><td>co̊n-ve̊rt-s</td><td></td></tr>
-<tr><td>convertibility</td><td>co̊nve̊rti̊bilitẏ</td><td>con-vert-ibil-ity</td><td>co̊n-ve̊rt-i̊bil-itẏ</td><td>n. the quality of being exchangeable</td></tr>
+<tr><td>convertibility</td><td>co̊nve̊rti̊bilitẏ</td><td>con-vert-ib-ility</td><td>co̊n-ve̊rt-i̊b-ilitẏ</td><td>n. the quality of being exchangeable</td></tr>
 <tr><td>divert</td><td>dīve̊rt</td><td>di-vert</td><td>dī-ve̊rt</td><td>v. to change the direction of something<br>v. to entertain or amuse</td></tr>
 <tr><td>diverted</td><td>dīve̊rtėd</td><td>di-vert-ed</td><td>dī-ve̊rt-ėd</td><td>v. turn aside; turn away from<br>a. pleasantly occupied</td></tr>
 <tr><td>diverting</td><td>dīve̊rting</td><td>di-vert-ing</td><td>dī-ve̊rt-ing</td><td>a. providing enjoyment; pleasantly entertaining</td></tr>
-<tr><td>diverticulum</td><td>dīve̊rticūlům</td><td>di-vert-i-culum</td><td>dī-ve̊rt-i-cūlům</td><td>n. a herniation through the muscular wall of a tubular organ (especially the colon)</td></tr>
 <tr><td>divertissement</td><td>dīve̊rtiss𝕖me̊nt</td><td>di-vert-isse-ment</td><td>dī-ve̊rt-iss𝕖-me̊nt</td><td>n. a short ballet or entertainment between the acts of a play</td></tr>
+<tr><td>diverticulitis</td><td>dīve̊rticūlītis</td><td>di-vert-i-cul-itis</td><td>dī-ve̊rt-i-cūl-ītis</td><td>n. inflammation of a diverticulum in the digestive tract</td></tr>
+<tr><td>diverticulum</td><td>dīve̊rticūlům</td><td>di-vert-i-cul-um</td><td>dī-ve̊rt-i-cūl-ům</td><td>n. a herniation through the muscular wall of a tubular organ (especially the colon)</td></tr>
 <tr><td>extravert</td><td>extråve̊rt</td><td>extra-vert</td><td>extrå-ve̊rt</td><td>n. a person concerned more with practical realities than inner thoughts<br>a. being concerned with the social and physical environment</td></tr>
 <tr><td>extrovert</td><td>extro̊ve̊rt</td><td>extro-vert</td><td>extro̊-ve̊rt</td><td>n. a person concerned more with practical realities than with inner thoughts and feelings</td></tr>
 <tr><td>extraverted</td><td>extråve̊rtėd</td><td>extra-vert-ed</td><td>extrå-ve̊rt-ėd</td><td>a. being concerned with the social and physical environment</td></tr>
 <tr><td>extroverted</td><td>extro̊ve̊rtėd</td><td>extro-vert-ed</td><td>extro̊-ve̊rt-ėd</td><td>a. at ease in talking to others</td></tr>
 <tr><td>introvert</td><td>intro̊ve̊rt</td><td>intro-vert</td><td>intro̊-ve̊rt</td><td>n. a person who tends to avoid social contacts and be preoccupied with their own thoughts</td></tr>
 <tr><td>invert</td><td>inve̊rt</td><td>in-vert</td><td>in-ve̊rt</td><td>v. make an inversion (in a musical composition)<br>v. reverse the position, order, relation, or condition of</td></tr>
-<tr><td>intervertebral</td><td>inte̊rve̊rtėbrål</td><td>inter-vertebr-al</td><td>inte̊r-ve̊rtėbr-ål</td><td>a. pertaining to the space between two vertebrae</td></tr>
-<tr><td>invertebrate</td><td>inve̊rtėbråte</td><td>in-vertebr-ate</td><td>in-ve̊rtėbr-åte</td><td>n. an animal lacking a backbone<br>a. lacking a backbone</td></tr>
 <tr><td>introverted</td><td>intro̊ve̊rtėd</td><td>intro-vert-ed</td><td>intro̊-ve̊rt-ėd</td><td>a. given to examining own sensory and perceptual experiences</td></tr>
 <tr><td>inverted</td><td>inve̊rtėd</td><td>in-vert-ed</td><td>in-ve̊rt-ėd</td><td>a. being in such a position that top and bottom are reversed</td></tr>
 <tr><td>inverter</td><td>inve̊rte̊r</td><td>in-vert-er</td><td>in-ve̊rt-e̊r</td><td>n. an electrical converter that converts direct current into alternating current</td></tr>
 <tr><td>inverting</td><td>inve̊rting</td><td>in-vert-ing</td><td>in-ve̊rt-ing</td><td>v. turn inside out or upside down; reverse the position or order of</td></tr>
+<tr><td>intervertebral</td><td>inte̊rve̊rtėbrål</td><td>inter-vert-ebr-al</td><td>inte̊r-ve̊rt-ėbr-ål</td><td>a. pertaining to the space between two vertebrae</td></tr>
+<tr><td>invertebrate</td><td>inve̊rtėbråte</td><td>in-vert-ebr-ate</td><td>in-ve̊rt-ėbr-åte</td><td>n. an animal lacking a backbone<br>a. lacking a backbone</td></tr>
 <tr><td>pervert</td><td>pe̊rve̊rt</td><td>per-vert</td><td>pe̊r-ve̊rt</td><td>n. a person whose behavior deviates from what is acceptable<br>v. to change the inherent purpose of something</td></tr>
 <tr><td>perverted</td><td>pe̊rve̊rtėd</td><td>per-vert-ed</td><td>pe̊r-ve̊rt-ėd</td><td>a. deviating from what is considered moral or right or proper<br>a. (used of sexual behavior) showing or appealing to bizarre or deviant tastes</td></tr>
 <tr><td>perverts</td><td>pe̊rve̊rts</td><td>per-vert-s</td><td>pe̊r-ve̊rt-s</td><td></td></tr>
@@ -819,8 +825,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unconverted</td><td>ûnco̊nve̊rtėd</td><td>un-con-vert-ed</td><td>ûn-co̊n-ve̊rt-ėd</td><td>a. not converted</td></tr>
 <tr><td>incontrovertible</td><td>incontro̊ve̊rtible</td><td>in-con-tro-vert-ible</td><td>in-con-tro̊-ve̊rt-ible</td><td>a. impossible to deny or disprove</td></tr>
 <tr><td>incontrovertibly</td><td>incontro̊ve̊rtiblẏ</td><td>in-con-tro-vert-ib-ly</td><td>in-con-tro̊-ve̊rt-ib-lẏ</td><td>adv. in an obvious and provable manner</td></tr>
-<tr><td>ads</td><td>adṡ</td><td>ad-s</td><td>ad-ṡ</td><td></td></tr>
-<tr><td>vertu</td><td>ve̊rtū</td><td>vertu</td><td>ve̊rtū</td><td>n. love of or taste for fine objects of art<br>n. artistic quality</td></tr>
+<tr><td>vervain</td><td>ve̊rvāin</td><td>vervain</td><td>ve̊rvāin</td><td>n. any of numerous tropical or subtropical American plants of the genus Verbena</td></tr>
+<tr><td>verve</td><td>ve̊rve</td><td>verve</td><td>ve̊rve</td><td>n. an energetic style</td></tr>
 <tr><td>vervet</td><td>ve̊rvėt</td><td>vervet</td><td>ve̊rvėt</td><td>n. South African monkey with black face and hands</td></tr>
 <tr><td>vesicle</td><td>vesicle</td><td>vesic-le</td><td>vesic-le</td><td>n. a small sac or bladderlike structure, especially one containing fluid</td></tr>
 <tr><td>vesicular</td><td>vesicūlår</td><td>vesic-ul-ar</td><td>vesic-ūl-år</td><td>a. of or relating to or involving vesicles</td></tr>
@@ -835,6 +841,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>vests</td><td>vests</td><td>vest-s</td><td>vest-s</td><td></td></tr>
 <tr><td>vesture</td><td>vestůre</td><td>vest-ure</td><td>vest-ůre</td><td>n. a garment, covering</td></tr>
 <tr><td>vestry</td><td>vestrẏ</td><td>vestr-y</td><td>vestr-ẏ</td><td>n. a room in a church where sacred vessels and vestments are kept or meetings are held<br>n. a committee elected by the congregation to manage the temporal affairs of the church</td></tr>
+<tr><td>vestryman</td><td>vestrẏmån</td><td>vestr-y-man</td><td>vestr-ẏ-mån</td><td>n. a man who is a member of a church vestry</td></tr>
+<tr><td>vestigial</td><td>vestigiål</td><td>vest-ig-i-al</td><td>vest-ig-i-ål</td><td>a. not fully developed in mature animals</td></tr>
 <tr><td>divest</td><td>dīvest</td><td>di-vest</td><td>dī-vest</td><td>v. to deprive of status or authority<br>v. to dispose of an investment</td></tr>
 <tr><td>divested</td><td>dīvestėd</td><td>di-vest-ed</td><td>dī-vest-ėd</td><td>v. take away possessions from someone<br>v. remove clothes</td></tr>
 <tr><td>divestiture</td><td>dīvestitůre</td><td>di-vest-it-ure</td><td>dī-vest-it-ůre</td><td>n. the sale by a company of a product line or a subsidiary or a division</td></tr>
@@ -859,20 +867,20 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>investigations</td><td>investigātio̊nṡ</td><td>in-vest-ig-at-ion-s</td><td>in-vest-ig-āt-io̊n-ṡ</td><td></td></tr>
 <tr><td>transvestism</td><td>transvestiṡm</td><td>trans-vest-ism</td><td>trans-vest-iṡm</td><td>n. the practice of adopting the clothes of the opposite sex</td></tr>
 <tr><td>transvestite</td><td>transvestīte</td><td>trans-vest-ite</td><td>trans-vest-īte</td><td>n. someone who adopts the dress or manner or sexual role of the opposite sex</td></tr>
+<tr><td>travesty</td><td>trave̊stẏ</td><td>tra-vest-y</td><td>tra-ve̊st-ẏ</td><td>n. a grotesque misrepresentation<br>v. to make a travesty of</td></tr>
 <tr><td>disinvestment</td><td>disinvestme̊nt</td><td>dis-in-vest-ment</td><td>dis-in-vest-me̊nt</td><td>n. the withdrawal of capital from a country or corporation</td></tr>
 <tr><td>overinvestment</td><td>ōve̊rinvestme̊nt</td><td>over-in-vest-ment</td><td>ōve̊r-in-vest-me̊nt</td><td>n. excessive investment in a particular area</td></tr>
 <tr><td>reinvest</td><td>rēinvest</td><td>re-in-vest</td><td>rē-in-vest</td><td>vt. to invest again</td></tr>
 <tr><td>reinvested</td><td>rēinvestėd</td><td>re-in-vest-ed</td><td>rē-in-vest-ėd</td><td>v. invest again</td></tr>
 <tr><td>reinvestigate</td><td>rēinvestigāte</td><td>re-in-vest-ig-ate</td><td>rē-in-vest-ig-āte</td><td>v. investigate again</td></tr>
-<tr><td>vestibule</td><td>vestibūle</td><td>vestibule</td><td>vestibūle</td><td>n. an entrance hall or small room leading to a larger one</td></tr>
-<tr><td>vestibular</td><td>vestibūlår</td><td>vestibul-ar</td><td>vestibūl-år</td><td>a. relating to the sense of equilibrium</td></tr>
-<tr><td>vestigial</td><td>vestigiål</td><td>vestig-i-al</td><td>vestig-i-ål</td><td>a. not fully developed in mature animals</td></tr>
+<tr><td>vestibule</td><td>vestibūle</td><td>vestib-ule</td><td>vestib-ūle</td><td>n. an entrance hall or small room leading to a larger one</td></tr>
+<tr><td>vestibular</td><td>vestibūlår</td><td>vestib-ul-ar</td><td>vestib-ūl-år</td><td>a. relating to the sense of equilibrium</td></tr>
 <tr><td>vet</td><td>vet</td><td>vet</td><td>vet</td><td>n. a veterinarian<br>v. examine carefully</td></tr>
-<tr><td>veterinary</td><td>vete̊rinårẏ</td><td>veterin-ary</td><td>vete̊rin-årẏ</td><td>a. of or relating to veterinarians or veterinary medicine</td></tr>
 <tr><td>vetting</td><td>vetting</td><td>vett-ing</td><td>vett-ing</td><td>n. the process of carefully examining someone or something<br>v. examine carefully</td></tr>
 <tr><td>veto</td><td>vētō</td><td>vet-o</td><td>vēt-ō</td><td>n. a vote that blocks a decision<br>v. to reject a proposal</td></tr>
 <tr><td>vets</td><td>vets</td><td>vet-s</td><td>vet-s</td><td></td></tr>
 <tr><td>veteran</td><td>vete̊rån</td><td>vet-er-an</td><td>vet-e̊r-ån</td><td>n. a person who has served in the armed forces<br>n. an experienced person who has been through many battles</td></tr>
+<tr><td>veterinary</td><td>vete̊rinårẏ</td><td>vet-er-in-ary</td><td>vet-e̊r-in-årẏ</td><td>a. of or relating to veterinarians or veterinary medicine</td></tr>
 <tr><td>veterans</td><td>vete̊rånṡ</td><td>vet-er-an-s</td><td>vet-e̊r-ån-ṡ</td><td></td></tr>
 <tr><td>veterinarian</td><td>vete̊rināriån</td><td>vet-er-in-ar-ian</td><td>vet-e̊r-in-ār-iån</td><td>n. a doctor who treats animals</td></tr>
 <tr><td>inveterate</td><td>invete̊råte</td><td>in-vet-er-ate</td><td>in-vet-e̊r-åte</td><td>a. habitual</td></tr>
@@ -880,15 +888,18 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>vetch</td><td>vetch</td><td>vetch</td><td>vetch</td><td>n. a climbing plant of the genus Vicia with pinnate leaves terminating in tendrils</td></tr>
 <tr><td>vex</td><td>vex</td><td>vex</td><td>vex</td><td>v. to annoy or irritate</td></tr>
 <tr><td>vexed</td><td>vex𝕖ḋ</td><td>vex-ed</td><td>vex-𝕖ḋ</td><td>a. causing difficulty; much disputed</td></tr>
-<tr><td>vexatious</td><td>vexātio̊us</td><td>vexat-ious</td><td>vexāt-io̊us</td><td>a. causing irritation or annoyance</td></tr>
 <tr><td>vexing</td><td>vexing</td><td>vex-ing</td><td>vex-ing</td><td>a. extremely annoying or displeasing</td></tr>
 <tr><td>vexation</td><td>vexātio̊n</td><td>vex-at-ion</td><td>vex-āt-io̊n</td><td>n. the state of being annoyed or frustrated<br>n. something that causes annoyance</td></tr>
+<tr><td>vexatious</td><td>vexātio̊us</td><td>vex-at-ious</td><td>vex-āt-io̊us</td><td>a. causing irritation or annoyance</td></tr>
 <tr><td>convex</td><td>convex</td><td>con-vex</td><td>con-vex</td><td>a. curving or bulging outward</td></tr>
 <tr><td>convexity</td><td>co̊nvexitẏ</td><td>con-vex-ity</td><td>co̊n-vex-itẏ</td><td>n. the property possessed by a convex shape</td></tr>
 <tr><td>convey</td><td>co̊nvèy</td><td>con-vey</td><td>co̊n-vèy</td><td>vt. to transport or carry something from one place to another<br>vt. to communicate or express something</td></tr>
 <tr><td>conveyance</td><td>co̊nvèyånce</td><td>con-vey-ance</td><td>co̊n-vèy-ånce</td><td>n. the act of transporting something<br>n. a means of transportation</td></tr>
 <tr><td>conveyer</td><td>co̊nvèye̊r</td><td>con-vey-er</td><td>co̊n-vèy-e̊r</td><td>n. a person who conveys (carries or transmits)</td></tr>
 <tr><td>conveyor</td><td>co̊nvèyo̊r</td><td>con-vey-or</td><td>co̊n-vèy-o̊r</td><td>n. a person or thing that conveys<br>n. a moving belt for transporting objects</td></tr>
+<tr><td>purvey</td><td>půrvèy</td><td>pur-vey</td><td>půr-vèy</td><td>v. supply with provisions</td></tr>
+<tr><td>purveyance</td><td>půrvèyånce</td><td>pur-vey-ance</td><td>půr-vèy-ånce</td><td>n. the provision of food</td></tr>
+<tr><td>purveyor</td><td>půrvèyo̊r</td><td>pur-vey-or</td><td>půr-vèy-o̊r</td><td>n. someone who supplies provisions (especially food)</td></tr>
 <tr><td>survey</td><td>sůrvèy</td><td>sur-vey</td><td>sůr-vèy</td><td>n. a detailed examination or inspection<br>vt. to look at or examine carefully<br>vi. to carry out a survey</td></tr>
 <tr><td>surveyed</td><td>sůrvèy𝕖d</td><td>sur-vey-ed</td><td>sůr-vèy-𝕖d</td><td>v. consider in a comprehensive way<br>v. look over carefully or inspect</td></tr>
 <tr><td>surveying</td><td>sůrvèying</td><td>sur-vey-ing</td><td>sůr-vèy-ing</td><td>n. the practice of measuring angles and distances on the ground for accurate map plotting</td></tr>
@@ -898,56 +909,56 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>viable</td><td>vīåble</td><td>vi-able</td><td>vī-åble</td><td>a. capable of working successfully; feasible<br>a. capable of surviving or living</td></tr>
 <tr><td>vial</td><td>vīål</td><td>vi-al</td><td>vī-ål</td><td>n. a small bottle for holding liquid</td></tr>
 <tr><td>viability</td><td>vīåbilitẏ</td><td>vi-abil-ity</td><td>vī-åbil-itẏ</td><td>n. the ability to live, grow, or develop<br>n. the ability to work successfully</td></tr>
+<tr><td>deviance</td><td>dēviånce</td><td>de-vi-ance</td><td>dē-vi-ånce</td><td>n. a state or condition markedly different from the norm; deviant behavior</td></tr>
+<tr><td>deviant</td><td>dēviånt</td><td>de-vi-ant</td><td>dē-vi-ånt</td><td>a. departing from usual or accepted standards<br>n. a person whose behavior deviates from what is acceptable</td></tr>
 <tr><td>deviate</td><td>dēviāte</td><td>de-vi-ate</td><td>dē-vi-āte</td><td>v. to turn aside from a course or standard<br>a. differing from the norm</td></tr>
 <tr><td>devious</td><td>dēvio̊us</td><td>de-vi-ous</td><td>dē-vi-o̊us</td><td>a. not straightforward; deceitful</td></tr>
 <tr><td>deviated</td><td>dēviātėd</td><td>de-vi-at-ed</td><td>dē-vi-āt-ėd</td><td>v. turn aside from a previous or expected course</td></tr>
 <tr><td>deviation</td><td>dēviātio̊n</td><td>de-vi-at-ion</td><td>dē-vi-āt-io̊n</td><td>n. the act of moving away from a standard or expected course</td></tr>
 <tr><td>deviously</td><td>dēvio̊uslẏ</td><td>de-vi-ous-ly</td><td>dē-vi-o̊us-lẏ</td><td>adv. in a devious manner</td></tr>
 <tr><td>deviousness</td><td>dēvio̊usnėss</td><td>de-vi-ous-ness</td><td>dē-vi-o̊us-nėss</td><td>n. the quality of being oblique and rambling indirectly</td></tr>
-<tr><td>enviable</td><td>enviåble</td><td>en-vi-able</td><td>en-vi-åble</td><td>a. causing envy</td></tr>
-<tr><td>envied</td><td>envi𝕖d</td><td>en-vi-ed</td><td>en-vi-𝕖d</td><td>v feel envious towards; admire enviously<br>v be envious of; set one&#x27;s heart on</td></tr>
-<tr><td>envious</td><td>envio̊us</td><td>en-vi-ous</td><td>en-vi-o̊us</td><td>a. showing envy; desirous of another&#x27;s advantages</td></tr>
-<tr><td>enviably</td><td>enviåblẏ</td><td>en-vi-ab-ly</td><td>en-vi-åb-lẏ</td><td>adv. in an enviable manner</td></tr>
-<tr><td>enviously</td><td>envio̊uslẏ</td><td>en-vi-ous-ly</td><td>en-vi-o̊us-lẏ</td><td>adv. with jealousy; in an envious manner</td></tr>
+<tr><td>deviancy</td><td>dēviåncẏ</td><td>de-vi-anc-y</td><td>dē-vi-ånc-ẏ</td><td>n. a state or condition markedly different from the norm</td></tr>
 <tr><td>nonviable</td><td>nonvīåble</td><td>non-vi-able</td><td>non-vī-åble</td><td>a. not capable of living or developing successfully</td></tr>
 <tr><td>obviate</td><td>obviāte</td><td>ob-vi-ate</td><td>ob-vi-āte</td><td>v. do away with</td></tr>
 <tr><td>obvious</td><td>obvio̊us</td><td>ob-vi-ous</td><td>ob-vi-o̊us</td><td>a. easily perceived by the senses or grasped by the mind</td></tr>
 <tr><td>obviously</td><td>obvio̊uslẏ</td><td>ob-vi-ous-ly</td><td>ob-vi-o̊us-lẏ</td><td>adv. in an obvious or clearly evident way</td></tr>
 <tr><td>obviousness</td><td>obvio̊usnėss</td><td>ob-vi-ous-ness</td><td>ob-vi-o̊us-nėss</td><td>n. the property of being easy to see and understand</td></tr>
+<tr><td>pervious</td><td>pe̊rvio̊us</td><td>per-vi-ous</td><td>pe̊r-vi-o̊us</td><td>a. allowing passage through</td></tr>
 <tr><td>previous</td><td>prēvio̊us</td><td>pre-vi-ous</td><td>prē-vi-o̊us</td><td>a. existing or coming before in time or order</td></tr>
 <tr><td>previously</td><td>prēvio̊uslẏ</td><td>pre-vi-ous-ly</td><td>prē-vi-o̊us-lẏ</td><td>adv. at an earlier time; formerly</td></tr>
 <tr><td>unviable</td><td>ûnvīåble</td><td>un-vi-able</td><td>ûn-vī-åble</td><td>a. not able to survive or succeed</td></tr>
+<tr><td>impervious</td><td>impe̊rvio̊us</td><td>im-per-vi-ous</td><td>im-pe̊r-vi-o̊us</td><td>a. not admitting of passage or capable of being affected</td></tr>
 <tr><td>viand</td><td>vīånd</td><td>viand</td><td>vīånd</td><td>n. food, provisions</td></tr>
 <tr><td>vibe</td><td>vībe</td><td>vibe</td><td>vībe</td><td>n. a distinctive emotional aura experienced instinctively</td></tr>
 <tr><td>vibrant</td><td>vībrånt</td><td>vibr-ant</td><td>vībr-ånt</td><td>a. full of energy and life<br>a. of bright and striking colors</td></tr>
 <tr><td>vibrate</td><td>vībrāte</td><td>vibr-ate</td><td>vībr-āte</td><td>v. shake, quiver, or throb; move back and forth rapidly</td></tr>
-<tr><td>vibrancy</td><td>vībråncẏ</td><td>vibranc-y</td><td>vībrånc-ẏ</td><td>n. the quality of being bright, strong, and energetic</td></tr>
 <tr><td>vibrating</td><td>vībrāting</td><td>vibr-at-ing</td><td>vībr-āt-ing</td><td>v. shake, quiver, or throb; move back and forth rapidly</td></tr>
 <tr><td>vibration</td><td>vībrātio̊n</td><td>vibr-at-ion</td><td>vībr-āt-io̊n</td><td>n. a continuous shaking movement</td></tr>
 <tr><td>vibrantly</td><td>vībråntlẏ</td><td>vibr-ant-ly</td><td>vībr-ånt-lẏ</td><td>adv. in a vibrant manner; with energy and enthusiasm</td></tr>
 <tr><td>vibrato</td><td>vibràtō</td><td>vibr-at-o</td><td>vibr-àt-ō</td><td>n. (music) a pulsating effect produced by slight and rapid variations in pitch</td></tr>
 <tr><td>vibrator</td><td>vībrāto̊r</td><td>vibr-at-or</td><td>vībr-āt-o̊r</td><td>n. a mechanical device that vibrates</td></tr>
 <tr><td>vibratory</td><td>vībrāto̊rẏ</td><td>vibr-at-ory</td><td>vībr-āt-o̊rẏ</td><td>a. moving very rapidly to and fro or up and down</td></tr>
+<tr><td>vibrio</td><td>vībriō</td><td>vibr-i-o</td><td>vībr-i-ō</td><td>n. a curved rod-shaped bacterium</td></tr>
+<tr><td>vibrancy</td><td>vībråncẏ</td><td>vibr-anc-y</td><td>vībr-ånc-ẏ</td><td>n. the quality of being bright, strong, and energetic</td></tr>
 <tr><td>vibrational</td><td>vībrātio̊nål</td><td>vibr-at-ion-al</td><td>vībr-āt-io̊n-ål</td><td>a. of or relating to or characterized by vibration</td></tr>
-<tr><td>vibrio</td><td>vībriō</td><td>vibrio</td><td>vībriō</td><td>n. a curved rod-shaped bacterium</td></tr>
 <tr><td>viburnum</td><td>vibůrnům</td><td>viburnum</td><td>vibůrnům</td><td>n. deciduous or evergreen shrubs or small trees: arrow-wood; wayfaring tree</td></tr>
 <tr><td>vice</td><td>vīce</td><td>vice</td><td>vīce</td><td>n. immoral or wicked behavior; a bad habit<br>prep. in place of</td></tr>
 <tr><td>vicar</td><td>vicår</td><td>vic-ar</td><td>vic-år</td><td>n. (Church of England) a clergyman appointed to act as priest of a parish</td></tr>
-<tr><td>vicarage</td><td>vicårȧge</td><td>vicar-age</td><td>vicår-ȧge</td><td>n. the house of a vicar</td></tr>
 <tr><td>vicious</td><td>vicio̊us</td><td>vic-ious</td><td>vic-io̊us</td><td>a. deliberately cruel or violent</td></tr>
-<tr><td>viceregal</td><td>vīc𝕖rēgål</td><td>vice-regal</td><td>vīc𝕖-rēgål</td><td>a. of or relating to a viceroy</td></tr>
 <tr><td>viceroy</td><td>vīc𝕖roẏ</td><td>vice-roy</td><td>vīc𝕖-roẏ</td><td>n. a governor who rules as the representative of a king or sovereign</td></tr>
+<tr><td>vicarage</td><td>vicårȧge</td><td>vic-ar-age</td><td>vic-år-ȧge</td><td>n. the house of a vicar</td></tr>
+<tr><td>viceregal</td><td>vīc𝕖rēgål</td><td>vice-reg-al</td><td>vīc𝕖-rēg-ål</td><td>a. of or relating to a viceroy</td></tr>
 <tr><td>vicarious</td><td>vicārio̊us</td><td>vic-ar-ious</td><td>vic-ār-io̊us</td><td>a. experienced at secondhand; suffered or done as a substitute for another</td></tr>
 <tr><td>viciously</td><td>vicio̊uslẏ</td><td>vic-ious-ly</td><td>vic-io̊us-lẏ</td><td>adv. in a vicious manner</td></tr>
 <tr><td>viciousness</td><td>vicio̊usnėss</td><td>vic-ious-ness</td><td>vic-io̊us-nėss</td><td>n. the trait of extreme cruelty</td></tr>
-<tr><td>vicissitudinous</td><td>vicissitūdino̊us</td><td>vicissitud-in-ous</td><td>vicissitūd-in-o̊us</td><td>a. full of changes</td></tr>
-<tr><td>vicissitudes</td><td>vicissitūd𝕖ṡ</td><td>viciss-itude-s</td><td>viciss-itūd𝕖-ṡ</td><td>n. changes of fortune</td></tr>
 <tr><td>vicariously</td><td>vicārio̊uslẏ</td><td>vic-ar-ious-ly</td><td>vic-ār-io̊us-lẏ</td><td>adv. indirectly, as, by, or through a substitute</td></tr>
 <tr><td>viceroyalty</td><td>vīc𝕖roẏåltẏ</td><td>vice-roy-al-ty</td><td>vīc𝕖-roẏ-ål-tẏ</td><td>n. a district or province governed by a viceroy</td></tr>
-<tr><td>vichyssoise</td><td>viċhẏssoiṡe</td><td>vichyssoise</td><td>viċhẏssoiṡe</td><td>n. a creamy potato soup flavored with leeks and onions; usually served cold</td></tr>
-<tr><td>vicinal</td><td>vicinål</td><td>vicin-al</td><td>vicin-ål</td><td>a. nearby, neighboring</td></tr>
+<tr><td>vichyssoise</td><td>viċhẏssoiṡe</td><td>vichy-ss-o-ise</td><td>viċhẏ-ss-o-iṡe</td><td>n. a creamy potato soup flavored with leeks and onions; usually served cold</td></tr>
+<tr><td>vicinal</td><td>vicinål</td><td>vic-in-al</td><td>vic-in-ål</td><td>a. nearby, neighboring</td></tr>
 <tr><td>vicinity</td><td>vicinitẏ</td><td>vic-in-ity</td><td>vic-in-itẏ</td><td>n. the area near or surrounding a place</td></tr>
 <tr><td>vicissitude</td><td>vicissitūde</td><td>viciss-itude</td><td>viciss-itūde</td><td>n. a variation in circumstances or fortune at different times in life<br>n. mutability in life or nature</td></tr>
+<tr><td>vicissitudes</td><td>vicissitūd𝕖ṡ</td><td>viciss-itude-s</td><td>viciss-itūd𝕖-ṡ</td><td>n. changes of fortune</td></tr>
+<tr><td>vicissitudinous</td><td>vicissitūdino̊us</td><td>viciss-itud-in-ous</td><td>viciss-itūd-in-o̊us</td><td>a. full of changes</td></tr>
 <tr><td>victim</td><td>victim</td><td>vict-im</td><td>vict-im</td><td>n. a person who suffers harm or loss<br>n. a person who is tricked or deceived</td></tr>
 <tr><td>victor</td><td>victo̊r</td><td>vict-or</td><td>vict-o̊r</td><td>n. a combatant who is able to defeat rivals</td></tr>
 <tr><td>victory</td><td>victo̊rẏ</td><td>vict-ory</td><td>vict-o̊rẏ</td><td>n. a successful ending of a struggle or contest</td></tr>
@@ -983,8 +994,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>videotaped</td><td>vidėōtāp𝕖ḋ</td><td>vid-e-o-tap-ed</td><td>vid-ė-ō-tāp-𝕖ḋ</td><td>a. recorded on videotape</td></tr>
 <tr><td>videotaping</td><td>vidėōtāping</td><td>vid-e-o-tap-ing</td><td>vid-ė-ō-tāp-ing</td><td>v. record on videotape</td></tr>
 <tr><td>videotapes</td><td>vidėōtāp𝕖s</td><td>vid-e-o-tape-s</td><td>vid-ė-ō-tāp𝕖-s</td><td></td></tr>
+<tr><td>videography</td><td>vidėogråphẏ</td><td>vid-e-o-graph-y</td><td>vid-ė-o-gråph-ẏ</td><td>n. the art or process of making video films</td></tr>
 <tr><td>videocamera</td><td>vidėōcame̊rå</td><td>vid-e-o-cam-er-a</td><td>vid-ė-ō-cam-e̊r-å</td><td>n. a camera that records video images</td></tr>
 <tr><td>videoconference</td><td>vidėōconfe̊re̊nce</td><td>vid-e-o-con-fer-ence</td><td>vid-ė-ō-con-fe̊r-e̊nce</td><td>n. a conference in which participants communicate by video transmission</td></tr>
+<tr><td>videoconferencing</td><td>vidėōconfe̊re̊ncing</td><td>vid-e-o-con-fer-enc-ing</td><td>vid-ė-ō-con-fe̊r-e̊nc-ing</td><td>n. a conference of participants at different sites using networked audio and video</td></tr>
 <tr><td>divide</td><td>divīde</td><td>di-vide</td><td>di-vīde</td><td>v. separate or be separated into parts<br>v. find how many times a number contains another<br>n. a difference or disagreement</td></tr>
 <tr><td>divided</td><td>divīdėd</td><td>di-vid-ed</td><td>di-vīd-ėd</td><td>a. separated into parts or pieces</td></tr>
 <tr><td>dividend</td><td>dividend</td><td>di-vid-end</td><td>di-vid-end</td><td>n. a sum of money paid regularly by a company to its shareholders<br>n. a number to be divided by another number</td></tr>
@@ -1007,12 +1020,16 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>provides</td><td>pro̊vīd𝕖ṡ</td><td>pro-vide-s</td><td>pro̊-vīd𝕖-ṡ</td><td></td></tr>
 <tr><td>providential</td><td>providentiål</td><td>pro-vid-ent-ial</td><td>pro-vid-ent-iål</td><td>a. relating to or characteristic of providence<br>a. resulting from divine providence</td></tr>
 <tr><td>providentially</td><td>providentiållẏ</td><td>pro-vid-ent-ial-ly</td><td>pro-vid-ent-iål-lẏ</td><td>adv. in a providential manner; fortunately</td></tr>
+<tr><td>counterevidence</td><td>còunte̊revide̊nce</td><td>counter-e-vid-ence</td><td>còunte̊r-e-vid-e̊nce</td><td>n. evidence that contradicts other evidence</td></tr>
 <tr><td>ex-dividend</td><td></td><td>ex-di-vid-end</td><td></td><td>a. without the next dividend; sold without the right to the dividend</td></tr>
 <tr><td>individual</td><td>individūål</td><td>in-di-vid-u-al</td><td>in-di-vid-ū-ål</td><td>a. single; separate; distinct from others<br>n. a single human being as distinct from a group</td></tr>
+<tr><td>individuate</td><td>individūāte</td><td>in-di-vid-u-ate</td><td>in-di-vid-ū-āte</td><td>v. give individual character to<br>v. give individual shape or form to</td></tr>
+<tr><td>individuated</td><td>individūātėd</td><td>in-di-vid-u-at-ed</td><td>in-di-vid-ū-āt-ėd</td><td>v. give individual character or form to</td></tr>
 <tr><td>individualism</td><td>individūåliṡm</td><td>in-di-vid-u-al-ism</td><td>in-di-vid-ū-ål-iṡm</td><td>n. the belief in the importance of the individual over the group</td></tr>
 <tr><td>individualist</td><td>individūålist</td><td>in-di-vid-u-al-ist</td><td>in-di-vid-ū-ål-ist</td><td>n. a person who pursues independent thought or action</td></tr>
 <tr><td>individuality</td><td>individūalitẏ</td><td>in-di-vid-u-al-ity</td><td>in-di-vid-ū-al-itẏ</td><td>n. the quality that distinguishes one person from another</td></tr>
 <tr><td>individualize</td><td>individūålīze</td><td>in-di-vid-u-al-ize</td><td>in-di-vid-ū-ål-īze</td><td>v. to make or mark as individual</td></tr>
+<tr><td>individuation</td><td>individūātio̊n</td><td>in-di-vid-u-at-ion</td><td>in-di-vid-ū-āt-io̊n</td><td>n. the quality of being individual<br>n. discriminating the individual from the generic group</td></tr>
 <tr><td>individually</td><td>individūållẏ</td><td>in-di-vid-u-al-ly</td><td>in-di-vid-ū-ål-lẏ</td><td>adv. separately, one by one</td></tr>
 <tr><td>individuals</td><td>individūålṡ</td><td>in-di-vid-u-al-s</td><td>in-di-vid-ū-ål-ṡ</td><td></td></tr>
 <tr><td>individualised</td><td>individūålīṡ𝕖d</td><td>in-di-vid-u-al-is-ed</td><td>in-di-vid-ū-ål-īṡ-𝕖d</td><td>a. made to suit individual needs</td></tr>
@@ -1026,8 +1043,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>undivided</td><td>ûndivīdėd</td><td>un-di-vid-ed</td><td>ûn-di-vīd-ėd</td><td>a. not shared by or among others; constituting an undivided unit</td></tr>
 <tr><td>vie</td><td>vīe</td><td>vie</td><td>vīe</td><td>v. compete for something; engage in a contest</td></tr>
 <tr><td>viennese</td><td>vĩe̊nnēṡe</td><td>vienn-ese</td><td>vĩe̊nn-ēṡe</td><td>a. of or relating to or characteristic of Vienna or its inhabitants<br>n. a native or inhabitant of Vienna</td></tr>
-<tr><td>vietnamese</td><td>vĩetnåmēṡe</td><td>vietnam-ese</td><td>vĩetnåm-ēṡe</td><td>n. a native or inhabitant of Vietnam<br>n. the language spoken in Vietnam<br>a. of or relating to Vietnam or its people</td></tr>
 <tr><td>Vietnam</td><td>Vĩe̊tnàm</td><td>Vietnam</td><td>Vĩe̊tnàm</td><td>n. a country in Southeast Asia</td></tr>
+<tr><td>vietnamese</td><td>vĩetnåmēṡe</td><td>vietnam-ese</td><td>vĩetnåm-ēṡe</td><td>n. a native or inhabitant of Vietnam<br>n. the language spoken in Vietnam<br>a. of or relating to Vietnam or its people</td></tr>
 <tr><td>view</td><td>view̄</td><td>view</td><td>view̄</td><td>n. the ability to see something or to be seen from a particular place<br>n. a particular way of thinking about a subject<br>vt. to look at or inspect something</td></tr>
 <tr><td>viewable</td><td>view̄åble</td><td>view-able</td><td>view̄-åble</td><td>a. capable of being viewed</td></tr>
 <tr><td>viewed</td><td>view̄𝕖d</td><td>view-ed</td><td>view̄-𝕖d</td><td></td></tr>
@@ -1058,11 +1075,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>vigour</td><td>vigo̊ur</td><td>vig-our</td><td>vig-o̊ur</td><td>n. physical strength and energy</td></tr>
 <tr><td>vigorous</td><td>vigo̊ro̊us</td><td>vig-or-ous</td><td>vig-o̊r-o̊us</td><td>a. strong, healthy, and full of energy</td></tr>
 <tr><td>vigorously</td><td>vigo̊ro̊uslẏ</td><td>vig-or-ous-ly</td><td>vig-o̊r-o̊us-lẏ</td><td>adv. with energy and enthusiasm; forcefully</td></tr>
-<tr><td>invigilate</td><td>invigilāte</td><td>in-vig-il-ate</td><td>in-vig-il-āte</td><td>v. to watch students during an examination</td></tr>
 <tr><td>invigorate</td><td>invigo̊rāte</td><td>in-vig-or-ate</td><td>in-vig-o̊r-āte</td><td>v. impart vigor, strength, or vitality to</td></tr>
 <tr><td>invigorated</td><td>invigo̊rātėd</td><td>in-vig-or-at-ed</td><td>in-vig-o̊r-āt-ėd</td><td>v. give life or energy to<br>v. make lively (invigorate的过去式和过去分词)<br>a. with restored energy</td></tr>
 <tr><td>invigorating</td><td>invigo̊rāting</td><td>in-vig-or-at-ing</td><td>in-vig-o̊r-āt-ing</td><td>a. imparting strength and vitality</td></tr>
-<tr><td>invigilator</td><td>invigilāto̊r</td><td>in-vig-il-at-or</td><td>in-vig-il-āt-o̊r</td><td>n. a person who watches students during an examination</td></tr>
 <tr><td>reinvigorate</td><td>rēinvigo̊rāte</td><td>re-in-vig-or-ate</td><td>rē-in-vig-o̊r-āte</td><td>v. to give new vigor or strength to</td></tr>
 <tr><td>reinvigorated</td><td>rēinvigo̊rātėd</td><td>re-in-vig-or-at-ed</td><td>rē-in-vig-o̊r-āt-ėd</td><td>v. impart vigor, strength, or vitality to<br>a. with restored energy</td></tr>
 <tr><td>reinvigoration</td><td>rēinvigo̊rātio̊n</td><td>re-in-vig-or-at-ion</td><td>rē-in-vig-o̊r-āt-io̊n</td><td>n. the act of giving new life and energy</td></tr>
@@ -1072,7 +1087,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>vigilante</td><td>vigilantė</td><td>vigil-ante</td><td>vigil-antė</td><td>n. a self-appointed person who punishes lawbreakers</td></tr>
 <tr><td>vigilantism</td><td>vigilåntiṡm</td><td>vigil-ant-ism</td><td>vigil-ånt-iṡm</td><td>n. the actions of a vigilance committee in trying to enforce the laws</td></tr>
 <tr><td>vigilantly</td><td>vigilåntlẏ</td><td>vigil-ant-ly</td><td>vigil-ånt-lẏ</td><td>adv. in a watchful manner</td></tr>
-<tr><td>vignette</td><td>vi𝕘nette</td><td>vignette</td><td>vi𝕘nette</td><td>n. a photograph whose edges shade off gradually; a small illustrative sketch</td></tr>
+<tr><td>invigilate</td><td>invigilāte</td><td>in-vigil-ate</td><td>in-vigil-āte</td><td>v. to watch students during an examination</td></tr>
+<tr><td>invigilator</td><td>invigilāto̊r</td><td>in-vigil-at-or</td><td>in-vigil-āt-o̊r</td><td>n. a person who watches students during an examination</td></tr>
+<tr><td>vignette</td><td>vi𝕘nette</td><td>vign-ette</td><td>vi𝕘n-ette</td><td>n. a photograph whose edges shade off gradually; a small illustrative sketch</td></tr>
 <tr><td>Viking</td><td>Vīking</td><td>Vik-ing</td><td>Vīk-ing</td><td>n. a Norse pirate or explorer</td></tr>
 <tr><td>vile</td><td>vīle</td><td>vile</td><td>vīle</td><td>a. morally reprehensible<br>a. unpleasant or disgusting</td></tr>
 <tr><td>viler</td><td>vīle̊r</td><td>vil-er</td><td>vīl-e̊r</td><td></td></tr>
@@ -1096,24 +1113,26 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>evildoer</td><td>ēvi̊ldõe̊r</td><td>e-vil-do-er</td><td>ē-vi̊l-dõ-e̊r</td><td>n. a person who does evil things</td></tr>
 <tr><td>revile</td><td>rėvīle</td><td>re-vile</td><td>rė-vīle</td><td>v. to spread negative information about</td></tr>
 <tr><td>reviled</td><td>rėvīl𝕖d</td><td>re-vil-ed</td><td>rė-vīl-𝕖d</td><td>v. spread negative information about</td></tr>
+<tr><td>bedevil</td><td>bėdevi̊l</td><td>be-de-vil</td><td>bė-de-vi̊l</td><td>v. to treat cruelly<br>v. to be confusing or perplexing to</td></tr>
 <tr><td>villa</td><td>villå</td><td>vill-a</td><td>vill-å</td><td>n. a large and luxurious country residence</td></tr>
 <tr><td>village</td><td>villȧge</td><td>vill-age</td><td>vill-ȧge</td><td>n. a small community in a rural area</td></tr>
 <tr><td>villain</td><td>villåin</td><td>vill-ain</td><td>vill-åin</td><td>n. a wicked or evil person<br>n. the principal bad character in a film or work of fiction</td></tr>
+<tr><td>villein</td><td>ville̊in</td><td>vill-ein</td><td>vill-e̊in</td><td>n. a feudal serf</td></tr>
 <tr><td>villager</td><td>villȧge̊r</td><td>vill-ag-er</td><td>vill-ȧg-e̊r</td><td>n. a person who lives in a village</td></tr>
 <tr><td>villainess</td><td>villåine̊ss</td><td>vill-ain-ess</td><td>vill-åin-e̊ss</td><td>n. a woman villain</td></tr>
 <tr><td>villainous</td><td>villåino̊us</td><td>vill-ain-ous</td><td>vill-åin-o̊us</td><td>a. extremely wicked</td></tr>
 <tr><td>villages</td><td>villȧgėṡ</td><td>vill-age-s</td><td>vill-ȧgė-ṡ</td><td></td></tr>
 <tr><td>villains</td><td>villåinṡ</td><td>vill-ain-s</td><td>vill-åin-ṡ</td><td></td></tr>
 <tr><td>villainy</td><td>villåinẏ</td><td>vill-ain-y</td><td>vill-åin-ẏ</td><td>n. the quality of evil by virtue of villainous behavior<br>n. a criminal or vicious act</td></tr>
-<tr><td>villein</td><td>ville̊in</td><td>villein</td><td>ville̊in</td><td>n. a feudal serf</td></tr>
 <tr><td>vim</td><td>vim</td><td>vim</td><td>vim</td><td>n a healthy capacity for vigorous activity<br>n an imaginative lively style (especially style of writing)</td></tr>
 <tr><td>vine</td><td>vīne</td><td>vine</td><td>vīne</td><td>n. a climbing or trailing plant</td></tr>
-<tr><td>vino</td><td>vĩnō</td><td>vino</td><td>vĩnō</td><td>n. fermented juice (of grapes especially); wine</td></tr>
+<tr><td>vino</td><td>vĩnō</td><td>vin-o</td><td>vĩn-ō</td><td>n. fermented juice (of grapes especially); wine</td></tr>
 <tr><td>vineyard</td><td>vin𝕖yård</td><td>vine-yard</td><td>vin𝕖-yård</td><td>n. a farm of grapevines where wine grapes are produced</td></tr>
 <tr><td>vinyl</td><td>vīnẙl</td><td>vin-yl</td><td>vīn-ẙl</td><td>n. a tough flexible plastic used for floor coverings and records</td></tr>
 <tr><td>vinegar</td><td>vinėgår</td><td>vin-eg-ar</td><td>vin-ėg-år</td><td>n. a sour liquid used as a condiment or preservative</td></tr>
-<tr><td>vinifera</td><td>vinife̊rå</td><td>vini-fer-a</td><td>vini-fe̊r-å</td><td>n. common European grape; chief source of Old World wine and table grapes</td></tr>
+<tr><td>vinaigrette</td><td>vināigrette</td><td>vin-aigr-ette</td><td>vin-āigr-ette</td><td>n. a dressing made of oil and vinegar</td></tr>
 <tr><td>vinery</td><td>vīne̊rẏ</td><td>vin-er-y</td><td>vīn-e̊r-ẏ</td><td>n. a vineyard or greenhouse for vines</td></tr>
+<tr><td>vinifera</td><td>vinife̊rå</td><td>vin-i-fer-a</td><td>vin-i-fe̊r-å</td><td>n. common European grape; chief source of Old World wine and table grapes</td></tr>
 <tr><td>vinegared</td><td>vinėgår𝕖d</td><td>vin-eg-ar-ed</td><td>vin-ėg-år-𝕖d</td><td>a. sour, sharp-tasting</td></tr>
 <tr><td>vinegary</td><td>vinėgårẏ</td><td>vin-eg-ar-y</td><td>vin-ėg-år-ẏ</td><td>a. having a sour disposition; ill-tempered</td></tr>
 <tr><td>divine</td><td>divīne</td><td>di-vine</td><td>di-vīne</td><td>a. relating to or coming from God; holy<br>vt. discover or guess by intuition</td></tr>
@@ -1123,9 +1142,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>divinely</td><td>divīn𝕖lẏ</td><td>di-vine-ly</td><td>di-vīn𝕖-lẏ</td><td>adv. by divine means</td></tr>
 <tr><td>divination</td><td>divinātio̊n</td><td>di-vin-at-ion</td><td>di-vin-āt-io̊n</td><td>n. the art of prophecy by supernatural means</td></tr>
 <tr><td>divinatory</td><td>divinåto̊rẏ</td><td>di-vin-at-ory</td><td>di-vin-åt-o̊rẏ</td><td>a. resembling or characteristic of prophecy</td></tr>
+<tr><td>divinization</td><td>divinīzātio̊n</td><td>di-vin-iz-at-ion</td><td>di-vin-īz-āt-io̊n</td><td>n. the act of making divine or treating as divine</td></tr>
 <tr><td>vina</td><td>vĩnå</td><td>vina</td><td>vĩnå</td><td>n. an Indian stringed musical instrument</td></tr>
-<tr><td>vinaigrette</td><td>vināigrette</td><td>vinaigrette</td><td>vināigrette</td><td>n. a dressing made of oil and vinegar</td></tr>
-<tr><td>vincristine</td><td>vincristĩne</td><td>vincristine</td><td>vincristĩne</td><td>n. a periwinkle-derived anticancer drug (Oncovin) for lymphatic system cancer</td></tr>
+<tr><td>vincristine</td><td>vincristĩne</td><td>vincrist-ine</td><td>vincrist-ĩne</td><td>n. a periwinkle-derived anticancer drug (Oncovin) for lymphatic system cancer</td></tr>
 <tr><td>vinculum</td><td>vincūlům</td><td>vinc-ul-um</td><td>vinc-ūl-ům</td><td>n. a bond or tie</td></tr>
 <tr><td>convince</td><td>co̊nvince</td><td>con-vince</td><td>co̊n-vince</td><td>v. make someone agree or realize the truth</td></tr>
 <tr><td>convinced</td><td>co̊nvinc𝕖ḋ</td><td>con-vinc-ed</td><td>co̊n-vinc-𝕖ḋ</td><td>a. completely certain about something</td></tr>
@@ -1134,7 +1153,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>convincingly</td><td>co̊nvincinglẏ</td><td>con-vinc-ing-ly</td><td>co̊n-vinc-ing-lẏ</td><td>adv. in a convincing manner</td></tr>
 <tr><td>evince</td><td>ėvince</td><td>e-vince</td><td>ė-vince</td><td>v. to give expression to; to show clearly</td></tr>
 <tr><td>invincible</td><td>invincible</td><td>in-vinc-ible</td><td>in-vinc-ible</td><td>a. incapable of being overcome or subdued</td></tr>
-<tr><td>invincibility</td><td>invinci̊bilitẏ</td><td>in-vinc-ib-il-ity</td><td>in-vinc-i̊b-il-itẏ</td><td>n. the property being difficult or impossible to defeat</td></tr>
+<tr><td>invincibility</td><td>invinci̊bilitẏ</td><td>in-vinc-ib-ility</td><td>in-vinc-i̊b-ilitẏ</td><td>n. the property being difficult or impossible to defeat</td></tr>
 <tr><td>province</td><td>province</td><td>pro-vince</td><td>pro-vince</td><td>n. a principal administrative division of a country<br>n. an area of special knowledge or responsibility</td></tr>
 <tr><td>provincial</td><td>pro̊vinciål</td><td>pro-vinc-i-al</td><td>pro̊-vinc-i-ål</td><td>a. relating to a province<br>a. narrow-minded; unsophisticated<br>n. a person from the provinces</td></tr>
 <tr><td>provincialism</td><td>pro̊vinciåliṡm</td><td>pro-vinc-i-al-ism</td><td>pro̊-vinc-i-ål-iṡm</td><td>n. a lack of sophistication</td></tr>
@@ -1150,7 +1169,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>vintage</td><td>vintȧge</td><td>vint-age</td><td>vint-ȧge</td><td>n. the year a wine was produced<br>a. of high quality from the past</td></tr>
 <tr><td>vintner</td><td>vintne̊r</td><td>vintn-er</td><td>vintn-e̊r</td><td>n. someone who sells wine<br>n. someone who makes wine</td></tr>
 <tr><td>viol</td><td>vīo̊l</td><td>viol</td><td>vīo̊l</td><td>n. any of a family of bowed stringed instruments that preceded the violin family</td></tr>
-<tr><td>viola</td><td>vīōlå</td><td>viola</td><td>vīōlå</td><td>n. a bowed stringed instrument slightly larger than a violin<br>n. a plant of the genus Viola</td></tr>
+<tr><td>viola</td><td>vīōlå</td><td>viol-a</td><td>vīōl-å</td><td>n. a bowed stringed instrument slightly larger than a violin<br>n. a plant of the genus Viola</td></tr>
 <tr><td>violate</td><td>vīo̊lāte</td><td>viol-ate</td><td>vīo̊l-āte</td><td>v. fail to agree with; be in violation of<br>v. destroy<br>v. act in disregard of laws and rules</td></tr>
 <tr><td>violence</td><td>vīo̊le̊nce</td><td>viol-ence</td><td>vīo̊l-e̊nce</td><td>n. behavior involving physical force intended to hurt or damage</td></tr>
 <tr><td>violent</td><td>vīo̊le̊nt</td><td>viol-ent</td><td>vīo̊l-e̊nt</td><td>a. using physical force to hurt or damage<br>a. intense or strong</td></tr>
@@ -1180,20 +1199,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>vip</td><td>vip</td><td>vip</td><td>vip</td><td>n. a very important person</td></tr>
 <tr><td>viper</td><td>vīpe̊r</td><td>vip-er</td><td>vīp-e̊r</td><td>n. a venomous snake with hollow fangs</td></tr>
 <tr><td>viperous</td><td>vīpe̊ro̊us</td><td>vip-er-ous</td><td>vīp-e̊r-o̊us</td><td>a. poisonous, treacherous</td></tr>
-<tr><td>virus</td><td>vīrůs</td><td>virus</td><td>vīrůs</td><td>n. an ultramicroscopic infectious agent that replicates only within living cells<br>n. a harmful or corrupting agency<br>n. a software program capable of reproducing itself and causing harm to files</td></tr>
-<tr><td>viral</td><td>vīrål</td><td>vir-al</td><td>vīr-ål</td><td>a. relating to or caused by a virus<br>a. spreading rapidly on the internet</td></tr>
-<tr><td>viruses</td><td>vīrůsėṡ</td><td>virus-es</td><td>vīrůs-ėṡ</td><td></td></tr>
+<tr><td>virago</td><td>vi̊rāgō</td><td>vir-ago</td><td>vi̊r-āgō</td><td>n. a domineering woman</td></tr>
 <tr><td>virile</td><td>virīle</td><td>vir-ile</td><td>vir-īle</td><td>a. characterized by energy and vigor; having or showing masculine strength</td></tr>
 <tr><td>virility</td><td>virilitẏ</td><td>vir-il-ity</td><td>vir-il-itẏ</td><td>n. the masculine property of being capable of copulation and procreation</td></tr>
 <tr><td>virilocal</td><td>virilocål</td><td>vir-i-loc-al</td><td>vir-i-loc-ål</td><td>a. relating to a custom in which a married couple lives with the husband&#x27;s family</td></tr>
-<tr><td>virologist</td><td>virolo̊gist</td><td>vir-o-log-ist</td><td>vir-o-lo̊g-ist</td><td>n. a specialist in virology</td></tr>
-<tr><td>virology</td><td>virolo̊gẏ</td><td>vir-o-log-y</td><td>vir-o-lo̊g-ẏ</td><td>n. the branch of medical science that studies viruses and viral diseases</td></tr>
-<tr><td>antiviral</td><td>antivīrål</td><td>anti-vir-al</td><td>anti-vīr-ål</td><td>n. any drug that destroys viruses<br>a. inhibiting or stopping the growth and reproduction of viruses</td></tr>
-<tr><td>retrovirus</td><td>retrōvīrůs</td><td>retro-virus</td><td>retrō-vīrůs</td><td>n. any of a group of viruses that contain RNA and reverse transcriptase</td></tr>
-<tr><td>retroviral</td><td>retrōvīrål</td><td>retro-vir-al</td><td>retrō-vīr-ål</td><td>a. of or relating to a retrovirus</td></tr>
-<tr><td>adenovirus</td><td>ade̊novīrůs</td><td>aden-o-virus</td><td>ade̊n-o-vīrůs</td><td>n. any of a group of viruses causing upper respiratory infections or infectious pinkeye</td></tr>
-<tr><td>microenvironment</td><td>mīcrōenvīro̊nme̊nt</td><td>micro-en-vir-on-ment</td><td>mīcrō-en-vīr-o̊n-me̊nt</td><td>n. the immediate small-scale environment of an organism</td></tr>
-<tr><td>virago</td><td>vi̊rāgō</td><td>virago</td><td>vi̊rāgō</td><td>n. a domineering woman</td></tr>
+<tr><td>ribavirin</td><td>rībåvīrin</td><td>riba-vir-in</td><td>rībå-vīr-in</td><td>n. an antiviral drug used to treat viral infections</td></tr>
+<tr><td>triumvirate</td><td>trīûmvi̊råte</td><td>tri-um-vir-ate</td><td>trī-ûm-vi̊r-åte</td><td>n. a group of three men responsible for public administration or civil authority</td></tr>
 <tr><td>vireo</td><td>virėō</td><td>vireo</td><td>virėō</td><td>n. any of various small insectivorous American birds chiefly olive-grey in color</td></tr>
 <tr><td>virgilian</td><td>vi̊rgiliån</td><td>virgil-ian</td><td>vi̊rgil-iån</td><td>a. of or relating to the Roman poet Virgil or his works</td></tr>
 <tr><td>virgin</td><td>vi̊rgin</td><td>virgin</td><td>vi̊rgin</td><td>n. a person who has never had sex<br>a. in an original or unused condition</td></tr>
@@ -1210,6 +1221,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>environmentalism</td><td>envīro̊nmentåliṡm</td><td>en-vir-on-ment-al-ism</td><td>en-vīr-o̊n-ment-ål-iṡm</td><td>n. the doctrine that environment is more important than heredity in intellectual growth<br>n. the activity of protecting the environment from pollution or destruction</td></tr>
 <tr><td>environmentalist</td><td>envīro̊nmentålist</td><td>en-vir-on-ment-al-ist</td><td>en-vīr-o̊n-ment-ål-ist</td><td>n. a person who is concerned with protecting the environment</td></tr>
 <tr><td>environmentally</td><td>envīro̊nmentållẏ</td><td>en-vir-on-ment-al-ly</td><td>en-vīr-o̊n-ment-ål-lẏ</td><td>adv. in a way that relates to the natural environment</td></tr>
+<tr><td>microenvironment</td><td>mīcrōenvīro̊nme̊nt</td><td>micro-en-vir-on-ment</td><td>mīcrō-en-vīr-o̊n-me̊nt</td><td>n. the immediate small-scale environment of an organism</td></tr>
 <tr><td>virtu</td><td>vi̊rtū</td><td>virtu</td><td>vi̊rtū</td><td>n. love of or taste for fine objects of art<br>n. objet d&#x27;art collectively (especially fine antiques)</td></tr>
 <tr><td>virtue</td><td>vi̊rtūe</td><td>virtue</td><td>vi̊rtūe</td><td>n. behavior showing high moral standards<br>n. a good or admirable quality</td></tr>
 <tr><td>virtuoso</td><td>vi̊rtūōsō</td><td>virtu-oso</td><td>vi̊rtū-ōsō</td><td>n. a musician who is a consummate master of technique and artistry</td></tr>
@@ -1220,16 +1232,29 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>virtuality</td><td>vi̊rtūalitẏ</td><td>virt-u-al-ity</td><td>vi̊rt-ū-al-itẏ</td><td>n. the quality or state of being virtual</td></tr>
 <tr><td>virtually</td><td>vi̊rtūållẏ</td><td>virt-u-al-ly</td><td>vi̊rt-ū-ål-lẏ</td><td>adv. nearly; almost completely</td></tr>
 <tr><td>virtuously</td><td>vi̊rtūo̊uslẏ</td><td>virt-u-ous-ly</td><td>vi̊rt-ū-o̊us-lẏ</td><td>adv. in a moral or virtuous manner</td></tr>
-<tr><td>virulence</td><td>virůle̊nce</td><td>virul-ence</td><td>virůl-e̊nce</td><td>n. extreme harmfulness (as the capacity of a microorganism to cause disease)<br>n. extreme hostility</td></tr>
-<tr><td>virulent</td><td>virůle̊nt</td><td>virul-ent</td><td>virůl-e̊nt</td><td>a. extremely harmful or hostile</td></tr>
-<tr><td>virulently</td><td>virůle̊ntlẏ</td><td>virul-ent-ly</td><td>virůl-e̊nt-lẏ</td><td>adv. in a virulent manner</td></tr>
-<tr><td>coronavirus</td><td>coro̊navīrůs</td><td>corona-virus</td><td>coro̊na-vīrůs</td><td>n. any of a group of RNA viruses that cause diseases in mammals and birds</td></tr>
-<tr><td>hantavirus</td><td>hantåvīrůs</td><td>hanta-virus</td><td>hantå-vīrůs</td><td>n. a virus carried by rodents that can cause a severe respiratory disease in humans</td></tr>
-<tr><td>herpesvirus</td><td>he̊rpēṡvīrůs</td><td>herpes-virus</td><td>he̊rpēṡ-vīrůs</td><td>n. any of a family of DNA viruses that cause diseases in humans and animals</td></tr>
-<tr><td>norovirus</td><td>noro̊vīrůs</td><td>noro-virus</td><td>noro̊-vīrůs</td><td>n. a virus that causes gastroenteritis</td></tr>
-<tr><td>poliovirus</td><td>pōliovīrůs</td><td>polio-virus</td><td>pōlio-vīrůs</td><td>n. the virus causing poliomyelitis</td></tr>
-<tr><td>rotavirus</td><td>rōtåvīrůs</td><td>rota-virus</td><td>rōtå-vīrůs</td><td>n. the reovirus causing infant enteritis</td></tr>
+<tr><td>vertu</td><td>ve̊rtū</td><td>vertu</td><td>ve̊rtū</td><td>n. love of or taste for fine objects of art<br>n. artistic quality</td></tr>
+<tr><td>viral</td><td>vīrål</td><td>vir-al</td><td>vīr-ål</td><td>a. relating to or caused by a virus<br>a. spreading rapidly on the internet</td></tr>
+<tr><td>virus</td><td>vīrůs</td><td>vir-us</td><td>vīr-ůs</td><td>n. an ultramicroscopic infectious agent that replicates only within living cells<br>n. a harmful or corrupting agency<br>n. a software program capable of reproducing itself and causing harm to files</td></tr>
+<tr><td>virulence</td><td>virůle̊nce</td><td>vir-ul-ence</td><td>vir-ůl-e̊nce</td><td>n. extreme harmfulness (as the capacity of a microorganism to cause disease)<br>n. extreme hostility</td></tr>
+<tr><td>virulent</td><td>virůle̊nt</td><td>vir-ul-ent</td><td>vir-ůl-e̊nt</td><td>a. extremely harmful or hostile</td></tr>
+<tr><td>viruses</td><td>vīrůsėṡ</td><td>vir-us-es</td><td>vīr-ůs-ėṡ</td><td></td></tr>
+<tr><td>virologist</td><td>virolo̊gist</td><td>vir-o-log-ist</td><td>vir-o-lo̊g-ist</td><td>n. a specialist in virology</td></tr>
+<tr><td>virulently</td><td>virůle̊ntlẏ</td><td>vir-ul-ent-ly</td><td>vir-ůl-e̊nt-lẏ</td><td>adv. in a virulent manner</td></tr>
+<tr><td>virology</td><td>virolo̊gẏ</td><td>vir-o-log-y</td><td>vir-o-lo̊g-ẏ</td><td>n. the branch of medical science that studies viruses and viral diseases</td></tr>
+<tr><td>antiviral</td><td>antivīrål</td><td>anti-vir-al</td><td>anti-vīr-ål</td><td>n. any drug that destroys viruses<br>a. inhibiting or stopping the growth and reproduction of viruses</td></tr>
+<tr><td>hantavirus</td><td>hantåvīrůs</td><td>hanta-vir-us</td><td>hantå-vīr-ůs</td><td>n. a virus carried by rodents that can cause a severe respiratory disease in humans</td></tr>
+<tr><td>norovirus</td><td>noro̊vīrůs</td><td>noro-vir-us</td><td>noro̊-vīr-ůs</td><td>n. a virus that causes gastroenteritis</td></tr>
+<tr><td>retroviral</td><td>retrōvīrål</td><td>retro-vir-al</td><td>retrō-vīr-ål</td><td>a. of or relating to a retrovirus</td></tr>
+<tr><td>retrovirus</td><td>retrōvīrůs</td><td>retro-vir-us</td><td>retrō-vīr-ůs</td><td>n. any of a group of viruses that contain RNA and reverse transcriptase</td></tr>
+<tr><td>adenovirus</td><td>ade̊novīrůs</td><td>aden-o-vir-us</td><td>ade̊n-o-vīr-ůs</td><td>n. any of a group of viruses causing upper respiratory infections or infectious pinkeye</td></tr>
+<tr><td>coronavirus</td><td>coro̊navīrůs</td><td>coron-a-vir-us</td><td>coro̊n-a-vīr-ůs</td><td>n. any of a group of RNA viruses that cause diseases in mammals and birds</td></tr>
+<tr><td>herpesvirus</td><td>he̊rpēṡvīrůs</td><td>herp-es-vir-us</td><td>he̊rp-ēṡ-vīr-ůs</td><td>n. any of a family of DNA viruses that cause diseases in humans and animals</td></tr>
+<tr><td>poliovirus</td><td>pōliovīrůs</td><td>poli-o-vir-us</td><td>pōli-o-vīr-ůs</td><td>n. the virus causing poliomyelitis</td></tr>
+<tr><td>rotavirus</td><td>rōtåvīrůs</td><td>rot-a-vir-us</td><td>rōt-å-vīr-ůs</td><td>n. the reovirus causing infant enteritis</td></tr>
+<tr><td>rhinovirus</td><td>r𝕙īno̊vīrůs</td><td>rhin-o-vir-us</td><td>r𝕙īn-o̊-vīr-ůs</td><td>n. any of a group of picornaviruses responsible for many upper respiratory infections</td></tr>
+<tr><td>cytomegalovirus</td><td>cȳtōmegålōvīrůs</td><td>cyt-o-megal-o-vir-us</td><td>cȳt-ō-megål-ō-vīr-ůs</td><td>n. a herpes virus that can cause birth defects</td></tr>
 <tr><td>visa</td><td>viṡå</td><td>vis-a</td><td>viṡ-å</td><td>n. an endorsement on a passport allowing entry to a country<br>v. to stamp or endorse with a visa</td></tr>
+<tr><td>visage</td><td>viṡȧge</td><td>vis-age</td><td>viṡ-ȧge</td><td>n. the human face; the appearance conveyed by a person&#x27;s face</td></tr>
 <tr><td>visible</td><td>viṡi̊ble</td><td>vis-ible</td><td>viṡ-i̊ble</td><td>a. able to be seen</td></tr>
 <tr><td>vision</td><td>visio̊n</td><td>vis-ion</td><td>vis-io̊n</td><td>n. the ability to see<br>n. the ability to think about the future with imagination<br>n. a mental image</td></tr>
 <tr><td>visit</td><td>viṡit</td><td>vis-it</td><td>viṡ-it</td><td>n. an act of going to see a person or place<br>vt. to go to see a person or place<br>vi. to make a visit</td></tr>
@@ -1239,7 +1264,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>visual</td><td>visūål</td><td>vis-u-al</td><td>vis-ū-ål</td><td>a. relating to sight</td></tr>
 <tr><td>visited</td><td>viṡitėd</td><td>vis-it-ed</td><td>viṡ-it-ėd</td><td></td></tr>
 <tr><td>visored</td><td>vīṡo̊r𝕖d</td><td>vis-or-ed</td><td>vīṡ-o̊r-𝕖d</td><td>a. having or provided with a visor</td></tr>
-<tr><td>visage</td><td>viṡȧge</td><td>vis-a-ge</td><td>viṡ-ȧ-ge</td><td>n. the human face; the appearance conveyed by a person&#x27;s face</td></tr>
+<tr><td>visibility</td><td>viṡibilitẏ</td><td>vis-ib-ility</td><td>viṡ-ib-ilitẏ</td><td>n. the quality of being visible<br>n. the distance at which things can be seen</td></tr>
 <tr><td>visiting</td><td>viṡiting</td><td>vis-it-ing</td><td>viṡ-it-ing</td><td>n. the activity of making visits</td></tr>
 <tr><td>visibly</td><td>viṡiblẏ</td><td>vis-ib-ly</td><td>viṡ-ib-lẏ</td><td>adv. in a visible manner; noticeably</td></tr>
 <tr><td>visitor</td><td>viṡito̊r</td><td>vis-it-or</td><td>viṡ-it-o̊r</td><td>n. a person visiting someone or a place</td></tr>
@@ -1249,7 +1274,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>visualise</td><td>vis̃ūålīṡe</td><td>vis-u-al-ise</td><td>vis̃-ū-ål-īṡe</td><td>vt. to form a mental image of</td></tr>
 <tr><td>visuality</td><td>vis̃ūalitẏ</td><td>vis-u-al-ity</td><td>vis̃-ū-al-itẏ</td><td>n. the quality of being visual; the state of being visible</td></tr>
 <tr><td>visualize</td><td>vis̃ūålīze</td><td>vis-u-al-ize</td><td>vis̃-ū-ål-īze</td><td>v. form a mental picture of something that is invisible or abstract<br>v. make visible</td></tr>
-<tr><td>visibility</td><td>viṡibilitẏ</td><td>vis-ib-il-ity</td><td>viṡ-ib-il-itẏ</td><td>n. the quality of being visible<br>n. the distance at which things can be seen</td></tr>
 <tr><td>visually</td><td>vis̃ūållẏ</td><td>vis-u-al-ly</td><td>vis̃-ū-ål-lẏ</td><td>adv. in a way that relates to sight</td></tr>
 <tr><td>visuals</td><td>vis̃ūålṡ</td><td>vis-u-al-s</td><td>vis̃-ū-ål-ṡ</td><td>n. visual images or material</td></tr>
 <tr><td>visitors</td><td>viṡito̊rṡ</td><td>vis-it-or-s</td><td>viṡ-it-o̊r-ṡ</td><td></td></tr>
@@ -1279,12 +1303,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>divisional</td><td>divisio̊nål</td><td>di-vis-ion-al</td><td>di-vis-io̊n-ål</td><td>a. serving to divide or marking a division</td></tr>
 <tr><td>divisiveness</td><td>divīsiv𝕖nėss</td><td>di-vis-ive-ness</td><td>di-vīs-iv𝕖-nėss</td><td>n. dissent or disagreement that causes division</td></tr>
 <tr><td>divisions</td><td>divisio̊nṡ</td><td>di-vis-ion-s</td><td>di-vis-io̊n-ṡ</td><td></td></tr>
+<tr><td>envisage</td><td>enviṡȧge</td><td>en-vis-age</td><td>en-viṡ-ȧge</td><td>v form a mental image of something that is not present or that is not the case</td></tr>
 <tr><td>envision</td><td>envisio̊n</td><td>en-vis-ion</td><td>en-vis-io̊n</td><td>vt. imagine as a future possibility</td></tr>
 <tr><td>envisioned</td><td>envisio̊n𝕖d</td><td>en-vis-ion-ed</td><td>en-vis-io̊n-𝕖d</td><td>a. seen in the mind as a mental image</td></tr>
-<tr><td>envisage</td><td>enviṡȧge</td><td>en-vis-a-ge</td><td>en-viṡ-ȧ-ge</td><td>v form a mental image of something that is not present or that is not the case</td></tr>
 <tr><td>invisible</td><td>inviṡi̊ble</td><td>in-vis-ible</td><td>in-viṡ-i̊ble</td><td>a. unable to be seen; hidden from sight</td></tr>
+<tr><td>invisibility</td><td>inviṡibilitẏ</td><td>in-vis-ib-ility</td><td>in-viṡ-ib-ilitẏ</td><td>n. the quality of not being perceivable by the eye</td></tr>
 <tr><td>invisibly</td><td>inviṡiblẏ</td><td>in-vis-ib-ly</td><td>in-viṡ-ib-lẏ</td><td>adv. without being seen</td></tr>
-<tr><td>invisibility</td><td>inviṡibilitẏ</td><td>in-vis-ib-il-ity</td><td>in-viṡ-ib-il-itẏ</td><td>n. the quality of not being perceivable by the eye</td></tr>
 <tr><td>nonvisual</td><td>nonvis̃ūål</td><td>non-vis-u-al</td><td>non-vis̃-ū-ål</td><td>a. not resulting in vision</td></tr>
 <tr><td>prevision</td><td>prėvisio̊n</td><td>pre-vis-ion</td><td>prė-vis-io̊n</td><td>n. foresight or prediction</td></tr>
 <tr><td>provision</td><td>pro̊visio̊n</td><td>pro-vis-ion</td><td>pro̊-vis-io̊n</td><td>n. a stipulated condition<br>n. the activity of supplying or providing something<br>n. a store or supply of something (especially of food or clothing or arms)</td></tr>
@@ -1314,25 +1338,32 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>televisions</td><td>telėvisio̊nṡ</td><td>tele-vis-ion-s</td><td>telė-vis-io̊n-ṡ</td><td></td></tr>
 <tr><td>inadvisable</td><td>inådvīṡåble</td><td>in-ad-vis-able</td><td>in-åd-vīṡ-åble</td><td>a. not prudent or wise; not recommended</td></tr>
 <tr><td>indivisible</td><td>indiviṡible</td><td>in-di-vis-ible</td><td>in-di-viṡ-ible</td><td>a. impossible of undergoing division</td></tr>
-<tr><td>indivisibility</td><td>indiviṡibilitẏ</td><td>in-di-vis-ib-il-ity</td><td>in-di-viṡ-ib-il-itẏ</td><td>n. the state of being indivisible</td></tr>
+<tr><td>indivisibility</td><td>indiviṡibilitẏ</td><td>in-di-vis-ib-ility</td><td>in-di-viṡ-ib-ilitẏ</td><td>n. the state of being indivisible</td></tr>
+<tr><td>improvise</td><td>impro̊vīṡe</td><td>im-pro-vise</td><td>im-pro̊-vīṡe</td><td>v. perform without preparation<br>v. manage in a makeshift way</td></tr>
+<tr><td>improvised</td><td>impro̊vīṡ𝕖d</td><td>im-pro-vis-ed</td><td>im-pro̊-vīṡ-𝕖d</td><td>a. done or made using whatever is available</td></tr>
+<tr><td>improviser</td><td>impro̊vīṡe̊r</td><td>im-pro-vis-er</td><td>im-pro̊-vīṡ-e̊r</td><td>n. one who improvises</td></tr>
+<tr><td>improvising</td><td>impro̊vīṡing</td><td>im-pro-vis-ing</td><td>im-pro̊-vīṡ-ing</td><td>v perform without preparation<br>v manage in a makeshift way; do with whatever is at hand</td></tr>
+<tr><td>improvisation</td><td>impro̊vīṡātio̊n</td><td>im-pro-vis-at-ion</td><td>im-pro̊-vīṡ-āt-io̊n</td><td>n. a creation spoken or written or composed extemporaneously<br>n. an unplanned expedient</td></tr>
 <tr><td>improvisatory</td><td>impro̊vīṡåto̊rẏ</td><td>im-pro-vis-at-ory</td><td>im-pro̊-vīṡ-åt-o̊rẏ</td><td>a. Of or pertaining to improvisation or extemporaneous<br>   composition.</td></tr>
+<tr><td>improvisational</td><td>impro̊vīṡātio̊nål</td><td>im-pro-vis-at-ion-al</td><td>im-pro̊-vīṡ-āt-io̊n-ål</td><td>a. of or relating to improvisation</td></tr>
 <tr><td>subdivision</td><td>sûbdivisio̊n</td><td>sub-di-vis-ion</td><td>sûb-di-vis-io̊n</td><td>n. the act of subdividing; division of something previously divided</td></tr>
 <tr><td>unadvised</td><td>ûnådvīṡ𝕖d</td><td>un-ad-vis-ed</td><td>ûn-åd-vīṡ-𝕖d</td><td>a. acting without thought</td></tr>
 <tr><td>unsupervised</td><td>ûnsūpe̊rvīṡ𝕖d</td><td>un-super-vis-ed</td><td>ûn-sūpe̊r-vīṡ-𝕖d</td><td>a. not supervised</td></tr>
-<tr><td>viscera</td><td>visce̊rå</td><td>viscera</td><td>visce̊rå</td><td>n. internal organs collectively</td></tr>
-<tr><td>visceral</td><td>visce̊rål</td><td>viscer-al</td><td>visce̊r-ål</td><td>a. relating to or affecting the viscera</td></tr>
+<tr><td>improv</td><td>improv</td><td>im-prov</td><td>im-prov</td><td>n. improvisation, especially comedic or theatrical</td></tr>
+<tr><td>improvs</td><td>improvṡ</td><td>im-prov-s</td><td>im-prov-ṡ</td><td></td></tr>
 <tr><td>viscid</td><td>viscid</td><td>visc-id</td><td>visc-id</td><td>a. sticky, adhesive</td></tr>
 <tr><td>viscose</td><td>viscōse</td><td>visc-ose</td><td>visc-ōse</td><td>n. a cellulose ester obtained by treating cellulose with caustic soda</td></tr>
 <tr><td>viscous</td><td>visco̊us</td><td>visc-ous</td><td>visc-o̊us</td><td>a. having a relatively high resistance to flow</td></tr>
 <tr><td>viscosity</td><td>viscositẏ</td><td>visc-os-ity</td><td>visc-os-itẏ</td><td>n. resistance of a liquid to shear forces (and hence to flow)</td></tr>
+<tr><td>viscera</td><td>visce̊rå</td><td>viscer-a</td><td>visce̊r-å</td><td>n. internal organs collectively</td></tr>
+<tr><td>visceral</td><td>visce̊rål</td><td>viscer-al</td><td>visce̊r-ål</td><td>a. relating to or affecting the viscera</td></tr>
 <tr><td>viscerally</td><td>visce̊rållẏ</td><td>viscer-al-ly</td><td>visce̊r-ål-lẏ</td><td>adv. in an unreasoning visceral manner; instinctively</td></tr>
 <tr><td>eviscerate</td><td>ėvisce̊rāte</td><td>e-viscer-ate</td><td>ė-visce̊r-āte</td><td>v. to remove the internal organs of; to deprive of essential content</td></tr>
 <tr><td>evisceration</td><td>ėvisce̊rātio̊n</td><td>e-viscer-at-ion</td><td>ė-visce̊r-āt-io̊n</td><td>n. surgical removal of an organ from a patient</td></tr>
 <tr><td>vise</td><td>vīṡe</td><td>vise</td><td>vīṡe</td><td>n. a holding device on a workbench with two jaws to grip a workpiece</td></tr>
 <tr><td>vista</td><td>vistå</td><td>vista</td><td>vistå</td><td>n. a pleasing view, especially one seen through a long narrow passage</td></tr>
-<tr><td>vitiligo</td><td>vitiligō</td><td>vitiligo</td><td>vitiligō</td><td>n. an acquired skin disease with unpigmented patches surrounded by pigmented borders</td></tr>
+<tr><td>vita</td><td>vĩtå</td><td>vit-a</td><td>vĩt-å</td><td>n. a short biography; a resume</td></tr>
 <tr><td>vital</td><td>vītål</td><td>vit-al</td><td>vīt-ål</td><td>a. urgently needed; absolutely necessary<br>a. performing an essential function in the living body<br>a. full of spirit</td></tr>
-<tr><td>vitiate</td><td>vitiāte</td><td>viti-ate</td><td>viti-āte</td><td>vt. corrupt morally; make imperfect<br>vt. take away the legal force of or render ineffective</td></tr>
 <tr><td>vitamin</td><td>vitåmin</td><td>vitam-in</td><td>vitåm-in</td><td>n. any of a group of organic substances essential in small quantities for body function</td></tr>
 <tr><td>vitalism</td><td>vītåliṡm</td><td>vit-al-ism</td><td>vīt-ål-iṡm</td><td>n. a doctrine that life is a vital principle distinct from physics and chemistry</td></tr>
 <tr><td>vitality</td><td>vītalitẏ</td><td>vit-al-ity</td><td>vīt-al-itẏ</td><td>n. an energetic style</td></tr>
@@ -1352,6 +1383,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>invitingly</td><td>invītinglẏ</td><td>in-vit-ing-ly</td><td>in-vīt-ing-lẏ</td><td>adv. in a tantalizing manner</td></tr>
 <tr><td>invitational</td><td>invitātio̊nål</td><td>in-vit-at-ion-al</td><td>in-vit-āt-io̊n-ål</td><td>a. pertaining to or characteristic of an invitation</td></tr>
 <tr><td>invitations</td><td>invitātio̊nṡ</td><td>in-vit-at-ion-s</td><td>in-vit-āt-io̊n-ṡ</td><td></td></tr>
+<tr><td>multivitamin</td><td>mûltivitåmin</td><td>multi-vitam-in</td><td>mûlti-vitåm-in</td><td>n. a pill or tablet containing several vitamins</td></tr>
 <tr><td>revitalize</td><td>rėvītålīze</td><td>re-vit-al-ize</td><td>rė-vīt-ål-īze</td><td>v. to give new life or vigor to</td></tr>
 <tr><td>revitalized</td><td>rėvītålīz𝕖d</td><td>re-vit-al-iz-ed</td><td>rė-vīt-ål-īz-𝕖d</td><td>a. restored to new life and vigor</td></tr>
 <tr><td>revitalizing</td><td>rėvītålīzing</td><td>re-vit-al-iz-ing</td><td>rė-vīt-ål-īz-ing</td><td>v. give new life or vigor to</td></tr>
@@ -1359,20 +1391,23 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>inevitable</td><td>inevitåble</td><td>in-e-vit-able</td><td>in-e-vit-åble</td><td>a. certain to happen and unable to be avoided</td></tr>
 <tr><td>inevitability</td><td>inevitåbilitẏ</td><td>in-e-vit-abil-ity</td><td>in-e-vit-åbil-itẏ</td><td>n. the quality of being unavoidable</td></tr>
 <tr><td>inevitably</td><td>inevitåblẏ</td><td>in-e-vit-ab-ly</td><td>in-e-vit-åb-lẏ</td><td>adv. in a way that cannot be avoided</td></tr>
-<tr><td>vita</td><td>vĩtå</td><td>vita</td><td>vĩtå</td><td>n. a short biography; a resume</td></tr>
-<tr><td>multivitamin</td><td>mûltivitåmin</td><td>multi-vitam-in</td><td>mûlti-vitåm-in</td><td>n. a pill or tablet containing several vitamins</td></tr>
-<tr><td>vitrine</td><td>vitrĩne</td><td>vitrine</td><td>vitrĩne</td><td>n a glass container used to store and display items in a shop or museum or home</td></tr>
+<tr><td>uninvited</td><td>ûninvītėd</td><td>un-in-vit-ed</td><td>ûn-in-vīt-ėd</td><td>a. unwelcome and unwanted</td></tr>
+<tr><td>uninviting</td><td>ûninvīting</td><td>un-in-vit-ing</td><td>ûn-in-vīt-ing</td><td>a. neither attractive nor tempting</td></tr>
+<tr><td>vitiate</td><td>vitiāte</td><td>viti-ate</td><td>viti-āte</td><td>vt. corrupt morally; make imperfect<br>vt. take away the legal force of or render ineffective</td></tr>
+<tr><td>vitiligo</td><td>vitiligō</td><td>vitiligo</td><td>vitiligō</td><td>n. an acquired skin disease with unpigmented patches surrounded by pigmented borders</td></tr>
 <tr><td>vitreous</td><td>vitrėo̊us</td><td>vitr-eous</td><td>vitr-ėo̊us</td><td>a. relating to or resembling or derived from or containing glass</td></tr>
 <tr><td>vitrify</td><td>vitrifȳ</td><td>vitr-ify</td><td>vitr-ifȳ</td><td>vt. to convert into glass</td></tr>
+<tr><td>vitrine</td><td>vitrĩne</td><td>vitr-ine</td><td>vitr-ĩne</td><td>n a glass container used to store and display items in a shop or museum or home</td></tr>
 <tr><td>vitriol</td><td>vitrio̊l</td><td>vitr-i-ol</td><td>vitr-i-o̊l</td><td>n. a highly corrosive acid made from sulfur dioxide<br>n. bitter or malicious feelings or speech</td></tr>
 <tr><td>vitriolic</td><td>vitriolic</td><td>vitr-i-ol-ic</td><td>vitr-i-ol-ic</td><td>a. harsh or corrosive in tone</td></tr>
 <tr><td>vittles</td><td>vittl𝕖ṡ</td><td>vittl-es</td><td>vittl-𝕖ṡ</td><td>n. food supplies; victuals</td></tr>
 <tr><td>vituperate</td><td>vitūpe̊rāte</td><td>vitup-er-ate</td><td>vitūp-e̊r-āte</td><td>vt. to scold or blame harshly</td></tr>
+<tr><td>vituperation</td><td>vitūpe̊rātio̊n</td><td>vitup-er-at-ion</td><td>vitūp-e̊r-āt-io̊n</td><td>n. abusive language used to express blame, censure or bitter ill will</td></tr>
 <tr><td>vituperative</td><td>vitūpe̊råtive</td><td>vitup-er-at-ive</td><td>vitūp-e̊r-åt-ive</td><td>a. marked by harshly abusive criticism</td></tr>
-<tr><td>viva</td><td>vĩvå</td><td>viva</td><td>vĩvå</td><td>n. an examination conducted by spoken communication</td></tr>
-<tr><td>vivo</td><td>vĩvō</td><td>vivo</td><td>vĩvō</td><td>adv. (Latin) in a living organism (as in &quot;in vivo&quot;)</td></tr>
+<tr><td>viva</td><td>vĩvå</td><td>viv-a</td><td>vĩv-å</td><td>n. an examination conducted by spoken communication</td></tr>
 <tr><td>vivid</td><td>vivid</td><td>viv-id</td><td>viv-id</td><td>a. producing strong clear images in the mind; bright and striking</td></tr>
 <tr><td>vivify</td><td>vivifȳ</td><td>viv-ify</td><td>viv-ifȳ</td><td>v. make more striking or animated</td></tr>
+<tr><td>vivo</td><td>vĩvō</td><td>viv-o</td><td>vĩv-ō</td><td>adv. (Latin) in a living organism (as in &quot;in vivo&quot;)</td></tr>
 <tr><td>vivacious</td><td>vivācio̊us</td><td>viv-ac-ious</td><td>viv-āc-io̊us</td><td>a. vigorous and animated</td></tr>
 <tr><td>vivacity</td><td>vivacitẏ</td><td>viv-ac-ity</td><td>viv-ac-itẏ</td><td>n. characterized by high spirits and animation</td></tr>
 <tr><td>vividly</td><td>vividlẏ</td><td>viv-id-ly</td><td>viv-id-lẏ</td><td>adv. in a vivid manner</td></tr>
@@ -1399,20 +1434,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>survivals</td><td>sůrvīvålṡ</td><td>sur-viv-al-s</td><td>sůr-vīv-ål-ṡ</td><td></td></tr>
 <tr><td>survivors</td><td>sůrvīvo̊rṡ</td><td>sur-viv-or-s</td><td>sůr-vīv-o̊r-ṡ</td><td></td></tr>
 <tr><td>vixen</td><td>vixe̊n</td><td>vix-en</td><td>vix-e̊n</td><td>n. a malicious woman with a fierce temper<br>n. a female fox</td></tr>
-<tr><td>vizier</td><td>vizie̊r</td><td>viz-ier</td><td>viz-ie̊r</td><td>n. a high official in a Muslim government (especially in the Ottoman Empire)</td></tr>
+<tr><td>vizier</td><td>vizie̊r</td><td>vizier</td><td>vizie̊r</td><td>n. a high official in a Muslim government (especially in the Ottoman Empire)</td></tr>
+<tr><td>vocab</td><td>vōcab</td><td>vocab</td><td>vōcab</td><td>n. informal term for vocabulary</td></tr>
 <tr><td>vocal</td><td>vōcål</td><td>voc-al</td><td>vōc-ål</td><td>a. relating to the voice or speech<br>a. expressing opinions openly</td></tr>
 <tr><td>vocalist</td><td>vōcålist</td><td>voc-al-ist</td><td>vōc-ål-ist</td><td>n. a person who sings, especially professionally</td></tr>
 <tr><td>vocalize</td><td>vōcålīze</td><td>voc-al-ize</td><td>vōc-ål-īze</td><td>v. utter speech sounds<br>v. pronounce as a vowel</td></tr>
 <tr><td>vocation</td><td>vōcātio̊n</td><td>voc-at-ion</td><td>vōc-āt-io̊n</td><td>n. the particular occupation for which you are trained<br>n. a strong feeling of suitability for a particular career</td></tr>
 <tr><td>vocative</td><td>vōcåtive</td><td>voc-at-ive</td><td>vōc-åt-ive</td><td>a. relating to calling or addressing</td></tr>
 <tr><td>vocally</td><td>vōcållẏ</td><td>voc-al-ly</td><td>vōc-ål-lẏ</td><td>adv. in a vocal manner</td></tr>
-<tr><td>vociferate</td><td>vōcife̊rāte</td><td>voc-if-er-ate</td><td>vōc-if-e̊r-āte</td><td>v. to cry out loudly</td></tr>
+<tr><td>vociferate</td><td>vōcife̊rāte</td><td>voc-i-fer-ate</td><td>vōc-i-fe̊r-āte</td><td>v. to cry out loudly</td></tr>
 <tr><td>vocational</td><td>vōcātio̊nål</td><td>voc-at-ion-al</td><td>vōc-āt-io̊n-ål</td><td>a. of or relating to a vocation or occupation; providing training in special skills</td></tr>
 <tr><td>vocabulary</td><td>vo̊cabūlårẏ</td><td>voc-ab-ul-ary</td><td>vo̊c-ab-ūl-årẏ</td><td>n. the body of words used in a particular language<br>n. a list of words with their meanings</td></tr>
-<tr><td>vocalization</td><td>vōcålīzātio̊n</td><td>vocal-iz-at-ion</td><td>vōcål-īz-āt-io̊n</td><td>n. the sound made by vocal fold vibration; using uttered sounds for communication</td></tr>
-<tr><td>vociferous</td><td>vōcife̊ro̊us</td><td>voc-if-er-ous</td><td>vōc-if-e̊r-o̊us</td><td>a. conspicuously and offensively loud; given to vehement outcry</td></tr>
+<tr><td>vociferous</td><td>vōcife̊ro̊us</td><td>voc-i-fer-ous</td><td>vōc-i-fe̊r-o̊us</td><td>a. conspicuously and offensively loud; given to vehement outcry</td></tr>
+<tr><td>vocalization</td><td>vōcålīzātio̊n</td><td>voc-al-iz-at-ion</td><td>vōc-ål-īz-āt-io̊n</td><td>n. the sound made by vocal fold vibration; using uttered sounds for communication</td></tr>
 <tr><td>vocationally</td><td>vōcātio̊nållẏ</td><td>voc-at-ion-al-ly</td><td>vōc-āt-io̊n-ål-lẏ</td><td>adv. in relation to a vocation or occupation</td></tr>
-<tr><td>vociferously</td><td>vōcife̊ro̊uslẏ</td><td>voc-if-er-ous-ly</td><td>vōc-if-e̊r-o̊us-lẏ</td><td>adv. in a vociferous manner</td></tr>
+<tr><td>vociferously</td><td>vōcife̊ro̊uslẏ</td><td>voc-i-fer-ous-ly</td><td>vōc-i-fe̊r-o̊us-lẏ</td><td>adv. in a vociferous manner</td></tr>
 <tr><td>advocacy</td><td>advo̊cåcẏ</td><td>ad-voc-acy</td><td>ad-vo̊c-åcẏ</td><td>n. public support for a particular cause or policy</td></tr>
 <tr><td>advocate</td><td>advo̊cāte</td><td>ad-voc-ate</td><td>ad-vo̊c-āte</td><td>n. a person who pleads for a cause or propounds an idea<br>n. a lawyer who pleads cases in court<br>v. push for something</td></tr>
 <tr><td>avocation</td><td>avo̊cātio̊n</td><td>a-voc-at-ion</td><td>a-vo̊c-āt-io̊n</td><td>n. an auxiliary activity</td></tr>
@@ -1431,16 +1467,13 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>provocation</td><td>provo̊cātio̊n</td><td>pro-voc-at-ion</td><td>pro-vo̊c-āt-io̊n</td><td>n. something that incites or provokes</td></tr>
 <tr><td>provocative</td><td>pro̊vocåtive</td><td>pro-voc-at-ive</td><td>pro̊-voc-åt-ive</td><td>a. causing anger or strong reaction<br>a. arousing sexual desire</td></tr>
 <tr><td>provocatively</td><td>pro̊vocåtiv𝕖lẏ</td><td>pro-voc-at-ive-ly</td><td>pro̊-voc-åt-iv𝕖-lẏ</td><td>adv. in a provocative manner</td></tr>
-<tr><td>revoke</td><td>rėvōke</td><td>re-voke</td><td>rė-vōke</td><td>v. cancel officially</td></tr>
 <tr><td>revocable</td><td>rėvocåble</td><td>re-voc-able</td><td>rė-voc-åble</td><td>a. capable of being revoked or annulled</td></tr>
-<tr><td>revoked</td><td>rėvōk𝕖ḋ</td><td>re-vok-ed</td><td>rė-vōk-𝕖ḋ</td><td>v. cancel officially</td></tr>
 <tr><td>revocation</td><td>rėvo̊cātio̊n</td><td>re-voc-at-ion</td><td>rė-vo̊c-āt-io̊n</td><td>n. the act of annulling something previously done</td></tr>
 <tr><td>univocal</td><td>ūnivocål</td><td>uni-voc-al</td><td>ūni-voc-ål</td><td>a. admitting of no doubt or misunderstanding; having only one meaning</td></tr>
 <tr><td>irrevocable</td><td>irrėvocåble</td><td>ir-re-voc-able</td><td>ir-rė-voc-åble</td><td>a. incapable of being retracted or revoked</td></tr>
 <tr><td>irrevocably</td><td>irrėvocåblẏ</td><td>ir-re-voc-ab-ly</td><td>ir-rė-voc-åb-lẏ</td><td>adv. in an irrevocable manner</td></tr>
 <tr><td>unequivocal</td><td>ûnėquivo̊cål</td><td>un-equi-voc-al</td><td>ûn-ėqui-vo̊c-ål</td><td>a. admitting no doubt; having only one meaning and leading to only one conclusion</td></tr>
 <tr><td>unequivocally</td><td>ûnėquivo̊cållẏ</td><td>un-equi-voc-al-ly</td><td>ûn-ėqui-vo̊c-ål-lẏ</td><td>adv. in a clear and unambiguous manner</td></tr>
-<tr><td>vocab</td><td>vōcab</td><td>vocab</td><td>vōcab</td><td>n. informal term for vocabulary</td></tr>
 <tr><td>vodka</td><td>vodkå</td><td>vodka</td><td>vodkå</td><td>n. unaged colorless liquor originating in Russia</td></tr>
 <tr><td>vodkas</td><td>vodkåṡ</td><td>vodka-s</td><td>vodkå-ṡ</td><td></td></tr>
 <tr><td>vogue</td><td>vōg𝕦e</td><td>vogue</td><td>vōg𝕦e</td><td>n. the popular fashion at a particular time</td></tr>
@@ -1471,50 +1504,54 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>invoke</td><td>invōke</td><td>in-voke</td><td>in-vōke</td><td>v. to call upon as for aid or protection; to cite as authority</td></tr>
 <tr><td>provoke</td><td>pro̊vōke</td><td>pro-voke</td><td>pro̊-vōke</td><td>v. to stimulate or give rise to a reaction or emotion<br>v. to make someone angry or irritated</td></tr>
 <tr><td>provoking</td><td>pro̊vōking</td><td>pro-vok-ing</td><td>pro̊-vōk-ing</td><td>v. cause to feel anger or resentment<br>a. causing annoyance or anger</td></tr>
+<tr><td>revoke</td><td>rėvōke</td><td>re-voke</td><td>rė-vōke</td><td>v. cancel officially</td></tr>
+<tr><td>revoked</td><td>rėvōk𝕖ḋ</td><td>re-vok-ed</td><td>rė-vōk-𝕖ḋ</td><td>v. cancel officially</td></tr>
 <tr><td>unprovoked</td><td>ûnpro̊vōk𝕖ḋ</td><td>un-pro-vok-ed</td><td>ûn-pro̊-vōk-𝕖ḋ</td><td>a. occurring without motivation or provocation</td></tr>
 <tr><td>volant</td><td>volånt</td><td>vol-ant</td><td>vol-ånt</td><td>a. flying; quick, agile</td></tr>
-<tr><td>volatile</td><td>volåtīle</td><td>volat-ile</td><td>volåt-īle</td><td>a. likely to change rapidly and unpredictably<br>a. evaporating easily at normal temperatures</td></tr>
-<tr><td>voluntarism</td><td>volůntåriṡm</td><td>volunt-ar-ism</td><td>volůnt-år-iṡm</td><td>n. the principle or system of doing something by voluntary action</td></tr>
-<tr><td>volatility</td><td>volåtilitẏ</td><td>volat-il-ity</td><td>volåt-il-itẏ</td><td>n. the tendency to change rapidly and unpredictably</td></tr>
+<tr><td>volatile</td><td>volåtīle</td><td>vol-at-ile</td><td>vol-åt-īle</td><td>a. likely to change rapidly and unpredictably<br>a. evaporating easily at normal temperatures</td></tr>
 <tr><td>volition</td><td>vo̊litio̊n</td><td>vol-it-ion</td><td>vo̊l-it-io̊n</td><td>n. the capability of conscious choice; the act of making a choice</td></tr>
 <tr><td>volitive</td><td>volitive</td><td>vol-it-ive</td><td>vol-it-ive</td><td>a. relating to the will</td></tr>
 <tr><td>volitional</td><td>vo̊litio̊nål</td><td>vol-it-ion-al</td><td>vo̊l-it-io̊n-ål</td><td>a. with deliberate intention</td></tr>
+<tr><td>volatility</td><td>volåtilitẏ</td><td>vol-at-il-ity</td><td>vol-åt-il-itẏ</td><td>n. the tendency to change rapidly and unpredictably</td></tr>
 <tr><td>benevolence</td><td>be̊nevo̊le̊nce</td><td>bene-vol-ence</td><td>be̊ne-vo̊l-e̊nce</td><td>n. disposition to do good<br>n. an inclination to do kind or charitable acts</td></tr>
 <tr><td>benevolent</td><td>be̊nevo̊le̊nt</td><td>bene-vol-ent</td><td>be̊ne-vo̊l-e̊nt</td><td>a. well-meaning and kindly; generous in providing aid</td></tr>
 <tr><td>benevolently</td><td>be̊nevo̊le̊ntlẏ</td><td>bene-vol-ent-ly</td><td>be̊ne-vo̊l-e̊nt-lẏ</td><td>adv. in a benevolent manner</td></tr>
-<tr><td>devolution</td><td>dėvo̊lūtio̊n</td><td>de-vol-ut-ion</td><td>dė-vo̊l-ūt-io̊n</td><td>n. the delegation of authority from a central to a regional government</td></tr>
-<tr><td>evolutionarily</td><td>ēvo̊lūtio̊narilẏ</td><td>e-vol-ut-ion-ari-ly</td><td>ē-vo̊l-ūt-io̊n-ari-lẏ</td><td>adv. in an evolutionary way</td></tr>
-<tr><td>nonvolatile</td><td>nonvolåtīle</td><td>non-volat-ile</td><td>non-volåt-īle</td><td>a. not volatilizing readily</td></tr>
-<tr><td>volar</td><td>vōlår</td><td>volar</td><td>vōlår</td><td>a. relating to the palm of the hand or the sole of the foot</td></tr>
-<tr><td>volcanic</td><td>volcanic</td><td>volcan-ic</td><td>volcan-ic</td><td>a. relating to or produced by or consisting of volcanoes<br>a. explosively unstable</td></tr>
-<tr><td>volcanism</td><td>volcåniṡm</td><td>volcan-ism</td><td>volcån-iṡm</td><td>n. the phenomena associated with volcanic activity</td></tr>
+<tr><td>malevolence</td><td>målevo̊le̊nce</td><td>male-vol-ence</td><td>måle-vo̊l-e̊nce</td><td>n. wishing evil to others<br>n. the quality of threatening evil</td></tr>
+<tr><td>malevolent</td><td>målevo̊le̊nt</td><td>male-vol-ent</td><td>måle-vo̊l-e̊nt</td><td>a. wishing or appearing to wish evil to others</td></tr>
+<tr><td>malevolently</td><td>målevo̊le̊ntlẏ</td><td>male-vol-ent-ly</td><td>måle-vo̊l-e̊nt-lẏ</td><td>adv. in a malevolent manner</td></tr>
+<tr><td>nonvolatile</td><td>nonvolåtīle</td><td>non-vol-at-ile</td><td>non-vol-åt-īle</td><td>a. not volatilizing readily</td></tr>
+<tr><td>volar</td><td>vōlår</td><td>vol-ar</td><td>vōl-år</td><td>a. relating to the palm of the hand or the sole of the foot</td></tr>
+<tr><td>volcanic</td><td>volcanic</td><td>volc-an-ic</td><td>volc-an-ic</td><td>a. relating to or produced by or consisting of volcanoes<br>a. explosively unstable</td></tr>
+<tr><td>volcanism</td><td>volcåniṡm</td><td>volc-an-ism</td><td>volc-ån-iṡm</td><td>n. the phenomena associated with volcanic activity</td></tr>
 <tr><td>volcano</td><td>volcānō</td><td>volc-an-o</td><td>volc-ān-ō</td><td>n. a mountain with an opening through which lava and gases can escape</td></tr>
 <tr><td>volcanoes</td><td>volcānō𝕖ṡ</td><td>volc-an-o-es</td><td>volc-ān-ō-𝕖ṡ</td><td></td></tr>
-<tr><td>volcanically</td><td>volcanicållẏ</td><td>volcan-ic-al-ly</td><td>volcan-ic-ål-lẏ</td><td>adv. by or like volcanoes</td></tr>
 <tr><td>volcanos</td><td>volcānōṡ</td><td>volc-an-o-s</td><td>volc-ān-ō-ṡ</td><td></td></tr>
-<tr><td>volcanology</td><td>volcånolo̊gẏ</td><td>volcan-o-log-y</td><td>volcån-o-lo̊g-ẏ</td><td>n. the study of volcanoes</td></tr>
 <tr><td>volcanologist</td><td>volcånolo̊gist</td><td>volc-an-o-log-ist</td><td>volc-ån-o-lo̊g-ist</td><td>n. a geologist who studies volcanoes and volcanic phenomena</td></tr>
+<tr><td>volcanically</td><td>volcanicållẏ</td><td>volc-an-ic-al-ly</td><td>volc-an-ic-ål-lẏ</td><td>adv. by or like volcanoes</td></tr>
+<tr><td>volcanology</td><td>volcånolo̊gẏ</td><td>volc-an-o-log-y</td><td>volc-ån-o-lo̊g-ẏ</td><td>n. the study of volcanoes</td></tr>
 <tr><td>vole</td><td>vōle</td><td>vole</td><td>vōle</td><td>n. a small mouselike rodent</td></tr>
-<tr><td>volley</td><td>vollėy</td><td>volle-y</td><td>vollė-y</td><td>n. a tennis return made by hitting the ball before it bounces<br>v. be dispersed in a volley<br>v. hit before it touches the ground<br>v. discharge in, or as if in, a volley</td></tr>
+<tr><td>volley</td><td>vollėy</td><td>voll-ey</td><td>voll-ėy</td><td>n. a tennis return made by hitting the ball before it bounces<br>v. be dispersed in a volley<br>v. hit before it touches the ground<br>v. discharge in, or as if in, a volley</td></tr>
 <tr><td>volt</td><td>vōlt</td><td>volt</td><td>vōlt</td><td>n. a unit of electrical potential</td></tr>
 <tr><td>voltage</td><td>vōltȧge</td><td>volt-age</td><td>vōlt-ȧge</td><td>n. electrical pressure measured in volts</td></tr>
 <tr><td>voltmeter</td><td>vōltmēte̊r</td><td>volt-met-er</td><td>vōlt-mēt-e̊r</td><td>n. meter that measures the potential difference between two points</td></tr>
+<tr><td>millivolt</td><td>millivōlt</td><td>milli-volt</td><td>milli-vōlt</td><td>n. a unit of potential equal to one thousandth of a volt</td></tr>
 <tr><td>revolt</td><td>rėvōlt</td><td>re-volt</td><td>rė-vōlt</td><td>n. an attempt to end the authority of a government<br>v. to rebel; to cause disgust</td></tr>
 <tr><td>revolted</td><td>rėvōltėd</td><td>re-volt-ed</td><td>rė-vōlt-ėd</td><td>v. fill with distaste; cause aversion in<br>v. make revolution</td></tr>
 <tr><td>revolting</td><td>rėvōlting</td><td>re-volt-ing</td><td>rė-vōlt-ing</td><td>a. highly offensive; arousing aversion or disgust<br>v. fill with distaste</td></tr>
 <tr><td>voltaic</td><td>vōltāic</td><td>volta-ic</td><td>vōltā-ic</td><td>a. pertaining to or producing electric current by chemical action</td></tr>
 <tr><td>volume</td><td>volūme</td><td>volume</td><td>volūme</td><td>n. the amount of space occupied by a three-dimensional object<br>n. a book forming part of a set<br>n. the loudness of a sound</td></tr>
 <tr><td>voluble</td><td>volůble</td><td>volu-ble</td><td>volů-ble</td><td>a. marked by a ready flow of speech</td></tr>
-<tr><td>volubly</td><td>volůblẏ</td><td>volub-ly</td><td>volůb-lẏ</td><td>adv. in a chatty manner</td></tr>
 <tr><td>voluminous</td><td>vo̊lūmino̊us</td><td>volumin-ous</td><td>vo̊lūmin-o̊us</td><td>a. large in volume or bulk</td></tr>
 <tr><td>volumes</td><td>volūm𝕖ṡ</td><td>volume-s</td><td>volūm𝕖-ṡ</td><td></td></tr>
-<tr><td>volumetric</td><td>volūmetric</td><td>volu-metr-ic</td><td>volū-metr-ic</td><td>a. of or relating to measurement by volume</td></tr>
-<tr><td>volubility</td><td>volūbilitẏ</td><td>volub-il-ity</td><td>volūb-il-itẏ</td><td>n. the quality of talking fluently</td></tr>
+<tr><td>volubility</td><td>volūbilitẏ</td><td>volu-bil-ity</td><td>volū-bil-itẏ</td><td>n. the quality of talking fluently</td></tr>
 <tr><td>volumizing</td><td>volūmīzing</td><td>volum-iz-ing</td><td>volūm-īz-ing</td><td>v. to give volume to (especially hair)</td></tr>
+<tr><td>volumetric</td><td>volūmetric</td><td>volu-metr-ic</td><td>volū-metr-ic</td><td>a. of or relating to measurement by volume</td></tr>
+<tr><td>volubly</td><td>volůblẏ</td><td>volu-bl-y</td><td>volů-bl-ẏ</td><td>adv. in a chatty manner</td></tr>
 <tr><td>multivolume</td><td>mûltivolūme</td><td>multi-volume</td><td>mûlti-volūme</td><td>a. published in several volumes</td></tr>
 <tr><td>voluntary</td><td>volůntårẏ</td><td>volunt-ary</td><td>volůnt-årẏ</td><td>a. done, given, or acting of one&#x27;s own free will<br>a. controlled by individual volition</td></tr>
 <tr><td>volunteer</td><td>volůntēer</td><td>volunt-eer</td><td>volůnt-ēer</td><td>n. a person who freely offers to do something<br>v. offer to do something freely</td></tr>
 <tr><td>volunteered</td><td>volůntēer𝕖d</td><td>volunt-eer-ed</td><td>volůnt-ēer-𝕖d</td><td></td></tr>
+<tr><td>voluntarism</td><td>volůntåriṡm</td><td>volunt-ar-ism</td><td>volůnt-år-iṡm</td><td>n. the principle or system of doing something by voluntary action</td></tr>
 <tr><td>volunteering</td><td>volůntēering</td><td>volunt-eer-ing</td><td>volůnt-ēer-ing</td><td></td></tr>
 <tr><td>volunteerism</td><td>volůntēeriṡm</td><td>volunt-eer-ism</td><td>volůnt-ēer-iṡm</td><td>n. the principle or practice of relying on volunteers</td></tr>
 <tr><td>voluntarily</td><td>volůntårilẏ</td><td>volunt-ari-ly</td><td>volůnt-åri-lẏ</td><td>adv. out of one&#x27;s own free will</td></tr>
@@ -1523,18 +1560,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>voluntaristic</td><td>volůntàristic</td><td>volunt-ar-ist-ic</td><td>volůnt-àr-ist-ic</td><td>a. of or relating to voluntarism</td></tr>
 <tr><td>involuntary</td><td>involůntårẏ</td><td>in-volunt-ary</td><td>in-volůnt-årẏ</td><td>a. done without conscious control</td></tr>
 <tr><td>involuntarily</td><td>involůntārilẏ</td><td>in-volunt-ari-ly</td><td>in-volůnt-āri-lẏ</td><td>adv. against your will; without conscious control</td></tr>
-<tr><td>voluptuary</td><td>vo̊lûptūårẏ</td><td>voluptu-ary</td><td>vo̊lûptū-årẏ</td><td>a. devoted to luxury and pleasure</td></tr>
+<tr><td>voluptuary</td><td>vo̊lûptūårẏ</td><td>volupt-u-ary</td><td>vo̊lûpt-ū-årẏ</td><td>a. devoted to luxury and pleasure</td></tr>
 <tr><td>voluptuous</td><td>vo̊lûptūo̊us</td><td>volupt-u-ous</td><td>vo̊lûpt-ū-o̊us</td><td>a. curvaceous and sexually attractive<br>a. relating to luxury and sensual pleasure</td></tr>
 <tr><td>voluptuously</td><td>vo̊lûptūo̊uslẏ</td><td>volupt-u-ous-ly</td><td>vo̊lûpt-ū-o̊us-lẏ</td><td>adv. in a shapely and voluptuous manner</td></tr>
 <tr><td>voluptuousness</td><td>vo̊lûptūo̊usnėss</td><td>volupt-u-ous-ness</td><td>vo̊lûpt-ū-o̊us-nėss</td><td>n the quality of being attractive and exciting (especially sexually exciting)<br>n the property of being lush and abundant and a pleasure to the senses<br>n the quality of having a well-rounded body</td></tr>
-<tr><td>convolute</td><td>convo̊lūte</td><td>con-volute</td><td>con-vo̊lūte</td><td>a. rolled longitudinally upon itself</td></tr>
-<tr><td>convoluted</td><td>convo̊lūtėd</td><td>con-volut-ed</td><td>con-vo̊lūt-ėd</td><td>a. highly complex or intricate</td></tr>
-<tr><td>convolution</td><td>convo̊lūtio̊n</td><td>con-volut-ion</td><td>con-vo̊lūt-io̊n</td><td>n. the action of coiling or twisting or winding together</td></tr>
+<tr><td>volute</td><td>volūte</td><td>vol-ute</td><td>vol-ūte</td><td>n. a spiral scroll-shaped ornament<br>n. a structure consisting of something wound in a continuous series of loops</td></tr>
+<tr><td>convolute</td><td>convo̊lūte</td><td>con-vol-ute</td><td>con-vo̊l-ūte</td><td>a. rolled longitudinally upon itself</td></tr>
+<tr><td>convoluted</td><td>convo̊lūtėd</td><td>con-vol-ut-ed</td><td>con-vo̊l-ūt-ėd</td><td>a. highly complex or intricate</td></tr>
+<tr><td>convolution</td><td>convo̊lūtio̊n</td><td>con-vol-ut-ion</td><td>con-vo̊l-ūt-io̊n</td><td>n. the action of coiling or twisting or winding together</td></tr>
+<tr><td>devolution</td><td>dėvo̊lūtio̊n</td><td>de-vol-ut-ion</td><td>dė-vo̊l-ūt-io̊n</td><td>n. the delegation of authority from a central to a regional government</td></tr>
 <tr><td>evolution</td><td>ēvo̊lūtio̊n</td><td>e-vol-ut-ion</td><td>ē-vo̊l-ūt-io̊n</td><td>n. a process in which something passes by degrees to a more advanced or mature stage<br>n. the sequence of events involved in the evolutionary development of a species</td></tr>
 <tr><td>evolutionary</td><td>ėvo̊lūtio̊nårẏ</td><td>e-vol-ut-ion-ary</td><td>ė-vo̊l-ūt-io̊n-årẏ</td><td>a. relating to or produced by evolution</td></tr>
 <tr><td>evolutionism</td><td>ėvo̊lūtio̊niṡm</td><td>e-vol-ut-ion-ism</td><td>ė-vo̊l-ūt-io̊n-iṡm</td><td>n. a scientific theory of the origin of species of plants and animals</td></tr>
 <tr><td>evolutionist</td><td>ėvo̊lūtio̊nist</td><td>e-vol-ut-ion-ist</td><td>ė-vo̊l-ūt-io̊n-ist</td><td>n. a person who believes in organic evolution</td></tr>
 <tr><td>evolutions</td><td>ėvo̊lūtio̊nṡ</td><td>e-vol-ut-ion-s</td><td>ė-vo̊l-ūt-io̊n-ṡ</td><td></td></tr>
+<tr><td>evolutionarily</td><td>ēvo̊lūtio̊narilẏ</td><td>e-vol-ut-ion-ari-ly</td><td>ē-vo̊l-ūt-io̊n-ari-lẏ</td><td>adv. in an evolutionary way</td></tr>
 <tr><td>involute</td><td>involūte</td><td>in-vol-ute</td><td>in-vol-ūte</td><td>a. complex; intricate</td></tr>
 <tr><td>involution</td><td>invo̊lūtio̊n</td><td>in-vol-ut-ion</td><td>in-vo̊l-ūt-io̊n</td><td>n. the action of enfolding something<br>n. reduction in size of an organ</td></tr>
 <tr><td>revolution</td><td>revo̊lūtio̊n</td><td>re-vol-ut-ion</td><td>re-vo̊l-ūt-io̊n</td><td>n. a drastic and far-reaching change in ways of thinking and behaving<br>n. the overthrow of a government by those who are governed<br>n. a single complete turn (axial or orbital)</td></tr>
@@ -1542,8 +1582,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>revolutionist</td><td>revo̊lūtio̊nist</td><td>re-vol-ut-ion-ist</td><td>re-vo̊l-ūt-io̊n-ist</td><td>n. a radical supporter of political or social revolution</td></tr>
 <tr><td>revolutionize</td><td>revo̊lūtio̊nīze</td><td>re-vol-ut-ion-ize</td><td>re-vo̊l-ūt-io̊n-īze</td><td>v. to change something fundamentally</td></tr>
 <tr><td>revolutionized</td><td>revo̊lūtio̊nīz𝕖d</td><td>re-vol-ut-ion-iz-ed</td><td>re-vo̊l-ūt-io̊n-īz-𝕖d</td><td>v. change radically</td></tr>
+<tr><td>coevolution</td><td>cōėvo̊lūtio̊n</td><td>co-e-vol-ut-ion</td><td>cō-ė-vo̊l-ūt-io̊n</td><td>n. the process by which two or more interacting species evolve together</td></tr>
 <tr><td>coevolutionary</td><td>cōėvo̊lūtio̊nårẏ</td><td>co-e-vol-ut-ion-ary</td><td>cō-ė-vo̊l-ūt-io̊n-årẏ</td><td>a. of or relating to coevolution</td></tr>
-<tr><td>volute</td><td>volūte</td><td>volute</td><td>volūte</td><td>n. a spiral scroll-shaped ornament<br>n. a structure consisting of something wound in a continuous series of loops</td></tr>
+<tr><td>counterrevolution</td><td>còunte̊rrevo̊lūtio̊n</td><td>counter-re-vol-ut-ion</td><td>còunte̊r-re-vo̊l-ūt-io̊n</td><td>n. a revolution whose aim is to reverse the changes introduced by a previous revolution</td></tr>
 <tr><td>devolve</td><td>dėvolve</td><td>de-volve</td><td>dė-volve</td><td>v. to pass on or delegate to another</td></tr>
 <tr><td>evolve</td><td>ėvolve</td><td>e-volve</td><td>ė-volve</td><td>v. undergo development or evolution<br>v. work out</td></tr>
 <tr><td>evolved</td><td>ėvolv𝕖d</td><td>e-volv-ed</td><td>ė-volv-𝕖d</td><td>a. having developed through evolution</td></tr>
@@ -1568,7 +1609,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>voraciously</td><td>vorācio̊uslẏ</td><td>vor-ac-ious-ly</td><td>vor-āc-io̊us-lẏ</td><td>adv. in an eagerly voracious manner</td></tr>
 <tr><td>omnivore</td><td>omnivore</td><td>omni-vore</td><td>omni-vore</td><td>n. a person who eats all kinds of foods<br>n. an animal that feeds on both animal and vegetable substances</td></tr>
 <tr><td>omnivorous</td><td>omnivo̊ro̊us</td><td>omni-vor-ous</td><td>omni-vo̊r-o̊us</td><td>a. feeding on both plants and animals</td></tr>
-<tr><td>insectivore</td><td>insectivore</td><td>in-sect-i-vore</td><td>in-sect-i-vore</td><td>n. any organism that feeds mainly on insects</td></tr>
 <tr><td>divorce</td><td>divorce</td><td>di-vorce</td><td>di-vorce</td><td>n. the legal dissolution of a marriage<br>v. get a divorce; formally terminate a marriage</td></tr>
 <tr><td>divorced</td><td>divorc𝕖ḋ</td><td>di-vorc-ed</td><td>di-vorc-𝕖ḋ</td><td>a. of someone whose marriage has been legally dissolved</td></tr>
 <tr><td>divorcee</td><td>divorcēe</td><td>di-vorc-ee</td><td>di-vorc-ēe</td><td>n. a divorced woman or a woman who is separated from her husband</td></tr>
@@ -1593,6 +1633,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>devotional</td><td>dėvōtio̊nål</td><td>de-vot-ion-al</td><td>dė-vōt-io̊n-ål</td><td>a. relating to worship</td></tr>
 <tr><td>devotedly</td><td>dėvōtėdlẏ</td><td>de-vot-ed-ly</td><td>dė-vōt-ėd-lẏ</td><td>adv. with devotion</td></tr>
 <tr><td>revote</td><td>rėvōte</td><td>re-vote</td><td>rė-vōte</td><td>v. vote again</td></tr>
+<tr><td>bivouac</td><td>bivoūac</td><td>bi-vouac</td><td>bi-voūac</td><td>n. a temporary encampment<br>v. to live in a tent</td></tr>
 <tr><td>vouch</td><td>vòuch</td><td>vouch</td><td>vòuch</td><td>v. to give personal assurance; guarantee</td></tr>
 <tr><td>voucher</td><td>vòuche̊r</td><td>vouch-er</td><td>vòuch-e̊r</td><td>n. a document that serves as evidence of expenditure</td></tr>
 <tr><td>vouchsafe</td><td>vòuchsāfe</td><td>vouch-safe</td><td>vòuch-sāfe</td><td>v. grant in a condescending manner</td></tr>
@@ -1613,10 +1654,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>disavowal</td><td>disåvòwål</td><td>dis-a-vow-al</td><td>dis-å-vòw-ål</td><td>n. denial of any connection with or knowledge of</td></tr>
 <tr><td>voyage</td><td>voẏȧge</td><td>voy-age</td><td>voẏ-ȧge</td><td>n. a long journey by sea or in space<br>v. to travel, especially by sea</td></tr>
 <tr><td>voyager</td><td>voẏȧge̊r</td><td>voy-ag-er</td><td>voẏ-ȧg-e̊r</td><td>n. a traveler to a distant land, especially by sea</td></tr>
-<tr><td>voyageur</td><td>voẏåge̊ur</td><td>voy-age-ur</td><td>voẏ-åge̊-ur</td><td>n. a traveler; in Canada, a man employed by fur companies to transport goods</td></tr>
-<tr><td>voyeur</td><td>voẏeůr</td><td>voyeur</td><td>voẏeůr</td><td>n. a viewer who enjoys seeing the sex acts or sex organs of others</td></tr>
-<tr><td>voyeurism</td><td>voẏeůriṡm</td><td>voyeur-ism</td><td>voẏeůr-iṡm</td><td>n. the practice of obtaining sexual gratification from observing others</td></tr>
-<tr><td>voyeuristic</td><td>voẏeūristic</td><td>voyeur-ist-ic</td><td>voẏeūr-ist-ic</td><td>a. of or relating to voyeurs or voyeurism</td></tr>
+<tr><td>voyageur</td><td>voẏåge̊ur</td><td>voy-ag-eur</td><td>voẏ-åg-e̊ur</td><td>n. a traveler; in Canada, a man employed by fur companies to transport goods</td></tr>
+<tr><td>convoy</td><td>convoẏ</td><td>con-voy</td><td>con-voẏ</td><td>n. a procession of land vehicles traveling together<br>n. a collection of merchant ships with an escort of warships</td></tr>
+<tr><td>envoy</td><td>envoẏ</td><td>en-voy</td><td>en-voẏ</td><td>n. a diplomat having less authority than an ambassador</td></tr>
+<tr><td>voyeur</td><td>voẏeůr</td><td>voy-eur</td><td>voẏ-eůr</td><td>n. a viewer who enjoys seeing the sex acts or sex organs of others</td></tr>
+<tr><td>voyeurism</td><td>voẏeůriṡm</td><td>voy-eur-ism</td><td>voẏ-eůr-iṡm</td><td>n. the practice of obtaining sexual gratification from observing others</td></tr>
+<tr><td>voyeuristic</td><td>voẏeūristic</td><td>voy-eur-ist-ic</td><td>voẏ-eūr-ist-ic</td><td>a. of or relating to voyeurs or voyeurism</td></tr>
 <tr><td>vroom</td><td>vroom</td><td>vroom</td><td>vroom</td><td>n. the roaring sound made by a motor that is running at high speed<br>v. make a loud, roaring sound, as of a car engine, while moving</td></tr>
 <tr><td>vs</td><td>vs</td><td>vs</td><td>vs</td><td>prep. against; in contrast with</td></tr>
 <tr><td>vs.</td><td></td><td>vs.</td><td></td><td>prep. against, versus</td></tr>
@@ -1631,6 +1674,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>invulnerable</td><td>invûlne̊råble</td><td>in-vulner-able</td><td>in-vûlne̊r-åble</td><td>a. immune to attack; impregnable</td></tr>
 <tr><td>invulnerability</td><td>invûlne̊råbilitẏ</td><td>in-vulner-abil-ity</td><td>in-vûlne̊r-åbil-itẏ</td><td>n. having the strength to withstand attack<br>n. the property of being invulnerable</td></tr>
 <tr><td>vulpine</td><td>vûlpīne</td><td>vulp-ine</td><td>vûlp-īne</td><td>a. resembling or characteristic of a fox</td></tr>
+<tr><td>avulsion</td><td>avûlsio̊n</td><td>a-vuls-ion</td><td>a-vûls-io̊n</td><td>n. a forcible tearing or surgical separation of one body part from another</td></tr>
 <tr><td>convulse</td><td>co̊nvûlse</td><td>con-vulse</td><td>co̊n-vûlse</td><td>v. to cause to shake violently; to affect with convulsions</td></tr>
 <tr><td>convulsion</td><td>co̊nvûlsio̊n</td><td>con-vuls-ion</td><td>co̊n-vûls-io̊n</td><td>n. violent uncontrollable contractions of muscles<br>n. a violent disturbance</td></tr>
 <tr><td>convulsive</td><td>co̊nvûlsive</td><td>con-vuls-ive</td><td>co̊n-vûls-ive</td><td>a. affected by involuntary jerky muscular contractions; resembling a spasm<br>a. resembling a convulsion in being sudden and violent</td></tr>
@@ -1641,6 +1685,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>vulva</td><td>vûlvå</td><td>vulva</td><td>vûlvå</td><td>n. external parts of the female genitalia</td></tr>
 <tr><td>vying</td><td>vȳing</td><td>vy-ing</td><td>vȳ-ing</td><td>a. competing</td></tr>
 <tr><td>envy</td><td>envẏ</td><td>en-vy</td><td>en-vẏ</td><td>n. a feeling of grudging admiration and desire to have something possessed by another<br>v. feel envious towards</td></tr>
+<tr><td>enviable</td><td>enviåble</td><td>en-vi-able</td><td>en-vi-åble</td><td>a. causing envy</td></tr>
+<tr><td>enviably</td><td>enviåblẏ</td><td>en-vi-ab-ly</td><td>en-vi-åb-lẏ</td><td>adv. in an enviable manner</td></tr>
+<tr><td>envied</td><td>envi𝕖d</td><td>en-vi-ed</td><td>en-vi-𝕖d</td><td>v feel envious towards; admire enviously<br>v be envious of; set one&#x27;s heart on</td></tr>
+<tr><td>envious</td><td>envio̊us</td><td>en-vi-ous</td><td>en-vi-o̊us</td><td>a. showing envy; desirous of another&#x27;s advantages</td></tr>
+<tr><td>enviously</td><td>envio̊uslẏ</td><td>en-vi-ous-ly</td><td>en-vi-o̊us-lẏ</td><td>adv. with jealousy; in an envious manner</td></tr>
+<tr><td>unenviable</td><td>ûnenviåble</td><td>un-en-vi-able</td><td>ûn-en-vi-åble</td><td>a. so undesirable as to be incapable of arousing envy</td></tr>
 <tr><td>vygotskian</td><td>vȳgotskiån</td><td>vygotsk-ian</td><td>vȳgotsk-iån</td><td>a. of or relating to Lev Vygotsky or his psychological theories</td></tr>
 </tbody>
 </table>

@@ -2,8 +2,8 @@
 title: "D(으)로 시작하는 단어"
 letter: d
 lang: ko
-count: 1988
-description: "D(으)로 시작하는 영어 단어 1988개, IPS 발음, ISM 형태소 분해, IPSM 표기 포함."
+count: 1956
+description: "D(으)로 시작하는 영어 단어 1956개, IPS 발음, ISM 형태소 분해, IPSM 표기 포함."
 back_label: "← 단어 인덱스로 돌아가기"
 hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 ---
@@ -11,7 +11,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <nav class="az-nav" aria-label="A-Z">
 <a href="/ko/words/a/">A</a> <a href="/ko/words/b/">B</a> <a href="/ko/words/c/">C</a> <strong>D</strong> <a href="/ko/words/e/">E</a> <a href="/ko/words/f/">F</a> <a href="/ko/words/g/">G</a> <a href="/ko/words/h/">H</a> <a href="/ko/words/i/">I</a> <a href="/ko/words/j/">J</a> <a href="/ko/words/k/">K</a> <a href="/ko/words/l/">L</a> <a href="/ko/words/m/">M</a> <a href="/ko/words/n/">N</a> <a href="/ko/words/o/">O</a> <a href="/ko/words/p/">P</a> <a href="/ko/words/q/">Q</a> <a href="/ko/words/r/">R</a> <a href="/ko/words/s/">S</a> <a href="/ko/words/t/">T</a> <a href="/ko/words/u/">U</a> <a href="/ko/words/v/">V</a> <a href="/ko/words/w/">W</a> <a href="/ko/words/x/">X</a> <a href="/ko/words/y/">Y</a> <a href="/ko/words/z/">Z</a>
 </nav>
-<p>1988개 단어</p>
+<p>1956개 단어</p>
 
 <div class="word-table-scroll" tabindex="0" role="region" aria-label="D(으)로 시작하는 단어">
 <table>
@@ -20,36 +20,29 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 </thead>
 <tbody>
 <tr><td>dab</td><td>dab</td><td>dab</td><td>dab</td><td>n. a small amount of something<br>v. to apply with light touches</td></tr>
-<tr><td>dabble</td><td>dabble</td><td>dab-ble</td><td>dab-ble</td><td>v. to take part in an activity in a casual or superficial way<br>v. to splash gently</td></tr>
-<tr><td>dabbler</td><td>dabble̊r</td><td>dabbl-er</td><td>dabbl-e̊r</td><td>n. an amateur engaging in an activity without serious intentions</td></tr>
+<tr><td>dabble</td><td>dabble</td><td>dabb-le</td><td>dabb-le</td><td>v. to take part in an activity in a casual or superficial way<br>v. to splash gently</td></tr>
+<tr><td>dabbler</td><td>dabble̊r</td><td>dabb-l-er</td><td>dabb-l-e̊r</td><td>n. an amateur engaging in an activity without serious intentions</td></tr>
 <tr><td>dace</td><td>dāce</td><td>dace</td><td>dāce</td><td>n. small European freshwater fish with a slender bluish-green body</td></tr>
 <tr><td>dacha</td><td>dachå</td><td>dacha</td><td>dachå</td><td>n. Russian country house</td></tr>
-<tr><td>dachshund</td><td>dàc𝕙shùnd</td><td>dachshund</td><td>dàc𝕙shùnd</td><td>n. a small long-bodied short-legged German dog breed with drooping ears</td></tr>
+<tr><td>dachshund</td><td>dàc𝕙shùnd</td><td>dachs-hund</td><td>dàc𝕙s-hùnd</td><td>n. a small long-bodied short-legged German dog breed with drooping ears</td></tr>
 <tr><td>Dacron</td><td>Dacron</td><td>Dacron</td><td>Dacron</td><td>n. a type of polyester fabric</td></tr>
-<tr><td>redacted</td><td>rėdactėd</td><td>re-dact-ed</td><td>rė-dact-ėd</td><td>a. having had sensitive information removed or obscured<br>v. censor or edit (text) before publication</td></tr>
-<tr><td>redaction</td><td>rėdactio̊n</td><td>re-dact-ion</td><td>rė-dact-io̊n</td><td>n. the act of putting something in writing<br>n. the act of editing or censoring</td></tr>
 <tr><td>dactyl</td><td>dactẏl</td><td>dactyl</td><td>dactẏl</td><td>n. a metrical unit with stressed-unstressed-unstressed syllables</td></tr>
 <tr><td>dad</td><td>dad</td><td>dad</td><td>dad</td><td>n. one&#x27;s father</td></tr>
 <tr><td>dads</td><td>dadṡ</td><td>dad-s</td><td>dad-ṡ</td><td></td></tr>
-<tr><td>dada</td><td>dàdå</td><td>dada</td><td>dàdå</td><td>n. a nihilistic art movement in early 20th century Europe based on irrationality</td></tr>
 <tr><td>daddy</td><td>daddẏ</td><td>dadd-y</td><td>dadd-ẏ</td><td>n. an informal word for father</td></tr>
+<tr><td>dada</td><td>dàdå</td><td>dada</td><td>dàdå</td><td>n. a nihilistic art movement in early 20th century Europe based on irrationality</td></tr>
 <tr><td>dado</td><td>dàdō</td><td>dado</td><td>dàdō</td><td>n. the lower part of an interior wall, usually decorated differently<br>n. a rectangular groove cut into a board</td></tr>
 <tr><td>daemon</td><td>daēmo̊n</td><td>daemon</td><td>daēmo̊n</td><td>n. a supernatural being of Greek mythology<br>n. a background process in a computer system</td></tr>
 <tr><td>daffy</td><td>daffẏ</td><td>daff-y</td><td>daff-ẏ</td><td>a. silly, eccentric, or mildly crazy</td></tr>
 <tr><td>daffodil</td><td>daffo̊dil</td><td>daffodil</td><td>daffo̊dil</td><td>n. a plant of the genus Narcissus with showy yellow flowers and a trumpet-shaped crown</td></tr>
 <tr><td>daft</td><td>daft</td><td>daft</td><td>daft</td><td>a. foolish or crazy</td></tr>
-<tr><td>adagio</td><td>adàgiō</td><td>adagio</td><td>adàgiō</td><td>a. (of tempo) leisurely<br>adv. slowly<br>n. a composition played in adagio tempo</td></tr>
 <tr><td>dagger</td><td>dagge̊r</td><td>dagg-er</td><td>dagg-e̊r</td><td>n. a short knife with a pointed blade</td></tr>
 <tr><td>dago</td><td>dāgō</td><td>dago</td><td>dāgō</td><td>n (ethnic slur) offensive term for a person of Italian descent</td></tr>
-<tr><td>daguerreotype</td><td>dåg𝕦err𝕖ōtȳpe</td><td>daguerreotype</td><td>dåg𝕦err𝕖ōtȳpe</td><td>n. an early photographic process using a silver-coated plate</td></tr>
-<tr><td>daguerreotypist</td><td>dåg𝕦err𝕖ōtȳpist</td><td>daguerreotyp-ist</td><td>dåg𝕦err𝕖ōtȳp-ist</td><td>n. one who makes daguerreotypes (early photographs on silver plates)</td></tr>
 <tr><td>dah</td><td>dà𝕙</td><td>dah</td><td>dà𝕙</td><td>n the longer of the two telegraphic signals used in Morse code</td></tr>
-<tr><td>dahlia</td><td>dā𝕙liå</td><td>dahlia</td><td>dā𝕙liå</td><td>n. a garden plant with brightly colored flowers</td></tr>
-<tr><td>dahomean</td><td>dåhōmėån</td><td>dahomean</td><td>dåhōmėån</td><td>a. of or relating to Dahomey (now Benin) or its people<br>n. a native of Dahomey</td></tr>
-<tr><td>daikon</td><td>dāiko̊n</td><td>daikon</td><td>dāiko̊n</td><td>n. a radish of Japan with a long hard durable root eaten raw or cooked</td></tr>
-<tr><td>dailiness</td><td>dāilinėss</td><td>dail-i-ness</td><td>dāil-i-nėss</td><td>n. the quality of being everyday or ordinary</td></tr>
+<tr><td>dahlia</td><td>dā𝕙liå</td><td>dahl-ia</td><td>dā𝕙l-iå</td><td>n. a garden plant with brightly colored flowers</td></tr>
+<tr><td>dahomean</td><td>dåhōmėån</td><td>dahom-ean</td><td>dåhōm-ėån</td><td>a. of or relating to Dahomey (now Benin) or its people<br>n. a native of Dahomey</td></tr>
 <tr><td>dainty</td><td>dāintẏ</td><td>dain-ty</td><td>dāin-tẏ</td><td>n. something considered choice to eat<br>a. delicately beautiful<br>a. especially pleasing to the taste</td></tr>
-<tr><td>daintily</td><td>dāintilẏ</td><td>daint-i-ly</td><td>dāint-i-lẏ</td><td>adv. in a refined and delicate manner</td></tr>
+<tr><td>daintily</td><td>dāintilẏ</td><td>dain-ti-ly</td><td>dāin-ti-lẏ</td><td>adv. in a refined and delicate manner</td></tr>
 <tr><td>disdain</td><td>disdāin</td><td>dis-dain</td><td>dis-dāin</td><td>n. a feeling of contempt for someone regarded as unworthy<br>v. treat with contempt</td></tr>
 <tr><td>disdainful</td><td>disdāinfůl</td><td>dis-dain-ful</td><td>dis-dāin-fůl</td><td>a. having or showing arrogant superiority to and disdain of those one views as unworthy</td></tr>
 <tr><td>disdainfully</td><td>disdāinfůllẏ</td><td>dis-dain-ful-ly</td><td>dis-dāin-fůl-lẏ</td><td>adv. in a proud and domineering manner</td></tr>
@@ -57,20 +50,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dairies</td><td>dāiri𝕖ṡ</td><td>dair-ies</td><td>dāir-i𝕖ṡ</td><td></td></tr>
 <tr><td>dairy</td><td>dāirẏ</td><td>dair-y</td><td>dāir-ẏ</td><td>n. a place where milk and milk products are made or sold</td></tr>
 <tr><td>dairying</td><td>dāirẏing</td><td>dair-y-ing</td><td>dāir-ẏ-ing</td><td>n. the business of a dairy</td></tr>
+<tr><td>dairyman</td><td>dāirẏmån</td><td>dair-y-man</td><td>dāir-ẏ-mån</td><td>n. the owner or manager of a dairy<br>n. a man who works in a dairy</td></tr>
 <tr><td>nondairy</td><td>nondāirẏ</td><td>non-dair-y</td><td>non-dāir-ẏ</td><td>a. not containing or made from milk</td></tr>
 <tr><td>dais</td><td>dāis</td><td>dais</td><td>dāis</td><td>n. a platform raised above the surrounding level to give prominence to the person on it</td></tr>
 <tr><td>daisy</td><td>dāiṡẏ</td><td>daisy</td><td>dāiṡẏ</td><td>n. a common garden plant with white petals around a yellow center</td></tr>
+<tr><td>daisylike</td><td>dāiṡẏlīke</td><td>daisy-like</td><td>dāiṡẏ-līke</td><td>a. resembling a daisy</td></tr>
 <tr><td>dal</td><td>dal</td><td>dal</td><td>dal</td><td>n. a thick Indian stew made from lentils or other pulses</td></tr>
-<tr><td>dally</td><td>dallẏ</td><td>dal-ly</td><td>dal-lẏ</td><td>vi. waste time; behave carelessly<br>vt. consider not very seriously</td></tr>
+<tr><td>dally</td><td>dallẏ</td><td>dall-y</td><td>dall-ẏ</td><td>vi. waste time; behave carelessly<br>vt. consider not very seriously</td></tr>
 <tr><td>dalliance</td><td>dalliånce</td><td>dall-i-ance</td><td>dall-i-ånce</td><td>n. the deliberate act of delaying and playing instead of working</td></tr>
+<tr><td>dillydally</td><td>dillẏdallẏ</td><td>dilly-dally</td><td>dillẏ-dallẏ</td><td>v. to waste time through indecision</td></tr>
 <tr><td>dale</td><td>dāle</td><td>dale</td><td>dāle</td><td>n. an open river valley in a hilly area</td></tr>
-<tr><td>dalmatian</td><td>dalmātiån</td><td>dalmatian</td><td>dalmātiån</td><td>n. a large breed having a smooth white coat with black or brown spots</td></tr>
+<tr><td>dalmatian</td><td>dalmātiån</td><td>dalmat-ian</td><td>dalmāt-iån</td><td>n. a large breed having a smooth white coat with black or brown spots</td></tr>
 <tr><td>daltonism</td><td>dãlto̊niṡm</td><td>dalton-ism</td><td>dãlto̊n-iṡm</td><td>n. color blindness</td></tr>
 <tr><td>dam</td><td>dam</td><td>dam</td><td>dam</td><td>n. a barrier built to hold back water<br>vt. build a dam across</td></tr>
-<tr><td>damar</td><td>damår</td><td>damar</td><td>damår</td><td>n. any of various hard resins from trees used in varnishes</td></tr>
 <tr><td>damask</td><td>damask</td><td>damask</td><td>damask</td><td>n. a rich patterned fabric of silk, linen, or cotton</td></tr>
 <tr><td>damn</td><td>damn</td><td>damn</td><td>damn</td><td>vt. curse or condemn<br>int. used to express anger or frustration</td></tr>
-<tr><td>damsel</td><td>damṡe̊l</td><td>damsel</td><td>damṡe̊l</td><td>n. a young unmarried woman</td></tr>
 <tr><td>damson</td><td>damṡo̊n</td><td>damson</td><td>damṡo̊n</td><td>n. dark purple plum of the damson tree</td></tr>
 <tr><td>damage</td><td>damȧge</td><td>dam-age</td><td>dam-ȧge</td><td>n. physical harm that reduces the value or usefulness of something<br>v. cause physical harm to</td></tr>
 <tr><td>damnable</td><td>dam𝕟åble</td><td>damn-able</td><td>dam𝕟-åble</td><td>a. deserving a curse</td></tr>
@@ -81,22 +75,23 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>damning</td><td>dam𝕟ing</td><td>damn-ing</td><td>dam𝕟-ing</td><td>a. threatening with damnation<br>a. convincing and damaging</td></tr>
 <tr><td>damnit</td><td>damnit</td><td>damn-it</td><td>damn-it</td><td>int. an exclamation of anger or frustration</td></tr>
 <tr><td>damns</td><td>damnṡ</td><td>damn-s</td><td>damn-ṡ</td><td></td></tr>
+<tr><td>damsel</td><td>damṡe̊l</td><td>dam-sel</td><td>dam-ṡe̊l</td><td>n. a young unmarried woman</td></tr>
 <tr><td>damaged</td><td>damȧg𝕖d</td><td>dam-ag-ed</td><td>dam-ȧg-𝕖d</td><td>a. harmed or injured or spoiled</td></tr>
+<tr><td>damndest</td><td>damndėst</td><td>damn-d-est</td><td>damn-d-ėst</td><td>a. the greatest possible degree or effort (informal)</td></tr>
+<tr><td>damnedest</td><td>dam𝕟𝕖dėst</td><td>damn-ed-est</td><td>dam𝕟-𝕖d-ėst</td><td>n. the greatest possible effort</td></tr>
 <tr><td>damaging</td><td>damȧging</td><td>dam-ag-ing</td><td>dam-ȧg-ing</td><td>a. (sometimes followed by &#x27;to&#x27;) causing harm or injury</td></tr>
-<tr><td>damnation</td><td>damnātio̊n</td><td>dam-nat-ion</td><td>dam-nāt-io̊n</td><td>n. the state of being condemned to eternal punishment</td></tr>
-<tr><td>damselfish</td><td>damṡe̊lfish</td><td>dam-self-ish</td><td>dam-ṡe̊lf-ish</td><td>n. small brilliantly colored tropical marine fishes of coral reefs</td></tr>
+<tr><td>damnation</td><td>damnātio̊n</td><td>damn-at-ion</td><td>damn-āt-io̊n</td><td>n. the state of being condemned to eternal punishment</td></tr>
 <tr><td>damnably</td><td>dam𝕟åblẏ</td><td>damn-ab-ly</td><td>dam𝕟-åb-lẏ</td><td>adv. in a damnable manner</td></tr>
-<tr><td>daminozide</td><td>dāminozīde</td><td>dam-in-ozide</td><td>dām-in-ozīde</td><td>n. a chemical sprayed on fruit trees to regulate their growth</td></tr>
 <tr><td>damages</td><td>damȧgėṡ</td><td>dam-age-s</td><td>dam-ȧgė-ṡ</td><td>n. money claimed as compensation for loss or injury</td></tr>
-<tr><td>damndest</td><td>damndėst</td><td>damn-de-st</td><td>damn-dė-st</td><td>a. the greatest possible degree or effort (informal)</td></tr>
-<tr><td>damnedest</td><td>dam𝕟𝕖dėst</td><td>damn-e-de-st</td><td>dam𝕟-𝕖-dė-st</td><td>n. the greatest possible effort</td></tr>
 <tr><td>adamant</td><td>adåmånt</td><td>a-dam-ant</td><td>a-dåm-ånt</td><td>a. refusing to change one&#x27;s mind; unyielding<br>n. a very hard substance</td></tr>
 <tr><td>adamantine</td><td>adåmantĩne</td><td>a-dam-ant-ine</td><td>a-dåm-ant-ĩne</td><td>a. consisting of or having the hardness of adamant</td></tr>
 <tr><td>adamantly</td><td>adåmåntlẏ</td><td>a-dam-ant-ly</td><td>a-dåm-ånt-lẏ</td><td>adv. inflexibly; unshakably</td></tr>
 <tr><td>cofferdam</td><td>coffe̊rdam</td><td>coffer-dam</td><td>coffe̊r-dam</td><td>n. large watertight chamber used for construction under water</td></tr>
-<tr><td>undamaged</td><td>ûndamȧg𝕖d</td><td>un-damag-ed</td><td>ûn-damȧg-𝕖d</td><td>a. not harmed or spoiled; sound</td></tr>
 <tr><td>undammed</td><td>ûndamm𝕖d</td><td>un-damm-ed</td><td>ûn-damm-𝕖d</td><td>a. not controlled by a dam<br>v. cause to flow freely like a broken dam</td></tr>
+<tr><td>undamaged</td><td>ûndamȧg𝕖d</td><td>un-dam-ag-ed</td><td>ûn-dam-ȧg-𝕖d</td><td>a. not harmed or spoiled; sound</td></tr>
+<tr><td>demoiselle</td><td>demoiselle</td><td>demois-elle</td><td>demois-elle</td><td>n. a young unmarried woman<br>n. small brilliantly colored tropical marine fishes of coral reefs</td></tr>
 <tr><td>dama</td><td>dàmå</td><td>dama</td><td>dàmå</td><td>n. fallow deer (a Eurasian deer species)</td></tr>
+<tr><td>damar</td><td>damår</td><td>damar</td><td>damår</td><td>n. any of various hard resins from trees used in varnishes</td></tr>
 <tr><td>damascene</td><td>damåscēne</td><td>damasc-ene</td><td>damåsc-ēne</td><td>n. a native or inhabitant of Damascus<br>n. a design produced by inlaying gold or silver into steel<br>v. inlay metal with gold and silver</td></tr>
 <tr><td>dame</td><td>dāme</td><td>dame</td><td>dāme</td><td>n. a woman</td></tr>
 <tr><td>damp</td><td>damp</td><td>damp</td><td>damp</td><td>a. slightly wet<br>n. slight wetness</td></tr>
@@ -109,6 +104,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dampener</td><td>dampe̊ne̊r</td><td>damp-en-er</td><td>damp-e̊n-e̊r</td><td>n. a device that dampens or moistens something</td></tr>
 <tr><td>dampening</td><td>dampe̊ning</td><td>damp-en-ing</td><td>damp-e̊n-ing</td><td>v. make moist<br>v. lessen in force or effect</td></tr>
 <tr><td>Dan</td><td>Dan</td><td>Dan</td><td>Dan</td><td>n. a male given name</td></tr>
+<tr><td>danish</td><td>dānish</td><td>dan-ish</td><td>dān-ish</td><td>n. a pastry with a sweet filling<br>a. of or relating to Denmark or its people</td></tr>
+<tr><td>Denmark</td><td>Denmàrk</td><td>Den-mark</td><td>Den-màrk</td><td>n. a country in Northern Europe</td></tr>
 <tr><td>dance</td><td>dànce</td><td>dance</td><td>dànce</td><td>n. a series of movements matching the speed and rhythm of music<br>v. move rhythmically to music</td></tr>
 <tr><td>danceable</td><td>dànc𝕖åble</td><td>dance-able</td><td>dànc𝕖-åble</td><td>a. suitable for dancing</td></tr>
 <tr><td>danced</td><td>dànc𝕖ḋ</td><td>danc-ed</td><td>dànc-𝕖ḋ</td><td></td></tr>
@@ -116,32 +113,30 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dancing</td><td>dàncing</td><td>danc-ing</td><td>dànc-ing</td><td>n. the activity of dancing for pleasure or entertainment</td></tr>
 <tr><td>dances</td><td>dàncėṡ</td><td>dance-s</td><td>dàncė-ṡ</td><td></td></tr>
 <tr><td>dancers</td><td>dànce̊rṡ</td><td>danc-er-s</td><td>dànc-e̊r-ṡ</td><td></td></tr>
-<tr><td>dander</td><td>dande̊r</td><td>dander</td><td>dande̊r</td><td>n. small scales from animal skins or hair that cause allergic reactions<br>n. a feeling of anger</td></tr>
+<tr><td>dander</td><td>dande̊r</td><td>dand-er</td><td>dand-e̊r</td><td>n. small scales from animal skins or hair that cause allergic reactions<br>n. a feeling of anger</td></tr>
+<tr><td>dandruff</td><td>dandrûff</td><td>dand-ruff</td><td>dand-rûff</td><td>n. loose scales shed from the scalp</td></tr>
 <tr><td>dandy</td><td>dandẏ</td><td>dand-y</td><td>dand-ẏ</td><td>n. a man who is much concerned with his dress and appearance</td></tr>
 <tr><td>dandified</td><td>dandifī𝕖d</td><td>dand-i-fi-ed</td><td>dand-i-fī-𝕖d</td><td>a. dressed in a showy or fancy manner</td></tr>
-<tr><td>dandelion</td><td>dandėlīo̊n</td><td>dandel-ion</td><td>dandėl-īo̊n</td><td>n. a common plant with bright yellow flowers followed by fluffy seed balls</td></tr>
-<tr><td>dandle</td><td>dandle</td><td>dandle</td><td>dandle</td><td>v. move (a baby) up and down in one&#x27;s arms or on one&#x27;s knees<br>v. pet</td></tr>
-<tr><td>dandruff</td><td>dandrûff</td><td>dandruff</td><td>dandrûff</td><td>n. loose scales shed from the scalp</td></tr>
+<tr><td>dandle</td><td>dandle</td><td>dand-le</td><td>dand-le</td><td>v. move (a baby) up and down in one&#x27;s arms or on one&#x27;s knees<br>v. pet</td></tr>
 <tr><td>danged</td><td>dang𝕖d</td><td>dang-ed</td><td>dang-𝕖d</td><td>a. (euphemism) damned</td></tr>
 <tr><td>danger</td><td>dānge̊r</td><td>dang-er</td><td>dāng-e̊r</td><td>n. the possibility of suffering harm or injury<br>n. a person or thing that is likely to cause harm</td></tr>
 <tr><td>dangle</td><td>dangle</td><td>dang-le</td><td>dang-le</td><td>v. to hang or swing loosely</td></tr>
-<tr><td>dangling</td><td>dangling</td><td>dang-ling</td><td>dang-ling</td><td>n. the act of suspending something from above so it moves freely<br>v. hang freely</td></tr>
-<tr><td>dangly</td><td>danglẏ</td><td>dang-ly</td><td>dang-lẏ</td><td>a. hanging loosely and swinging</td></tr>
+<tr><td>dangling</td><td>dangling</td><td>dang-l-ing</td><td>dang-l-ing</td><td>n. the act of suspending something from above so it moves freely<br>v. hang freely</td></tr>
 <tr><td>dangerous</td><td>dānge̊ro̊us</td><td>dang-er-ous</td><td>dāng-e̊r-o̊us</td><td>a. able or likely to cause harm or injury</td></tr>
 <tr><td>dangers</td><td>dānge̊rṡ</td><td>dang-er-s</td><td>dāng-e̊r-ṡ</td><td></td></tr>
+<tr><td>dangly</td><td>danglẏ</td><td>dang-l-y</td><td>dang-l-ẏ</td><td>a. hanging loosely and swinging</td></tr>
 <tr><td>dangerously</td><td>dānge̊ro̊uslẏ</td><td>dang-er-ous-ly</td><td>dāng-e̊r-o̊us-lẏ</td><td>adv. in a dangerous manner</td></tr>
 <tr><td>dangerousness</td><td>dānge̊ro̊usnėss</td><td>dang-er-ous-ness</td><td>dāng-e̊r-o̊us-nėss</td><td>n. the quality of not being safe</td></tr>
 <tr><td>endanger</td><td>ėndānge̊r</td><td>en-dang-er</td><td>ėn-dāng-e̊r</td><td>v. to put at risk of harm or destruction</td></tr>
 <tr><td>endangered</td><td>endānge̊r𝕖d</td><td>en-dang-er-ed</td><td>en-dāng-e̊r-𝕖d</td><td>a. at serious risk of extinction</td></tr>
 <tr><td>endangerment</td><td>endānge̊rme̊nt</td><td>en-dang-er-ment</td><td>en-dāng-e̊r-me̊nt</td><td>n. the act of endangering; a source of danger</td></tr>
-<tr><td>danish</td><td>dānish</td><td>danish</td><td>dānish</td><td>n. a pastry with a sweet filling<br>a. of or relating to Denmark or its people</td></tr>
 <tr><td>dank</td><td>dank</td><td>dank</td><td>dank</td><td>a. unpleasantly cool and humid</td></tr>
 <tr><td>dankness</td><td>danknėss</td><td>dank-ness</td><td>dank-nėss</td><td>n. unpleasant wetness</td></tr>
-<tr><td>danseuse</td><td>danseūse</td><td>danseuse</td><td>danseūse</td><td>n. a female ballet dancer</td></tr>
+<tr><td>danseuse</td><td>danseūse</td><td>dans-euse</td><td>dans-eūse</td><td>n. a female ballet dancer</td></tr>
 <tr><td>danubian</td><td>danūbiån</td><td>danub-ian</td><td>danūb-iån</td><td>a. of or relating to the river Danube</td></tr>
 <tr><td>dapper</td><td>dappe̊r</td><td>dapp-er</td><td>dapp-e̊r</td><td>a. neat and smart in dress and manner</td></tr>
-<tr><td>dappled</td><td>dappl𝕖d</td><td>dappl-ed</td><td>dappl-𝕖d</td><td>a. having spots or patches of color</td></tr>
 <tr><td>dapple</td><td>dapple</td><td>dapp-le</td><td>dapp-le</td><td>n. a small contrasting part of something<br>v. colour with streaks or blotches of different shades</td></tr>
+<tr><td>dappled</td><td>dappl𝕖d</td><td>dapp-l-ed</td><td>dapp-l-𝕖d</td><td>a. having spots or patches of color</td></tr>
 <tr><td>dare</td><td>dāre</td><td>dare</td><td>dāre</td><td>v. to have the courage to do something<br>n. a challenge to do something dangerous</td></tr>
 <tr><td>dared</td><td>dār𝕖d</td><td>dar-ed</td><td>dār-𝕖d</td><td></td></tr>
 <tr><td>daring</td><td>dāring</td><td>dar-ing</td><td>dār-ing</td><td>a. brave and willing to take risks<br>n. courage or boldness</td></tr>
@@ -167,8 +162,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>darlings</td><td>dàrlingṡ</td><td>dar-ling-s</td><td>dàr-ling-ṡ</td><td></td></tr>
 <tr><td>darn</td><td>dàrn</td><td>darn</td><td>dàrn</td><td>v. repair by sewing</td></tr>
 <tr><td>darned</td><td>dàrn𝕖d</td><td>darn-ed</td><td>dàrn-𝕖d</td><td>a. used as a mild intensifier to express annoyance</td></tr>
+<tr><td>darndest</td><td>dàrndėst</td><td>darn-d-est</td><td>dàrn-d-ėst</td><td>a. most remarkable or astounding</td></tr>
 <tr><td>darnedest</td><td>dàrn𝕖dėst</td><td>darn-ed-est</td><td>dàrn-𝕖d-ėst</td><td>n. the greatest possible degree<br>a. used informally as an intensifier</td></tr>
-<tr><td>darndest</td><td>dàrndėst</td><td>darndest</td><td>dàrndėst</td><td>a. most remarkable or astounding</td></tr>
 <tr><td>dart</td><td>dàrt</td><td>dart</td><td>dàrt</td><td>n. a small pointed missile thrown or shot<br>v. to move suddenly and quickly</td></tr>
 <tr><td>darter</td><td>dàrte̊r</td><td>dart-er</td><td>dàrt-e̊r</td><td>n. a person or other animal that moves abruptly and rapidly</td></tr>
 <tr><td>darting</td><td>dàrting</td><td>dart-ing</td><td>dàrt-ing</td><td>v. move along rapidly and lightly; skim or dart</td></tr>
@@ -179,12 +174,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dasher</td><td>dashe̊r</td><td>dash-er</td><td>dash-e̊r</td><td>n. a device that agitates or stirs<br>n. one who moves with great speed</td></tr>
 <tr><td>dashing</td><td>dashing</td><td>dash-ing</td><td>dash-ing</td><td>a. lively and spirited</td></tr>
 <tr><td>dashingly</td><td>dashinglẏ</td><td>dash-ing-ly</td><td>dash-ing-lẏ</td><td>adv. in a highly fashionable manner</td></tr>
-<tr><td>haberdasher</td><td>habe̊rdashe̊r</td><td>haber-dash-er</td><td>habe̊r-dash-e̊r</td><td>n. a merchant who sells men&#x27;s clothing</td></tr>
-<tr><td>haberdashery</td><td>habe̊rdashe̊rẏ</td><td>haber-dash-ery</td><td>habe̊r-dash-e̊rẏ</td><td>n. the drygoods sold by a haberdasher</td></tr>
 <tr><td>dashi</td><td>dàshi</td><td>dashi</td><td>dàshi</td><td>n. a Japanese soup stock made from fish and kelp</td></tr>
 <tr><td>dashiki</td><td>dåshĩki</td><td>dashiki</td><td>dåshĩki</td><td>n. a loose and brightly colored African shirt</td></tr>
-<tr><td>dastard</td><td>dastård</td><td>dastard</td><td>dastård</td><td>n. a cowardly and despicable person</td></tr>
-<tr><td>dastardly</td><td>dastårdlẏ</td><td>dastard-ly</td><td>dastård-lẏ</td><td>a. despicably cowardly</td></tr>
+<tr><td>dastard</td><td>dastård</td><td>dast-ard</td><td>dast-ård</td><td>n. a cowardly and despicable person</td></tr>
+<tr><td>dastardly</td><td>dastårdlẏ</td><td>dast-ard-ly</td><td>dast-ård-lẏ</td><td>a. despicably cowardly</td></tr>
 <tr><td>date</td><td>dāte</td><td>date</td><td>dāte</td><td>n. the specified day of the month<br>n. a social or romantic meeting<br>n. a small sweet fruit<br>vt. to write a date on<br>vi. to have a romantic meeting</td></tr>
 <tr><td>data</td><td>dātå</td><td>dat-a</td><td>dāt-å</td><td>n. facts and statistics collected together for reference or analysis</td></tr>
 <tr><td>datable</td><td>dātåble</td><td>dat-able</td><td>dāt-åble</td><td>a. that can be given a date</td></tr>
@@ -197,10 +190,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>datum</td><td>dātům</td><td>dat-um</td><td>dāt-ům</td><td>n. an item of factual information derived from measurement or research</td></tr>
 <tr><td>datings</td><td>dātingṡ</td><td>dat-ing-s</td><td>dāt-ing-ṡ</td><td></td></tr>
 <tr><td>antedate</td><td>antėdāte</td><td>ante-date</td><td>antė-dāte</td><td>v. be earlier in time; go back further<br>v. establish something as being earlier relative to something else</td></tr>
-<tr><td>metadata</td><td>metådātå</td><td>meta-data</td><td>metå-dātå</td><td>n. data about data</td></tr>
+<tr><td>metadata</td><td>metådātå</td><td>meta-dat-a</td><td>metå-dāt-å</td><td>n. data about data</td></tr>
+<tr><td>postdate</td><td>pōstdāte</td><td>post-date</td><td>pōst-dāte</td><td>v. be later in time<br>v. establish something as being later relative to something else</td></tr>
 <tr><td>predate</td><td>prėdāte</td><td>pre-date</td><td>prė-dāte</td><td>vt. to be earlier in time than<br>vt. to assign a date earlier than the actual one</td></tr>
-<tr><td>predator</td><td>predåto̊r</td><td>pre-dat-or</td><td>pre-dåt-o̊r</td><td>n. an animal that naturally preys on others<br>n. a person who exploits others</td></tr>
-<tr><td>predatory</td><td>predåto̊rẏ</td><td>pre-dat-ory</td><td>pre-dåt-o̊rẏ</td><td>a. living by preying on others<br>a. exploiting others for profit</td></tr>
 <tr><td>update</td><td>ûpdāte</td><td>up-date</td><td>ûp-dāte</td><td>v. to make something more modern or accurate<br>n. new information</td></tr>
 <tr><td>undated</td><td>ûndātėd</td><td>un-dat-ed</td><td>ûn-dāt-ėd</td><td>a. not bearing a date</td></tr>
 <tr><td>updated</td><td>ûpdātėd</td><td>up-dat-ed</td><td>ûp-dāt-ėd</td><td>a. brought up to date; modernized</td></tr>
@@ -234,7 +226,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>daily</td><td>dāilẏ</td><td>dai-ly</td><td>dāi-lẏ</td><td>a. done, produced, or occurring every day<br>adv. every day<br>n. a newspaper published every day</td></tr>
 <tr><td>daylight</td><td>dāylī𝕘𝕙t</td><td>day-light</td><td>dāy-lī𝕘𝕙t</td><td>n. the light of the sun during the day</td></tr>
 <tr><td>days</td><td>dāyṡ</td><td>day-s</td><td>dāy-ṡ</td><td></td></tr>
-<tr><td>doomsday</td><td>doomṡdāy</td><td>dooms-day</td><td>doomṡ-dāy</td><td>n. the last day of the world; an unpleasant destiny</td></tr>
+<tr><td>daytime</td><td>dāytīme</td><td>day-time</td><td>dāy-tīme</td><td>n. the time between sunrise and sunset</td></tr>
+<tr><td>dailiness</td><td>dāilinėss</td><td>dai-li-ness</td><td>dāi-li-nėss</td><td>n. the quality of being everyday or ordinary</td></tr>
 <tr><td>Friday</td><td>Frīdāy</td><td>Fri-day</td><td>Frī-dāy</td><td>n. the sixth day of the week</td></tr>
 <tr><td>Fridays</td><td>Frīdāyṡ</td><td>Fri-day-s</td><td>Frī-dāy-ṡ</td><td></td></tr>
 <tr><td>Monday</td><td>Môndāy</td><td>Mon-day</td><td>Môn-dāy</td><td>n. the second day of the week</td></tr>
@@ -244,6 +237,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>Saturdays</td><td>Satůrdāyṡ</td><td>Satur-day-s</td><td>Satůr-dāy-ṡ</td><td></td></tr>
 <tr><td>Sundays</td><td>Sûndāyṡ</td><td>Sun-day-s</td><td>Sûn-dāy-ṡ</td><td></td></tr>
 <tr><td>today</td><td>to̊dāy</td><td>to-day</td><td>to̊-dāy</td><td>n. this present day; the present time<br>adv. on this day</td></tr>
+<tr><td>doomsday</td><td>doomṡdāy</td><td>doom-s-day</td><td>doom-ṡ-dāy</td><td>n. the last day of the world; an unpleasant destiny</td></tr>
 <tr><td>Tuesday</td><td>Tūeṡdāy</td><td>Tu-es-day</td><td>Tū-eṡ-dāy</td><td>n. the third day of the week</td></tr>
 <tr><td>Tuesdays</td><td>Tū𝕖ṡdāyṡ</td><td>Tu-es-day-s</td><td>Tū-𝕖ṡ-dāy-ṡ</td><td></td></tr>
 <tr><td>Thursday</td><td>Thůrṡdāy</td><td>Thur-s-day</td><td>Thůr-ṡ-dāy</td><td>n. the fifth day of the week</td></tr>
@@ -255,21 +249,39 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>daze</td><td>dāze</td><td>daze</td><td>dāze</td><td>n. the feeling of distress and disbelief when something bad happens<br>n. confusion characterized by lack of clarity</td></tr>
 <tr><td>dazed</td><td>dāz𝕖d</td><td>daz-ed</td><td>dāz-𝕖d</td><td>a. unable to think clearly, especially from shock or a blow</td></tr>
 <tr><td>dazedly</td><td>dāzėdlẏ</td><td>daz-ed-ly</td><td>dāz-ėd-lẏ</td><td>adv. in a dazed manner</td></tr>
-<tr><td>dazzled</td><td>dazzl𝕖d</td><td>dazzl-ed</td><td>dazzl-𝕖d</td><td>a. having vision overcome temporarily by intense light<br>a. stupefied or dizzied by something overpowering</td></tr>
-<tr><td>dazzler</td><td>dazzle̊r</td><td>dazzl-er</td><td>dazzl-e̊r</td><td>n. something or someone that dazzles</td></tr>
 <tr><td>dazzle</td><td>dazzle</td><td>dazz-le</td><td>dazz-le</td><td>v. blind someone temporarily with bright light; amaze with brilliance<br>n. blinding light</td></tr>
-<tr><td>dazzling</td><td>dazzling</td><td>dazz-ling</td><td>dazz-ling</td><td>a. amazingly impressive; suggestive of the flashing of lightning</td></tr>
-<tr><td>dazzlingly</td><td>dazzlinglẏ</td><td>dazz-ling-ly</td><td>dazz-ling-lẏ</td><td>adv. in a manner that dazzles the beholder</td></tr>
-<tr><td>bedazzled</td><td>bėdazzl𝕖d</td><td>be-dazzl-ed</td><td>bė-dazzl-𝕖d</td><td>v. to cause someone to lose clear vision, especially from intense light</td></tr>
+<tr><td>dazzled</td><td>dazzl𝕖d</td><td>dazz-l-ed</td><td>dazz-l-𝕖d</td><td>a. having vision overcome temporarily by intense light<br>a. stupefied or dizzied by something overpowering</td></tr>
+<tr><td>dazzler</td><td>dazzle̊r</td><td>dazz-l-er</td><td>dazz-l-e̊r</td><td>n. something or someone that dazzles</td></tr>
+<tr><td>dazzling</td><td>dazzling</td><td>dazz-l-ing</td><td>dazz-l-ing</td><td>a. amazingly impressive; suggestive of the flashing of lightning</td></tr>
+<tr><td>dazzlingly</td><td>dazzlinglẏ</td><td>dazz-l-ing-ly</td><td>dazz-l-ing-lẏ</td><td>adv. in a manner that dazzles the beholder</td></tr>
 <tr><td>bedazzle</td><td>bėdazzle</td><td>be-dazz-le</td><td>bė-dazz-le</td><td>v to cause someone to lose clear vision, especially from intense light</td></tr>
+<tr><td>bedazzled</td><td>bėdazzl𝕖d</td><td>be-dazz-l-ed</td><td>bė-dazz-l-𝕖d</td><td>v. to cause someone to lose clear vision, especially from intense light</td></tr>
 <tr><td>de</td><td>de̊</td><td>de</td><td>de̊</td><td>a. of high quality; luxurious</td></tr>
 <tr><td>deism</td><td>dēiṡm</td><td>de-ism</td><td>dē-iṡm</td><td>n. belief in God based on reason without reference to revelation</td></tr>
 <tr><td>deist</td><td>dēist</td><td>de-ist</td><td>dē-ist</td><td>n. a person who believes in deism</td></tr>
+<tr><td>deity</td><td>dēi̊tẏ</td><td>de-ity</td><td>dē-i̊tẏ</td><td>n. a god or goddess</td></tr>
+<tr><td>deify</td><td>dēifȳ</td><td>de-i-fy</td><td>dē-i-fȳ</td><td>v. consider as a god or godlike<br>v. exalt to the position of a God</td></tr>
 <tr><td>deistic</td><td>dēistic</td><td>de-ist-ic</td><td>dē-ist-ic</td><td>a. of or relating to deism</td></tr>
+<tr><td>deified</td><td>dēifī𝕖d</td><td>de-i-fi-ed</td><td>dē-i-fī-𝕖d</td><td>v consider as a god or godlike<br>v exalt to the position of a God</td></tr>
+<tr><td>deification</td><td>dēificātio̊n</td><td>de-i-fic-at-ion</td><td>dē-i-fic-āt-io̊n</td><td>n. the elevation of a person to the status of a god</td></tr>
 <tr><td>idea</td><td>īdēå</td><td>i-de-a</td><td>ī-dē-å</td><td>n. a thought or suggestion; a mental impression; an opinion; a plan</td></tr>
 <tr><td>ideal</td><td>īdēål</td><td>i-de-al</td><td>ī-dē-ål</td><td>n. the idea of something that is perfect; something that one hopes to attain<br>a. conforming to an ultimate standard of perfection or excellence</td></tr>
 <tr><td>idealism</td><td>īdēåliṡm</td><td>i-de-al-ism</td><td>ī-dē-ål-iṡm</td><td>n. the pursuit of high ideals<br>n. the philosophical theory that ideas are the only reality</td></tr>
+<tr><td>idealist</td><td>īdēålist</td><td>i-de-al-ist</td><td>ī-dē-ål-ist</td><td>n. someone guided more by ideals than by practical considerations</td></tr>
+<tr><td>idealize</td><td>īdēålīze</td><td>i-de-al-ize</td><td>ī-dē-ål-īze</td><td>v. consider or render as ideal<br>v. form ideals</td></tr>
+<tr><td>ideation</td><td>īdėātio̊n</td><td>i-de-at-ion</td><td>ī-dė-āt-io̊n</td><td>n. the process of forming and relating ideas</td></tr>
 <tr><td>ideally</td><td>īdēållẏ</td><td>i-de-al-ly</td><td>ī-dē-ål-lẏ</td><td>adv. in an ideal manner</td></tr>
+<tr><td>ideologue</td><td>īdėo̊log𝕦e</td><td>i-de-o-logue</td><td>ī-dė-o̊-log𝕦e</td><td>n an advocate of some ideology</td></tr>
+<tr><td>ideas</td><td>īdēåṡ</td><td>i-de-a-s</td><td>ī-dē-å-ṡ</td><td></td></tr>
+<tr><td>ideational</td><td>īdėātio̊nål</td><td>i-de-at-ion-al</td><td>ī-dė-āt-io̊n-ål</td><td>a. being of the nature of a notion or concept</td></tr>
+<tr><td>idealized</td><td>īdēålīz𝕖d</td><td>i-de-al-iz-ed</td><td>ī-dē-ål-īz-𝕖d</td><td>a. regarded or represented as perfect or better than in reality</td></tr>
+<tr><td>idealistic</td><td>īdēålistic</td><td>i-de-al-ist-ic</td><td>ī-dē-ål-ist-ic</td><td>a. characterized by ideals; unrealistically aiming for perfection</td></tr>
+<tr><td>ideologist</td><td>īdėolo̊gist</td><td>i-de-o-log-ist</td><td>ī-dė-o-lo̊g-ist</td><td>n. an advocate of some ideology</td></tr>
+<tr><td>ideology</td><td>īdėolo̊gẏ</td><td>i-de-o-log-y</td><td>ī-dė-o-lo̊g-ẏ</td><td>n. a system of ideas forming the basis of a political, economic, or social theory</td></tr>
+<tr><td>ideological</td><td>īdėo̊logicål</td><td>i-de-o-log-ic-al</td><td>ī-dė-o̊-log-ic-ål</td><td>a. relating to a system of ideas or beliefs</td></tr>
+<tr><td>idealization</td><td>īdēålīzātio̊n</td><td>i-de-al-iz-at-ion</td><td>ī-dē-ål-īz-āt-io̊n</td><td>n. a portrayal of something as ideal</td></tr>
+<tr><td>idealistically</td><td>īdēålisticållẏ</td><td>i-de-al-ist-ic-al-ly</td><td>ī-dē-ål-ist-ic-ål-lẏ</td><td>adv. in an idealistic manner</td></tr>
+<tr><td>ideologically</td><td>īdėo̊logicållẏ</td><td>i-de-o-log-ic-al-ly</td><td>ī-dė-o̊-log-ic-ål-lẏ</td><td>adv. with respect to ideology</td></tr>
 <tr><td>deacon</td><td>dēaco̊n</td><td>deacon</td><td>dēaco̊n</td><td>n. a Protestant layman who assists the minister<br>n. a cleric ranking just below a priest in Christian churches; one of the Holy Orders</td></tr>
 <tr><td>deaconess</td><td>dēaco̊ne̊ss</td><td>deacon-ess</td><td>dēaco̊n-e̊ss</td><td>n. a woman deacon</td></tr>
 <tr><td>archdeacon</td><td>àrchdēaco̊n</td><td>arch-deacon</td><td>àrch-dēaco̊n</td><td>n. (Anglican Church) an ecclesiastical dignitary usually ranking just below a bishop</td></tr>
@@ -293,11 +305,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>deadpan</td><td>dèadpan</td><td>dead-pan</td><td>dèad-pan</td><td>a. deliberately impassive<br>adv. without betraying any feeling</td></tr>
 <tr><td>deaths</td><td>dèaths</td><td>death-s</td><td>dèath-s</td><td></td></tr>
 <tr><td>deathtrap</td><td>dèathtrap</td><td>death-trap</td><td>dèath-trap</td><td>n. any structure that is very unsafe; where people are likely to be killed</td></tr>
+<tr><td>deadweight</td><td>dèadwèi𝕘𝕙t</td><td>dead-weight</td><td>dèad-wèi𝕘𝕙t</td><td>n. the weight of an inactive person or thing</td></tr>
 <tr><td>deadwood</td><td>dèadwood</td><td>dead-wood</td><td>dèad-wood</td><td>n. a branch or a part of a tree that is dead</td></tr>
 <tr><td>deathwatch</td><td>dèathwãtch</td><td>death-watch</td><td>dèath-wãtch</td><td>n. a vigil kept over a dying person</td></tr>
 <tr><td>deadlocked</td><td>dèadlock𝕖ḋ</td><td>dead-lock-ed</td><td>dèad-lock-𝕖ḋ</td><td>a. at a complete standstill because of opposition of two unrelenting forces or factions</td></tr>
 <tr><td>deadening</td><td>dèade̊ning</td><td>dead-en-ing</td><td>dèad-e̊n-ing</td><td>v. make less lively, intense, or vigorous<br>n. the act of making something futile and useless</td></tr>
-<tr><td>deadliness</td><td>dèadlinėss</td><td>deadl-i-ness</td><td>dèadl-i-nėss</td><td>n. the quality of being deadly</td></tr>
+<tr><td>deadliness</td><td>dèadlinėss</td><td>dead-li-ness</td><td>dèad-li-nėss</td><td>n. the quality of being deadly</td></tr>
 <tr><td>deadlines</td><td>dèadlīn𝕖ṡ</td><td>dead-line-s</td><td>dèad-līn𝕖-ṡ</td><td></td></tr>
 <tr><td>undead</td><td>ûndèad</td><td>un-dead</td><td>ûn-dèad</td><td>a. not dead; reanimated after death (in fiction)</td></tr>
 <tr><td>deaf</td><td>dèaf</td><td>deaf</td><td>dèaf</td><td>a. lacking the sense of hearing<br>a. unwilling to listen or pay attention</td></tr>
@@ -312,8 +325,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dealt</td><td>dèalt</td><td>dealt</td><td>dèalt</td><td></td></tr>
 <tr><td>dealer</td><td>dēale̊r</td><td>deal-er</td><td>dēal-e̊r</td><td>n. a firm engaged in trading<br>n. the person who distributes the playing cards in a card game</td></tr>
 <tr><td>dealing</td><td>dēaling</td><td>deal-ing</td><td>dēal-ing</td><td>n. the way one conducts business; transactions</td></tr>
-<tr><td>dealmaker</td><td>dēalmāke̊r</td><td>deal-maker</td><td>dēal-māke̊r</td><td>n. a person who arranges or negotiates business deals</td></tr>
 <tr><td>deals</td><td>dēalṡ</td><td>deal-s</td><td>dēal-ṡ</td><td></td></tr>
+<tr><td>dealmaker</td><td>dēalmāke̊r</td><td>deal-mak-er</td><td>dēal-māk-e̊r</td><td>n. a person who arranges or negotiates business deals</td></tr>
 <tr><td>dealers</td><td>dēale̊rṡ</td><td>deal-er-s</td><td>dēal-e̊r-ṡ</td><td></td></tr>
 <tr><td>dealership</td><td>dēale̊rship</td><td>deal-er-ship</td><td>dēal-e̊r-ship</td><td>n. a business that sells products for a company</td></tr>
 <tr><td>dealings</td><td>dēalingṡ</td><td>deal-ing-s</td><td>dēal-ing-ṡ</td><td>n. social or verbal interchange (usually followed by &#x27;with&#x27;)</td></tr>
@@ -334,41 +347,30 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>endeavor</td><td>ėndèavo̊r</td><td>en-deav-or</td><td>ėn-dèav-o̊r</td><td>v. to try hard to do something<br>n. an attempt to achieve something</td></tr>
 <tr><td>endeavour</td><td>endèavo̊ur</td><td>en-deav-our</td><td>en-dèav-o̊ur</td><td>n. a serious attempt to achieve a goal<br>v. try hard to achieve something</td></tr>
 <tr><td>deb</td><td>deb</td><td>deb</td><td>deb</td><td>n. a young woman making her debut into society</td></tr>
-<tr><td>debit</td><td>debit</td><td>deb-it</td><td>deb-it</td><td>n. an accounting entry acknowledging sums that are owing<br>v. to enter as debit</td></tr>
-<tr><td>debacle</td><td>dèbàcle</td><td>debacle</td><td>dèbàcle</td><td>n. a sudden and complete failure</td></tr>
 <tr><td>debe</td><td>dēbe</td><td>debe</td><td>dēbe</td><td>v. remove the horns of cattle</td></tr>
-<tr><td>debility</td><td>dėbilitẏ</td><td>debil-ity</td><td>dėbil-itẏ</td><td>n. the state of being weak in health or body (especially from old age)</td></tr>
-<tr><td>debouch</td><td>debòuch</td><td>debouch</td><td>debòuch</td><td>v. march out (as from a defile) into open ground<br>v. pass out or emerge; especially of rivers</td></tr>
-<tr><td>debris</td><td>debrĩ𝕤</td><td>debris</td><td>debrĩ𝕤</td><td>n. scattered fragments of something broken or destroyed</td></tr>
 <tr><td>debt</td><td>debt</td><td>debt</td><td>debt</td><td>n. money owed by one person to another<br>n. an obligation to do something</td></tr>
 <tr><td>debtee</td><td>de𝕓tēe</td><td>debt-ee</td><td>de𝕓t-ēe</td><td>n. a person to whom money is owed</td></tr>
+<tr><td>debit</td><td>debit</td><td>deb-it</td><td>deb-it</td><td>n. an accounting entry acknowledging sums that are owing<br>v. to enter as debit</td></tr>
 <tr><td>debtor</td><td>de𝕓to̊r</td><td>debt-or</td><td>de𝕓t-o̊r</td><td>n. a person who owes a creditor; someone who has the obligation of paying a debt</td></tr>
 <tr><td>debts</td><td>debts</td><td>debt-s</td><td>debt-s</td><td></td></tr>
+<tr><td>debenture</td><td>debentůre</td><td>deb-ent-ure</td><td>deb-ent-ůre</td><td>n. a certificate or voucher acknowledging a debt</td></tr>
 <tr><td>indebted</td><td>inde𝕓tėd</td><td>in-debt-ed</td><td>in-de𝕓t-ėd</td><td>a. owing money or gratitude to someone</td></tr>
 <tr><td>indebtedness</td><td>inde𝕓tėdnėss</td><td>in-debt-ed-ness</td><td>in-de𝕓t-ėd-nėss</td><td>n. an obligation to pay money to another party</td></tr>
 <tr><td>debut</td><td>dèbū𝕥</td><td>debut</td><td>dèbū𝕥</td><td>n. a person&#x27;s first appearance<br>v. make a first public appearance</td></tr>
 <tr><td>debutante</td><td>debūtànte</td><td>debut-ante</td><td>debūt-ànte</td><td>n. a young woman making her debut into society</td></tr>
-<tr><td>decadal</td><td>dėcadål</td><td>decad-al</td><td>dėcad-ål</td><td>a. pertaining to ten; consisting of tens</td></tr>
 <tr><td>decade</td><td>decāde</td><td>dec-ade</td><td>dec-āde</td><td>n. a period of ten years</td></tr>
-<tr><td>decal</td><td>dėcal</td><td>dec-al</td><td>dėc-al</td><td>n. a design fixed to a surface; a paper bearing a design to be transferred</td></tr>
-<tr><td>decant</td><td>dėcant</td><td>de-cant</td><td>dė-cant</td><td>v. pour out</td></tr>
-<tr><td>decadence</td><td>decåde̊nce</td><td>decad-ence</td><td>decåd-e̊nce</td><td>n. moral or cultural decline</td></tr>
-<tr><td>decadent</td><td>decåde̊nt</td><td>decad-ent</td><td>decåd-e̊nt</td><td>n. a person who has fallen into a decadent state<br>a. marked by excessive self-indulgence and moral decay</td></tr>
-<tr><td>decency</td><td>dēce̊ncẏ</td><td>dec-ency</td><td>dēc-e̊ncẏ</td><td>n. behavior that is polite and morally acceptable</td></tr>
 <tr><td>decile</td><td>decīle</td><td>dec-ile</td><td>dec-īle</td><td>n. any of nine points dividing a distribution into ten equal intervals</td></tr>
-<tr><td>decanter</td><td>dėcante̊r</td><td>de-cant-er</td><td>dė-cant-e̊r</td><td>n. a bottle with a stopper for serving wine</td></tr>
+<tr><td>decadal</td><td>dėcadål</td><td>dec-ad-al</td><td>dėc-ad-ål</td><td>a. pertaining to ten; consisting of tens</td></tr>
 <tr><td>decagon</td><td>dėcago̊n</td><td>dec-a-gon</td><td>dėc-a-go̊n</td><td>n. a polygon with ten sides</td></tr>
-<tr><td>decadently</td><td>decåde̊ntlẏ</td><td>decad-ent-ly</td><td>decåd-e̊nt-lẏ</td><td>adv. in a decadent manner</td></tr>
 <tr><td>decades</td><td>decād𝕖ṡ</td><td>dec-ade-s</td><td>dec-ād𝕖-ṡ</td><td></td></tr>
-<tr><td>hexadecimal</td><td>hexådecimål</td><td>hexa-dec-im-al</td><td>hexå-dec-im-ål</td><td>a. of or pertaining to a number system having 16 as its base</td></tr>
-<tr><td>indecency</td><td>indēce̊ncẏ</td><td>in-dec-en-cy</td><td>in-dēc-e̊n-cẏ</td><td>n. the quality of being indecent</td></tr>
+<tr><td>decennial</td><td>dėcenniål</td><td>dec-enn-i-al</td><td>dėc-enn-i-ål</td><td>a. happening every ten years<br>n. a tenth anniversary</td></tr>
 <tr><td>december</td><td>dėcembe̊r</td><td></td><td></td><td>n. the twelfth month of the year</td></tr>
 <tr><td>decibel</td><td>decibe̊l</td><td>deci-bel</td><td>deci-be̊l</td><td>n. a unit for measuring the intensity of sound</td></tr>
-<tr><td>undecidable</td><td>ûndėcīdåble</td><td>un-decid-able</td><td>ûn-dėcīd-åble</td><td>a. not capable of being decided</td></tr>
 <tr><td>decimal</td><td>decimål</td><td>decim-al</td><td>decim-ål</td><td>n. a number in the decimal system<br>a. numbered or proceeding by tens</td></tr>
 <tr><td>decimate</td><td>decimāte</td><td>decim-ate</td><td>decim-āte</td><td>vt. to destroy a large proportion of</td></tr>
 <tr><td>decimated</td><td>decimātėd</td><td>decim-at-ed</td><td>decim-āt-ėd</td><td>a. severely reduced in number</td></tr>
 <tr><td>decimation</td><td>decimātio̊n</td><td>decim-at-ion</td><td>decim-āt-io̊n</td><td>n. destroying or killing a large part of the population</td></tr>
+<tr><td>hexadecimal</td><td>hexådecimål</td><td>hexa-decim-al</td><td>hexå-decim-ål</td><td>a. of or pertaining to a number system having 16 as its base</td></tr>
 <tr><td>deck</td><td>deck</td><td>deck</td><td>deck</td><td>n. any of various platforms built into a vessel<br>n. a porch that resembles the deck on a ship<br>v. be beautiful to look at<br>v. decorate</td></tr>
 <tr><td>decker</td><td>decke̊r</td><td>deck-er</td><td>deck-e̊r</td><td>n. (often used in combinations) something constructed with multiple levels</td></tr>
 <tr><td>deckhand</td><td>deckhand</td><td>deck-hand</td><td>deck-hand</td><td>n. a member of a ship&#x27;s crew who performs manual labor</td></tr>
@@ -383,14 +385,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>indeed</td><td>indēed</td><td>in-deed</td><td>in-dēed</td><td>adv. truly; used to emphasize a statement or response</td></tr>
 <tr><td>misdeed</td><td>misdēed</td><td>mis-deed</td><td>mis-dēed</td><td>n. a wicked or illegal act</td></tr>
 <tr><td>deem</td><td>dēem</td><td>deem</td><td>dēem</td><td>vt. consider or judge</td></tr>
-<tr><td>redeem</td><td>rėdēem</td><td>re-deem</td><td>rė-dēem</td><td>vt. to make up for; to buy back; to exchange for goods</td></tr>
-<tr><td>redeemable</td><td>rėdēemåble</td><td>re-deem-able</td><td>rė-dēem-åble</td><td>a. recoverable upon payment or fulfilling a condition<br>a. susceptible to improvement or reform</td></tr>
-<tr><td>redeemed</td><td>rėdēem𝕖d</td><td>re-deem-ed</td><td>rė-dēem-𝕖d</td><td>v. save from sins<br>v. restore the honor or worth of</td></tr>
-<tr><td>redeemer</td><td>rėdēeme̊r</td><td>re-deem-er</td><td>rė-dēem-e̊r</td><td>n. someone who redeems or buys back promissory notes or merchandise</td></tr>
-<tr><td>redeeming</td><td>rėdēeming</td><td>re-deem-ing</td><td>rė-dēem-ing</td><td>a. compensating for some fault or defect</td></tr>
-<tr><td>irredeemable</td><td>irrėdēemåble</td><td>ir-re-deem-able</td><td>ir-rė-dēem-åble</td><td>a. impossible to redeem or make good</td></tr>
-<tr><td>unredeemable</td><td>ûnrėdēemåble</td><td>un-re-deem-able</td><td>ûn-rė-dēem-åble</td><td>a. insusceptible of reform</td></tr>
-<tr><td>unredeemed</td><td>ûnrėdēem𝕖d</td><td>un-re-deem-ed</td><td>ûn-rė-dēem-𝕖d</td><td>a. in danger of the eternal punishment of Hell<br>a. not redeemed or recovered</td></tr>
 <tr><td>deep</td><td>dēep</td><td>deep</td><td>dēep</td><td>a. going far down from the top or surface<br>a. very intense or extreme<br>adv. a long way down<br>n. the deepest part</td></tr>
 <tr><td>deepen</td><td>dēepe̊n</td><td>deep-en</td><td>dēep-e̊n</td><td>v. to make or become deeper</td></tr>
 <tr><td>deeper</td><td>dēepe̊r</td><td>deep-er</td><td>dēep-e̊r</td><td></td></tr>
@@ -403,74 +397,56 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>deepliest</td><td>dēepliėst</td><td>deep-li-est</td><td>dēep-li-ėst</td><td></td></tr>
 <tr><td>deepening</td><td>dēepe̊ning</td><td>deep-en-ing</td><td>dēep-e̊n-ing</td><td>n. a process of becoming deeper and more profound<br>a. becoming more intense</td></tr>
 <tr><td>depthless</td><td>depthlėss</td><td>dep-th-less</td><td>dep-th-lėss</td><td>a. having no depth; shallow</td></tr>
+<tr><td>in-depth</td><td>in-depth</td><td>in-dep-th</td><td>in-dep-th</td><td>a. thorough and detailed</td></tr>
 <tr><td>deer</td><td>dēer</td><td>deer</td><td>dēer</td><td>n. a hoofed animal with branching antlers, found mainly in forests</td></tr>
 <tr><td>deers</td><td>dēerṡ</td><td>deer-s</td><td>dēer-ṡ</td><td></td></tr>
 <tr><td>deerskin</td><td>dēerskin</td><td>deer-skin</td><td>dēer-skin</td><td>n. leather from the hide of a deer</td></tr>
 <tr><td>reindeer</td><td>rèindēer</td><td>rein-deer</td><td>rèin-dēer</td><td>n. Arctic deer with large antlers in both sexes</td></tr>
 <tr><td>reindeers</td><td>rèindēerṡ</td><td>rein-deer-s</td><td>rèin-dēer-ṡ</td><td></td></tr>
-<tr><td>deferral</td><td>dėfe̊rrål</td><td>de-ferr-al</td><td>dė-fe̊rr-ål</td><td>n. a state of abeyance or suspended business</td></tr>
-<tr><td>deference</td><td>defe̊re̊nce</td><td>de-fer-ence</td><td>de-fe̊r-e̊nce</td><td>n. polite respect and submission toward someone</td></tr>
-<tr><td>deferment</td><td>dėfe̊rme̊nt</td><td>de-fer-ment</td><td>dė-fe̊r-me̊nt</td><td>n. act of putting off to a future time</td></tr>
-<tr><td>defiantly</td><td>dėfīåntlẏ</td><td>de-fi-ant-ly</td><td>dė-fī-ånt-lẏ</td><td>adv. in a rebellious manner</td></tr>
-<tr><td>indefatigable</td><td>indėfatigåble</td><td>in-defatig-able</td><td>in-dėfatig-åble</td><td>a. showing sustained enthusiastic action with unflagging vitality</td></tr>
-<tr><td>indefatigably</td><td>indėfatigåblẏ</td><td>in-defatig-ab-ly</td><td>in-dėfatig-åb-lẏ</td><td>adv. with indefatigable energy</td></tr>
-<tr><td>defenseless</td><td>dėfens𝕖lėss</td><td>defense-less</td><td>dėfens𝕖-lėss</td><td>a. lacking protection or weapons for self-defense</td></tr>
-<tr><td>defile</td><td>dėfīle</td><td>def-i-le</td><td>dėf-ī-le</td><td>n. a narrow pass (especially one between mountains)<br>v. place under suspicion or cast doubt upon</td></tr>
-<tr><td>deflation</td><td>dēflātio̊n</td><td>de-flat-ion</td><td>dē-flāt-io̊n</td><td>n. a contraction of economic activity resulting in a decline of prices</td></tr>
-<tr><td>deflationary</td><td>dēflātio̊nårẏ</td><td>de-flat-ion-ary</td><td>dē-flāt-io̊n-årẏ</td><td>a. tending to cause decreases in consumer prices or increases in purchasing power</td></tr>
 <tr><td>deft</td><td>deft</td><td>deft</td><td>deft</td><td>a. skillful and quick with the hands</td></tr>
 <tr><td>deftly</td><td>deftlẏ</td><td>deft-ly</td><td>deft-lẏ</td><td>adv. in a deft manner</td></tr>
 <tr><td>deftness</td><td>deftnėss</td><td>deft-ness</td><td>deft-nėss</td><td>n. skillful performance or ability without difficulty</td></tr>
-<tr><td>biodegradable</td><td>bīōdėgrādåble</td><td>bio-degradable</td><td>bīō-dėgrādåble</td><td>a. capable of being decomposed by bacteria</td></tr>
-<tr><td>dehydrate</td><td>dēhȳdrāte</td><td>de-hydr-ate</td><td>dē-hȳdr-āte</td><td>v. remove water from<br>v. preserve by removing all water</td></tr>
-<tr><td>dehydration</td><td>dēhȳdrātio̊n</td><td>de-hydr-at-ion</td><td>dē-hȳdr-āt-io̊n</td><td>n. the process of losing or removing water</td></tr>
-<tr><td>deity</td><td>dēi̊tẏ</td><td>dei-ty</td><td>dēi̊-tẏ</td><td>n. a god or goddess</td></tr>
 <tr><td>deictic</td><td>dèictic</td><td>deict-ic</td><td>dèict-ic</td><td>n. a word specifying identity or location from the perspective of speaker or hearer<br>a. relating to a word whose reference depends on the circumstances of its use</td></tr>
 <tr><td>epideictic</td><td>epidèictic</td><td>epi-deict-ic</td><td>epi-dèict-ic</td><td>a. designed to show off rhetorical skill</td></tr>
-<tr><td>deign</td><td>dèi𝕘n</td><td>de-ign</td><td>dè-i𝕘n</td><td>v. to do something that one considers to be below one&#x27;s dignity</td></tr>
-<tr><td>dejection</td><td>dėjectio̊n</td><td>de-ject-ion</td><td>dė-ject-io̊n</td><td>n. a state of melancholy depression</td></tr>
-<tr><td>dejeuner</td><td>dėjeūne̊r</td><td>dejeuner</td><td>dėjeūne̊r</td><td>n. a midday meal</td></tr>
+<tr><td>deign</td><td>dèi𝕘n</td><td>deign</td><td>dèi𝕘n</td><td>v. to do something that one considers to be below one&#x27;s dignity</td></tr>
 <tr><td>deke</td><td>dēke</td><td>deke</td><td>dēke</td><td>n. a deceptive move to get past an opponent</td></tr>
 <tr><td>indelible</td><td>indeli̊ble</td><td>in-del-ible</td><td>in-del-i̊ble</td><td>a. cannot be removed or erased</td></tr>
 <tr><td>indelibly</td><td>indeli̊blẏ</td><td>in-del-ib-ly</td><td>in-del-i̊b-lẏ</td><td>adv. in an indelible manner; permanently</td></tr>
-<tr><td>deletion</td><td>dėlētio̊n</td><td>de-let-ion</td><td>dė-lēt-io̊n</td><td>n. the act of removing something</td></tr>
+<tr><td>deleterious</td><td>dėlėtērio̊us</td><td>dele-ter-ious</td><td>dėlė-tēr-io̊us</td><td>a. harmful or damaging</td></tr>
 <tr><td>delft</td><td>delft</td><td>delft</td><td>delft</td><td>n. a style of glazed earthenware; usually white with blue decoration</td></tr>
+<tr><td>delftware</td><td>delftwāre</td><td>delft-ware</td><td>delft-wāre</td><td>n. pottery made at the city of Delft in Holland; glazed earthenware</td></tr>
 <tr><td>deli</td><td>deli</td><td>deli</td><td>deli</td><td>n. a shop selling ready-to-eat food</td></tr>
 <tr><td>delis</td><td>deliṡ</td><td>deli-s</td><td>deli-ṡ</td><td></td></tr>
-<tr><td>delicatessen</td><td>delicatesse̊n</td><td>delicatessen</td><td>delicatesse̊n</td><td>n. ready-to-eat food products<br>n. a shop selling ready-to-eat food products</td></tr>
-<tr><td>delirious</td><td>dėlĩrio̊us</td><td>delir-ious</td><td>dėlĩr-io̊us</td><td>a. in an acutely disturbed state of mind</td></tr>
-<tr><td>delirium</td><td>dėliriům</td><td>delirium</td><td>dėliriům</td><td>n. a brief state of excitement and mental confusion</td></tr>
+<tr><td>delirious</td><td>dėlĩrio̊us</td><td>de-lir-ious</td><td>dė-lĩr-io̊us</td><td>a. in an acutely disturbed state of mind</td></tr>
+<tr><td>delirium</td><td>dėliriům</td><td>de-lir-ium</td><td>dė-lir-iům</td><td>n. a brief state of excitement and mental confusion</td></tr>
+<tr><td>deliriously</td><td>dėlĩrio̊uslẏ</td><td>de-lir-ious-ly</td><td>dė-lĩr-io̊us-lẏ</td><td>adv. in a delirious manner</td></tr>
 <tr><td>dell</td><td>dell</td><td>dell</td><td>dell</td><td>n. a small wooded hollow or valley</td></tr>
-<tr><td>predella</td><td>prėdellå</td><td>pre-della</td><td>prė-dellå</td><td>n. a step or platform on which an altar is placed<br>n. a painting or sculpture at the base of an altarpiece</td></tr>
 <tr><td>delphic</td><td>delphic</td><td>delph-ic</td><td>delph-ic</td><td>a. obscurely prophetic; having the characteristics of an oracle</td></tr>
 <tr><td>delphinium</td><td>delphiniům</td><td>delphin-ium</td><td>delphin-iům</td><td>n. any plant of the genus Delphinium with palmately divided leaves and spurred flowers</td></tr>
 <tr><td>deltoid</td><td>deltoid</td><td>delt-oid</td><td>delt-oid</td><td>n. the large triangular muscle of the shoulder<br>a. triangular in shape</td></tr>
 <tr><td>delta</td><td>deltå</td><td>delta</td><td>deltå</td><td>n. a triangular area of land at the mouth of a river; the fourth Greek letter</td></tr>
-<tr><td>deluded</td><td>dėlūdėd</td><td>de-lud-ed</td><td>dė-lūd-ėd</td><td>a. deceived or misled</td></tr>
 <tr><td>delve</td><td>delve</td><td>delve</td><td>delve</td><td>v. to investigate or research deeply<br>n. a pit or hollow</td></tr>
 <tr><td>demotic</td><td>dėmotic</td><td>dem-ot-ic</td><td>dėm-ot-ic</td><td>a. of or for the common people<br>a. of or relating to the form of modern Greek based on colloquial use</td></tr>
-<tr><td>democratizer</td><td>dėmocråtīze̊r</td><td>dem-o-crat-iz-er</td><td>dėm-o-cråt-īz-e̊r</td><td>n. one who makes something accessible to everyone</td></tr>
-<tr><td>academe</td><td>acådēme</td><td>aca-dem-e</td><td>acå-dēm-e</td><td>n. the academic world</td></tr>
+<tr><td>demiurge</td><td>demiůrge</td><td>dem-i-urge</td><td>dem-i-ůrge</td><td>n. a subordinate deity, in some philosophies the creator of the universe</td></tr>
+<tr><td>academe</td><td>acådēme</td><td>aca-deme</td><td>acå-dēme</td><td>n. the academic world</td></tr>
 <tr><td>academic</td><td>acådemic</td><td>aca-dem-ic</td><td>acå-dem-ic</td><td>a. relating to education and scholarship<br>a. not practical or directly useful</td></tr>
 <tr><td>academies</td><td>åcade̊mi𝕖ṡ</td><td>aca-dem-ies</td><td>åca-de̊m-i𝕖ṡ</td><td></td></tr>
 <tr><td>academy</td><td>åcade̊mẏ</td><td>aca-dem-y</td><td>åca-de̊m-ẏ</td><td>n. a school or college for special training<br>n. a society of distinguished scholars</td></tr>
 <tr><td>academia</td><td>acådēmiå</td><td>aca-dem-i-a</td><td>acå-dēm-i-å</td><td>n. the academic world</td></tr>
 <tr><td>academician</td><td>acådėmiciån</td><td>aca-dem-ic-ian</td><td>acå-dėm-ic-iån</td><td>n. someone elected to honorary membership in an academy<br>n. a scholar who is skilled in academic disputation</td></tr>
 <tr><td>academically</td><td>acådemicållẏ</td><td>aca-dem-ic-al-ly</td><td>acå-dem-ic-ål-lẏ</td><td>adv. in regard to academic matters</td></tr>
+<tr><td>diadem</td><td>dīådem</td><td>dia-dem</td><td>dīå-dem</td><td>n. an ornamental jeweled headdress signifying sovereignty</td></tr>
 <tr><td>endemic</td><td>endemic</td><td>en-dem-ic</td><td>en-dem-ic</td><td>n. a disease constantly present in a particular locality<br>a. native to or confined to a certain region</td></tr>
+<tr><td>endemism</td><td>endēmiṡm</td><td>en-dem-ism</td><td>en-dēm-iṡm</td><td>n. nativeness by virtue of originating or occurring naturally in a particular place</td></tr>
 <tr><td>epidemic</td><td>epidemic</td><td>epi-dem-ic</td><td>epi-dem-ic</td><td>n. a widespread occurrence of an infectious disease in a community at a particular time<br>a. prevalent among a community at a particular time</td></tr>
-<tr><td>epidemiologically</td><td>epidemio̊logicållẏ</td><td>epi-dem-iologic-al-ly</td><td>epi-dem-io̊logic-ål-lẏ</td><td>adv. in an epidemiological manner</td></tr>
 <tr><td>epidemiologic</td><td>epidemio̊logic</td><td>epi-dem-i-o-log-ic</td><td>epi-dem-i-o̊-log-ic</td><td>a. of or relating to epidemiology</td></tr>
 <tr><td>epidemiologist</td><td>epidemiolo̊gist</td><td>epi-dem-i-o-log-ist</td><td>epi-dem-i-o-lo̊g-ist</td><td>n. a medical scientist who studies the transmission and control of epidemic diseases</td></tr>
 <tr><td>epidemiology</td><td>epidemiolo̊gẏ</td><td>epi-dem-i-o-log-y</td><td>epi-dem-i-o-lo̊g-ẏ</td><td>n. the branch of medical science dealing with the transmission and control of disease</td></tr>
 <tr><td>epidemiological</td><td>epidemio̊logicål</td><td>epi-dem-i-o-log-ic-al</td><td>epi-dem-i-o̊-log-ic-ål</td><td>a of or relating to epidemiology</td></tr>
+<tr><td>epidemiologically</td><td>epidemio̊logicållẏ</td><td>epi-dem-i-o-log-ic-al-ly</td><td>epi-dem-i-o̊-log-ic-ål-lẏ</td><td>adv. in an epidemiological manner</td></tr>
 <tr><td>pandemic</td><td>pandemic</td><td>pan-dem-ic</td><td>pan-dem-ic</td><td>a. widespread over a whole country or the world<br>n. an outbreak of disease over a wide geographic area</td></tr>
 <tr><td>pseudo-academic</td><td></td><td>pseudo-aca-dem-ic</td><td></td><td>a. falsely academic</td></tr>
-<tr><td>sociodemographics</td><td>sōciōdemo̊graphics</td><td>soci-o-dem-o-graph-ic-s</td><td>sōci-ō-dem-o̊-graph-ic-s</td><td>n. the study of social and demographic characteristics of populations</td></tr>
-<tr><td>demeanor</td><td>dėmēano̊r</td><td>demean-or</td><td>dėmēan-o̊r</td><td>n. (behavioral attributes) the way a person behaves toward other people</td></tr>
-<tr><td>misdemeanor</td><td>misdėmēano̊r</td><td>mis-demean-or</td><td>mis-dėmēan-o̊r</td><td>n. a minor crime less serious than a felony</td></tr>
 <tr><td>demesne</td><td>dėmè𝕤ne</td><td>demesne</td><td>dėmè𝕤ne</td><td>n. extensive landed property retained by the owner for his own use</td></tr>
-<tr><td>demiurge</td><td>demiůrge</td><td>demiurge</td><td>demiůrge</td><td>n. a subordinate deity, in some philosophies the creator of the universe</td></tr>
 <tr><td>condemn</td><td>co̊ndemn</td><td>con-demn</td><td>co̊n-demn</td><td>vt. express strong disapproval of<br>vt. sentence to punishment</td></tr>
 <tr><td>condemnable</td><td>co̊ndemnåble</td><td>con-demn-able</td><td>co̊n-demn-åble</td><td>a. bringing or deserving severe rebuke or censure</td></tr>
 <tr><td>condemned</td><td>co̊ndem𝕟𝕖d</td><td>con-demn-ed</td><td>co̊n-dem𝕟-𝕖d</td><td>a. sentenced to punishment</td></tr>
@@ -485,11 +461,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>democratic</td><td>demo̊cratic</td><td>demo-crat-ic</td><td>demo̊-crat-ic</td><td>a. relating to or supporting democracy or its principles</td></tr>
 <tr><td>democratize</td><td>dėmocråtīze</td><td>dem-o-crat-ize</td><td>dėm-o-cråt-īze</td><td>v. to make democratic</td></tr>
 <tr><td>democratized</td><td>dėmocråtīz𝕖d</td><td>dem-o-crat-iz-ed</td><td>dėm-o-cråt-īz-𝕖d</td><td>v. introduce democratic reforms</td></tr>
+<tr><td>democratizer</td><td>dėmocråtīze̊r</td><td>dem-o-crat-iz-er</td><td>dėm-o-cråt-īz-e̊r</td><td>n. one who makes something accessible to everyone</td></tr>
 <tr><td>democratizing</td><td>dėmocråtīzing</td><td>dem-o-crat-iz-ing</td><td>dėm-o-cråt-īz-ing</td><td>v become (more) democratic; of nations<br>v introduce democratic reforms; of nations</td></tr>
 <tr><td>democratically</td><td>demo̊craticållẏ</td><td>demo-crat-ic-al-ly</td><td>demo̊-crat-ic-ål-lẏ</td><td>adv. in a democratic manner</td></tr>
 <tr><td>democratization</td><td>dėmocråtīzātio̊n</td><td>dem-o-crat-iz-at-ion</td><td>dėm-o-cråt-īz-āt-io̊n</td><td>n. the action of making something democratic</td></tr>
-<tr><td>undemocratic</td><td>ûndemo̊cratic</td><td>un-democrat-ic</td><td>ûn-demo̊crat-ic</td><td>a. not in agreement with democratic doctrine or ideals</td></tr>
-<tr><td>demoiselle</td><td>demoiselle</td><td>demoiselle</td><td>demoiselle</td><td>n. a young unmarried woman<br>n. small brilliantly colored tropical marine fishes of coral reefs</td></tr>
+<tr><td>undemocratic</td><td>ûndemo̊cratic</td><td>un-demo-crat-ic</td><td>ûn-demo̊-crat-ic</td><td>a. not in agreement with democratic doctrine or ideals</td></tr>
 <tr><td>demon</td><td>dēmo̊n</td><td>demon</td><td>dēmo̊n</td><td>n. an evil spirit or supernatural being</td></tr>
 <tr><td>demonic</td><td>dēmonic</td><td>demon-ic</td><td>dēmon-ic</td><td>a. extremely evil or cruel; relating to demons</td></tr>
 <tr><td>demonize</td><td>dēmo̊nīze</td><td>demon-ize</td><td>dēmo̊n-īze</td><td>vt. to portray as evil or threatening</td></tr>
@@ -497,30 +473,27 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>demonized</td><td>dēmo̊nīz𝕖d</td><td>demon-iz-ed</td><td>dēmo̊n-īz-𝕖d</td><td>v. make into a demon</td></tr>
 <tr><td>demonizing</td><td>dēmo̊nīzing</td><td>demon-iz-ing</td><td>dēmo̊n-īz-ing</td><td>v. make into a demon</td></tr>
 <tr><td>demonization</td><td>dēmo̊nīzātio̊n</td><td>demon-iz-at-ion</td><td>dēmo̊n-īz-āt-io̊n</td><td>n. the act of portraying someone as wicked or threatening</td></tr>
+<tr><td>demonology</td><td>demo̊nolo̊gẏ</td><td>demon-o-log-y</td><td>demo̊n-o-lo̊g-ẏ</td><td>n. the study of demons and beliefs about them</td></tr>
 <tr><td>pandemonium</td><td>pandėmōniům</td><td>pan-demon-ium</td><td>pan-dėmōn-iům</td><td>n. a state of extreme confusion and disorder</td></tr>
-<tr><td>redemptive</td><td>rėdemptive</td><td>re-dempt-ive</td><td>rė-dempt-ive</td><td>a. bringing about salvation or redemption</td></tr>
-<tr><td>redemption</td><td>rėdemptio̊n</td><td>re-demp-tion</td><td>rė-demp-tio̊n</td><td>n. the act of purchasing back something previously sold</td></tr>
 <tr><td>Dempsey</td><td>Dempsėy</td><td>Dempsey</td><td>Dempsėy</td><td>n. a surname</td></tr>
 <tr><td>demure</td><td>dėmūre</td><td>demure</td><td>dėmūre</td><td>a. modestly or shyly reserved</td></tr>
 <tr><td>demurely</td><td>dėmūr𝕖lẏ</td><td>demure-ly</td><td>dėmūr𝕖-lẏ</td><td>adv. in a demure manner</td></tr>
 <tr><td>den</td><td>den</td><td>den</td><td>den</td><td>n. a wild animal&#x27;s shelter<br>n. a small comfortable room for reading or working</td></tr>
 <tr><td>deny</td><td>dėnȳ</td><td>de-ny</td><td>dė-nȳ</td><td>v. state that something is not true<br>v. refuse to give or allow something</td></tr>
-<tr><td>deniable</td><td>dėnīåble</td><td>den-i-able</td><td>dėn-ī-åble</td><td>a. capable of being denied or contradicted</td></tr>
+<tr><td>deniable</td><td>dėnīåble</td><td>de-ni-able</td><td>dė-nī-åble</td><td>a. capable of being denied or contradicted</td></tr>
 <tr><td>denial</td><td>dėnīål</td><td>de-ni-al</td><td>dė-nī-ål</td><td>n. the action of declaring something to be untrue<br>n. the refusal of a request</td></tr>
-<tr><td>denier</td><td>dėnīe̊r</td><td>den-i-er</td><td>dėn-ī-e̊r</td><td>n. one who denies<br>n. a unit of measurement for the fineness of silk or nylon</td></tr>
 <tr><td>denied</td><td>dėnī𝕖d</td><td>de-ni-ed</td><td>dė-nī-𝕖d</td><td></td></tr>
-<tr><td>denies</td><td>dėnī𝕖ṡ</td><td>de-n-ies</td><td>dė-n-ī𝕖ṡ</td><td></td></tr>
+<tr><td>denier</td><td>dėnīe̊r</td><td>de-ni-er</td><td>dė-nī-e̊r</td><td>n. one who denies<br>n. a unit of measurement for the fineness of silk or nylon</td></tr>
+<tr><td>denies</td><td>dėnī𝕖ṡ</td><td>de-ni-es</td><td>dė-nī-𝕖ṡ</td><td></td></tr>
 <tr><td>denying</td><td>dėnȳing</td><td>de-ny-ing</td><td>dė-nȳ-ing</td><td>v. declare untrue; contradict<br>v. refuse to grant or accept</td></tr>
 <tr><td>denials</td><td>dėnīålṡ</td><td>de-ni-al-s</td><td>dė-nī-ål-ṡ</td><td></td></tr>
-<tr><td>undeniable</td><td>ûndėnīåble</td><td>un-deni-able</td><td>ûn-dėnī-åble</td><td>a. not possible to deny</td></tr>
-<tr><td>undeniably</td><td>ûndėnīåblẏ</td><td>un-deniab-ly</td><td>ûn-dėnīåb-lẏ</td><td>adv. without any possibility of being denied</td></tr>
-<tr><td>dendrite</td><td>dendrīte</td><td>dendrite</td><td>dendrīte</td><td>n. a short branched extension of a nerve cell that receives signals<br>n. a branching crystal formation</td></tr>
+<tr><td>undeniable</td><td>ûndėnīåble</td><td>un-de-ni-able</td><td>ûn-dė-nī-åble</td><td>a. not possible to deny</td></tr>
+<tr><td>undeniably</td><td>ûndėnīåblẏ</td><td>un-de-ni-ab-ly</td><td>ûn-dė-nī-åb-lẏ</td><td>adv. without any possibility of being denied</td></tr>
+<tr><td>dendrite</td><td>dendrīte</td><td>dendr-ite</td><td>dendr-īte</td><td>n. a short branched extension of a nerve cell that receives signals<br>n. a branching crystal formation</td></tr>
+<tr><td>dendritic</td><td>dendritic</td><td>dendr-it-ic</td><td>dendr-it-ic</td><td>a. of or relating to or resembling a dendrite or branch</td></tr>
 <tr><td>dendrology</td><td>dendrolo̊gẏ</td><td>dendr-o-log-y</td><td>dendr-o-lo̊g-ẏ</td><td>n. the study of trees and woody plants</td></tr>
-<tr><td>dendritic</td><td>dendritic</td><td>dendrit-ic</td><td>dendrit-ic</td><td>a. of or relating to or resembling a dendrite or branch</td></tr>
 <tr><td>dengue</td><td>deng𝕦ė</td><td>dengue</td><td>deng𝕦ė</td><td>n. an infectious disease of the tropics transmitted by mosquitoes</td></tr>
-<tr><td>denim</td><td>denim</td><td>denim</td><td>denim</td><td>n. a coarse durable twill-weave cotton fabric</td></tr>
-<tr><td>denizen</td><td>denize̊n</td><td>denizen</td><td>denize̊n</td><td>n. an inhabitant or occupant of a particular place</td></tr>
-<tr><td>Denmark</td><td>Denmàrk</td><td>Denmark</td><td>Denmàrk</td><td>n. a country in Northern Europe</td></tr>
+<tr><td>denizen</td><td>denize̊n</td><td>den-iz-en</td><td>den-iz-e̊n</td><td>n. an inhabitant or occupant of a particular place</td></tr>
 <tr><td>dense</td><td>dense</td><td>dense</td><td>dense</td><td>a. having parts closely crowded together<br>a. hard to understand because of not being clearly expressed</td></tr>
 <tr><td>density</td><td>densitẏ</td><td>dens-ity</td><td>dens-itẏ</td><td>n. the degree of compactness of a substance</td></tr>
 <tr><td>densely</td><td>dens𝕖lẏ</td><td>dense-ly</td><td>dens𝕖-lẏ</td><td>adv. in a concentrated manner</td></tr>
@@ -528,8 +501,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>condensate</td><td>co̊ndensāte</td><td>con-dens-ate</td><td>co̊n-dens-āte</td><td>n. a product of condensation</td></tr>
 <tr><td>condensed</td><td>co̊ndens𝕖ḋ</td><td>con-dens-ed</td><td>co̊n-dens-𝕖ḋ</td><td>a. made more concise; concentrated</td></tr>
 <tr><td>condenser</td><td>co̊ndense̊r</td><td>con-dens-er</td><td>co̊n-dens-e̊r</td><td>n. an apparatus that converts vapor into liquid<br>n. lens used to concentrate light on an object</td></tr>
-<tr><td>condenses</td><td>co̊ndensėṡ</td><td>con-dens-es</td><td>co̊n-dens-ėṡ</td><td>v. to change from a gas to a liquid; to make more compact</td></tr>
 <tr><td>condensing</td><td>co̊ndensing</td><td>con-dens-ing</td><td>co̊n-dens-ing</td><td>n. the act of increasing the density of something</td></tr>
+<tr><td>condenses</td><td>co̊ndensėṡ</td><td>con-dense-s</td><td>co̊n-densė-ṡ</td><td>v. to change from a gas to a liquid; to make more compact</td></tr>
 <tr><td>condensation</td><td>condensātio̊n</td><td>con-dens-at-ion</td><td>con-dens-āt-io̊n</td><td>n. the process of changing from gas to liquid</td></tr>
 <tr><td>dent</td><td>dent</td><td>dent</td><td>dent</td><td>n. a hollow in a surface made by pressure or a blow</td></tr>
 <tr><td>dental</td><td>dentål</td><td>dent-al</td><td>dent-ål</td><td>a. relating to the teeth</td></tr>
@@ -547,32 +520,32 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>indenture</td><td>indentůre</td><td>in-dent-ure</td><td>in-dent-ůre</td><td>n. a contract binding one party into the service of another for a specified term<br>v. bind by or as if by indentures</td></tr>
 <tr><td>indentured</td><td>indentůr𝕖d</td><td>in-dent-ur-ed</td><td>in-dent-ůr-𝕖d</td><td>a. bound by contract</td></tr>
 <tr><td>indentation</td><td>indentātio̊n</td><td>in-dent-at-ion</td><td>in-dent-āt-io̊n</td><td>n. a concave cut into a surface or edge<br>n. the space left between the margin and the start of an indented line</td></tr>
+<tr><td>trident</td><td>trīde̊nt</td><td>tri-dent</td><td>trī-de̊nt</td><td>n. a three-pronged spear (especially as an attribute of Poseidon or Neptune)</td></tr>
+<tr><td>deontological</td><td>dēonto̊logicål</td><td>deont-o-log-ic-al</td><td>dēont-o̊-log-ic-ål</td><td>a. of or relating to deontology (the study of moral obligation)</td></tr>
 <tr><td>Dept.</td><td></td><td>Dept.</td><td></td><td>n. abbreviation for department</td></tr>
 <tr><td>adept</td><td>ådept</td><td>a-dept</td><td>å-dept</td><td>a. having or showing knowledge and skill and aptitude<br>n. a person who is highly skilled</td></tr>
 <tr><td>adeptly</td><td>ådeptlẏ</td><td>a-dept-ly</td><td>å-dept-lẏ</td><td>adv. in an adept manner</td></tr>
 <tr><td>adeptness</td><td>ådeptnėss</td><td>a-dept-ness</td><td>å-dept-nėss</td><td>n. skillful performance or ability without difficulty</td></tr>
-<tr><td>in-depth</td><td>in-depth</td><td>in-depth</td><td>in-depth</td><td>a. thorough and detailed</td></tr>
-<tr><td>derailleur</td><td>dėrāille̊ur</td><td>deraill-eur</td><td>dėrāill-e̊ur</td><td>n. a mechanism for shifting gears on a bicycle</td></tr>
-<tr><td>derby</td><td>derbẏ</td><td>derb-y</td><td>derb-ẏ</td><td>n. a felt hat that is round and hard with a narrow brim</td></tr>
+<tr><td>derby</td><td>derbẏ</td><td>der-by</td><td>der-bẏ</td><td>n. a felt hat that is round and hard with a narrow brim</td></tr>
 <tr><td>derecho</td><td>de̊rechō</td><td>derecho</td><td>de̊rechō</td><td>n. a widespread long-lived wind storm with a band of rapidly moving thunderstorms</td></tr>
 <tr><td>dermal</td><td>de̊rmål</td><td>derm-al</td><td>de̊rm-ål</td><td>a. of or relating to the skin</td></tr>
-<tr><td>dermatitis</td><td>de̊rmåtītis</td><td>dermat-itis</td><td>de̊rmåt-ītis</td><td>n. inflammation of the skin; skin becomes itchy and may develop blisters</td></tr>
 <tr><td>dermis</td><td>de̊rmis</td><td>derm-is</td><td>de̊rm-is</td><td>n. the deep vascular inner layer of the skin</td></tr>
+<tr><td>dermatitis</td><td>de̊rmåtītis</td><td>derm-at-itis</td><td>de̊rm-åt-ītis</td><td>n. inflammation of the skin; skin becomes itchy and may develop blisters</td></tr>
 <tr><td>dermabrasion</td><td>de̊rmåbrāsio̊n</td><td>derm-ab-ras-ion</td><td>de̊rm-åb-rās-io̊n</td><td>n. removal of scars or tattoos by sanding or scraping off the outer skin layer</td></tr>
 <tr><td>dermatologic</td><td>de̊rmåto̊logic</td><td>derm-at-o-log-ic</td><td>de̊rm-åt-o̊-log-ic</td><td>a. of or relating to dermatology</td></tr>
 <tr><td>dermatologist</td><td>de̊rmåtolo̊gist</td><td>derm-at-o-log-ist</td><td>de̊rm-åt-o-lo̊g-ist</td><td>n. a doctor who specializes in skin diseases</td></tr>
 <tr><td>dermatology</td><td>de̊rmåtolo̊gẏ</td><td>derm-at-o-log-y</td><td>de̊rm-åt-o-lo̊g-ẏ</td><td>n. the branch of medicine dealing with the skin</td></tr>
 <tr><td>dermatological</td><td>de̊rmåto̊logicål</td><td>derm-at-o-log-ic-al</td><td>de̊rm-åt-o̊-log-ic-ål</td><td>a. of or relating to dermatology</td></tr>
 <tr><td>epidermal</td><td>epide̊rmål</td><td>epi-derm-al</td><td>epi-de̊rm-ål</td><td>a. of or relating to the epidermis</td></tr>
+<tr><td>epidermis</td><td>epide̊rmis</td><td>epi-derm-is</td><td>epi-de̊rm-is</td><td>n. the outer layer of the skin covering the exterior body surface of vertebrates</td></tr>
 <tr><td>epidermoid</td><td>epide̊rmoid</td><td>epi-derm-oid</td><td>epi-de̊rm-oid</td><td>a. like epidermis; pertaining to the epidermis</td></tr>
-<tr><td>epidermis</td><td>epide̊rmis</td><td>epi-dermi-s</td><td>epi-de̊rmi-s</td><td>n. the outer layer of the skin covering the exterior body surface of vertebrates</td></tr>
 <tr><td>hypodermic</td><td>hȳpo̊de̊rmic</td><td>hypo-derm-ic</td><td>hȳpo̊-de̊rm-ic</td><td>a. relating to or located below the epidermis<br>n. a hypodermic injection or syringe</td></tr>
 <tr><td>pachyderm</td><td>pac𝕙ẏde̊rm</td><td>pachy-derm</td><td>pac𝕙ẏ-de̊rm</td><td>n. a large hoofed mammal with very thick skin: elephant, rhinoceros, hippopotamus</td></tr>
 <tr><td>transdermal</td><td>tranṡde̊rmål</td><td>trans-derm-al</td><td>tranṡ-de̊rm-ål</td><td>a. entering through the unbroken skin</td></tr>
 <tr><td>taxidermist</td><td>taxide̊rmist</td><td>taxi-derm-ist</td><td>taxi-de̊rm-ist</td><td>n. a craftsman who stuffs and mounts the skins of animals for display</td></tr>
 <tr><td>taxidermy</td><td>taxide̊rmẏ</td><td>taxi-derm-y</td><td>taxi-de̊rm-ẏ</td><td>n. the art of mounting the skins of animals so that they have lifelike appearance</td></tr>
 <tr><td>echinoderm</td><td>ėc𝕙īno̊de̊rm</td><td>echin-o-derm</td><td>ėc𝕙īn-o̊-de̊rm</td><td>n. marine invertebrates with tube feet and five-part radially symmetrical bodies</td></tr>
-<tr><td>electrodermal</td><td>ėlectrōde̊rmål</td><td>electr-o-derm-al</td><td>ėlectr-ō-de̊rm-ål</td><td>a. of or relating to the electrical properties of the skin</td></tr>
+<tr><td>electrodermal</td><td>ėlectrōde̊rmål</td><td>e-lectr-o-derm-al</td><td>ė-lectr-ō-de̊rm-ål</td><td>a. of or relating to the electrical properties of the skin</td></tr>
 <tr><td>derriere</td><td>derriere</td><td>derriere</td><td>derriere</td><td>n the fleshy part of the human body that you sit on</td></tr>
 <tr><td>derrick</td><td>derrick</td><td>derrick</td><td>derrick</td><td>n. a framework erected over an oil well to allow drill tubes to be raised and lowered<br>n. a simple crane having lifting tackle slung from a boom</td></tr>
 <tr><td>derridean</td><td>derridēån</td><td>derrid-e-an</td><td>derrid-ē-ån</td><td>a. of or relating to Jacques Derrida or his theories of deconstruction</td></tr>
@@ -585,70 +558,72 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>despot</td><td>despot</td><td>despot</td><td>despot</td><td>n. a cruel and oppressive dictator</td></tr>
 <tr><td>despotic</td><td>despotic</td><td>despot-ic</td><td>despot-ic</td><td>a. ruled by or characteristic of a despot</td></tr>
 <tr><td>despotism</td><td>despo̊tiṡm</td><td>despot-ism</td><td>despo̊t-iṡm</td><td>n. a form of government in which the ruler is an absolute dictator</td></tr>
-<tr><td>desuetude</td><td>dėsūe̊tūde</td><td>desuetude</td><td>dėsūe̊tūde</td><td>n. a state of inactivity or disuse</td></tr>
 <tr><td>geodetic</td><td>gēōdetic</td><td>ge-o-det-ic</td><td>gē-ō-det-ic</td><td>a. of or relating to or determined by geodesy</td></tr>
-<tr><td>detriment</td><td>detrime̊nt</td><td>detri-ment</td><td>detri-me̊nt</td><td>n. a damage or loss</td></tr>
-<tr><td>detrimental</td><td>detrimentål</td><td>detri-ment-al</td><td>detri-ment-ål</td><td>a. tending to cause harm</td></tr>
+<tr><td>detriment</td><td>detrime̊nt</td><td>de-tri-ment</td><td>de-tri-me̊nt</td><td>n. a damage or loss</td></tr>
+<tr><td>detrimental</td><td>detrimentål</td><td>de-tri-ment-al</td><td>de-tri-ment-ål</td><td>a. tending to cause harm</td></tr>
 <tr><td>deuce</td><td>deūce</td><td>deuce</td><td>deūce</td><td>n. a tie in tennis or table tennis requiring two successive points to win the game</td></tr>
 <tr><td>deuterium</td><td>deūtēriům</td><td>deut-er-ium</td><td>deūt-ēr-iům</td><td>n. an isotope of hydrogen which has one neutron</td></tr>
 <tr><td>deuteron</td><td>deūte̊ro̊n</td><td>deut-er-on</td><td>deūt-e̊r-o̊n</td><td>n. the nucleus of deuterium</td></tr>
-<tr><td>deviance</td><td>dēviånce</td><td>devi-ance</td><td>dēvi-ånce</td><td>n. a state or condition markedly different from the norm; deviant behavior</td></tr>
-<tr><td>deviant</td><td>dēviånt</td><td>devi-ant</td><td>dēvi-ånt</td><td>a. departing from usual or accepted standards<br>n. a person whose behavior deviates from what is acceptable</td></tr>
-<tr><td>deviancy</td><td>dēviåncẏ</td><td>de-vianc-y</td><td>dē-viånc-ẏ</td><td>n. a state or condition markedly different from the norm</td></tr>
-<tr><td>bedevil</td><td>bėdevi̊l</td><td>be-devil</td><td>bė-devi̊l</td><td>v. to treat cruelly<br>v. to be confusing or perplexing to</td></tr>
 <tr><td>dew</td><td>dew̄</td><td>dew</td><td>dew̄</td><td>n. drops of water condensed from the air onto cool surfaces overnight</td></tr>
 <tr><td>dewlap</td><td>dew̄lap</td><td>dew-lap</td><td>dew̄-lap</td><td>n. a hanging fold of loose skin on an elderly person&#x27;s neck</td></tr>
 <tr><td>dewy</td><td>dew̄ẏ</td><td>dew-y</td><td>dew̄-ẏ</td><td>a. wet with dew</td></tr>
 <tr><td>dewberry</td><td>dew̄berrẏ</td><td>dew-berr-y</td><td>dew̄-berr-ẏ</td><td>n. any of several trailing blackberry brambles especially of North America<br>n. blackberry-like fruits of any of several trailing blackberry bushes</td></tr>
 <tr><td>deweyan</td><td>dew̄ėyån</td><td>dewey-an</td><td>dew̄ėy-ån</td><td>a. of or relating to John Dewey or his philosophy</td></tr>
 <tr><td>index</td><td>index</td><td>in-dex</td><td>in-dex</td><td>n. an alphabetical listing of names and topics with page numbers where they are discussed<br>n. the finger next to the thumb<br>v. provide with an index</td></tr>
+<tr><td>indexed</td><td>index𝕖ḋ</td><td>in-dex-ed</td><td>in-dex-𝕖ḋ</td><td>v. list in an index (index的过去式和过去分词)<br>a. provided with an index</td></tr>
+<tr><td>indexer</td><td>indexe̊r</td><td>in-dex-er</td><td>in-dex-e̊r</td><td>n. someone who provides an index</td></tr>
+<tr><td>indexing</td><td>indexing</td><td>in-dex-ing</td><td>in-dex-ing</td><td>n. the act of classifying and providing an index to make items easier to retrieve</td></tr>
 <tr><td>indexical</td><td>indexicål</td><td>in-dex-ic-al</td><td>in-dex-ic-ål</td><td>a. of or relating to or serving as an index</td></tr>
-<tr><td>dexamethasone</td><td>dexåmethåsōne</td><td>dexamethasone</td><td>dexåmethåsōne</td><td>n. a corticosteroid drug used to treat allergies or inflammation</td></tr>
+<tr><td>indexation</td><td>indexātio̊n</td><td>in-dex-at-ion</td><td>in-dex-āt-io̊n</td><td>n. a system where wages and interest are tied to the cost-of-living index</td></tr>
+<tr><td>rolodex</td><td>rōlo̊dex</td><td>rol-o-dex</td><td>rōl-o̊-dex</td><td>n. a desktop card index used for storing contact information</td></tr>
+<tr><td>indices</td><td>indicēṡ</td><td>in-dic-es</td><td>in-dic-ēṡ</td><td>n. plural of index; a list of references</td></tr>
+<tr><td>dexamethasone</td><td>dexåmethåsōne</td><td>dexamethas-one</td><td>dexåmethås-ōne</td><td>n. a corticosteroid drug used to treat allergies or inflammation</td></tr>
 <tr><td>dexterity</td><td>dexteritẏ</td><td>dexter-ity</td><td>dexter-itẏ</td><td>n. adroitness in using the hands</td></tr>
 <tr><td>dexterous</td><td>dexte̊ro̊us</td><td>dexter-ous</td><td>dexte̊r-o̊us</td><td>a. skillful in physical movements; especially of the hands</td></tr>
 <tr><td>dextrose</td><td>dextrōṡe</td><td>dextr-ose</td><td>dextr-ōṡe</td><td>n. an isomer of glucose that is found in honey and sweet fruits</td></tr>
 <tr><td>dexterously</td><td>dexte̊ro̊uslẏ</td><td>dexter-ous-ly</td><td>dexte̊r-o̊us-lẏ</td><td>adv. with dexterity; in a dexterous manner</td></tr>
 <tr><td>ambidextrous</td><td>ambidextro̊us</td><td>ambi-dextr-ous</td><td>ambi-dextr-o̊us</td><td>a. equally skillful with each hand</td></tr>
-<tr><td>dharma</td><td>d𝕙àrmå</td><td>dharma</td><td>d𝕙àrmå</td><td>n. basic principles of the cosmos in Hinduism and Buddhism</td></tr>
+<tr><td>dharma</td><td>d𝕙àrmå</td><td>dhar-ma</td><td>d𝕙àr-må</td><td>n. basic principles of the cosmos in Hinduism and Buddhism</td></tr>
 <tr><td>dhoti</td><td>d𝕙ōti</td><td>dhoti</td><td>d𝕙ōti</td><td>n. a long loincloth worn by Hindu men</td></tr>
 <tr><td>dhow</td><td>d𝕙òw</td><td>dhow</td><td>d𝕙òw</td><td>n. a lateen-rigged sailing vessel used by Arabs</td></tr>
 <tr><td>diary</td><td>dīårẏ</td><td>di-ary</td><td>dī-årẏ</td><td>n. a daily record of personal experiences</td></tr>
 <tr><td>diaries</td><td>dīåri𝕖ṡ</td><td>di-ar-ies</td><td>dī-år-i𝕖ṡ</td><td></td></tr>
-<tr><td>predial</td><td>prēdīål</td><td>pre-di-al</td><td>prē-dī-ål</td><td>a. relating to land or landed property</td></tr>
-<tr><td>redial</td><td>rēdīål</td><td>re-di-al</td><td>rē-dī-ål</td><td>v. dial a telephone number again</td></tr>
+<tr><td>diarist</td><td>dīårist</td><td>di-ar-ist</td><td>dī-år-ist</td><td>n. someone who keeps a diary</td></tr>
+<tr><td>condiment</td><td>condime̊nt</td><td>con-di-ment</td><td>con-di-me̊nt</td><td>n. a preparation to enhance flavor or enjoyment</td></tr>
+<tr><td>quotidian</td><td>quotidiån</td><td>quot-i-di-an</td><td>quot-i-di-ån</td><td>a. found in the ordinary course of events</td></tr>
 <tr><td>diamond</td><td>dīåmo̊nd</td><td>di-a-mond</td><td>dī-å-mo̊nd</td><td>n. a very hard precious stone<br>n. a shape with four equal sides forming points</td></tr>
 <tr><td>diamonds</td><td>dīåmo̊ndṡ</td><td>di-a-mond-s</td><td>dī-å-mo̊nd-ṡ</td><td></td></tr>
-<tr><td>diabetic</td><td>dīåbetic</td><td>diabet-ic</td><td>dīåbet-ic</td><td>n. a person who has diabetes<br>a. of or relating to diabetes</td></tr>
-<tr><td>nondiabetic</td><td>nondīåbetic</td><td>non-diabet-ic</td><td>non-dīåbet-ic</td><td>a. not affected by diabetes</td></tr>
-<tr><td>diabetes</td><td>dīåbētēṡ</td><td>diabetes</td><td>dīåbētēṡ</td><td>n. a disease in which the body cannot properly control sugar levels</td></tr>
-<tr><td>diabolical</td><td>dīåbolicål</td><td>di-abol-ic-al</td><td>dī-åbol-ic-ål</td><td>a. extremely evil or cruel; showing cunning wickedness</td></tr>
-<tr><td>diabolically</td><td>dīåbolicållẏ</td><td>di-abol-ic-al-ly</td><td>dī-åbol-ic-ål-lẏ</td><td>adv. as a devil; in an evil manner</td></tr>
-<tr><td>diadem</td><td>dīådem</td><td>diadem</td><td>dīådem</td><td>n. an ornamental jeweled headdress signifying sovereignty</td></tr>
+<tr><td>diamante</td><td>dīåmàntè</td><td>di-a-man-te</td><td>dī-å-màn-tè</td><td>n. fabric covered with glittering ornaments such as sequins or rhinestones</td></tr>
+<tr><td>diabetes</td><td>dīåbētēṡ</td><td>dia-bet-es</td><td>dīå-bēt-ēṡ</td><td>n. a disease in which the body cannot properly control sugar levels</td></tr>
+<tr><td>diabetic</td><td>dīåbetic</td><td>dia-bet-ic</td><td>dīå-bet-ic</td><td>n. a person who has diabetes<br>a. of or relating to diabetes</td></tr>
+<tr><td>nondiabetic</td><td>nondīåbetic</td><td>non-dia-bet-ic</td><td>non-dīå-bet-ic</td><td>a. not affected by diabetes</td></tr>
 <tr><td>dial</td><td>dīål</td><td>di-al</td><td>dī-ål</td><td>n. the face of a clock or watch; a round control<br>v. to make a phone call</td></tr>
-<tr><td>dialing</td><td>dīåling</td><td>dial-ing</td><td>dīål-ing</td><td>v. operate a dial to select a telephone number</td></tr>
 <tr><td>dialed</td><td>dīål𝕖d</td><td>di-al-ed</td><td>dī-ål-𝕖d</td><td></td></tr>
+<tr><td>dialing</td><td>dīåling</td><td>di-al-ing</td><td>dī-ål-ing</td><td>v. operate a dial to select a telephone number</td></tr>
 <tr><td>dials</td><td>dīålṡ</td><td>di-al-s</td><td>dī-ål-ṡ</td><td></td></tr>
+<tr><td>redial</td><td>rēdīål</td><td>re-di-al</td><td>rē-dī-ål</td><td>v. dial a telephone number again</td></tr>
 <tr><td>diaper</td><td>dīåpe̊r</td><td>diaper</td><td>dīåpe̊r</td><td>n. a piece of cloth worn by babies to catch excrement</td></tr>
 <tr><td>diapers</td><td>dīåpe̊rṡ</td><td>diaper-s</td><td>dīåpe̊r-ṡ</td><td></td></tr>
-<tr><td>diaphanous</td><td>dīaphåno̊us</td><td>diaphan-ous</td><td>dīaphån-o̊us</td><td>a. so thin as to transmit light</td></tr>
-<tr><td>diarist</td><td>dīårist</td><td>diar-ist</td><td>dīår-ist</td><td>n. someone who keeps a diary</td></tr>
-<tr><td>diarrhoea</td><td>dīårr𝕙oēå</td><td>diarrhoea</td><td>dīårr𝕙oēå</td><td>n. frequent and watery bowel movements; a symptom of infection, food poisoning or colitis</td></tr>
-<tr><td>diazepam</td><td>dīåzepam</td><td>diazepam</td><td>dīåzepam</td><td>n. a tranquilizer (trade name Valium) used to relieve anxiety and relax muscles</td></tr>
 <tr><td>dibs</td><td>dibṡ</td><td>dibs</td><td>dibṡ</td><td></td></tr>
-<tr><td>injudicious</td><td>injūdicio̊us</td><td>in-ju-dic-ious</td><td>in-jū-dic-io̊us</td><td>a. lacking or showing lack of judgment or discretion; unwise</td></tr>
+<tr><td>syndicate</td><td>sẏndicāte</td><td>syn-dic-ate</td><td>sẏn-dic-āte</td><td>n. a group combined to carry out a business venture<br>v. to form into a syndicate</td></tr>
+<tr><td>syndicated</td><td>sẏndicātėd</td><td>syn-dic-at-ed</td><td>sẏn-dic-āt-ėd</td><td>a. published or broadcast by multiple media outlets simultaneously</td></tr>
+<tr><td>syndicalist</td><td>sẏndicålist</td><td>syn-dic-al-ist</td><td>sẏn-dic-ål-ist</td><td>n. an advocate of syndicalism</td></tr>
+<tr><td>syndication</td><td>sẏndicātio̊n</td><td>syn-dic-at-ion</td><td>sẏn-dic-āt-io̊n</td><td>n. selling an article for publication in many magazines at the same time</td></tr>
+<tr><td>syndicator</td><td>sẏndicāto̊r</td><td>syn-dic-at-or</td><td>sẏn-dic-āt-o̊r</td><td>n. a businessman who forms a syndicate</td></tr>
 <tr><td>theodicy</td><td>thēo̊dicẏ</td><td>the-o-dic-y</td><td>thē-o̊-dic-ẏ</td><td>n. the branch of theology defending God&#x27;s goodness despite the existence of evil</td></tr>
 <tr><td>dice</td><td>dīce</td><td>dice</td><td>dīce</td><td>n. a small cube with dots on each side used in games<br>v. to cut into small cubes</td></tr>
 <tr><td>diced</td><td>dīc𝕖ḋ</td><td>dic-ed</td><td>dīc-𝕖ḋ</td><td>a. cut into small cubes</td></tr>
 <tr><td>dices</td><td>dīcėṡ</td><td>dice-s</td><td>dīcė-ṡ</td><td></td></tr>
 <tr><td>dicey</td><td>dīcėy</td><td>dice-y</td><td>dīcė-y</td><td>a. of uncertain outcome; especially fraught with risk</td></tr>
-<tr><td>dichondra</td><td>dic𝕙ondrå</td><td>dichondra</td><td>dic𝕙ondrå</td><td>n. a creeping perennial herb with hairy stems and round leaves; used as a grass substitute</td></tr>
 <tr><td>dick</td><td>dick</td><td>dick</td><td>dick</td><td>n. someone who is a detective</td></tr>
-<tr><td>dicker</td><td>dicke̊r</td><td>dick-er</td><td>dick-e̊r</td><td>v. negotiate the terms of an exchange</td></tr>
 <tr><td>dicks</td><td>dicks</td><td>dick-s</td><td>dick-s</td><td></td></tr>
 <tr><td>dickens</td><td>dicke̊nṡ</td><td>dick-en-s</td><td>dick-e̊n-ṡ</td><td>n. (informal) a euphemism for the devil, used for emphasis</td></tr>
 <tr><td>dickensian</td><td>dickenṡiån</td><td>dick-en-s-ian</td><td>dick-en-ṡ-iån</td><td>a. of or relating to Charles Dickens or his works</td></tr>
+<tr><td>dicker</td><td>dicke̊r</td><td>dick-er</td><td>dick-e̊r</td><td>v. negotiate the terms of an exchange</td></tr>
 <tr><td>dictate</td><td>dictāte</td><td>dict-ate</td><td>dict-āte</td><td>v. to state or order with authoritative force<br>v. to say or read aloud to be written down by someone else<br>n. an order or principle</td></tr>
+<tr><td>diktat</td><td>diktàt</td><td>dikt-at</td><td>dikt-àt</td><td>n. a harsh order or decree imposed by someone in authority</td></tr>
 <tr><td>diction</td><td>dictio̊n</td><td>dict-ion</td><td>dict-io̊n</td><td>n. the manner in which something is expressed in words</td></tr>
+<tr><td>dictum</td><td>dictům</td><td>dict-um</td><td>dict-ům</td><td>n. an authoritative declaration<br>n. an opinion voiced by a judge on a point of law not directly bearing on the case</td></tr>
 <tr><td>dictionary</td><td>dictio̊nårẏ</td><td>dict-ion-ary</td><td>dict-io̊n-årẏ</td><td>n. a reference book containing an alphabetical list of words with information about them</td></tr>
 <tr><td>dictated</td><td>dictātėd</td><td>dict-at-ed</td><td>dict-āt-ėd</td><td>v. say out loud for the purpose of recording<br>v. issue commands or orders for (dictate的过去式和过去分词)</td></tr>
 <tr><td>dictation</td><td>dictātio̊n</td><td>dict-at-ion</td><td>dict-āt-io̊n</td><td>n. speech intended for reproduction in writing<br>n. matter that has been dictated and transcribed; a dictated passage</td></tr>
@@ -666,7 +641,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>abdication</td><td>abdicātio̊n</td><td>ab-dic-at-ion</td><td>ab-dic-āt-io̊n</td><td>n. a formal resignation and renunciation of powers</td></tr>
 <tr><td>addictions</td><td>åddictio̊nṡ</td><td>ad-dict-ion-s</td><td>åd-dict-io̊n-ṡ</td><td></td></tr>
 <tr><td>benedictine</td><td>benėdictĩne</td><td>bene-dict-ine</td><td>benė-dict-ĩne</td><td>n. a monk of the Benedictine order<br>n. a liqueur made by Benedictine monks</td></tr>
-<tr><td>benediction</td><td>benėdictio̊n</td><td>bene-dic-tion</td><td>benė-dic-tio̊n</td><td>n. a ceremonial prayer invoking divine protection</td></tr>
+<tr><td>benediction</td><td>benėdictio̊n</td><td>bene-dict-ion</td><td>benė-dict-io̊n</td><td>n. a ceremonial prayer invoking divine protection</td></tr>
 <tr><td>contradict</td><td>contrådict</td><td>contra-dict</td><td>contrå-dict</td><td>v. to deny the truth of a statement<br>v. to be in conflict with</td></tr>
 <tr><td>contradiction</td><td>contrådictio̊n</td><td>contra-dict-ion</td><td>contrå-dict-io̊n</td><td>n. a combination of statements that are opposed to one another<br>n. the act of contradicting</td></tr>
 <tr><td>contradictory</td><td>contrådicto̊rẏ</td><td>contra-dict-ory</td><td>contrå-dict-o̊rẏ</td><td>a. involving opposition or disagreement<br>n. a contradictory statement</td></tr>
@@ -678,13 +653,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dedicates</td><td>dedicāt𝕖s</td><td>de-dic-ate-s</td><td>de-dic-āt𝕖-s</td><td></td></tr>
 <tr><td>edict</td><td>ēdict</td><td>e-dict</td><td>ē-dict</td><td>n. a formal or authoritative proclamation</td></tr>
 <tr><td>indict</td><td>indī𝕔t</td><td>in-dict</td><td>in-dī𝕔t</td><td>v. to formally charge someone with a crime</td></tr>
+<tr><td>indite</td><td>indīte</td><td>in-dite</td><td>in-dīte</td><td>vt. to compose or write</td></tr>
 <tr><td>interdict</td><td>inte̊rdict</td><td>inter-dict</td><td>inte̊r-dict</td><td>n. a court order prohibiting a party from doing a certain activity<br>v. destroy by firepower, such as an enemy&#x27;s line of communication</td></tr>
 <tr><td>indicant</td><td>indicånt</td><td>in-dic-ant</td><td>in-dic-ånt</td><td>a. indicating or pointing out</td></tr>
 <tr><td>indicate</td><td>indicāte</td><td>in-dic-ate</td><td>in-dic-āte</td><td>vt. to point out or show something<br>vt. to suggest or state indirectly</td></tr>
 <tr><td>indictable</td><td>indī𝕔tåble</td><td>in-dict-able</td><td>in-dī𝕔t-åble</td><td>a. liable to be accused, or cause for such liability</td></tr>
-<tr><td>indices</td><td>indicēṡ</td><td>in-dic-es</td><td>in-dic-ēṡ</td><td>n. plural of index; a list of references</td></tr>
 <tr><td>indicted</td><td>indī𝕔tėd</td><td>in-dict-ed</td><td>in-dī𝕔t-ėd</td><td>v. past tense and past participle of indict</td></tr>
-<tr><td>indite</td><td>indīte</td><td>in-dit-e</td><td>in-dīt-e</td><td>vt. to compose or write</td></tr>
 <tr><td>interdiction</td><td>inte̊rdictio̊n</td><td>inter-dict-ion</td><td>inte̊r-dict-io̊n</td><td>n. authoritative prohibition</td></tr>
 <tr><td>indictment</td><td>indī𝕔tme̊nt</td><td>in-dict-ment</td><td>in-dī𝕔t-me̊nt</td><td>n. a formal charge of a serious crime</td></tr>
 <tr><td>indicated</td><td>indicātėd</td><td>in-dic-at-ed</td><td>in-dic-āt-ėd</td><td>a. pointed out or suggested</td></tr>
@@ -693,7 +667,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>indicative</td><td>indicåtive</td><td>in-dic-at-ive</td><td>in-dic-åt-ive</td><td>a. serving as a sign or indication of something</td></tr>
 <tr><td>indicator</td><td>indicāto̊r</td><td>in-dic-at-or</td><td>in-dic-āt-o̊r</td><td>n. a device or sign that shows the state or level of something<br>n. a pointer on a measuring instrument</td></tr>
 <tr><td>indicates</td><td>indicāt𝕖s</td><td>in-dic-ate-s</td><td>in-dic-āt𝕖-s</td><td></td></tr>
-<tr><td>malediction</td><td>malėdictio̊n</td><td>male-diction</td><td>malė-dictio̊n</td><td>n. the act of calling down a curse</td></tr>
+<tr><td>malediction</td><td>malėdictio̊n</td><td>male-dict-ion</td><td>malė-dict-io̊n</td><td>n. the act of calling down a curse</td></tr>
 <tr><td>predict</td><td>prėdict</td><td>pre-dict</td><td>prė-dict</td><td>v. make a prediction about; tell in advance</td></tr>
 <tr><td>predicate</td><td>predicāte</td><td>pre-dic-ate</td><td>pre-dic-āte</td><td>n. the part of a sentence that contains the verb<br>v. to affirm or declare</td></tr>
 <tr><td>predictable</td><td>prėdictåble</td><td>pre-dict-able</td><td>prė-dict-åble</td><td>a. capable of being foretold</td></tr>
@@ -709,7 +683,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>predicament</td><td>prėdicåme̊nt</td><td>pre-dic-a-ment</td><td>prė-dic-å-me̊nt</td><td>n. a difficult or unpleasant situation</td></tr>
 <tr><td>valediction</td><td>valėdictio̊n</td><td>vale-dict-ion</td><td>valė-dict-io̊n</td><td>n. a farewell speech, especially one delivered at graduation by an outstanding student</td></tr>
 <tr><td>vindictive</td><td>vindictive</td><td>vin-dict-ive</td><td>vin-dict-ive</td><td>a. disposed to seek revenge</td></tr>
+<tr><td>valedictory</td><td>valėdicto̊rẏ</td><td>vale-dict-ory</td><td>valė-dict-o̊rẏ</td><td>a. of or relating to an occasion of farewell<br>n. a farewell speech</td></tr>
+<tr><td>valedictorian</td><td>valėdictoriån</td><td>vale-dict-or-ian</td><td>valė-dict-or-iån</td><td>n. the student with the best grades who delivers the farewell address at graduation</td></tr>
 <tr><td>vindictiveness</td><td>vindictiv𝕖nėss</td><td>vin-dict-ive-ness</td><td>vin-dict-iv𝕖-nėss</td><td>n. a malevolent desire for revenge</td></tr>
+<tr><td>contraindicate</td><td>contråindicāte</td><td>contra-in-dic-ate</td><td>contrå-in-dic-āte</td><td>v. make a treatment inadvisable</td></tr>
+<tr><td>contraindication</td><td>contråindicātio̊n</td><td>contra-in-dic-at-ion</td><td>contrå-in-dic-āt-io̊n</td><td>n. a reason that makes it inadvisable to prescribe a particular drug or treatment</td></tr>
 <tr><td>rededicate</td><td>rēdedicāte</td><td>re-de-dic-ate</td><td>rē-de-dic-āte</td><td>v. dedicate again or anew</td></tr>
 <tr><td>rededication</td><td>rēdedicātio̊n</td><td>re-de-dic-at-ion</td><td>rē-de-dic-āt-io̊n</td><td>n. a new dedication</td></tr>
 <tr><td>unindicted</td><td>ûnindī𝕔tėd</td><td>un-in-dict-ed</td><td>ûn-in-dī𝕔t-ėd</td><td>a. not charged with a crime by indictment</td></tr>
@@ -717,13 +695,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>unpredicted</td><td>ûnprėdictėd</td><td>un-pre-dict-ed</td><td>ûn-prė-dict-ėd</td><td>a. without warning or announcement</td></tr>
 <tr><td>unpredictability</td><td>ûnprėdictåbilitẏ</td><td>un-pre-dict-abil-ity</td><td>ûn-prė-dict-åbil-itẏ</td><td>n. the quality of being impossible to predict</td></tr>
 <tr><td>unpredictably</td><td>ûnprėdictåblẏ</td><td>un-pre-dict-ab-ly</td><td>ûn-prė-dict-åb-lẏ</td><td>adv. in an erratic unpredictable manner</td></tr>
-<tr><td>contraindicate</td><td>contråindicāte</td><td>con-tra-in-dic-ate</td><td>con-trå-in-dic-āte</td><td>v. make a treatment inadvisable</td></tr>
-<tr><td>contraindication</td><td>contråindicātio̊n</td><td>con-tra-in-dic-at-ion</td><td>con-trå-in-dic-āt-io̊n</td><td>n. a reason that makes it inadvisable to prescribe a particular drug or treatment</td></tr>
-<tr><td>dictum</td><td>dictům</td><td>dictum</td><td>dictům</td><td>n. an authoritative declaration<br>n. an opinion voiced by a judge on a point of law not directly bearing on the case</td></tr>
-<tr><td>outdid</td><td>òutdid</td><td>out-did</td><td>òut-did</td><td>v be or do something to a greater degree<br>v get the better of</td></tr>
 <tr><td>didactic</td><td>didactic</td><td>didact-ic</td><td>didact-ic</td><td>a. instructive especially excessively</td></tr>
-<tr><td>didacticism</td><td>didacticiṡm</td><td>didactic-ism</td><td>didactic-iṡm</td><td>n. communication that is suitable for or intended to be instructive</td></tr>
-<tr><td>didactics</td><td>didactics</td><td>didact-ics</td><td>didact-ics</td><td>n. the art or science of teaching</td></tr>
+<tr><td>didacticism</td><td>didacticiṡm</td><td>didact-ic-ism</td><td>didact-ic-iṡm</td><td>n. communication that is suitable for or intended to be instructive</td></tr>
+<tr><td>didactics</td><td>didactics</td><td>didact-ic-s</td><td>didact-ic-s</td><td>n. the art or science of teaching</td></tr>
 <tr><td>autodidact</td><td>ãutōdidact</td><td>aut-o-didact</td><td>ãut-ō-didact</td><td>n. a person who has taught himself</td></tr>
 <tr><td>diddle</td><td>diddle</td><td>didd-le</td><td>didd-le</td><td>v deprive of by deceit<br>v manipulate manually or in one&#x27;s mind or imagination</td></tr>
 <tr><td>didgeridoo</td><td>didge̊ridoo</td><td>didger-id-oo</td><td>didge̊r-id-oo</td><td>n. an Australian Aboriginal wind instrument made from a long wooden tube</td></tr>
@@ -733,46 +707,37 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dies</td><td>dī𝕖ṡ</td><td>die-s</td><td>dī𝕖-ṡ</td><td></td></tr>
 <tr><td>dying</td><td>dȳing</td><td>dy-ing</td><td>dȳ-ing</td><td>a. about to die; coming to an end</td></tr>
 <tr><td>undying</td><td>ûndȳing</td><td>un-dy-ing</td><td>ûn-dȳ-ing</td><td>a. never dying; everlasting</td></tr>
-<tr><td>diegesis</td><td>dīe̊gēsis</td><td>diegesis</td><td>dīe̊gēsis</td><td>n. the narrative world of a story as it is presented to the audience</td></tr>
-<tr><td>extradiegetic</td><td>extrådīe̊getic</td><td>extra-dieget-ic</td><td>extrå-dīe̊get-ic</td><td>a. occurring outside the world of the narrative</td></tr>
-<tr><td>heterodiegetic</td><td>hete̊rōdīe̊getic</td><td>heter-o-dieget-ic</td><td>hete̊r-ō-dīe̊get-ic</td><td>a. relating to a narrator who is not a character in the story being told</td></tr>
-<tr><td>dieldrin</td><td>diēldrin</td><td>dieldrin</td><td>diēldrin</td><td>n. an organochlorine insecticide used to control termites and other pests</td></tr>
-<tr><td>butadiene</td><td>būtādīēne</td><td>buta-diene</td><td>būtā-dīēne</td><td>n. a gaseous hydrocarbon used in making synthetic rubbers</td></tr>
+<tr><td>dieldrin</td><td>diēldrin</td><td>diel-drin</td><td>diēl-drin</td><td>n. an organochlorine insecticide used to control termites and other pests</td></tr>
+<tr><td>butadiene</td><td>būtādīēne</td><td>but-a-di-ene</td><td>būt-ā-dī-ēne</td><td>n. a gaseous hydrocarbon used in making synthetic rubbers</td></tr>
 <tr><td>diesel</td><td>diēṡe̊l</td><td>dies-el</td><td>diēṡ-e̊l</td><td>n. a type of engine that burns heavy oil<br>n. the fuel used in such engines</td></tr>
-<tr><td>biodiesel</td><td>bīōdiēṡe̊l</td><td>bio-diesel</td><td>bīō-diēṡe̊l</td><td>n. a biofuel produced from oils or fats for use in diesel engines</td></tr>
+<tr><td>biodiesel</td><td>bīōdiēṡe̊l</td><td>bio-dies-el</td><td>bīō-diēṡ-e̊l</td><td>n. a biofuel produced from oils or fats for use in diesel engines</td></tr>
 <tr><td>diet</td><td>dīe̊t</td><td>di-et</td><td>dī-e̊t</td><td>n. the food a person eats regularly<br>n. a special course of food for health reasons</td></tr>
 <tr><td>dietary</td><td>dīe̊tårẏ</td><td>di-et-ary</td><td>dī-e̊t-årẏ</td><td>a. relating to diet<br>n. a regulated daily food allowance</td></tr>
 <tr><td>dieter</td><td>dīe̊te̊r</td><td>di-et-er</td><td>dī-e̊t-e̊r</td><td>n. a person who diets</td></tr>
-<tr><td>dietetic</td><td>dīe̊tetic</td><td>di-et-etic</td><td>dī-e̊t-etic</td><td>a. of or relating to the diet</td></tr>
 <tr><td>dieting</td><td>dīe̊ting</td><td>di-et-ing</td><td>dī-e̊t-ing</td><td>n. the act of restricting your food intake (or your intake of particular foods)<br>v. follow a regimen or a diet, as for health reasons</td></tr>
 <tr><td>diets</td><td>dīe̊ts</td><td>di-et-s</td><td>dī-e̊t-s</td><td></td></tr>
-<tr><td>dietician</td><td>dīe̊ticiån</td><td>di-et-i-cian</td><td>dī-e̊t-i-ciån</td><td>n. a specialist in the study of nutrition</td></tr>
+<tr><td>dietetic</td><td>dīe̊tetic</td><td>di-et-et-ic</td><td>dī-e̊t-et-ic</td><td>a. of or relating to the diet</td></tr>
+<tr><td>dietician</td><td>dīe̊ticiån</td><td>di-et-ic-ian</td><td>dī-e̊t-ic-iån</td><td>n. a specialist in the study of nutrition</td></tr>
 <tr><td>dietitian</td><td>dīe̊titiån</td><td>di-et-it-ian</td><td>dī-e̊t-it-iån</td><td>n. a specialist in the study of nutrition</td></tr>
-<tr><td>dietetics</td><td>dīe̊tetics</td><td>di-et-etic-s</td><td>dī-e̊t-etic-s</td><td>n. the scientific study of food preparation and intake</td></tr>
+<tr><td>dietetics</td><td>dīe̊tetics</td><td>di-et-et-ic-s</td><td>dī-e̊t-et-ic-s</td><td>n. the scientific study of food preparation and intake</td></tr>
 <tr><td>adieu</td><td>ådieū</td><td>a-dieu</td><td>å-dieū</td><td>n. a farewell remark</td></tr>
 <tr><td>dig</td><td>dig</td><td>dig</td><td>dig</td><td>n. the site of an archeological exploration<br>v. turn up, loosen, or remove earth</td></tr>
 <tr><td>digger</td><td>digge̊r</td><td>digg-er</td><td>digg-e̊r</td><td>n. a laborer who digs</td></tr>
 <tr><td>digging</td><td>digging</td><td>digg-ing</td><td>digg-ing</td><td>n. the act of digging<br>v. to break up and move earth</td></tr>
 <tr><td>digs</td><td>digṡ</td><td>dig-s</td><td>dig-ṡ</td><td></td></tr>
 <tr><td>gravedigger</td><td>grāv𝕖digge̊r</td><td>grave-digg-er</td><td>grāv𝕖-digg-e̊r</td><td>n. a person who earns a living by digging graves</td></tr>
-<tr><td>indigence</td><td>indige̊nce</td><td>in-dig-ence</td><td>in-dig-e̊nce</td><td>n. a state of extreme poverty or destitution</td></tr>
-<tr><td>indigent</td><td>indige̊nt</td><td>in-dig-ent</td><td>in-dig-e̊nt</td><td>a. poor enough to need help from others</td></tr>
-<tr><td>prodigal</td><td>prodigål</td><td>pro-dig-al</td><td>pro-dig-ål</td><td>n. a recklessly extravagant consumer<br>a. recklessly wasteful</td></tr>
-<tr><td>prodigious</td><td>pro̊digio̊us</td><td>pro-dig-ious</td><td>pro̊-dig-io̊us</td><td>a. remarkably or impressively great in extent or degree</td></tr>
-<tr><td>prodigy</td><td>prodigẏ</td><td>pro-dig-y</td><td>pro-dig-ẏ</td><td>n. a young person with extraordinary talent</td></tr>
-<tr><td>prodigality</td><td>prodigalitẏ</td><td>pro-dig-al-ity</td><td>pro-dig-al-itẏ</td><td>n. the trait of spending extravagantly<br>n. excessive spending</td></tr>
-<tr><td>prodigiously</td><td>pro̊digio̊uslẏ</td><td>pro-dig-i-ous-ly</td><td>pro̊-dig-i-o̊us-lẏ</td><td>adv. to a prodigious degree</td></tr>
-<tr><td>indigenous</td><td>indige̊no̊us</td><td>in-digen-ous</td><td>in-dige̊n-o̊us</td><td>a. originating or occurring naturally in a particular place</td></tr>
-<tr><td>indigenization</td><td>indige̊nīzātio̊n</td><td>in-digen-iz-at-ion</td><td>in-dige̊n-īz-āt-io̊n</td><td>n. the process of making something indigenous or local</td></tr>
-<tr><td>digerati</td><td>dīge̊ràti</td><td>diger-at-i</td><td>dīge̊r-àt-i</td><td>n. people who are knowledgeable about digital technology</td></tr>
 <tr><td>digit</td><td>digit</td><td>digit</td><td>digit</td><td>n. one of the elements that collectively form a system of numeration<br>n. a finger or toe in human beings or corresponding body part in other vertebrates</td></tr>
 <tr><td>digital</td><td>digitål</td><td>digit-al</td><td>digit-ål</td><td>a. using numerical digits<br>a. relating to digital technology</td></tr>
 <tr><td>digitize</td><td>digitīze</td><td>digit-ize</td><td>digit-īze</td><td>v. to convert into digital form</td></tr>
+<tr><td>digerati</td><td>dīge̊ràti</td><td>dig-er-ati</td><td>dīg-e̊r-àti</td><td>n. people who are knowledgeable about digital technology</td></tr>
 <tr><td>digitized</td><td>digitīz𝕖d</td><td>digit-iz-ed</td><td>digit-īz-𝕖d</td><td>v. put into digital form, as for use in a computer<br>a. converted into digital form</td></tr>
 <tr><td>digitizer</td><td>digitīze̊r</td><td>digit-iz-er</td><td>digit-īz-e̊r</td><td>n. device for converting analogue signals into digital signals</td></tr>
 <tr><td>digitalis</td><td>digitalis</td><td>digit-al-is</td><td>digit-al-is</td><td>n. a powerful cardiac stimulant obtained from foxglove</td></tr>
 <tr><td>digitally</td><td>digitållẏ</td><td>digit-al-ly</td><td>digit-ål-lẏ</td><td>adv. in digital form</td></tr>
 <tr><td>digitization</td><td>digitīzātio̊n</td><td>digit-iz-at-ion</td><td>digit-īz-āt-io̊n</td><td>n. conversion of analog information into digital information</td></tr>
+<tr><td>prestidigitation</td><td>prestidigitātio̊n</td><td>prest-i-digit-at-ion</td><td>prest-i-digit-āt-io̊n</td><td>n. sleight of hand or magic tricks</td></tr>
+<tr><td>paradigm</td><td>parådī𝕘m</td><td>para-digm</td><td>parå-dī𝕘m</td><td>n. a typical example or pattern of something<br>n. a worldview underlying the theories of a particular period</td></tr>
+<tr><td>paradigmatic</td><td>parådigmatic</td><td>para-digm-at-ic</td><td>parå-digm-at-ic</td><td>a. of or relating to a typical example; of or relating to a grammatical paradigm</td></tr>
 <tr><td>dignify</td><td>dignifȳ</td><td>dign-ify</td><td>dign-ifȳ</td><td>v. raise the status of</td></tr>
 <tr><td>dignity</td><td>dignitẏ</td><td>dign-ity</td><td>dign-itẏ</td><td>n. the quality of being worthy of respect<br>n. a composed or serious manner</td></tr>
 <tr><td>dignitary</td><td>dignitårẏ</td><td>dign-it-ary</td><td>dign-it-årẏ</td><td>n. an important or influential person</td></tr>
@@ -784,19 +749,13 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>indignation</td><td>indignātio̊n</td><td>in-dign-at-ion</td><td>in-dign-āt-io̊n</td><td>n. a feeling of righteous anger</td></tr>
 <tr><td>indignantly</td><td>indignåntlẏ</td><td>in-dign-ant-ly</td><td>in-dign-ånt-lẏ</td><td>adv. in an indignant manner</td></tr>
 <tr><td>undignified</td><td>ûndignifī𝕖d</td><td>un-dign-i-fi-ed</td><td>ûn-dign-i-fī-𝕖d</td><td>a. lacking dignity</td></tr>
-<tr><td>digoxin</td><td>dīgoxin</td><td>digoxin</td><td>dīgoxin</td><td>n. a drug used to treat congestive heart failure or cardiac arrhythmia</td></tr>
+<tr><td>digoxin</td><td>dīgoxin</td><td>digox-in</td><td>dīgox-in</td><td>n. a drug used to treat congestive heart failure or cardiac arrhythmia</td></tr>
 <tr><td>dike</td><td>dīke</td><td>dike</td><td>dīke</td><td>n. a wall or bank built to prevent flooding<br>v. enclose with a dike</td></tr>
-<tr><td>diktat</td><td>diktàt</td><td>diktat</td><td>diktàt</td><td>n. a harsh order or decree imposed by someone in authority</td></tr>
-<tr><td>predilection</td><td>prēdilectio̊n</td><td>pre-dil-ect-ion</td><td>prē-dil-ect-io̊n</td><td>n. a predisposition in favor of something</td></tr>
-<tr><td>bronchodilator</td><td>bro̊nc𝕙odilāto̊r</td><td>broncho-dilat-or</td><td>bro̊nc𝕙o-dilāt-o̊r</td><td>n. a drug that relaxes and dilates bronchial passageways, improving airflow to the lungs</td></tr>
-<tr><td>vasodilator</td><td>vasodilāto̊r</td><td>vaso-dilat-or</td><td>vaso-dilāt-o̊r</td><td>n. a drug that causes dilation of blood vessels</td></tr>
 <tr><td>dildo</td><td>dildō</td><td>dildo</td><td>dildō</td><td>n. a vibrating device that substitutes for an erect penis</td></tr>
-<tr><td>dilettante</td><td>dilėttantė</td><td>dilettante</td><td>dilėttantė</td><td>a. showing frivolous or superficial interest; amateurish</td></tr>
+<tr><td>dilettante</td><td>dilėttantė</td><td>dilett-ante</td><td>dilėtt-antė</td><td>a. showing frivolous or superficial interest; amateurish</td></tr>
 <tr><td>dill</td><td>dill</td><td>dill</td><td>dill</td><td>n. aromatic Old World herb having aromatic threadlike foliage and seeds used as seasoning<br>n. aromatic threadlike foliage of the dill plant used as seasoning</td></tr>
-<tr><td>dillydally</td><td>dillẏdallẏ</td><td>dilly-dally</td><td>dillẏ-dallẏ</td><td>v. to waste time through indecision</td></tr>
 <tr><td>antediluvian</td><td>antėdilūviån</td><td>ante-diluv-ian</td><td>antė-dilūv-iån</td><td>a. so extremely old as seeming to belong to an earlier period</td></tr>
 <tr><td>dim</td><td>dim</td><td>dim</td><td>dim</td><td>a. not bright or clear<br>v. to make or become less bright</td></tr>
-<tr><td>dimer</td><td>dīme̊r</td><td>dim-er</td><td>dīm-e̊r</td><td>n. a compound whose molecules are composed of two identical monomers</td></tr>
 <tr><td>dimmed</td><td>dimm𝕖d</td><td>dimm-ed</td><td>dimm-𝕖d</td><td>a. made dim or less bright</td></tr>
 <tr><td>dimmer</td><td>dimme̊r</td><td>dimm-er</td><td>dimm-e̊r</td><td>n. a device varying current through a light to control illumination level</td></tr>
 <tr><td>dimming</td><td>dimming</td><td>dimm-ing</td><td>dimm-ing</td><td>v switch (a car&#x27;s headlights) from a higher to a lower beam<br>v become dim or lusterless<br>v make dim or lusterless<br>v make dim by comparison or conceal<br>v become vague or indistinct</td></tr>
@@ -806,25 +765,26 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>undimmed</td><td>ûndimm𝕖d</td><td>un-dimm-ed</td><td>ûn-dimm-𝕖d</td><td>a. not made dim or less bright</td></tr>
 <tr><td>dime</td><td>dīme</td><td>dime</td><td>dīme</td><td>n. a United States coin worth one tenth of a dollar</td></tr>
 <tr><td>dimes</td><td>dīm𝕖ṡ</td><td>dime-s</td><td>dīm𝕖-ṡ</td><td></td></tr>
-<tr><td>diminuendo</td><td>diminūendō</td><td>diminuendo</td><td>diminūendō</td><td>n. a gradual decrease in loudness<br>a. gradually decreasing in volume</td></tr>
 <tr><td>dimple</td><td>dimple</td><td>dimple</td><td>dimple</td><td>n. any slight depression in a surface<br>n. a small natural hollow in the cheek or chin<br>v. mark with, or as if with, dimples</td></tr>
 <tr><td>dimpled</td><td>dimpl𝕖d</td><td>dimpl-ed</td><td>dimpl-𝕖d</td><td>a. having dimples</td></tr>
 <tr><td>dimply</td><td>dimplẏ</td><td>dimpl-y</td><td>dimpl-ẏ</td><td>a. having small depressions or dimples</td></tr>
 <tr><td>din</td><td>din</td><td>din</td><td>din</td><td>n. a loud unpleasant noise<br>v. to repeat insistently</td></tr>
-<tr><td>dinette</td><td>dīnette</td><td>din-ette</td><td>dīn-ette</td><td>n. a small area off of a kitchen that is used for dining</td></tr>
 <tr><td>dinar</td><td>dinàr</td><td>dinar</td><td>dinàr</td><td>n. the basic unit of money in Iraq, Kuwait, Jordan, Algeria, and others</td></tr>
 <tr><td>dine</td><td>dīne</td><td>dine</td><td>dīne</td><td>v. eat dinner<br>v. entertain someone at dinner</td></tr>
 <tr><td>dined</td><td>dīn𝕖d</td><td>din-ed</td><td>dīn-𝕖d</td><td></td></tr>
 <tr><td>diner</td><td>dīne̊r</td><td>din-er</td><td>dīn-e̊r</td><td>n. a person eating a meal<br>n. a small, inexpensive restaurant</td></tr>
+<tr><td>dinette</td><td>dīnette</td><td>din-ette</td><td>dīn-ette</td><td>n. a small area off of a kitchen that is used for dining</td></tr>
 <tr><td>dinner</td><td>dinne̊r</td><td>dinn-er</td><td>dinn-e̊r</td><td>n. the main meal of the day</td></tr>
 <tr><td>dining</td><td>dīning</td><td>din-ing</td><td>dīn-ing</td><td>n. the act of eating dinner</td></tr>
-<tr><td>dinero</td><td>dinerō</td><td>dine-ro</td><td>dine-rō</td><td>n. informal terms for money</td></tr>
 <tr><td>dines</td><td>dīn𝕖ṡ</td><td>dine-s</td><td>dīn𝕖-ṡ</td><td></td></tr>
 <tr><td>dining-room</td><td></td><td>din-ing-room</td><td></td><td>n. a room where meals are eaten</td></tr>
 <tr><td>diners</td><td>dīne̊rṡ</td><td>din-er-s</td><td>dīn-e̊r-ṡ</td><td></td></tr>
 <tr><td>dinners</td><td>dinne̊rṡ</td><td>dinn-er-s</td><td>dinn-e̊r-ṡ</td><td></td></tr>
+<tr><td>dinnertime</td><td>dinne̊rtīme</td><td>dinn-er-time</td><td>dinn-e̊r-tīme</td><td>n. the customary hour for the evening meal</td></tr>
+<tr><td>dinnerware</td><td>dinne̊rwāre</td><td>dinn-er-ware</td><td>dinn-e̊r-wāre</td><td>n. the tableware (plates and platters and serving bowls etc.) used in serving a meal</td></tr>
+<tr><td>dinero</td><td>dinerō</td><td>diner-o</td><td>diner-ō</td><td>n. informal terms for money</td></tr>
 <tr><td>ding</td><td>ding</td><td>ding</td><td>ding</td><td>n. a ringing sound<br>v. go `ding dong&#x27;, like a bell</td></tr>
-<tr><td>dingo</td><td>dingō</td><td>din-go</td><td>din-gō</td><td>n. wolflike yellowish-brown wild dog of Australia</td></tr>
+<tr><td>dingo</td><td>dingō</td><td>ding-o</td><td>ding-ō</td><td>n. wolflike yellowish-brown wild dog of Australia</td></tr>
 <tr><td>dingy</td><td>dingẏ</td><td>ding-y</td><td>ding-ẏ</td><td>a. dirty and discolored; gloomy</td></tr>
 <tr><td>dinghy</td><td>ding𝕙ẏ</td><td>dingh-y</td><td>ding𝕙-ẏ</td><td>n. a small boat of shallow draft with cross thwarts for seats and rowlocks for oars</td></tr>
 <tr><td>dingle</td><td>dingle</td><td>dingle</td><td>dingle</td><td>n. a small wooded hollow</td></tr>
@@ -837,30 +797,30 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>archdiocesan</td><td>àrchdīocėsån</td><td>arch-dioces-an</td><td>àrch-dīocės-ån</td><td>a. of or relating to an archdiocese</td></tr>
 <tr><td>diode</td><td>dīōde</td><td>di-ode</td><td>dī-ōde</td><td>n. a semiconductor device with two terminals</td></tr>
 <tr><td>dionysian</td><td>dīo̊nẏṡiån</td><td>dionys-ian</td><td>dīo̊nẏṡ-iån</td><td>a. of or relating to Dionysus (the Greek god of wine) or his worship<br>a. characterized by sensual, unrestrained behavior</td></tr>
-<tr><td>diorama</td><td>dīo̊ràmå</td><td>diorama</td><td>dīo̊ràmå</td><td>n. a picture (or series of pictures) representing a continuous scene</td></tr>
+<tr><td>adios</td><td>adiōs</td><td>a-dios</td><td>a-diōs</td><td>int. a farewell remark</td></tr>
 <tr><td>dip</td><td>dip</td><td>dip</td><td>dip</td><td>v. put briefly into a liquid<br>n. a brief swim or immersion</td></tr>
 <tr><td>dipped</td><td>dipp𝕖ḋ</td><td>dipp-ed</td><td>dipp-𝕖ḋ</td><td>a. having abnormal sagging of the spine</td></tr>
 <tr><td>dipper</td><td>dippe̊r</td><td>dipp-er</td><td>dipp-e̊r</td><td>n. a ladle that has a cup with a long handle</td></tr>
 <tr><td>dipping</td><td>dipping</td><td>dipp-ing</td><td>dipp-ing</td><td>v. to immerse briefly into a liquid; to slope downwards</td></tr>
 <tr><td>dips</td><td>dips</td><td>dip-s</td><td>dip-s</td><td></td></tr>
 <tr><td>dipshit</td><td>dipshit</td><td>dip-shit</td><td>dip-shit</td><td>n. (vulgar slang) a stupid person</td></tr>
-<tr><td>diphtheria</td><td>diphthēriå</td><td>diphth-er-ia</td><td>diphth-ēr-iå</td><td>n. acute contagious infection marked by the formation of a false membrane in the throat</td></tr>
-<tr><td>diplodocus</td><td>diplo̊docůs</td><td>diplodoc-us</td><td>diplo̊doc-ůs</td><td>n. a huge herbivorous dinosaur with long neck and tail; late Jurassic in North America</td></tr>
+<tr><td>dipstick</td><td>dipstick</td><td>dip-stick</td><td>dip-stick</td><td>n. a graduated rod dipped into a container to indicate the fluid level</td></tr>
+<tr><td>dippy</td><td>dippẏ</td><td>dipp-y</td><td>dipp-ẏ</td><td>a. informal terms; foolish or silly</td></tr>
+<tr><td>diphtheria</td><td>diphthēriå</td><td>diphther-ia</td><td>diphthēr-iå</td><td>n. acute contagious infection marked by the formation of a false membrane in the throat</td></tr>
+<tr><td>diplodocus</td><td>diplo̊docůs</td><td>dipl-o-doc-us</td><td>dipl-o̊-doc-ůs</td><td>n. a huge herbivorous dinosaur with long neck and tail; late Jurassic in North America</td></tr>
 <tr><td>diploma</td><td>diplōmå</td><td>di-plom-a</td><td>di-plōm-å</td><td>n. a document certifying the successful completion of a course of study</td></tr>
 <tr><td>diplomat</td><td>diplo̊mat</td><td>di-plom-at</td><td>di-plo̊m-at</td><td>n. an official who represents their country abroad<br>n. a person who is skilled at dealing with others</td></tr>
+<tr><td>diplomate</td><td>diplo̊māte</td><td>di-plom-ate</td><td>di-plo̊m-āte</td><td>n. a medical specialist certified by a diploma from a professional group</td></tr>
 <tr><td>diplomacy</td><td>diplōmåcẏ</td><td>di-plom-a-cy</td><td>di-plōm-å-cẏ</td><td>n. the practice of managing international relations<br>n. skill in dealing with people</td></tr>
-<tr><td>diplomate</td><td>diplo̊māte</td><td>di-plom-at-e</td><td>di-plo̊m-āt-e</td><td>n. a medical specialist certified by a diploma from a professional group</td></tr>
 <tr><td>diplomatic</td><td>diplo̊mātic</td><td>di-plom-at-ic</td><td>di-plo̊m-āt-ic</td><td>a. relating to the management of relations between countries<br>a. skilled at dealing with sensitive matters tactfully</td></tr>
 <tr><td>diplomatically</td><td>diplo̊maticållẏ</td><td>di-plom-at-ic-al-ly</td><td>di-plo̊m-at-ic-ål-lẏ</td><td>adv. with diplomacy; in a diplomatic manner</td></tr>
-<tr><td>undiplomatic</td><td>ûndiplo̊matic</td><td>un-diplom-at-ic</td><td>ûn-diplo̊m-at-ic</td><td>a. not skilled in dealing with others</td></tr>
-<tr><td>dippy</td><td>dippẏ</td><td>dipp-y</td><td>dipp-ẏ</td><td>a. informal terms; foolish or silly</td></tr>
-<tr><td>dipsomania</td><td>dipso̊māniå</td><td>dipso-mania</td><td>dipso̊-māniå</td><td>n. an uncontrollable desire for alcohol</td></tr>
+<tr><td>undiplomatic</td><td>ûndiplo̊matic</td><td>un-di-plom-at-ic</td><td>ûn-di-plo̊m-at-ic</td><td>a. not skilled in dealing with others</td></tr>
+<tr><td>dipsomania</td><td>dipso̊māniå</td><td>dips-o-mania</td><td>dips-o̊-māniå</td><td>n. an uncontrollable desire for alcohol</td></tr>
 <tr><td>dire</td><td>dīre</td><td>dire</td><td>dīre</td><td>a. extremely serious or urgent<br>a. causing fear or suffering</td></tr>
 <tr><td>direful</td><td>dīr𝕖fůl</td><td>dire-ful</td><td>dīr𝕖-fůl</td><td>a. causing great fear or suffering</td></tr>
-<tr><td>other-directed</td><td>ôṫhe̊r-dīrectėd</td><td>other-direct-ed</td><td>ôṫhe̊r-dīrect-ėd</td><td>a. guided by others&#x27; opinions rather than one&#x27;s own</td></tr>
 <tr><td>dirge</td><td>di̊rge</td><td>dirge</td><td>di̊rge</td><td>n. a song or hymn of mourning composed or performed as a memorial to a dead person</td></tr>
 <tr><td>dirk</td><td>di̊rk</td><td>dirk</td><td>di̊rk</td><td>n. a short dagger with a pointed blade</td></tr>
-<tr><td>dirndl</td><td>di̊rndl</td><td>dirndl</td><td>di̊rndl</td><td>n. a full skirt with a gathered waistband<br>n. a dress with a tight bodice and full skirt</td></tr>
+<tr><td>dirndl</td><td>di̊rndl</td><td>dirn-dl</td><td>di̊rn-dl</td><td>n. a full skirt with a gathered waistband<br>n. a dress with a tight bodice and full skirt</td></tr>
 <tr><td>dirt</td><td>di̊rt</td><td>dirt</td><td>di̊rt</td><td>n. the state of being covered with unclean things<br>a. (of roads) not leveled or drained; unsuitable for all year travel</td></tr>
 <tr><td>dirtbag</td><td>di̊rtbag</td><td>dirt-bag</td><td>di̊rt-bag</td><td>n. a contemptible or worthless person</td></tr>
 <tr><td>dirty</td><td>di̊rtẏ</td><td>dirt-y</td><td>di̊rt-ẏ</td><td>v. make soiled, filthy, or dirty<br>a. soiled or likely to soil with dirt or grime<br>a. (of behavior or especially language) characterized by obscenity or indecency</td></tr>
@@ -872,7 +832,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>discus</td><td>discůs</td><td>disc-us</td><td>disc-ůs</td><td>n. an athletic competition in which a disk-shaped object is thrown<br>n. the disk used in this competition</td></tr>
 <tr><td>laserdisc</td><td>lāṡe̊rdisc</td><td>laser-disc</td><td>lāṡe̊r-disc</td><td>n. an optical disc used for storing video</td></tr>
 <tr><td>minidisc</td><td>minidisc</td><td>mini-disc</td><td>mini-disc</td><td>n. a small magneto-optical disc for digital audio recording</td></tr>
-<tr><td>multidisciplinary</td><td>mûltidisciplinårẏ</td><td>multi-disciplin-ary</td><td>mûlti-disciplin-årẏ</td><td>a. involving several different academic disciplines</td></tr>
 <tr><td>disco</td><td>discō</td><td>disco</td><td>discō</td><td>n. a club where people dance to recorded pop music<br>n. a style of dance music</td></tr>
 <tr><td>discos</td><td>discōṡ</td><td>disco-s</td><td>discō-ṡ</td><td></td></tr>
 <tr><td>dish</td><td>dish</td><td>dish</td><td>dish</td><td>n. a container for holding or serving food<br>n. a particular item of prepared food</td></tr>
@@ -885,19 +844,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dishtowel</td><td>dishtòwe̊l</td><td>dish-tow-el</td><td>dish-tòw-e̊l</td><td>n. a towel for drying dishes</td></tr>
 <tr><td>dishwasher</td><td>dishwãshe̊r</td><td>dish-wash-er</td><td>dish-wãsh-e̊r</td><td>n. a machine for washing dishes; a person who washes dishes</td></tr>
 <tr><td>dishwashing</td><td>dishwãshing</td><td>dish-wash-ing</td><td>dish-wãsh-ing</td><td>n. the act of washing dishes</td></tr>
-<tr><td>dishabille</td><td>dishabĩlle</td><td>dishabille</td><td>dishabĩlle</td><td>n. the state of being carelessly or partially dressed</td></tr>
 <tr><td>disk</td><td>disk</td><td>disk</td><td>disk</td><td>n. a flat, circular plate or object</td></tr>
 <tr><td>diskette</td><td>diskette</td><td>disk-ette</td><td>disk-ette</td><td>n. a small plastic magnetic disk used to store data</td></tr>
-<tr><td>dismal</td><td>diṡmål</td><td>dism-al</td><td>diṡm-ål</td><td>a. causing gloom or depression; dreary</td></tr>
-<tr><td>dismally</td><td>diṡmållẏ</td><td>dism-al-ly</td><td>diṡm-ål-lẏ</td><td>adv. in a cheerless manner</td></tr>
 <tr><td>disneyesque</td><td>diṡnėyesque</td><td>disney-esque</td><td>diṡnėy-esque</td><td>a. in the style of Walt Disney productions</td></tr>
 <tr><td>distal</td><td>distål</td><td>dist-al</td><td>dist-ål</td><td>a. situated farthest from point of attachment or origin</td></tr>
 <tr><td>distally</td><td>distållẏ</td><td>dist-al-ly</td><td>dist-ål-lẏ</td><td>adv. far from the center or point of origin</td></tr>
-<tr><td>equidistant</td><td>ēquidistånt</td><td>equi-dist-ant</td><td>ēqui-dist-ånt</td><td>a. the same distance apart at every point</td></tr>
 <tr><td>dit</td><td>dit</td><td>dit</td><td>dit</td><td>n. the shorter of the two telegraphic signals used in Morse code</td></tr>
 <tr><td>ditto</td><td>dittō</td><td>dit-to</td><td>dit-tō</td><td>v. repeat an action or statement</td></tr>
 <tr><td>ditty</td><td>dittẏ</td><td>dit-ty</td><td>dit-tẏ</td><td>n. a short simple song (or the words of a poem intended to be sung)</td></tr>
-<tr><td>ditsy</td><td>ditsẏ</td><td>dits-y</td><td>dits-ẏ</td><td>a. foolishly or scatterbrained</td></tr>
 <tr><td>condition</td><td>co̊nditio̊n</td><td>con-dit-ion</td><td>co̊n-dit-io̊n</td><td>n. the state of something with regard to its appearance or functioning<br>n. the circumstances affecting the nature of something</td></tr>
 <tr><td>conditional</td><td>co̊nditio̊nål</td><td>con-dit-ion-al</td><td>co̊n-dit-io̊n-ål</td><td>a. imposing or depending on a condition<br>n. a conditional clause or proposition</td></tr>
 <tr><td>conditioned</td><td>co̊nditio̊n𝕖d</td><td>con-dit-ion-ed</td><td>co̊n-dit-io̊n-𝕖d</td><td>a. established by conditioning or learning; physically fit</td></tr>
@@ -932,11 +886,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>traditionally</td><td>tråditio̊nållẏ</td><td>tra-dit-ion-al-ly</td><td>trå-dit-io̊n-ål-lẏ</td><td>adv. according to tradition; in a traditional manner</td></tr>
 <tr><td>nontraditional</td><td>nontråditio̊nål</td><td>non-tra-dit-ion-al</td><td>non-trå-dit-io̊n-ål</td><td>a. not conforming to or in accord with tradition</td></tr>
 <tr><td>precondition</td><td>prēco̊nditio̊n</td><td>pre-con-dit-ion</td><td>prē-co̊n-dit-io̊n</td><td>n. a condition that is a prerequisite<br>v. put into the required condition beforehand</td></tr>
+<tr><td>preconditioning</td><td>prēco̊nditio̊ning</td><td>pre-con-dit-ion-ing</td><td>prē-co̊n-dit-io̊n-ing</td><td>n. the process of putting into the required condition beforehand</td></tr>
+<tr><td>recondite</td><td>reco̊ndīte</td><td>re-con-dite</td><td>re-co̊n-dīte</td><td>a. difficult to penetrate; incomprehensible to one of ordinary understanding</td></tr>
 <tr><td>recondition</td><td>rēco̊nditio̊n</td><td>re-con-dit-ion</td><td>rē-co̊n-dit-io̊n</td><td>v. bring into an improved condition</td></tr>
 <tr><td>reconditioned</td><td>rēco̊nditio̊n𝕖d</td><td>re-con-dit-ion-ed</td><td>rē-co̊n-dit-io̊n-𝕖d</td><td>v bring into an improved condition</td></tr>
 <tr><td>unconditional</td><td>ûnco̊nditio̊nål</td><td>un-con-dit-ion-al</td><td>ûn-co̊n-dit-io̊n-ål</td><td>a. not subject to any conditions</td></tr>
 <tr><td>unconditioned</td><td>ûnco̊nditio̊n𝕖d</td><td>un-con-dit-ion-ed</td><td>ûn-co̊n-dit-io̊n-𝕖d</td><td>a. not established by conditioning or learning</td></tr>
 <tr><td>unconditionally</td><td>ûnco̊nditio̊nållẏ</td><td>un-con-dit-ion-al-ly</td><td>ûn-co̊n-dit-io̊n-ål-lẏ</td><td>adv. not subject to a condition</td></tr>
+<tr><td>unedited</td><td>ûneditėd</td><td>un-e-dit-ed</td><td>ûn-e-dit-ėd</td><td>a. not changed by editing</td></tr>
 <tr><td>untraditional</td><td>ûntråditio̊nål</td><td>un-tra-dit-ion-al</td><td>ûn-trå-dit-io̊n-ål</td><td>a. not conforming to tradition</td></tr>
 <tr><td>ditch</td><td>ditch</td><td>ditch</td><td>ditch</td><td>n. a long narrow excavation in the ground<br>v. to get rid of something</td></tr>
 <tr><td>ditched</td><td>ditch𝕖ḋ</td><td>ditch-ed</td><td>ditch-𝕖ḋ</td><td></td></tr>
@@ -945,22 +902,16 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dither</td><td>diṫhe̊r</td><td>dither</td><td>diṫhe̊r</td><td>n. an excited state of agitation<br>v. act nervously; be undecided; be uncertain</td></tr>
 <tr><td>dithering</td><td>diṫhe̊ring</td><td>dither-ing</td><td>diṫhe̊r-ing</td><td>n. the process of representing intermediate colors by patterns of dots</td></tr>
 <tr><td>ditz</td><td>ditz</td><td>ditz</td><td>ditz</td><td>n. an eccentric or silly person</td></tr>
+<tr><td>ditsy</td><td>ditsẏ</td><td>dits-y</td><td>dits-ẏ</td><td>a. foolishly or scatterbrained</td></tr>
 <tr><td>ditzy</td><td>ditzẏ</td><td>ditz-y</td><td>ditz-ẏ</td><td>a. foolishly or silly lacking sense or judgment</td></tr>
-<tr><td>diurnal</td><td>dīůrnål</td><td>diurn-al</td><td>dīůrn-ål</td><td>a. of or belonging to or active during the day<br>a. having a daily cycle or occurring every day</td></tr>
-<tr><td>diva</td><td>dĩvå</td><td>diva</td><td>dĩvå</td><td>n. a distinguished female singer</td></tr>
+<tr><td>diurnal</td><td>dīůrnål</td><td>di-urn-al</td><td>dī-ůrn-ål</td><td>a. of or belonging to or active during the day<br>a. having a daily cycle or occurring every day</td></tr>
+<tr><td>diva</td><td>dĩvå</td><td>div-a</td><td>dĩv-å</td><td>n. a distinguished female singer</td></tr>
 <tr><td>divan</td><td>divan</td><td>divan</td><td>divan</td><td>n. a long backless sofa with pillows against a wall</td></tr>
 <tr><td>dive</td><td>dīve</td><td>dive</td><td>dīve</td><td>v. to plunge headfirst into water<br>n. a plunge into water<br>v. to move quickly downward</td></tr>
 <tr><td>dived</td><td>dīv𝕖d</td><td>div-ed</td><td>dīv-𝕖d</td><td></td></tr>
 <tr><td>diver</td><td>dīve̊r</td><td>div-er</td><td>dīv-e̊r</td><td>n. someone who works underwater</td></tr>
 <tr><td>diving</td><td>dīving</td><td>div-ing</td><td>dīv-ing</td><td>n. an athletic competition that involves diving into water</td></tr>
 <tr><td>dives</td><td>dīv𝕖ṡ</td><td>dive-s</td><td>dīv𝕖-ṡ</td><td></td></tr>
-<tr><td>biodiversity</td><td>bīōdīve̊rsitẏ</td><td>bio-divers-ity</td><td>bīō-dīve̊rs-itẏ</td><td>n. the diversity of plant and animal life in a particular habitat or in the world</td></tr>
-<tr><td>biodiverse</td><td>bīōdīve̊rse</td><td>bio-diverse</td><td>bīō-dīve̊rse</td><td>a. having a wide variety of plant and animal species</td></tr>
-<tr><td>diverticulitis</td><td>dīve̊rticūlītis</td><td>divert-ic-ul-itis</td><td>dīve̊rt-ic-ūl-ītis</td><td>n. inflammation of a diverticulum in the digestive tract</td></tr>
-<tr><td>individuate</td><td>individūāte</td><td>in-divid-u-ate</td><td>in-divid-ū-āte</td><td>v. give individual character to<br>v. give individual shape or form to</td></tr>
-<tr><td>individuation</td><td>individūātio̊n</td><td>in-dividu-at-ion</td><td>in-dividū-āt-io̊n</td><td>n. the quality of being individual<br>n. discriminating the individual from the generic group</td></tr>
-<tr><td>individuated</td><td>individūātėd</td><td>in-divid-u-at-ed</td><td>in-divid-ū-āt-ėd</td><td>v. give individual character or form to</td></tr>
-<tr><td>divinization</td><td>divinīzātio̊n</td><td>divin-iz-at-ion</td><td>divin-īz-āt-io̊n</td><td>n. the act of making divine or treating as divine</td></tr>
 <tr><td>divot</td><td>divot</td><td>divot</td><td>divot</td><td>n. a cavity left in turf when cut by a golf club<br>n. a piece of turf dug from the ground</td></tr>
 <tr><td>divvy</td><td>divvẏ</td><td>divv-y</td><td>divv-ẏ</td><td>n. short for dividend; especially one paid by a cooperative society</td></tr>
 <tr><td>diya</td><td>diyå</td><td>diya</td><td>diyå</td><td>n. an oil lamp used in the Indian subcontinent, typically made of clay</td></tr>
@@ -972,28 +923,29 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dizzily</td><td>dizzilẏ</td><td>dizz-i-ly</td><td>dizz-i-lẏ</td><td>adv. in a giddy or light-headed manner</td></tr>
 <tr><td>dizziness</td><td>dizzinėss</td><td>dizz-i-ness</td><td>dizz-i-nėss</td><td>n. a feeling of being unsteady and about to fall</td></tr>
 <tr><td>dj</td><td></td><td>dj</td><td></td><td>n. disc jockey; a person who plays recorded music on the radio or at a party</td></tr>
+<tr><td>deejay</td><td>dēejāy</td><td>dee-jay</td><td>dēe-jāy</td><td>n. a person who announces and plays recorded popular music</td></tr>
 <tr><td>djellaba</td><td>𝕕jellàbå</td><td>djellaba</td><td>𝕕jellàbå</td><td>n. a loose hooded woolen robe worn by Arabs</td></tr>
 <tr><td>DNA</td><td>DNĀ</td><td>DNA</td><td>DNĀ</td><td></td></tr>
 <tr><td>dna</td><td>dna</td><td>dna</td><td>dna</td><td>n. deoxyribonucleic acid, a self-replicating material in nearly all living organisms</td></tr>
 <tr><td>do</td><td>dõ</td><td>do</td><td>dõ</td><td>v. perform an action; to make or produce<br>aux. used to form questions and negative sentences</td></tr>
 <tr><td>done</td><td>dône</td><td>done</td><td>dône</td><td>a. finished; completed<br>v. past participle of &quot;do&quot;</td></tr>
 <tr><td>doable</td><td>dõåble</td><td>do-able</td><td>dõ-åble</td><td>a. possible to do</td></tr>
-<tr><td>dodo</td><td>dōdō</td><td>do-do</td><td>dō-dō</td><td>n. an extinct flightless bird of Mauritius<br>n. someone whose style is out of fashion</td></tr>
 <tr><td>doer</td><td>dõe̊r</td><td>do-er</td><td>dõ-e̊r</td><td>n a person who acts and gets things done</td></tr>
 <tr><td>does</td><td>dô𝕖ṡ</td><td>do-es</td><td>dô-𝕖ṡ</td><td></td></tr>
 <tr><td>doing</td><td>dõing</td><td>do-ing</td><td>dõ-ing</td><td></td></tr>
 <tr><td>doneness</td><td>dôn𝕖nėss</td><td>done-ness</td><td>dôn𝕖-nėss</td><td>n. the degree to which meat has been cooked</td></tr>
 <tr><td>doings</td><td>dõingṡ</td><td>do-ing-s</td><td>dõ-ing-ṡ</td><td>n. manner of acting or controlling yourself</td></tr>
+<tr><td>ado</td><td>ådõ</td><td>a-do</td><td>å-dõ</td><td>n. fuss, trouble, or difficulty</td></tr>
 <tr><td>overdo</td><td>ōve̊rdõ</td><td>over-do</td><td>ōve̊r-dõ</td><td>v. to do something to an excessive degree</td></tr>
 <tr><td>overdone</td><td>ōve̊rdône</td><td>over-done</td><td>ōve̊r-dône</td><td>a. cooked too long</td></tr>
 <tr><td>to-do</td><td>to̊-dõ</td><td>to-do</td><td>to̊-dõ</td><td>n. a commotion or fuss</td></tr>
 <tr><td>underdone</td><td>ûnde̊rdône</td><td>under-done</td><td>ûnde̊r-dône</td><td>a. not sufficiently cooked</td></tr>
 <tr><td>undo</td><td>ûndõ</td><td>un-do</td><td>ûn-dõ</td><td>v. to cancel or reverse the effects of an action<br>v. to open or unfasten something</td></tr>
+<tr><td>undone</td><td>ûndône</td><td>un-done</td><td>ûn-dône</td><td>a. not done<br>a. not fastened or tied or secured</td></tr>
 <tr><td>undoes</td><td>ûndô𝕖ṡ</td><td>un-do-es</td><td>ûn-dô-𝕖ṡ</td><td></td></tr>
 <tr><td>undoing</td><td>ûndõing</td><td>un-do-ing</td><td>ûn-dõ-ing</td><td>n. an act that makes a previous act of no effect</td></tr>
-<tr><td>undone</td><td>ûndône</td><td>un-do-ne</td><td>ûn-dô-ne</td><td>a. not done<br>a. not fastened or tied or secured</td></tr>
 <tr><td>did</td><td>did</td><td>did</td><td>did</td><td></td></tr>
-<tr><td>undid</td><td>ûndid</td><td>undid</td><td>ûndid</td><td></td></tr>
+<tr><td>undid</td><td>ûndid</td><td>un-did</td><td>ûn-did</td><td></td></tr>
 <tr><td>dobsonian</td><td>do̊bsōniån</td><td>dobson-ian</td><td>do̊bsōn-iån</td><td>a. of or relating to a type of reflecting telescope designed by John Dobson</td></tr>
 <tr><td>doc</td><td>doc</td><td>doc</td><td>doc</td><td>n. short for doctor or document</td></tr>
 <tr><td>docent</td><td>dōce̊nt</td><td>doc-ent</td><td>dōc-e̊nt</td><td>n. a teacher at some universities<br>n. a guide at a museum or art gallery</td></tr>
@@ -1007,8 +959,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>documentaries</td><td>docūme̊ntåri𝕖ṡ</td><td>doc-u-ment-ar-ies</td><td>doc-ū-me̊nt-år-i𝕖ṡ</td><td></td></tr>
 <tr><td>documentation</td><td>docūme̊ntātio̊n</td><td>doc-u-ment-at-ion</td><td>doc-ū-me̊nt-āt-io̊n</td><td>n. documents that provide evidence or information</td></tr>
 <tr><td>indocile</td><td>indoci̊le</td><td>in-doc-ile</td><td>in-doc-i̊le</td><td>a. difficult to teach or train</td></tr>
-<tr><td>predoctoral</td><td>prėdocto̊rål</td><td>pre-doc-tor-al</td><td>prė-doc-to̊r-ål</td><td>a. of or relating to studies before receiving a doctorate</td></tr>
 <tr><td>undocumented</td><td>ûndocūme̊ntėd</td><td>un-doc-u-ment-ed</td><td>ûn-doc-ū-me̊nt-ėd</td><td>a. lacking necessary documents or records</td></tr>
+<tr><td>synecdoche</td><td>sẏnecdo̊c𝕙ė</td><td>syn-ec-doche</td><td>sẏn-ec-do̊c𝕙ė</td><td>n. substituting a more inclusive term for a less inclusive one or vice versa</td></tr>
+<tr><td>synecdochic</td><td>sẏnecdoc𝕙ic</td><td>syn-ec-doch-ic</td><td>sẏn-ec-doc𝕙-ic</td><td>a. of or relating to synecdoche (a figure of speech in which a part represents the whole)</td></tr>
 <tr><td>dock</td><td>dock</td><td>dock</td><td>dock</td><td>n. a platform for loading or unloading ships<br>v. to bring a ship into a dock<br>vt. to deduct from someone&#x27;s wages</td></tr>
 <tr><td>docked</td><td>dock𝕖ḋ</td><td>dock-ed</td><td>dock-𝕖ḋ</td><td>v. come into dock<br>v. remove or shorten the tail of an animal<br>v. deduct from someone&#x27;s wages</td></tr>
 <tr><td>docket</td><td>dockėt</td><td>dock-et</td><td>dock-ėt</td><td>n. a calendar of a court; the list of cases to be tried<br>v. to place on the docket</td></tr>
@@ -1018,19 +971,22 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dockyard</td><td>dockyàrd</td><td>dock-yard</td><td>dock-yàrd</td><td>n. an establishment on the waterfront where vessels are built or fitted out or repaired</td></tr>
 <tr><td>dockworker</td><td>dockwo̊rke̊r</td><td>dock-work-er</td><td>dock-wo̊rk-e̊r</td><td>n. a laborer who loads and unloads vessels in a port</td></tr>
 <tr><td>burdock</td><td>bůrdock</td><td>bur-dock</td><td>bůr-dock</td><td>n. any of several erect biennial herbs of temperate Eurasia with stout taproots and burs</td></tr>
-<tr><td>doctrinaire</td><td>doctrināire</td><td>doctrin-aire</td><td>doctrin-āire</td><td>a. stubbornly insistent on theory without regard for practicality or suitability</td></tr>
-<tr><td>doctrinal</td><td>doctrīnål</td><td>doctrin-al</td><td>doctrīn-ål</td><td>a. relating to or involving or preoccupied with doctrine</td></tr>
 <tr><td>doctrine</td><td>doctrine</td><td>doctr-ine</td><td>doctr-ine</td><td>n. a belief or set of beliefs held and taught by a group</td></tr>
 <tr><td>doctor</td><td>docto̊r</td><td>doct-or</td><td>doct-o̊r</td><td>n. a person who is qualified to treat people who are ill<br>n. a person who holds a doctorate</td></tr>
+<tr><td>doctrinaire</td><td>doctrināire</td><td>doctr-in-aire</td><td>doctr-in-āire</td><td>a. stubbornly insistent on theory without regard for practicality or suitability</td></tr>
+<tr><td>doctrinal</td><td>doctrīnål</td><td>doctr-in-al</td><td>doctr-īn-ål</td><td>a. relating to or involving or preoccupied with doctrine</td></tr>
 <tr><td>doctoral</td><td>docto̊rål</td><td>doct-or-al</td><td>doct-o̊r-ål</td><td>a. of or relating to a doctor or doctorate</td></tr>
 <tr><td>doctorate</td><td>docto̊rāte</td><td>doct-or-ate</td><td>doct-o̊r-āte</td><td>n. one of the highest earned academic degrees conferred by a university</td></tr>
 <tr><td>doctored</td><td>docto̊r𝕖d</td><td>doct-or-ed</td><td>doct-o̊r-𝕖d</td><td>v. alter with the intention to deceive<br>v. give medical treatment to</td></tr>
 <tr><td>doctoring</td><td>docto̊ring</td><td>doct-or-ing</td><td>doct-o̊r-ing</td><td>v. alter and make impure, as with the intention to deceive<br>v. give medical treatment to (doctor的现在分词)</td></tr>
-<tr><td>doctrinally</td><td>doctrīnållẏ</td><td>doctrin-al-ly</td><td>doctrīn-ål-lẏ</td><td>adv. as a matter of doctrine</td></tr>
 <tr><td>doctors</td><td>docto̊rṡ</td><td>doct-or-s</td><td>doct-o̊r-ṡ</td><td></td></tr>
-<tr><td>indoctrinate</td><td>indoctrināte</td><td>in-doctrin-ate</td><td>in-doctrin-āte</td><td>v. teach doctrines to; teach uncritically</td></tr>
-<tr><td>indoctrination</td><td>indoctrinātio̊n</td><td>in-doctrin-at-ion</td><td>in-doctrin-āt-io̊n</td><td>n. teaching someone to accept doctrines uncritically</td></tr>
+<tr><td>doctrinally</td><td>doctrīnållẏ</td><td>doctr-in-al-ly</td><td>doctr-īn-ål-lẏ</td><td>adv. as a matter of doctrine</td></tr>
+<tr><td>indoctrinate</td><td>indoctrināte</td><td>in-doctr-in-ate</td><td>in-doctr-in-āte</td><td>v. teach doctrines to; teach uncritically</td></tr>
+<tr><td>indoctrination</td><td>indoctrinātio̊n</td><td>in-doctr-in-at-ion</td><td>in-doctr-in-āt-io̊n</td><td>n. teaching someone to accept doctrines uncritically</td></tr>
 <tr><td>nondoctoral</td><td>nondocto̊rål</td><td>non-doct-or-al</td><td>non-doct-o̊r-ål</td><td>a. not of or relating to a doctorate</td></tr>
+<tr><td>postdoc</td><td>pōstdoc</td><td>post-doc</td><td>pōst-doc</td><td>n. a researcher who has completed a doctoral degree and is doing further research</td></tr>
+<tr><td>postdoctoral</td><td>pōstdocto̊rål</td><td>post-doct-or-al</td><td>pōst-doct-o̊r-ål</td><td>a. of or relating to study done after completing the doctoral degree</td></tr>
+<tr><td>predoctoral</td><td>prėdocto̊rål</td><td>pre-doct-or-al</td><td>prė-doct-o̊r-ål</td><td>a. of or relating to studies before receiving a doctorate</td></tr>
 <tr><td>dodder</td><td>dodde̊r</td><td>dodd-er</td><td>dodd-e̊r</td><td>n. a parasitic vine that wraps around other plants<br>vi. move unsteadily</td></tr>
 <tr><td>doddering</td><td>dodde̊ring</td><td>dodd-er-ing</td><td>dodd-e̊r-ing</td><td>a. mentally or physically infirm with age</td></tr>
 <tr><td>doddle</td><td>doddle</td><td>doddle</td><td>doddle</td><td>n. something very easy to do</td></tr>
@@ -1040,42 +996,47 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dodging</td><td>dodging</td><td>dodg-ing</td><td>dodg-ing</td><td>n. deliberately avoiding; keeping away from something<br>v. make a sudden movement to avoid something</td></tr>
 <tr><td>dodges</td><td>dodgėṡ</td><td>dodge-s</td><td>dodgė-ṡ</td><td></td></tr>
 <tr><td>dodgy</td><td>dodgẏ</td><td>dodg-y</td><td>dodg-ẏ</td><td>a. of uncertain outcome; especially fraught with risk<br>a. marked by skill in deception</td></tr>
+<tr><td>dodo</td><td>dōdō</td><td>dodo</td><td>dōdō</td><td>n. an extinct flightless bird of Mauritius<br>n. someone whose style is out of fashion</td></tr>
 <tr><td>doff</td><td>doff</td><td>doff</td><td>doff</td><td>v. remove</td></tr>
 <tr><td>dog</td><td>dog</td><td>dog</td><td>dog</td><td>n. a domesticated carnivorous mammal that typically has a long snout and bark</td></tr>
-<tr><td>doggo</td><td>doggō</td><td>doggo</td><td>doggō</td><td>adv. in hiding; out of sight</td></tr>
-<tr><td>dogcatcher</td><td>dogcatche̊r</td><td>dog-catcher</td><td>dog-catche̊r</td><td>n. a person employed to catch stray dogs</td></tr>
-<tr><td>dog-eared</td><td></td><td>dog-eared</td><td></td><td>a. having the corners of the pages folded over</td></tr>
 <tr><td>dogged</td><td>doggėd</td><td>dogg-ed</td><td>dogg-ėd</td><td>a. stubbornly unyielding</td></tr>
 <tr><td>doggie</td><td>doggie</td><td>dogg-ie</td><td>dogg-ie</td><td>n. informal terms for dogs</td></tr>
 <tr><td>dogleg</td><td>dogleg</td><td>dog-leg</td><td>dog-leg</td><td>n. a sharp bend or angle like a dog&#x27;s hind leg<br>a. having a sharp bend</td></tr>
-<tr><td>doggedness</td><td>doggėdnėss</td><td>dogged-ness</td><td>doggėd-nėss</td><td>n. persistent determination</td></tr>
+<tr><td>doglike</td><td>doglīke</td><td>dog-like</td><td>dog-līke</td><td>a. resembling a dog; especially in devotion</td></tr>
+<tr><td>doggo</td><td>doggō</td><td>dogg-o</td><td>dogg-ō</td><td>adv. in hiding; out of sight</td></tr>
 <tr><td>dogs</td><td>dogṡ</td><td>dog-s</td><td>dog-ṡ</td><td></td></tr>
 <tr><td>dogsled</td><td>dogsled</td><td>dog-sled</td><td>dog-sled</td><td>n. a sled pulled by dogs<br>v. travel with a dogsled</td></tr>
-<tr><td>dog-tired</td><td>dog-tīr𝕖d</td><td>dog-tired</td><td>dog-tīr𝕖d</td><td>a. extremely tired</td></tr>
+<tr><td>dogwood</td><td>dogwood</td><td>dog-wood</td><td>dog-wood</td><td>n. a small tree with showy flowers</td></tr>
 <tr><td>doggy</td><td>doggẏ</td><td>dogg-y</td><td>dogg-ẏ</td><td>n. a small dog</td></tr>
+<tr><td>dogcatcher</td><td>dogcatche̊r</td><td>dog-catch-er</td><td>dog-catch-e̊r</td><td>n. a person employed to catch stray dogs</td></tr>
+<tr><td>dog-eared</td><td></td><td>dog-ear-ed</td><td></td><td>a. having the corners of the pages folded over</td></tr>
+<tr><td>dog-tired</td><td>dog-tīr𝕖d</td><td>dog-tir-ed</td><td>dog-tīr-𝕖d</td><td>a. extremely tired</td></tr>
 <tr><td>dogfighting</td><td>dogfī𝕘𝕙ting</td><td>dog-fight-ing</td><td>dog-fī𝕘𝕙t-ing</td><td>n. a fight between fighter planes<br>n. an organized fight between dogs</td></tr>
 <tr><td>doggedly</td><td>doggėdlẏ</td><td>dogg-ed-ly</td><td>dogg-ėd-lẏ</td><td>adv. with obstinate determination</td></tr>
+<tr><td>doggedness</td><td>doggėdnėss</td><td>dogg-ed-ness</td><td>dogg-ėd-nėss</td><td>n. persistent determination</td></tr>
 <tr><td>doggies</td><td>doggi𝕖ṡ</td><td>dogg-ie-s</td><td>dogg-i𝕖-ṡ</td><td></td></tr>
 <tr><td>lapdog</td><td>lapdog</td><td>lap-dog</td><td>lap-dog</td><td>n. a dog small and tame enough to be held in the lap</td></tr>
 <tr><td>underdog</td><td>ûnde̊rdog</td><td>under-dog</td><td>ûnde̊r-dog</td><td>n. one at a disadvantage and expected to lose</td></tr>
 <tr><td>doge</td><td>dōge</td><td>doge</td><td>dōge</td><td>n. formerly the chief magistrate in the republics of Venice and Genoa</td></tr>
 <tr><td>doggerel</td><td>dogge̊re̊l</td><td>doggerel</td><td>dogge̊re̊l</td><td>n. a comic verse of irregular measure</td></tr>
-<tr><td>doggone</td><td>doggone</td><td>doggone</td><td>doggone</td><td>a. damned; confounded<br>adv. extremely; very<br>int. an expression of annoyance</td></tr>
+<tr><td>doggone</td><td>doggone</td><td>dog-gone</td><td>dog-gone</td><td>a. damned; confounded<br>adv. extremely; very<br>int. an expression of annoyance</td></tr>
 <tr><td>dogma</td><td>dogmå</td><td>dogma</td><td>dogmå</td><td>n. a principle or set of beliefs accepted as authoritative</td></tr>
+<tr><td>dogmatic</td><td>dogmatic</td><td>dogmat-ic</td><td>dogmat-ic</td><td>a. characterized by assertion of unproved or unprovable principles</td></tr>
 <tr><td>dogmatism</td><td>dogmåtiṡm</td><td>dogmat-ism</td><td>dogmåt-iṡm</td><td>n. the intolerance and prejudice of a bigot</td></tr>
 <tr><td>dogmatist</td><td>dogmåtist</td><td>dogmat-ist</td><td>dogmåt-ist</td><td>n. a stubborn person of arbitrary or arrogant opinions</td></tr>
-<tr><td>dogmatic</td><td>dogmatic</td><td>dogma-tic</td><td>dogma-tic</td><td>a. characterized by assertion of unproved or unprovable principles</td></tr>
-<tr><td>dogmatically</td><td>dogmaticållẏ</td><td>dogmatic-al-ly</td><td>dogmatic-ål-lẏ</td><td>adv. in a narrow-minded dogmatic manner</td></tr>
-<tr><td>dogmatics</td><td>dogmatics</td><td>dogma-tic-s</td><td>dogma-tic-s</td><td>n. the study of religious dogmas</td></tr>
+<tr><td>dogmatics</td><td>dogmatics</td><td>dogmat-ic-s</td><td>dogmat-ic-s</td><td>n. the study of religious dogmas</td></tr>
+<tr><td>dogmatically</td><td>dogmaticållẏ</td><td>dogmat-ic-al-ly</td><td>dogmat-ic-ål-lẏ</td><td>adv. in a narrow-minded dogmatic manner</td></tr>
 <tr><td>doilie</td><td>doilie</td><td>doilie</td><td>doilie</td><td>n. a small decorative mat placed under a dish or vase</td></tr>
 <tr><td>doit</td><td>doit</td><td>doit</td><td>doit</td><td>n. a thing of small value</td></tr>
-<tr><td>dojo</td><td>dōjō</td><td>dojo</td><td>dōjō</td><td>n. a school for training in Japanese martial arts</td></tr>
+<tr><td>dojo</td><td>dōjō</td><td>do-jo</td><td>dō-jō</td><td>n. a school for training in Japanese martial arts</td></tr>
+<tr><td>dolor</td><td>dolo̊r</td><td>dol-or</td><td>dol-o̊r</td><td>n. (poetry) painful grief</td></tr>
+<tr><td>dolorous</td><td>dolo̊ro̊us</td><td>dol-or-ous</td><td>dol-o̊r-o̊us</td><td>a. showing sorrow</td></tr>
 <tr><td>condole</td><td>co̊ndōle</td><td>con-dole</td><td>co̊n-dōle</td><td>vi. to express sympathy with someone in sorrow</td></tr>
 <tr><td>condolence</td><td>co̊ndōle̊nce</td><td>con-dol-ence</td><td>co̊n-dōl-e̊nce</td><td>n. an expression of sympathy with another&#x27;s grief</td></tr>
 <tr><td>indolence</td><td>indo̊le̊nce</td><td>in-dol-ence</td><td>in-do̊l-e̊nce</td><td>n. inactivity resulting from a dislike of work</td></tr>
 <tr><td>indolent</td><td>indo̊le̊nt</td><td>in-dol-ent</td><td>in-do̊l-e̊nt</td><td>a. (of tumors, e.g.) slow to heal or develop and usually painless</td></tr>
 <tr><td>indolently</td><td>indo̊le̊ntlẏ</td><td>in-dol-ent-ly</td><td>in-do̊l-e̊nt-lẏ</td><td>adv. in an indolent manner</td></tr>
-<tr><td>doldrums</td><td>dōldrůmṡ</td><td>doldrums</td><td>dōldrůmṡ</td><td>n. a state of low spirits; a region near the equator with calms</td></tr>
+<tr><td>doldrums</td><td>dōldrůmṡ</td><td>doldrum-s</td><td>dōldrům-ṡ</td><td>n. a state of low spirits; a region near the equator with calms</td></tr>
 <tr><td>dole</td><td>dōle</td><td>dole</td><td>dōle</td><td>n. a share of money or food that has been charitably given<br>n. money received from the state</td></tr>
 <tr><td>doleful</td><td>dōl𝕖fůl</td><td>dole-ful</td><td>dōl𝕖-fůl</td><td>a. filled with or evoking sadness</td></tr>
 <tr><td>dolefully</td><td>dōl𝕖fůllẏ</td><td>dole-ful-ly</td><td>dōl𝕖-fůl-lẏ</td><td>adv. with sadness; in a sorrowful manner</td></tr>
@@ -1084,52 +1045,48 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dolls</td><td>dollṡ</td><td>doll-s</td><td>doll-ṡ</td><td></td></tr>
 <tr><td>dolly</td><td>dollẏ</td><td>doll-y</td><td>doll-ẏ</td><td>n. conveyance consisting of a wheeled support on which a camera can be mounted<br>n. conveyance consisting of a wheeled platform for moving heavy objects</td></tr>
 <tr><td>dollars</td><td>dollårṡ</td><td>doll-ar-s</td><td>doll-år-ṡ</td><td></td></tr>
-<tr><td>dollarization</td><td>dollårīzātio̊n</td><td>dollar-iz-at-ion</td><td>dollår-īz-āt-io̊n</td><td>n. the adoption of the US dollar as the official currency of a country</td></tr>
+<tr><td>Dollywood</td><td></td><td>Doll-y-wood</td><td></td><td>n. a theme park in Tennessee, USA</td></tr>
+<tr><td>dollarization</td><td>dollårīzātio̊n</td><td>doll-ar-iz-at-ion</td><td>doll-år-īz-āt-io̊n</td><td>n. the adoption of the US dollar as the official currency of a country</td></tr>
 <tr><td>dollop</td><td>dollo̊p</td><td>dollop</td><td>dollo̊p</td><td>n. a small measure usually of food</td></tr>
-<tr><td>dolmen</td><td>dolmen</td><td>dolmen</td><td>dolmen</td><td>n. a prehistoric megalithic tomb typically having two large upright stones and a capstone</td></tr>
-<tr><td>dolomite</td><td>dolo̊mīte</td><td>dolomite</td><td>dolo̊mīte</td><td>n. a sedimentary rock resembling marble or limestone, rich in magnesium carbonate<br>n. a light-colored mineral of calcium magnesium carbonate; source of magnesium</td></tr>
-<tr><td>dolor</td><td>dolo̊r</td><td>dolor</td><td>dolo̊r</td><td>n. (poetry) painful grief</td></tr>
-<tr><td>dolorous</td><td>dolo̊ro̊us</td><td>dolor-ous</td><td>dolo̊r-o̊us</td><td>a. showing sorrow</td></tr>
+<tr><td>dolmen</td><td>dolmen</td><td>dol-men</td><td>dol-men</td><td>n. a prehistoric megalithic tomb typically having two large upright stones and a capstone</td></tr>
+<tr><td>dolomite</td><td>dolo̊mīte</td><td>dolom-ite</td><td>dolo̊m-īte</td><td>n. a sedimentary rock resembling marble or limestone, rich in magnesium carbonate<br>n. a light-colored mineral of calcium magnesium carbonate; source of magnesium</td></tr>
 <tr><td>dolphin</td><td>dolphin</td><td>dolphin</td><td>dolphin</td><td>n. any of various small toothed whales with a beaklike snout; larger than porpoises</td></tr>
 <tr><td>dolphins</td><td>dolphinṡ</td><td>dolphin-s</td><td>dolphin-ṡ</td><td></td></tr>
 <tr><td>dolt</td><td>dōlt</td><td>dolt</td><td>dōlt</td><td>n. a stupid person</td></tr>
 <tr><td>doltish</td><td>dōltish</td><td>dolt-ish</td><td>dōlt-ish</td><td>a. heavy and dull and stupid</td></tr>
 <tr><td>domain</td><td>do̊māin</td><td>dom-ain</td><td>do̊m-āin</td><td>n. an area of knowledge, activity, or control<br>n. a territory governed by a ruler</td></tr>
-<tr><td>dominance</td><td>dominånce</td><td>domin-ance</td><td>domin-ånce</td><td>n. the state of having power or influence over others</td></tr>
-<tr><td>domineer</td><td>dominēer</td><td>domin-eer</td><td>domin-ēer</td><td>v. rule or exercise power over (somebody) in a cruel and autocratic manner</td></tr>
+<tr><td>dominance</td><td>dominånce</td><td>dom-in-ance</td><td>dom-in-ånce</td><td>n. the state of having power or influence over others</td></tr>
 <tr><td>dominant</td><td>dominånt</td><td>dom-in-ant</td><td>dom-in-ånt</td><td>a. exercising influence or control<br>a. (of genes) producing the same phenotype whether its allele is identical or dissimilar</td></tr>
 <tr><td>dominate</td><td>domināte</td><td>dom-in-ate</td><td>dom-in-āte</td><td>v. have control over<br>v. be the most important or noticeable</td></tr>
+<tr><td>domicile</td><td>domicīle</td><td>dom-i-cile</td><td>dom-i-cīle</td><td>n. (law) the residence where you have your permanent home or principal establishment</td></tr>
+<tr><td>domineer</td><td>dominēer</td><td>dom-in-eer</td><td>dom-in-ēer</td><td>v. rule or exercise power over (somebody) in a cruel and autocratic manner</td></tr>
 <tr><td>domestic</td><td>do̊mestic</td><td>dom-est-ic</td><td>do̊m-est-ic</td><td>a. relating to the running of a home or family<br>a. relating to or occurring within a country</td></tr>
-<tr><td>domineering</td><td>dominēering</td><td>domin-eer-ing</td><td>domin-ēer-ing</td><td>a. tending to domineer</td></tr>
 <tr><td>dominion</td><td>do̊minio̊n</td><td>dom-in-ion</td><td>do̊m-in-io̊n</td><td>n. dominance or power through legal authority<br>n. one of the self-governing nations in the British Commonwealth</td></tr>
-<tr><td>dominator</td><td>domināto̊r</td><td>domin-at-or</td><td>domin-āt-o̊r</td><td>n. one who dominates or rules</td></tr>
 <tr><td>dominus</td><td>dominůs</td><td>dom-in-us</td><td>dom-in-ůs</td><td>n. a clergyman; especially a settled minister or parson</td></tr>
 <tr><td>domesticate</td><td>do̊mesticāte</td><td>dom-est-ic-ate</td><td>do̊m-est-ic-āte</td><td>v. overcome the wildness of; make docile and tractable<br>v. make fit for cultivation, domestic life, and service to humans</td></tr>
+<tr><td>dominican</td><td>do̊minicån</td><td>dom-in-ic-an</td><td>do̊m-in-ic-ån</td><td>n. a native or inhabitant of the Dominican Republic<br>a. of or relating to the Dominican Republic</td></tr>
 <tr><td>dominated</td><td>dominātėd</td><td>dom-in-at-ed</td><td>dom-in-āt-ėd</td><td>a. controlled or ruled by superior authority or power</td></tr>
 <tr><td>dominating</td><td>domināting</td><td>dom-in-at-ing</td><td>dom-in-āt-ing</td><td>a. most powerful or important<br>a. offensively self-assured</td></tr>
 <tr><td>domination</td><td>dominātio̊n</td><td>dom-in-at-ion</td><td>dom-in-āt-io̊n</td><td>n. control or power over others</td></tr>
+<tr><td>domineering</td><td>dominēering</td><td>dom-in-eer-ing</td><td>dom-in-ēer-ing</td><td>a. tending to domineer</td></tr>
 <tr><td>domesticity</td><td>do̊mėsticitẏ</td><td>dom-est-ic-ity</td><td>do̊m-ėst-ic-itẏ</td><td>n. the quality of being domestic; domestic life</td></tr>
 <tr><td>dominantly</td><td>dominåntlẏ</td><td>dom-in-ant-ly</td><td>dom-in-ånt-lẏ</td><td>adv. in a dominant manner</td></tr>
+<tr><td>dominator</td><td>domināto̊r</td><td>dom-in-at-or</td><td>dom-in-āt-o̊r</td><td>n. one who dominates or rules</td></tr>
+<tr><td>dominatrix</td><td>dominātrix</td><td>dom-in-a-trix</td><td>dom-in-ā-trix</td><td>n. a dominating woman, especially in a sadomasochistic sexual relationship</td></tr>
 <tr><td>domesticated</td><td>do̊mesticātėd</td><td>dom-est-ic-at-ed</td><td>do̊m-est-ic-āt-ėd</td><td>a. accustomed to living with humans; tamed</td></tr>
 <tr><td>domestication</td><td>do̊mesticātio̊n</td><td>dom-est-ic-at-ion</td><td>do̊m-est-ic-āt-io̊n</td><td>n. the process of adapting plants or animals to live with humans</td></tr>
 <tr><td>domestically</td><td>do̊mesticållẏ</td><td>dom-est-ic-al-ly</td><td>do̊m-est-ic-ål-lẏ</td><td>adv. with respect to domestic affairs</td></tr>
-<tr><td>abdomen</td><td>abdo̊me̊n</td><td>ab-dom-en</td><td>ab-do̊m-e̊n</td><td>n. the region of the body between the thorax and the pelvis</td></tr>
-<tr><td>abdominal</td><td>abdominål</td><td>ab-dom-in-al</td><td>ab-dom-in-ål</td><td>a. of or relating to the abdomen</td></tr>
-<tr><td>condominium</td><td>condo̊miniům</td><td>con-domin-ium</td><td>con-do̊min-iům</td><td>n. a building containing individually owned apartments</td></tr>
-<tr><td>indomitable</td><td>indomitåble</td><td>in-domit-able</td><td>in-domit-åble</td><td>a. impossible to subdue</td></tr>
-<tr><td>majordomo</td><td>mājo̊rdōmō</td><td>major-domo</td><td>mājo̊r-dōmō</td><td>n. a person who makes arrangements for another; a chief steward</td></tr>
+<tr><td>condominium</td><td>condo̊miniům</td><td>con-dom-in-ium</td><td>con-do̊m-in-iům</td><td>n. a building containing individually owned apartments</td></tr>
+<tr><td>indomitable</td><td>indomitåble</td><td>in-dom-it-able</td><td>in-dom-it-åble</td><td>a. impossible to subdue</td></tr>
 <tr><td>predominance</td><td>prėdominånce</td><td>pre-domin-ance</td><td>prė-domin-ånce</td><td>n. the state of being predominant over others</td></tr>
 <tr><td>predominant</td><td>prėdominånt</td><td>pre-domin-ant</td><td>prė-domin-ånt</td><td>a. most common or important; having superior power or influence</td></tr>
 <tr><td>predominate</td><td>prėdomināte</td><td>pre-domin-ate</td><td>prė-domin-āte</td><td>v. to be the strongest or most important</td></tr>
 <tr><td>predominantly</td><td>prėdominåntlẏ</td><td>pre-domin-ant-ly</td><td>prė-domin-ånt-lẏ</td><td>adv. for the most part; mainly</td></tr>
 <tr><td>undomesticated</td><td>ûndo̊mesticātėd</td><td>un-dom-est-ic-at-ed</td><td>ûn-do̊m-est-ic-āt-ėd</td><td>a. not domesticated<br>a. unaccustomed to home life</td></tr>
+<tr><td>majordomo</td><td>mājo̊rdōmō</td><td>maj-or-dom-o</td><td>māj-o̊r-dōm-ō</td><td>n. a person who makes arrangements for another; a chief steward</td></tr>
 <tr><td>dome</td><td>dōme</td><td>dome</td><td>dōme</td><td>n. a rounded vault forming the roof of a building<br>n. a stadium with a roof</td></tr>
 <tr><td>domed</td><td>dōm𝕖d</td><td>dom-ed</td><td>dōm-𝕖d</td><td>a. having a hemispherical vault or dome</td></tr>
 <tr><td>domelike</td><td>dōm𝕖līke</td><td>dome-like</td><td>dōm𝕖-līke</td><td>a. shaped like a dome</td></tr>
-<tr><td>indomethacin</td><td>indōmethåcin</td><td>in-dometh-ac-in</td><td>in-dōmeth-åc-in</td><td>n. a drug used to reduce pain and inflammation</td></tr>
-<tr><td>domicile</td><td>domicīle</td><td>domicile</td><td>domicīle</td><td>n. (law) the residence where you have your permanent home or principal establishment</td></tr>
-<tr><td>dominican</td><td>do̊minicån</td><td>domin-ic-an</td><td>do̊min-ic-ån</td><td>n. a native or inhabitant of the Dominican Republic<br>a. of or relating to the Dominican Republic</td></tr>
-<tr><td>dominatrix</td><td>dominātrix</td><td>dominatrix</td><td>dominātrix</td><td>n. a dominating woman, especially in a sadomasochistic sexual relationship</td></tr>
 <tr><td>domino</td><td>dominō</td><td>domino</td><td>dominō</td><td>n. a small rectangular block used in the game of dominoes<br>n. a loose hooded cloak worn at masquerades</td></tr>
 <tr><td>don</td><td>don</td><td>don</td><td>don</td><td>v. to put on clothing<br>n. a university teacher, especially at Oxford or Cambridge</td></tr>
 <tr><td>donate</td><td>dōnāte</td><td>don-ate</td><td>dōn-āte</td><td>v. give money or goods to a cause or charity</td></tr>
@@ -1141,9 +1098,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>donates</td><td>dōnāt𝕖s</td><td>don-ate-s</td><td>dōn-āt𝕖-s</td><td></td></tr>
 <tr><td>donors</td><td>dōno̊rṡ</td><td>don-or-s</td><td>dōn-o̊r-ṡ</td><td></td></tr>
 <tr><td>donations</td><td>dōnātio̊nṡ</td><td>don-at-ion-s</td><td>dōn-āt-io̊n-ṡ</td><td></td></tr>
+<tr><td>condone</td><td>co̊ndōne</td><td>con-done</td><td>co̊n-dōne</td><td>v. to accept or allow behavior that is wrong</td></tr>
 <tr><td>macdonald</td><td>måcdonåld</td><td>mac-donald</td><td>måc-donåld</td><td>n. a fast-food restaurant chain</td></tr>
-<tr><td>Indonesia</td><td>Indōnēṡiå</td><td>In-don-es-ia</td><td>In-dōn-ēṡ-iå</td><td>n. a country in Southeast Asia</td></tr>
-<tr><td>indonesian</td><td>indōnēṡiån</td><td>in-don-es-ia-n</td><td>in-dōn-ēṡ-iå-n</td><td>n. a native or inhabitant of Indonesia<br>a. of or relating to Indonesia</td></tr>
 <tr><td>dong</td><td>dong</td><td>dong</td><td>dong</td><td>n. the basic unit of money in Vietnam</td></tr>
 <tr><td>donkey</td><td>donkėy</td><td>donk-ey</td><td>donk-ėy</td><td>n. a domesticated animal related to the horse</td></tr>
 <tr><td>donkeys</td><td>donkėyṡ</td><td>donk-ey-s</td><td>donk-ėy-ṡ</td><td></td></tr>
@@ -1153,14 +1109,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>orthodontic</td><td>ortho̊dontic</td><td>ortho-dont-ic</td><td>ortho̊-dont-ic</td><td>a. of or relating to orthodontics</td></tr>
 <tr><td>orthodontist</td><td>ortho̊dontist</td><td>ortho-dont-ist</td><td>ortho̊-dont-ist</td><td>n. a dentist specializing in the prevention or correction of irregularities of the teeth</td></tr>
 <tr><td>orthodontics</td><td>ortho̊dontics</td><td>ortho-dont-ic-s</td><td>ortho̊-dont-ic-s</td><td>n. the branch of dentistry dealing with correction of irregular teeth</td></tr>
-<tr><td>donut</td><td>dōnût</td><td>donut</td><td>dōnût</td><td>n. a small ring-shaped fried cake</td></tr>
 <tr><td>doodle</td><td>doodle</td><td>dood-le</td><td>dood-le</td><td>v. make a doodle; draw aimlessly</td></tr>
 <tr><td>doodled</td><td>doodl𝕖d</td><td>dood-l-ed</td><td>dood-l-𝕖d</td><td></td></tr>
 <tr><td>doodling</td><td>doodling</td><td>dood-l-ing</td><td>dood-l-ing</td><td></td></tr>
 <tr><td>doodles</td><td>doodl𝕖ṡ</td><td>dood-le-s</td><td>dood-l𝕖-ṡ</td><td></td></tr>
-<tr><td>doodad</td><td>doodad</td><td>doodad</td><td>doodad</td><td>n. something unspecified whose name is either forgotten or not known</td></tr>
+<tr><td>doodad</td><td>doodad</td><td>doo-dad</td><td>doo-dad</td><td>n. something unspecified whose name is either forgotten or not known</td></tr>
 <tr><td>doofus</td><td>doofůs</td><td>doofus</td><td>doofůs</td><td>n a stupid incompetent person</td></tr>
-<tr><td>doohickey</td><td>doohickėy</td><td>doohick-ey</td><td>doohick-ėy</td><td>n. something unspecified whose name is either forgotten or not known</td></tr>
 <tr><td>doom</td><td>doom</td><td>doom</td><td>doom</td><td>n. an unpleasant or disastrous destiny<br>v. make certain of the failure or destruction of</td></tr>
 <tr><td>doomed</td><td>doom𝕖d</td><td>doom-ed</td><td>doom-𝕖d</td><td>a. marked for certain death<br>a. marked by or promising bad fortune</td></tr>
 <tr><td>dooming</td><td>dooming</td><td>doom-ing</td><td>doom-ing</td><td></td></tr>
@@ -1188,16 +1142,19 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>indoors</td><td>indōorṡ</td><td>in-door-s</td><td>in-dōor-ṡ</td><td>adv. within a building</td></tr>
 <tr><td>outdoor</td><td>òutdōor</td><td>out-door</td><td>òut-dōor</td><td>a. done or located outside, in the open air</td></tr>
 <tr><td>outdoors</td><td>òutdōorṡ</td><td>out-door-s</td><td>òut-dōor-ṡ</td><td>n. where the air is unconfined</td></tr>
+<tr><td>outdoorsman</td><td>òutdōorṡmån</td><td>out-door-s-man</td><td>òut-dōor-ṡ-mån</td><td>n. a person who spends time outdoors (e.g., hunting or fishing)</td></tr>
+<tr><td>outdoorsy</td><td>òutdōorṡẏ</td><td>out-door-s-y</td><td>òut-dōor-ṡ-ẏ</td><td>a. characteristic of or suitable to outdoor life</td></tr>
 <tr><td>doozy</td><td>doozẏ</td><td>dooz-y</td><td>dooz-ẏ</td><td>n. (informal) something outstanding or unique</td></tr>
 <tr><td>dopamine</td><td>dopåmĩne</td><td>dop-amine</td><td>dop-åmĩne</td><td>n. a neurotransmitter essential for the normal functioning of the central nervous system</td></tr>
-<tr><td>dopant</td><td>dopånt</td><td>dop-ant</td><td>dop-ånt</td><td>n. a substance added in small amounts to another substance</td></tr>
-<tr><td>dopaminergic</td><td>dopåmine̊rgic</td><td>dopamin-erg-ic</td><td>dopåmin-e̊rg-ic</td><td>a. of or relating to dopamine</td></tr>
+<tr><td>dopaminergic</td><td>dopåmine̊rgic</td><td>dop-amin-erg-ic</td><td>dop-åmin-e̊rg-ic</td><td>a. of or relating to dopamine</td></tr>
 <tr><td>dope</td><td>dōpe</td><td>dope</td><td>dōpe</td><td>n. a stupid person (informal)<br>n. an illegal drug</td></tr>
+<tr><td>dopant</td><td>dopånt</td><td>dop-ant</td><td>dop-ånt</td><td>n. a substance added in small amounts to another substance</td></tr>
 <tr><td>doping</td><td>dōping</td><td>dop-ing</td><td>dōp-ing</td><td>n. the use of drugs to improve athletic performance</td></tr>
 <tr><td>dopey</td><td>dōpėy</td><td>dope-y</td><td>dōpė-y</td><td>a. having or revealing stupidity</td></tr>
 <tr><td>doppler</td><td>dopple̊r</td><td>doppl-er</td><td>doppl-e̊r</td><td>n. Austrian physicist famous for his discovery of the Doppler effect (1803-1853)</td></tr>
+<tr><td>dorado</td><td>doràdō</td><td>dor-ado</td><td>dor-àdō</td><td>n. a southern constellation containing most of the Large Magellanic Cloud</td></tr>
 <tr><td>doric</td><td>doric</td><td>dor-ic</td><td>dor-ic</td><td>a. of or pertaining to the Doric style of architecture</td></tr>
-<tr><td>dorado</td><td>doràdō</td><td>dorado</td><td>doràdō</td><td>n. a southern constellation containing most of the Large Magellanic Cloud</td></tr>
+<tr><td>condor</td><td>condor</td><td>con-dor</td><td>con-dor</td><td>n. the largest flying birds in the western hemisphere</td></tr>
 <tr><td>dork</td><td>dork</td><td>dork</td><td>dork</td><td>n. a dull stupid fatuous person</td></tr>
 <tr><td>dorks</td><td>dorks</td><td>dork-s</td><td>dork-s</td><td></td></tr>
 <tr><td>dorky</td><td>dorkẏ</td><td>dork-y</td><td>dork-ẏ</td><td>a. stupid, inept, or unfashionable</td></tr>
@@ -1207,9 +1164,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dormer</td><td>dorme̊r</td><td>dorm-er</td><td>dorm-e̊r</td><td>n. a gabled extension built out from a sloping roof to accommodate a vertical window</td></tr>
 <tr><td>dorms</td><td>dormṡ</td><td>dorm-s</td><td>dorm-ṡ</td><td></td></tr>
 <tr><td>dormitory</td><td>dormito̊rẏ</td><td>dorm-it-ory</td><td>dorm-it-o̊rẏ</td><td>n. a building with sleeping quarters for students</td></tr>
-<tr><td>adorn</td><td>ådorn</td><td>a-dorn</td><td>å-dorn</td><td>v. make more attractive by adding ornament</td></tr>
-<tr><td>adornment</td><td>ådornme̊nt</td><td>a-dorn-ment</td><td>å-dorn-me̊nt</td><td>n. a decoration that is added to relieve plainness</td></tr>
-<tr><td>unadorned</td><td>ûnådorn𝕖d</td><td>un-a-dorn-ed</td><td>ûn-å-dorn-𝕖d</td><td>a. not decorated with something to increase its beauty</td></tr>
 <tr><td>dorsal</td><td>dorsål</td><td>dors-al</td><td>dors-ål</td><td>a. belonging to or on the back or upper surface</td></tr>
 <tr><td>dorsum</td><td>dorsům</td><td>dors-um</td><td>dors-ům</td><td>n. the back of the body of a vertebrate or any analogous surface</td></tr>
 <tr><td>endorse</td><td>endorse</td><td>en-dorse</td><td>en-dorse</td><td>vt. to express support or approval of someone or something<br>vt. to sign the back of a check</td></tr>
@@ -1226,24 +1180,26 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dossy</td><td>dossẏ</td><td>doss-y</td><td>doss-ẏ</td><td>a. stylish or attractive</td></tr>
 <tr><td>dossier</td><td>dossièr</td><td>doss-i-er</td><td>doss-i-èr</td><td>n. a collection of papers containing detailed information about a person or subject</td></tr>
 <tr><td>dot</td><td>dot</td><td>dot</td><td>dot</td><td>n. a small round mark<br>vt. mark with a dot</td></tr>
-<tr><td>dotage</td><td>dōtȧge</td><td>dot-age</td><td>dōt-ȧge</td><td>n. mental infirmity as a consequence of old age</td></tr>
 <tr><td>dotted</td><td>dottėd</td><td>dott-ed</td><td>dott-ėd</td><td>a. having a pattern of dots</td></tr>
 <tr><td>dots</td><td>dots</td><td>dot-s</td><td>dot-s</td><td></td></tr>
 <tr><td>dotty</td><td>dottẏ</td><td>dott-y</td><td>dott-ẏ</td><td>a. informal or slang terms for mentally irregular<br>a. intensely enthusiastic about or preoccupied with</td></tr>
-<tr><td>dote</td><td>dōte</td><td>dote</td><td>dōte</td><td>v. be foolish or senile due to old age<br>v. shower with love; show excessive affection for</td></tr>
-<tr><td>doting</td><td>dōting</td><td>dot-ing</td><td>dōt-ing</td><td>a. extravagantly or foolishly loving and indulgent<br>v. shower with love; show excessive affection for</td></tr>
 <tr><td>antidote</td><td>antidōte</td><td>anti-dote</td><td>anti-dōte</td><td>n. a remedy that stops or controls the effects of a poison</td></tr>
+<tr><td>anecdote</td><td>anėcdōte</td><td>an-ec-dote</td><td>an-ėc-dōte</td><td>n. a short, amusing or interesting story about a real person or event</td></tr>
+<tr><td>anecdotal</td><td>anėcdōtål</td><td>an-ec-dot-al</td><td>an-ėc-dōt-ål</td><td>a. based on personal accounts rather than facts or research</td></tr>
+<tr><td>dote</td><td>dōte</td><td>dote</td><td>dōte</td><td>v. be foolish or senile due to old age<br>v. shower with love; show excessive affection for</td></tr>
+<tr><td>dotage</td><td>dōtȧge</td><td>dot-age</td><td>dōt-ȧge</td><td>n. mental infirmity as a consequence of old age</td></tr>
+<tr><td>doting</td><td>dōting</td><td>dot-ing</td><td>dōt-ing</td><td>a. extravagantly or foolishly loving and indulgent<br>v. shower with love; show excessive affection for</td></tr>
 <tr><td>double</td><td>dôuble</td><td>double</td><td>dôuble</td><td>a. twice as much or as many<br>v. become twice as much<br>n. twice the amount</td></tr>
 <tr><td>double-cross</td><td></td><td>double-cross</td><td></td><td>vt. to betray or deceive someone</td></tr>
 <tr><td>doubled</td><td>dôubl𝕖d</td><td>doubl-ed</td><td>dôubl-𝕖d</td><td>v. increase twofold<br>a. twice as great or many</td></tr>
 <tr><td>doublet</td><td>dôuble̊t</td><td>doubl-et</td><td>dôubl-e̊t</td><td>n. a man&#x27;s close-fitting jacket; worn during the Renaissance</td></tr>
-<tr><td>doubleheader</td><td>dôubl𝕖hèade̊r</td><td>double-header</td><td>dôubl𝕖-hèade̊r</td><td>n. two games played consecutively between the same teams</td></tr>
 <tr><td>doubling</td><td>dôubling</td><td>doubl-ing</td><td>dôubl-ing</td><td>n. the act of increasing twofold</td></tr>
 <tr><td>doubleness</td><td>dôubl𝕖nėss</td><td>double-ness</td><td>dôubl𝕖-nėss</td><td>n. the state of being double or doubled<br>n. duplicity; insincerity</td></tr>
 <tr><td>doubloon</td><td>dôubloon</td><td>doubl-oon</td><td>dôubl-oon</td><td>n. a former Spanish gold coin</td></tr>
 <tr><td>doubles</td><td>dôubl𝕖ṡ</td><td>double-s</td><td>dôubl𝕖-ṡ</td><td></td></tr>
 <tr><td>doublespeak</td><td>dôubl𝕖spēak</td><td>double-speak</td><td>dôubl𝕖-spēak</td><td>n. any language that pretends to communicate but actually does not</td></tr>
 <tr><td>doubly</td><td>dôublẏ</td><td>doubl-y</td><td>dôubl-ẏ</td><td>adv. in a twofold manner</td></tr>
+<tr><td>doubleheader</td><td>dôubl𝕖hèade̊r</td><td>double-head-er</td><td>dôubl𝕖-hèad-e̊r</td><td>n. two games played consecutively between the same teams</td></tr>
 <tr><td>double-glazing</td><td></td><td>double-glaz-ing</td><td></td><td>n. windows made with two layers of glass separated by a gap</td></tr>
 <tr><td>redouble</td><td>rėdôuble</td><td>re-double</td><td>rė-dôuble</td><td>v. to double in magnitude or intensity; to make twice as great</td></tr>
 <tr><td>redoubled</td><td>rėdôubl𝕖d</td><td>re-doubl-ed</td><td>rė-dôubl-𝕖d</td><td>v. become much greater in intensity</td></tr>
@@ -1261,6 +1217,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>undoubted</td><td>ûndòu𝕓tėd</td><td>un-doubt-ed</td><td>ûn-dòu𝕓t-ėd</td><td>a. not doubted; indubitable; indisputable</td></tr>
 <tr><td>undoubtedly</td><td>ûndòubtėdlẏ</td><td>un-doubt-ed-ly</td><td>ûn-dòubt-ėd-lẏ</td><td>adv. without doubt; certainly</td></tr>
 <tr><td>douche</td><td>doūċhe</td><td>douche</td><td>doūċhe</td><td>n. a small syringe with detachable nozzles; used for vaginal lavage and enemas<br>n. irrigation with a jet of water into a body part to treat infections or cleanse<br>v. direct a spray of water into a bodily cavity, for cleaning</td></tr>
+<tr><td>douchebag</td><td>doūċh𝕖bag</td><td>douche-bag</td><td>doūċh𝕖-bag</td><td></td></tr>
+<tr><td>douchebags</td><td>doūċh𝕖bagṡ</td><td>douche-bag-s</td><td>doūċh𝕖-bag-ṡ</td><td></td></tr>
 <tr><td>dough</td><td>dōu𝕘𝕙</td><td>dough</td><td>dōu𝕘𝕙</td><td>n. a mixture of flour and water for making bread</td></tr>
 <tr><td>doughy</td><td>dōu𝕘𝕙ẏ</td><td>dough-y</td><td>dōu𝕘𝕙-ẏ</td><td>a. having the consistency of dough</td></tr>
 <tr><td>doughty</td><td>dòu𝕘𝕙tẏ</td><td>dought-y</td><td>dòu𝕘𝕙t-ẏ</td><td>a. brave, determined, and resilient</td></tr>
@@ -1275,10 +1233,11 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dovish</td><td>dôvish</td><td>dov-ish</td><td>dôv-ish</td><td>a. opposed to war; favoring peaceful solutions</td></tr>
 <tr><td>dovetail</td><td>dôv𝕖tāil</td><td>dove-tail</td><td>dôv𝕖-tāil</td><td>n. a mortise joint formed by interlocking tenons and mortises<br>v. fit together tightly, as if by means of a dovetail</td></tr>
 <tr><td>dower</td><td>dòwe̊r</td><td>dow-er</td><td>dòw-e̊r</td><td>n. a life estate to which a wife is entitled on the death of her husband</td></tr>
+<tr><td>dowry</td><td>dòwrẏ</td><td>dow-ry</td><td>dòw-rẏ</td><td>n. money or property brought by a woman to her husband at marriage</td></tr>
+<tr><td>dowager</td><td>dòwȧge̊r</td><td>dow-ag-er</td><td>dòw-ȧg-e̊r</td><td>n. a widow holding property received from her deceased husband</td></tr>
 <tr><td>endow</td><td>ėndòw</td><td>en-dow</td><td>ėn-dòw</td><td>v. give qualities or abilities to<br>v. furnish with an endowment</td></tr>
 <tr><td>endowed</td><td>endòw𝕖d</td><td>en-dow-ed</td><td>en-dòw-𝕖d</td><td>a. provided or supplied with (especially by inheritance or nature)<br>v. give money or property to</td></tr>
 <tr><td>endowment</td><td>endòwme̊nt</td><td>en-dow-ment</td><td>en-dòw-me̊nt</td><td>n. a natural ability or talent<br>n. funds donated to an institution</td></tr>
-<tr><td>dowager</td><td>dòwȧge̊r</td><td>dow-ag-er</td><td>dòw-ȧg-e̊r</td><td>n. a widow holding property received from her deceased husband</td></tr>
 <tr><td>dowdy</td><td>dòwdẏ</td><td>dowd-y</td><td>dòwd-ẏ</td><td>a. lacking in smartness or taste<br>a. primly out of date</td></tr>
 <tr><td>dowel</td><td>dòwe̊l</td><td>dowel</td><td>dòwe̊l</td><td>n. a fastener that is inserted into holes in two adjacent pieces and holds them together</td></tr>
 <tr><td>down</td><td>dòwn</td><td>down</td><td>dòwn</td><td>adv. from a higher to a lower position; in a descending direction<br>prep. along a descending direction<br>n. soft feathers; a grassy hill<br>a. sad or depressed</td></tr>
@@ -1318,10 +1277,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>downwards</td><td>dòwnwårdṡ</td><td>down-ward-s</td><td>dòwn-wård-ṡ</td><td>adv. spatially or metaphorically from a higher to a lower level or position</td></tr>
 <tr><td>letdown</td><td>letdòwn</td><td>let-down</td><td>let-dòwn</td><td>n. a feeling of dissatisfaction when expectations are not realized</td></tr>
 <tr><td>lowdown</td><td>lōwdòwn</td><td>low-down</td><td>lōw-dòwn</td><td>n. the true facts or inside information about something</td></tr>
-<tr><td>dowry</td><td>dòwrẏ</td><td>dowry</td><td>dòwrẏ</td><td>n. money or property brought by a woman to her husband at marriage</td></tr>
-<tr><td>dowser</td><td>dòwṡe̊r</td><td>dows-er</td><td>dòwṡ-e̊r</td><td>n. someone who uses a divining rod to find underground water<br>n. a forked stick used to find underground water or oil</td></tr>
 <tr><td>dowse</td><td>dòwṡe</td><td>dowse</td><td>dòwṡe</td><td>n. searching for underground water or minerals by using a dowsing rod<br>v. use a divining rod in search of underground water or metal</td></tr>
+<tr><td>dowser</td><td>dòwṡe̊r</td><td>dows-er</td><td>dòwṡ-e̊r</td><td>n. someone who uses a divining rod to find underground water<br>n. a forked stick used to find underground water or oil</td></tr>
 <tr><td>doxology</td><td>doxolo̊gẏ</td><td>dox-o-log-y</td><td>dox-o-lo̊g-ẏ</td><td>n. a hymn or verse in Christian liturgy glorifying God</td></tr>
+<tr><td>heterodox</td><td>hete̊ro̊dox</td><td>hetero-dox</td><td>hete̊ro̊-dox</td><td>a. characterized by departure from accepted beliefs or standards</td></tr>
 <tr><td>heterodoxy</td><td>hete̊ro̊doxẏ</td><td>hetero-dox-y</td><td>hete̊ro̊-dox-ẏ</td><td>n. any opinions or doctrines at variance with the official or orthodox position<br>n. the quality of being unorthodox</td></tr>
 <tr><td>neodoxy</td><td>nēōdoxẏ</td><td>neo-dox-y</td><td>nēō-dox-ẏ</td><td>n. a new doctrine or opinion</td></tr>
 <tr><td>orthodox</td><td>ortho̊dox</td><td>ortho-dox</td><td>ortho̊-dox</td><td>a. following or conforming to what is traditionally accepted</td></tr>
@@ -1329,31 +1288,31 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>paradox</td><td>parådox</td><td>para-dox</td><td>parå-dox</td><td>n. a seemingly contradictory statement that may be true<br>n. a person or thing that appears contradictory</td></tr>
 <tr><td>paradoxical</td><td>parådoxicål</td><td>para-dox-ic-al</td><td>parå-dox-ic-ål</td><td>a. seemingly contradictory but nonetheless possibly true</td></tr>
 <tr><td>paradoxically</td><td>parådoxicållẏ</td><td>para-dox-ic-al-ly</td><td>parå-dox-ic-ål-lẏ</td><td>adv. in a seemingly contradictory way</td></tr>
+<tr><td>ultraorthodox</td><td>ûltråortho̊dox</td><td>ultra-ortho-dox</td><td>ûltrå-ortho̊-dox</td><td>a. extremely orthodox in religious belief or practice</td></tr>
 <tr><td>unorthodox</td><td>ûnortho̊dox</td><td>un-ortho-dox</td><td>ûn-ortho̊-dox</td><td>a. breaking with convention or tradition</td></tr>
-<tr><td>ultraorthodox</td><td>ûltråortho̊dox</td><td>ultra-orth-o-dox</td><td>ûltrå-orth-o̊-dox</td><td>a. extremely orthodox in religious belief or practice</td></tr>
-<tr><td>doxorubicin</td><td>doxorūbicin</td><td>doxorubicin</td><td>doxorūbicin</td><td>n. an antibiotic used as an anticancer drug</td></tr>
-<tr><td>doxycycline</td><td>doxẏcȳclīne</td><td>doxycycline</td><td>doxẏcȳclīne</td><td>n. an antibiotic derived from tetracycline that is effective against many infections</td></tr>
 <tr><td>doyen</td><td>doẏe̊n</td><td>doyen</td><td>doẏe̊n</td><td>n. a man who is the senior member of a group</td></tr>
-<tr><td>doyenne</td><td>doẏenne</td><td>doyenne</td><td>doẏenne</td><td>n. a woman who is the senior member of a group</td></tr>
+<tr><td>doyenne</td><td>doẏenne</td><td>doy-enne</td><td>doẏ-enne</td><td>n. a woman who is the senior member of a group</td></tr>
 <tr><td>doze</td><td>dōze</td><td>doze</td><td>dōze</td><td>n. a light fitful sleep<br>v. to sleep lightly</td></tr>
 <tr><td>dozer</td><td>dōze̊r</td><td>doz-er</td><td>dōz-e̊r</td><td>n large powerful tractor; a large blade in front flattens areas of ground</td></tr>
 <tr><td>dozing</td><td>dōzing</td><td>doz-ing</td><td>dōz-ing</td><td>v. sleep lightly or for a short period of time</td></tr>
 <tr><td>dozen</td><td>dôze̊n</td><td>dozen</td><td>dôze̊n</td><td>n. a group of twelve</td></tr>
 <tr><td>dozens</td><td>dôze̊nṡ</td><td>dozen-s</td><td>dôze̊n-ṡ</td><td></td></tr>
 <tr><td>dpi</td><td></td><td>dpi</td><td></td><td>n. dots per inch; a measure of print resolution</td></tr>
-<tr><td>drily</td><td>drīlẏ</td><td>dr-i-ly</td><td>dr-ī-lẏ</td><td>adv. in a dry laconic manner</td></tr>
 <tr><td>drab</td><td>drab</td><td>drab</td><td>drab</td><td>a. lacking brightness or color; dull</td></tr>
 <tr><td>drabness</td><td>drabnėss</td><td>drab-ness</td><td>drab-nėss</td><td>n. having a drab or dowdy quality; lacking stylishness or elegance</td></tr>
-<tr><td>draconian</td><td>dråcōniån</td><td>draconian</td><td>dråcōniån</td><td>a. of or relating to Draco or his harsh code of laws</td></tr>
+<tr><td>draconian</td><td>dråcōniån</td><td>drac-on-ian</td><td>dråc-ōn-iån</td><td>a. of or relating to Draco or his harsh code of laws</td></tr>
 <tr><td>draft</td><td>dràft</td><td>draft</td><td>dràft</td><td>n. a current of air (usually coming into a chimney or room or vehicle)<br>n. a preliminary sketch of a design or picture<br>n. a document ordering the payment of money; drawn by one person or bank on another</td></tr>
+<tr><td>draught</td><td>dràught</td><td>draught</td><td>dràught</td><td>n. a current of air coming into a room or vehicle<br>n. a serving of drink drawn from a keg<br>n. the depth of a vessel&#x27;s keel below the surface</td></tr>
 <tr><td>drafted</td><td>draftėd</td><td>draft-ed</td><td>draft-ėd</td><td>v. draw up an outline or sketch for something<br>v. engage somebody to enter the army</td></tr>
 <tr><td>draftee</td><td>draftēe</td><td>draft-ee</td><td>draft-ēe</td><td>n. someone who is drafted into military service</td></tr>
 <tr><td>drafter</td><td>drafte̊r</td><td>draft-er</td><td>draft-e̊r</td><td>n. a writer of a draft</td></tr>
 <tr><td>drafting</td><td>drafting</td><td>draft-ing</td><td>draft-ing</td><td>n. writing a first version to be filled out and polished later<br>n. the craft of drawing blueprints</td></tr>
 <tr><td>draftnik</td><td>dràftnik</td><td>draft-nik</td><td>dràft-nik</td><td>n. a person who is intensely interested in a sports draft</td></tr>
-<tr><td>draftsman</td><td>draftsmån</td><td>draft-sman</td><td>draft-smån</td><td>n. a skilled worker who draws plans of buildings or machines</td></tr>
-<tr><td>draftsmanship</td><td>draftsmånship</td><td>draftsman-ship</td><td>draftsmån-ship</td><td>n. the creation of artistic pictures or diagrams</td></tr>
 <tr><td>drafty</td><td>draftẏ</td><td>draft-y</td><td>draft-ẏ</td><td>a. not airtight; allowing drafts of air</td></tr>
+<tr><td>draughty</td><td>dràughtẏ</td><td>draught-y</td><td>dràught-ẏ</td><td>a. having currents of air flowing through</td></tr>
+<tr><td>draftsman</td><td>draftsmån</td><td>draft-s-man</td><td>draft-s-mån</td><td>n. a skilled worker who draws plans of buildings or machines</td></tr>
+<tr><td>draughtsman</td><td>dràughtsmån</td><td>draught-s-man</td><td>dràught-s-mån</td><td>n. a skilled worker who draws plans of buildings or machines</td></tr>
+<tr><td>draftsmanship</td><td>draftsmånship</td><td>draft-s-man-ship</td><td>draft-s-mån-ship</td><td>n. the creation of artistic pictures or diagrams</td></tr>
 <tr><td>downdraft</td><td>dòwndraft</td><td>down-draft</td><td>dòwn-draft</td><td>n. a strong downward air current</td></tr>
 <tr><td>overdraft</td><td>ōve̊rdràft</td><td>over-draft</td><td>ōve̊r-dràft</td><td>n. a draft in excess of the credit balance</td></tr>
 <tr><td>redraft</td><td>rēdràft</td><td>re-draft</td><td>rē-dràft</td><td>n. a new draft of a document<br>v. draft anew</td></tr>
@@ -1370,7 +1329,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>draggy</td><td>draggẏ</td><td>dragg-y</td><td>dragg-ẏ</td><td>a. tediously slow; dull</td></tr>
 <tr><td>dragonfly</td><td>drago̊nflȳ</td><td>drag-on-fly</td><td>drag-o̊n-flȳ</td><td>n. a slender-bodied insect with iridescent wings</td></tr>
 <tr><td>dragons</td><td>drago̊nṡ</td><td>drag-on-s</td><td>drag-o̊n-ṡ</td><td></td></tr>
-<tr><td>bedraggled</td><td>bėdraggl𝕖d</td><td>be-draggl-ed</td><td>bė-draggl-𝕖d</td><td>a. limp and soiled as if dragged in the mud</td></tr>
+<tr><td>bedraggled</td><td>bėdraggl𝕖d</td><td>be-dragg-l-ed</td><td>bė-dragg-l-𝕖d</td><td>a. limp and soiled as if dragged in the mud</td></tr>
 <tr><td>drain</td><td>drāin</td><td>drain</td><td>drāin</td><td>n. a pipe or channel that carries off liquid<br>v. to cause liquid to flow out</td></tr>
 <tr><td>drainage</td><td>drāinȧge</td><td>drain-age</td><td>drāin-ȧge</td><td>n. the process of removing water</td></tr>
 <tr><td>drainboard</td><td>drāinbōard</td><td>drain-board</td><td>drāin-bōard</td><td>n. a board beside a kitchen sink and inclined to drain into the sink</td></tr>
@@ -1383,32 +1342,33 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>drake</td><td>drāke</td><td>drake</td><td>drāke</td><td>n. adult male of a wild or domestic duck</td></tr>
 <tr><td>dram</td><td>dram</td><td>dram</td><td>dram</td><td>n. a unit of weight equal to an eighth of an ounce<br>n. the basic unit of money in Armenia</td></tr>
 <tr><td>drama</td><td>dràmå</td><td>dram-a</td><td>dràm-å</td><td>n. the literary genre of works intended for the theater<br>n. an episode that is turbulent or highly emotional</td></tr>
-<tr><td>dramatist</td><td>dramåtist</td><td>dramat-ist</td><td>dramåt-ist</td><td>n. someone who writes plays</td></tr>
-<tr><td>dramatize</td><td>dramåtīze</td><td>dramat-ize</td><td>dramåt-īze</td><td>v. put into dramatic form; represent something in a dramatic manner</td></tr>
-<tr><td>dramatized</td><td>dramåtīz𝕖d</td><td>dramat-ized</td><td>dramåt-īz𝕖d</td><td>v. put into dramatic form<br>v. represent something in a dramatic manner</td></tr>
-<tr><td>dramaturgy</td><td>dràmåtůrgẏ</td><td>dramaturg-y</td><td>dràmåtůrg-ẏ</td><td>n. the art of writing and producing plays</td></tr>
-<tr><td>dramaturge</td><td>dramåtůrge</td><td>dramat-urg-e</td><td>dramåt-ůrg-e</td><td>n. a specialist in dramaturgy</td></tr>
 <tr><td>dramatic</td><td>dråmatic</td><td>dram-at-ic</td><td>dråm-at-ic</td><td>a. relating to drama or the theater<br>a. sudden, striking, or exciting</td></tr>
+<tr><td>dramatist</td><td>dramåtist</td><td>dram-at-ist</td><td>dram-åt-ist</td><td>n. someone who writes plays</td></tr>
+<tr><td>dramatize</td><td>dramåtīze</td><td>dram-at-ize</td><td>dram-åt-īze</td><td>v. put into dramatic form; represent something in a dramatic manner</td></tr>
 <tr><td>dramas</td><td>dràmåṡ</td><td>dram-a-s</td><td>dràm-å-ṡ</td><td></td></tr>
-<tr><td>dramatization</td><td>dramåtīzātio̊n</td><td>dramat-iz-at-ion</td><td>dramåt-īz-āt-io̊n</td><td>n. conversion into dramatic form; a dramatic representation</td></tr>
+<tr><td>dramaturge</td><td>dramåtůrge</td><td>dram-at-urge</td><td>dram-åt-ůrge</td><td>n. a specialist in dramaturgy</td></tr>
+<tr><td>dramatized</td><td>dramåtīz𝕖d</td><td>dram-at-iz-ed</td><td>dram-åt-īz-𝕖d</td><td>v. put into dramatic form<br>v. represent something in a dramatic manner</td></tr>
 <tr><td>dramatics</td><td>dråmatics</td><td>dram-at-ic-s</td><td>dråm-at-ic-s</td><td>n. participation in theatrical productions as an extracurricular activity</td></tr>
+<tr><td>dramaturgy</td><td>dràmåtůrgẏ</td><td>dram-at-urg-y</td><td>dràm-åt-ůrg-ẏ</td><td>n. the art of writing and producing plays</td></tr>
+<tr><td>dramatization</td><td>dramåtīzātio̊n</td><td>dram-at-iz-at-ion</td><td>dram-åt-īz-āt-io̊n</td><td>n. conversion into dramatic form; a dramatic representation</td></tr>
 <tr><td>dramatically</td><td>dråmaticållẏ</td><td>dram-at-ic-al-ly</td><td>dråm-at-ic-ål-lẏ</td><td>adv. in a striking or impressive way</td></tr>
-<tr><td>docudrama</td><td>docůdràmå</td><td>docu-drama</td><td>doců-dràmå</td><td>n. a film or TV program presenting the facts about a person or event</td></tr>
-<tr><td>overdramatize</td><td>ōve̊rdramåtīze</td><td>over-dramat-ize</td><td>ōve̊r-dramåt-īze</td><td>v. present in an overly dramatic manner</td></tr>
-<tr><td>psychodrama</td><td>𝕡sȳc𝕙ōdràmå</td><td>psycho-dram-a</td><td>𝕡sȳc𝕙ō-dràm-å</td><td>n. a form of psychotherapy in which patients act out events from their past</td></tr>
-<tr><td>undramatic</td><td>ûndråmatic</td><td>un-dramat-ic</td><td>ûn-dråmat-ic</td><td>a. lacking dramatic force and quality</td></tr>
+<tr><td>overdramatize</td><td>ōve̊rdramåtīze</td><td>over-dram-at-ize</td><td>ōve̊r-dram-åt-īze</td><td>v. present in an overly dramatic manner</td></tr>
+<tr><td>undramatic</td><td>ûndråmatic</td><td>un-dram-at-ic</td><td>ûn-dråm-at-ic</td><td>a. lacking dramatic force and quality</td></tr>
+<tr><td>docudrama</td><td>docůdràmå</td><td>doc-u-dram-a</td><td>doc-ů-dràm-å</td><td>n. a film or TV program presenting the facts about a person or event</td></tr>
 <tr><td>melodrama</td><td>melo̊dràmå</td><td>mel-o-dram-a</td><td>mel-o̊-dràm-å</td><td>n. a dramatic work exaggerating plot and characters in order to appeal to the emotions</td></tr>
 <tr><td>melodramatic</td><td>melo̊dråmatic</td><td>mel-o-dram-at-ic</td><td>mel-o̊-dråm-at-ic</td><td>a. having the excitement and emotional appeal of melodrama</td></tr>
 <tr><td>melodramatically</td><td>melo̊dråmaticållẏ</td><td>mel-o-dram-at-ic-al-ly</td><td>mel-o̊-dråm-at-ic-ål-lẏ</td><td>adv. as in a melodrama<br>adv. in an overly emotional manner</td></tr>
+<tr><td>psychodrama</td><td>𝕡sȳc𝕙ōdràmå</td><td>psych-o-dram-a</td><td>𝕡sȳc𝕙-ō-dràm-å</td><td>n. a form of psychotherapy in which patients act out events from their past</td></tr>
 <tr><td>drape</td><td>drāpe</td><td>drape</td><td>drāpe</td><td>v. to arrange cloth loosely over something<br>n. the way fabric hangs; curtains</td></tr>
 <tr><td>draped</td><td>drāp𝕖ḋ</td><td>drap-ed</td><td>drāp-𝕖ḋ</td><td>a. covered in folds of cloth</td></tr>
 <tr><td>draper</td><td>drāpe̊r</td><td>drap-er</td><td>drāp-e̊r</td><td>n. a dealer in fabrics and sewing materials (and sometimes in clothing and drygoods)</td></tr>
-<tr><td>drapery</td><td>drāpe̊rẏ</td><td>drap-ery</td><td>drāp-e̊rẏ</td><td>n. cloth gracefully draped and arranged in loose folds</td></tr>
 <tr><td>draping</td><td>drāping</td><td>drap-ing</td><td>drāp-ing</td><td>v. arrange in a particular way; cover or dress loosely with cloth</td></tr>
+<tr><td>drapery</td><td>drāpe̊rẏ</td><td>drap-er-y</td><td>drāp-e̊r-ẏ</td><td>n. cloth gracefully draped and arranged in loose folds</td></tr>
+<tr><td>madrasa</td><td>madràså</td><td>ma-dras-a</td><td>ma-dràs-å</td><td>n. a Muslim school or college</td></tr>
+<tr><td>madrassa</td><td>madrasså</td><td>ma-drass-a</td><td>ma-drass-å</td><td>n. a Muslim school or college</td></tr>
+<tr><td>madrassah</td><td>madrasså𝕙</td><td>ma-drass-ah</td><td>ma-drass-å𝕙</td><td>n. a Muslim school, college, or university</td></tr>
 <tr><td>drastic</td><td>drastic</td><td>drast-ic</td><td>drast-ic</td><td>a. forceful and extreme and rigorous</td></tr>
 <tr><td>drastically</td><td>drasticållẏ</td><td>drast-ic-al-ly</td><td>drast-ic-ål-lẏ</td><td>adv. in a drastic manner</td></tr>
-<tr><td>draught</td><td>dràught</td><td>draught</td><td>dràught</td><td>n. a current of air coming into a room or vehicle<br>n. a serving of drink drawn from a keg<br>n. the depth of a vessel&#x27;s keel below the surface</td></tr>
-<tr><td>draughty</td><td>dràughtẏ</td><td>draught-y</td><td>dràught-ẏ</td><td>a. having currents of air flowing through</td></tr>
 <tr><td>draw</td><td>drãw</td><td>draw</td><td>drãw</td><td>v. to produce a picture or diagram by making lines on a surface<br>v. to pull or drag something</td></tr>
 <tr><td>drawl</td><td>drãwl</td><td>drawl</td><td>drãwl</td><td>n. a slow speech pattern with prolonged vowels<br>v. lengthen and slow down or draw out</td></tr>
 <tr><td>drawn</td><td>drãwn</td><td>drawn</td><td>drãwn</td><td>a. looking tired and anxious</td></tr>
@@ -1420,7 +1380,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>drawer</td><td>drãwe̊r</td><td>draw-er</td><td>drãw-e̊r</td><td>n. a boxlike container that slides in and out</td></tr>
 <tr><td>drawing</td><td>drãwing</td><td>draw-ing</td><td>drãw-ing</td><td>n. an illustration that is drawn by hand and published in a book or magazine<br>n. the creation of artistic pictures or diagrams</td></tr>
 <tr><td>draws</td><td>drãwṡ</td><td>draw-s</td><td>drãw-ṡ</td><td></td></tr>
-<tr><td>drawstring</td><td>drãwstring</td><td>draw-string</td><td>drãw-string</td><td>n. a tie consisting of a cord that goes through a seam around an opening</td></tr>
+<tr><td>drawstring</td><td>drãwstring</td><td>draw-str-ing</td><td>drãw-str-ing</td><td>n. a tie consisting of a cord that goes through a seam around an opening</td></tr>
 <tr><td>drawers</td><td>drãwe̊rṡ</td><td>draw-er-s</td><td>drãw-e̊r-ṡ</td><td></td></tr>
 <tr><td>drawings</td><td>drãwingṡ</td><td>draw-ing-s</td><td>drãw-ing-ṡ</td><td></td></tr>
 <tr><td>indrawn</td><td>indrãwn</td><td>in-drawn</td><td>in-drãwn</td><td>a. tending to reserve or introspection</td></tr>
@@ -1429,7 +1389,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>redraw</td><td>rēdrãw</td><td>re-draw</td><td>rē-drãw</td><td>v. draw again; make a new draft of</td></tr>
 <tr><td>redrawing</td><td>rēdrãwing</td><td>re-draw-ing</td><td>rē-drãw-ing</td><td>v. draw again or anew</td></tr>
 <tr><td>underdrawing</td><td>ûnde̊rdrãwing</td><td>under-draw-ing</td><td>ûnde̊r-drãw-ing</td><td>n. a preliminary sketch made before painting</td></tr>
-<tr><td>withdrawn</td><td>withdrãwn</td><td>with-drawn</td><td>with-drãwn</td><td>a. unsociable, reserved</td></tr>
 <tr><td>dray</td><td>drāy</td><td>dray</td><td>drāy</td><td>n. a low heavy horse cart without sides; used for haulage</td></tr>
 <tr><td>dread</td><td>drèad</td><td>dread</td><td>drèad</td><td>n. great fear or apprehension<br>v. to anticipate with fear</td></tr>
 <tr><td>dreaded</td><td>drèadėd</td><td>dread-ed</td><td>drèad-ėd</td><td>a. causing fear or dread</td></tr>
@@ -1440,7 +1399,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dream</td><td>drēam</td><td>dream</td><td>drēam</td><td>n. a series of images and feelings during sleep<br>n. a hope or ambition<br>v. to have dreams while sleeping<br>v. to imagine or hope for something</td></tr>
 <tr><td>dreamt</td><td>drèamt</td><td>dreamt</td><td>drèamt</td><td></td></tr>
 <tr><td>dreamboat</td><td>drēambōat</td><td>dream-boat</td><td>drēam-bōat</td><td>n. someone or something that is extremely attractive or desirable</td></tr>
-<tr><td>dreamcatcher</td><td>drēamcatche̊r</td><td>dream-catcher</td><td>drēam-catche̊r</td><td>n. a hoop with a woven web and hanging feathers, used as a charm</td></tr>
 <tr><td>dreamed</td><td>drēam𝕖d</td><td>dream-ed</td><td>drēam-𝕖d</td><td></td></tr>
 <tr><td>dreamer</td><td>drēame̊r</td><td>dream-er</td><td>drēam-e̊r</td><td>n. someone who is dreaming; someone with unrealistic ideas</td></tr>
 <tr><td>dreaming</td><td>drēaming</td><td>dream-ing</td><td>drēam-ing</td><td>n. a series of mental images during sleep<br>a. given to dreaming</td></tr>
@@ -1451,6 +1409,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dreamscape</td><td>drēamscāpe</td><td>dream-scape</td><td>drēam-scāpe</td><td>n. a landscape or scene as it appears in a dream</td></tr>
 <tr><td>dreamworld</td><td>drēamwo̊rld</td><td>dream-world</td><td>drēam-wo̊rld</td><td>n a pleasing country existing only in dreams or imagination</td></tr>
 <tr><td>dreamy</td><td>drēamẏ</td><td>dream-y</td><td>drēam-ẏ</td><td>a. dreamy in mood or nature; vague and abstracted</td></tr>
+<tr><td>dreamcatcher</td><td>drēamcatche̊r</td><td>dream-catch-er</td><td>drēam-catch-e̊r</td><td>n. a hoop with a woven web and hanging feathers, used as a charm</td></tr>
 <tr><td>dreamily</td><td>drēamilẏ</td><td>dream-i-ly</td><td>drēam-i-lẏ</td><td>adv. in a dreamy manner</td></tr>
 <tr><td>dreaminess</td><td>drēaminėss</td><td>dream-i-ness</td><td>drēam-i-nėss</td><td>n. a relaxed comfortable feeling</td></tr>
 <tr><td>daydream</td><td>dāydrēam</td><td>day-dream</td><td>dāy-drēam</td><td>v. have dreamlike musings or fantasies while awake</td></tr>
@@ -1466,7 +1425,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dredger</td><td>dredge̊r</td><td>dredg-er</td><td>dredg-e̊r</td><td>n. a barge (or a vessel resembling a barge) that is used for dredging</td></tr>
 <tr><td>dredging</td><td>dredging</td><td>dredg-ing</td><td>dredg-ing</td><td>n. the act of removing material from the bottom of a body of water</td></tr>
 <tr><td>dregs</td><td>dregṡ</td><td>dreg-s</td><td>dreg-ṡ</td><td>n. sediment that has settled at the bottom of a liquid</td></tr>
-<tr><td>dreidel</td><td>drèide̊l</td><td>dreidel</td><td>drèide̊l</td><td>n. a small four-sided spinning top used in a traditional Jewish game</td></tr>
+<tr><td>dreidel</td><td>drèide̊l</td><td>drei-del</td><td>drèi-de̊l</td><td>n. a small four-sided spinning top used in a traditional Jewish game</td></tr>
 <tr><td>drench</td><td>drench</td><td>drench</td><td>drench</td><td>v. to make thoroughly wet</td></tr>
 <tr><td>drenched</td><td>drench𝕖ḋ</td><td>drench-ed</td><td>drench-𝕖ḋ</td><td>a. abundantly covered or supplied with liquid</td></tr>
 <tr><td>drenching</td><td>drenching</td><td>drench-ing</td><td>drench-ing</td><td>n. the act of making something completely wet</td></tr>
@@ -1477,8 +1436,8 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dresser</td><td>dresse̊r</td><td>dress-er</td><td>dress-e̊r</td><td>n. a cabinet with shelves<br>n. a person who dresses in a particular way</td></tr>
 <tr><td>dresses</td><td>dressėṡ</td><td>dress-es</td><td>dress-ėṡ</td><td></td></tr>
 <tr><td>dressing</td><td>dressing</td><td>dress-ing</td><td>dress-ing</td><td>n. a sauce used to flavor salads<br>n. a covering for a wound<br>n. the activity of getting dressed</td></tr>
-<tr><td>dressmaker</td><td>dressmāke̊r</td><td>dress-maker</td><td>dress-māke̊r</td><td>n. someone who makes or mends dresses</td></tr>
 <tr><td>dressy</td><td>dressẏ</td><td>dress-y</td><td>dress-ẏ</td><td>a. in fancy clothing</td></tr>
+<tr><td>dressmaker</td><td>dressmāke̊r</td><td>dress-mak-er</td><td>dress-māk-e̊r</td><td>n. someone who makes or mends dresses</td></tr>
 <tr><td>dressing-gown</td><td>dressing-gòwn</td><td>dress-ing-gown</td><td>dress-ing-gòwn</td><td>n. a loose robe worn informally at home</td></tr>
 <tr><td>dressmaking</td><td>dressmāking</td><td>dress-mak-ing</td><td>dress-māk-ing</td><td>n. the craft of making dresses</td></tr>
 <tr><td>dressers</td><td>dresse̊rṡ</td><td>dress-er-s</td><td>dress-e̊r-ṡ</td><td></td></tr>
@@ -1499,15 +1458,16 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>readdress</td><td>rēåddress</td><td>re-ad-dress</td><td>rē-åd-dress</td><td>v. address again or differently</td></tr>
 <tr><td>unaddressed</td><td>ûnåddress𝕖ḋ</td><td>un-ad-dress-ed</td><td>ûn-åd-dress-𝕖ḋ</td><td>a. not addressed</td></tr>
 <tr><td>drib</td><td>drib</td><td>drib</td><td>drib</td><td>n. a small quantity (especially of a liquid)</td></tr>
-<tr><td>dribbler</td><td>dribble̊r</td><td>dribbl-er</td><td>dribbl-e̊r</td><td>n. a basketball player who is dribbling the ball<br>n. a person who dribbles</td></tr>
 <tr><td>dribble</td><td>dribble</td><td>dribb-le</td><td>dribb-le</td><td>v. to let fall in drops; to move a ball with repeated touches<br>n. a small amount of liquid</td></tr>
-<tr><td>dribbling</td><td>dribbling</td><td>dribb-ling</td><td>dribb-ling</td><td>n. the propulsion of a ball by repeated taps or kicks<br>v. let or cause to fall in drops</td></tr>
+<tr><td>dribbler</td><td>dribble̊r</td><td>dribb-l-er</td><td>dribb-l-e̊r</td><td>n. a basketball player who is dribbling the ball<br>n. a person who dribbles</td></tr>
+<tr><td>dribbling</td><td>dribbling</td><td>dribb-l-ing</td><td>dribb-l-ing</td><td>n. the propulsion of a ball by repeated taps or kicks<br>v. let or cause to fall in drops</td></tr>
 <tr><td>drift</td><td>drift</td><td>drift</td><td>drift</td><td>v. to be carried slowly by a current of air or water<br>n. a continuous slow movement from one place to another</td></tr>
 <tr><td>drifted</td><td>driftėd</td><td>drift-ed</td><td>drift-ėd</td><td>v. be in motion due to some air or water current<br>v. wander from a direct course</td></tr>
 <tr><td>drifter</td><td>drifte̊r</td><td>drift-er</td><td>drift-e̊r</td><td>n. a wanderer with no established residence</td></tr>
 <tr><td>drifting</td><td>drifting</td><td>drift-ing</td><td>drift-ing</td><td>n. aimless wandering from place to place</td></tr>
 <tr><td>driftnet</td><td>driftnet</td><td>drift-net</td><td>drift-net</td><td>n. a large fishing net that drifts with the current</td></tr>
 <tr><td>driftwood</td><td>driftwood</td><td>drift-wood</td><td>drift-wood</td><td>n. wood that has been washed ashore</td></tr>
+<tr><td>adrift</td><td>ådrift</td><td>a-drift</td><td>å-drift</td><td>a. floating freely without direction<br>adv. floating without anchor</td></tr>
 <tr><td>drill</td><td>drill</td><td>drill</td><td>drill</td><td>n. a tool used for making holes in hard materials<br>n. military training exercises<br>v. to make a hole using a drill<br>v. to train by repetition</td></tr>
 <tr><td>drilled</td><td>drill𝕖d</td><td>drill-ed</td><td>drill-𝕖d</td><td>a. trained in a skill by repetitious practice</td></tr>
 <tr><td>driller</td><td>drille̊r</td><td>drill-er</td><td>drill-e̊r</td><td>n. one who or that which drills</td></tr>
@@ -1523,9 +1483,9 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>drunker</td><td>drûnke̊r</td><td>drunk-er</td><td>drûnk-e̊r</td><td></td></tr>
 <tr><td>drunkest</td><td>drûnkėst</td><td>drunk-est</td><td>drûnk-ėst</td><td></td></tr>
 <tr><td>drinking</td><td>drinking</td><td>drink-ing</td><td>drink-ing</td><td>n. the act of taking in liquid through the mouth</td></tr>
-<tr><td>drunkenness</td><td>drûnke̊nnėss</td><td>drunken-ness</td><td>drûnke̊n-nėss</td><td>n. a temporary state resulting from excessive alcohol consumption</td></tr>
 <tr><td>drinks</td><td>drinks</td><td>drink-s</td><td>drink-s</td><td></td></tr>
 <tr><td>drunkenly</td><td>drûnke̊nlẏ</td><td>drunk-en-ly</td><td>drûnk-e̊n-lẏ</td><td>adv. showing effects of much strong drink</td></tr>
+<tr><td>drunkenness</td><td>drûnke̊nnėss</td><td>drunk-en-ness</td><td>drûnk-e̊n-nėss</td><td>n. a temporary state resulting from excessive alcohol consumption</td></tr>
 <tr><td>undrinkable</td><td>ûndrinkåble</td><td>un-drink-able</td><td>ûn-drink-åble</td><td>a. unsuitable for drinking</td></tr>
 <tr><td>drip</td><td>drip</td><td>drip</td><td>drip</td><td>v. to fall in drops<br>n. a drop of liquid</td></tr>
 <tr><td>dripped</td><td>dripp𝕖ḋ</td><td>dripp-ed</td><td>dripp-𝕖ḋ</td><td></td></tr>
@@ -1534,7 +1494,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dripstone</td><td>dripstōne</td><td>drip-stone</td><td>drip-stōne</td><td>n. a stone block that directs water away from a wall</td></tr>
 <tr><td>drippy</td><td>drippẏ</td><td>dripp-y</td><td>dripp-ẏ</td><td>a. wet with light rain<br>a. leaking in drops</td></tr>
 <tr><td>drive</td><td>drīve</td><td>drive</td><td>drīve</td><td>v. to operate and control the direction of a vehicle<br>n. a trip or journey in a vehicle</td></tr>
-<tr><td>drivel</td><td>drive̊l</td><td>drivel</td><td>drive̊l</td><td>n. a worthless message<br>v. let saliva drivel from the mouth</td></tr>
 <tr><td>drivable</td><td>drīvåble</td><td>driv-able</td><td>drīv-åble</td><td>a. capable of being driven</td></tr>
 <tr><td>driven</td><td>drive̊n</td><td>driv-en</td><td>driv-e̊n</td><td>a. relentlessly compelled by the need to accomplish a goal; very hard-working</td></tr>
 <tr><td>driver</td><td>drīve̊r</td><td>driv-er</td><td>drīv-e̊r</td><td>n. a person who drives a vehicle<br>n. a program that controls a device</td></tr>
@@ -1550,11 +1509,12 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>driveways</td><td>drīv𝕖wāyṡ</td><td>drive-way-s</td><td>drīv𝕖-wāy-ṡ</td><td></td></tr>
 <tr><td>cabdriver</td><td>cabdrīve̊r</td><td>cab-driv-er</td><td>cab-drīv-e̊r</td><td>n. someone who drives a taxi for a living</td></tr>
 <tr><td>overdrive</td><td>ōve̊rdrīve</td><td>over-drive</td><td>ōve̊r-drīve</td><td>n. a high gear used at high speeds<br>v. to drive or work too hard</td></tr>
+<tr><td>drivel</td><td>drive̊l</td><td>drivel</td><td>drive̊l</td><td>n. a worthless message<br>v. let saliva drivel from the mouth</td></tr>
 <tr><td>drizzle</td><td>drizzle</td><td>drizz-le</td><td>drizz-le</td><td>n. very light rain; stronger than mist but less than a shower<br>v. rain lightly</td></tr>
-<tr><td>drizzling</td><td>drizzling</td><td>drizz-ling</td><td>drizz-ling</td><td>a. (of rain) falling lightly in very small drops</td></tr>
-<tr><td>drizzly</td><td>drizzlẏ</td><td>drizzl-y</td><td>drizzl-ẏ</td><td>a. wet with light rain</td></tr>
+<tr><td>drizzling</td><td>drizzling</td><td>drizz-l-ing</td><td>drizz-l-ing</td><td>a. (of rain) falling lightly in very small drops</td></tr>
+<tr><td>drizzly</td><td>drizzlẏ</td><td>drizz-l-y</td><td>drizz-l-ẏ</td><td>a. wet with light rain</td></tr>
 <tr><td>drogue</td><td>drōg𝕦e</td><td>drogue</td><td>drōg𝕦e</td><td>n. a parachute used to decelerate an object that is moving rapidly</td></tr>
-<tr><td>droid</td><td>droid</td><td>droid</td><td>droid</td><td>n. a robot, especially one with human appearance</td></tr>
+<tr><td>droid</td><td>droid</td><td>dr-oid</td><td>dr-oid</td><td>n. a robot, especially one with human appearance</td></tr>
 <tr><td>droit</td><td>droit</td><td>droit</td><td>droit</td><td>n. a legal right</td></tr>
 <tr><td>adroit</td><td>ådroit</td><td>a-droit</td><td>å-droit</td><td>a. quick or skillful or adept in action or thought</td></tr>
 <tr><td>adroitly</td><td>ådroitlẏ</td><td>a-droit-ly</td><td>å-droit-lẏ</td><td>adv. with adroitness; in an adroit manner</td></tr>
@@ -1562,13 +1522,14 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>droll</td><td>drōll</td><td>droll</td><td>drōll</td><td>a. comical in an odd or whimsical manner</td></tr>
 <tr><td>drollery</td><td>drōlle̊rẏ</td><td>droll-ery</td><td>drōll-e̊rẏ</td><td>n. a comic incident or series of incidents</td></tr>
 <tr><td>drolly</td><td>drōllẏ</td><td>drol-ly</td><td>drōl-lẏ</td><td>adv. in a droll manner</td></tr>
+<tr><td>dromedary</td><td>drome̊dårẏ</td><td>drom-ed-ary</td><td>drom-e̊d-årẏ</td><td>n. one-humped camel of the hot deserts of northern Africa and southwestern Asia</td></tr>
 <tr><td>prodrome</td><td>prodrōme</td><td>pro-drome</td><td>pro-drōme</td><td>n. an early symptom of a disease</td></tr>
 <tr><td>velodrome</td><td>velo̊drōme</td><td>velo-drome</td><td>velo̊-drōme</td><td>n. a banked oval track for bicycle or motorcycle racing</td></tr>
 <tr><td>anadromous</td><td>anådro̊mo̊us</td><td>an-a-drom-ous</td><td>an-å-dro̊m-o̊us</td><td>a. migrating from the sea to fresh water to spawn</td></tr>
 <tr><td>palindrome</td><td>palindrōme</td><td>palin-drome</td><td>palin-drōme</td><td>n. a word or phrase that reads the same backward as forward</td></tr>
-<tr><td>syndrome</td><td>sẏndrōme</td><td>sy-n-drome</td><td>sẏ-n-drōme</td><td>n. a group of symptoms that together indicate a disease</td></tr>
-<tr><td>syndromes</td><td>sẏndrōm𝕖ṡ</td><td>sy-n-drome-s</td><td>sẏ-n-drōm𝕖-ṡ</td><td></td></tr>
-<tr><td>dromedary</td><td>drome̊dårẏ</td><td>dromed-ary</td><td>drome̊d-årẏ</td><td>n. one-humped camel of the hot deserts of northern Africa and southwestern Asia</td></tr>
+<tr><td>syndrome</td><td>sẏndrōme</td><td>syn-drome</td><td>sẏn-drōme</td><td>n. a group of symptoms that together indicate a disease</td></tr>
+<tr><td>syndromes</td><td>sẏndrōm𝕖ṡ</td><td>syn-drome-s</td><td>sẏn-drōm𝕖-ṡ</td><td></td></tr>
+<tr><td>alendronate</td><td>ålendro̊nāte</td><td>alen-dron-ate</td><td>ålen-dro̊n-āte</td><td>n. a tablet (trade name Fosamax) to prevent or treat osteoporosis in postmenopausal women</td></tr>
 <tr><td>drone</td><td>drōne</td><td>drone</td><td>drōne</td><td>n. an unmanned aircraft; a male bee; a continuous low humming sound<br>v. to make a continuous low sound</td></tr>
 <tr><td>droning</td><td>drōning</td><td>dron-ing</td><td>drōn-ing</td><td>n. a monotonous low dull sound<br>v. make a monotonous low dull sound</td></tr>
 <tr><td>drongo</td><td>drongō</td><td>drongo</td><td>drongō</td><td>n. a passerine bird of the family Dicruridae; usually black with a deeply forked tail</td></tr>
@@ -1585,7 +1546,6 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dropout</td><td>dropòut</td><td>drop-out</td><td>drop-òut</td><td>n. someone who quits school before graduation</td></tr>
 <tr><td>drops</td><td>drops</td><td>drop-s</td><td>drop-s</td><td></td></tr>
 <tr><td>dropstone</td><td>dropstōne</td><td>drop-stone</td><td>drop-stōne</td><td>n. a rock dropped from a melting glacier into sediment</td></tr>
-<tr><td>dropsy</td><td>dropsẏ</td><td>drop-s-y</td><td>drop-s-ẏ</td><td>n. swelling from excessive accumulation of watery fluid in cells or tissues</td></tr>
 <tr><td>dewdrop</td><td>dew̄drop</td><td>dew-drop</td><td>dew̄-drop</td><td>n. a drop of dew</td></tr>
 <tr><td>eavesdrop</td><td>ēav𝕖ṡdrop</td><td>eaves-drop</td><td>ēav𝕖ṡ-drop</td><td>v. to listen secretly to a conversation</td></tr>
 <tr><td>eyedrop</td><td>eȳ𝕖drop</td><td>eye-drop</td><td>eȳ𝕖-drop</td><td>n. a drop of liquid medication applied to the eye</td></tr>
@@ -1600,10 +1560,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>drowned</td><td>dròwn𝕖d</td><td>drown-ed</td><td>dròwn-𝕖d</td><td>a. killed by submersion in water<br>v. past participle of drown</td></tr>
 <tr><td>drowning</td><td>dròwning</td><td>drown-ing</td><td>dròwn-ing</td><td>n. death from submersion in water</td></tr>
 <tr><td>drowns</td><td>dròwnṡ</td><td>drown-s</td><td>dròwn-ṡ</td><td></td></tr>
+<tr><td>drowse</td><td>dròwṡe</td><td>drowse</td><td>dròwṡe</td><td>v. be on the verge of sleeping</td></tr>
 <tr><td>drowsy</td><td>dròwṡẏ</td><td>drows-y</td><td>dròwṡ-ẏ</td><td>a. half asleep<br>a. showing lack of attention or boredom</td></tr>
 <tr><td>drowsily</td><td>dròwṡilẏ</td><td>drows-i-ly</td><td>dròwṡ-i-lẏ</td><td>adv. in a drowsy manner</td></tr>
 <tr><td>drowsiness</td><td>dròwṡinėss</td><td>drows-i-ness</td><td>dròwṡ-i-nėss</td><td>n. a very sleepy state</td></tr>
-<tr><td>drowse</td><td>dròwṡe</td><td>drowse</td><td>dròwṡe</td><td>v. be on the verge of sleeping</td></tr>
 <tr><td>drub</td><td>drûb</td><td>drub</td><td>drûb</td><td>v. beat thoroughly and conclusively in a competition or fight</td></tr>
 <tr><td>drubbing</td><td>drûbbing</td><td>drubb-ing</td><td>drûbb-ing</td><td>n a sound defeat<br>n the act of inflicting corporal punishment with repeated blows<br>v beat thoroughly and conclusively in a competition or fight</td></tr>
 <tr><td>drudge</td><td>drûdge</td><td>drudge</td><td>drûdge</td><td>n. a laborer who is obliged to do menial work</td></tr>
@@ -1612,9 +1572,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>drugged</td><td>drûgg𝕖d</td><td>drugg-ed</td><td>drûgg-𝕖d</td><td>a. under the influence of narcotics</td></tr>
 <tr><td>druggie</td><td>drûggie</td><td>drugg-ie</td><td>drûgg-ie</td><td>n. a person who takes drugs illegally</td></tr>
 <tr><td>druggist</td><td>drûggist</td><td>drugg-ist</td><td>drûgg-ist</td><td>n. a health professional trained in preparing and dispensing drugs</td></tr>
-<tr><td>drugmaker</td><td>drûgmāke̊r</td><td>drug-maker</td><td>drûg-māke̊r</td><td>n. a company that manufactures pharmaceutical drugs</td></tr>
 <tr><td>drugs</td><td>drûgṡ</td><td>drug-s</td><td>drûg-ṡ</td><td></td></tr>
 <tr><td>druggy</td><td>drûggẏ</td><td>drugg-y</td><td>drûgg-ẏ</td><td>n. a person who uses drugs habitually<br>a. relating to or using drugs</td></tr>
+<tr><td>drugmaker</td><td>drûgmāke̊r</td><td>drug-mak-er</td><td>drûg-māk-e̊r</td><td>n. a company that manufactures pharmaceutical drugs</td></tr>
+<tr><td>counterdrug</td><td>còunte̊rdrûg</td><td>counter-drug</td><td>còunte̊r-drûg</td><td>n. a drug that counteracts the effects of another drug</td></tr>
 <tr><td>druid</td><td>drūid</td><td>druid</td><td>drūid</td><td>n. a pre-Christian priest among the Celts of ancient Gaul and Britain and Ireland</td></tr>
 <tr><td>drum</td><td>drûm</td><td>drum</td><td>drûm</td><td>n. a musical instrument played by beating<br>v. beat a drum</td></tr>
 <tr><td>drumbeat</td><td>drûmbēat</td><td>drum-beat</td><td>drûm-bēat</td><td>n. the sound of a beating drum</td></tr>
@@ -1623,30 +1584,35 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>drumming</td><td>drûmming</td><td>drumm-ing</td><td>drûmm-ing</td><td>n. the act or sound of playing drums</td></tr>
 <tr><td>drumroll</td><td>drûmrōll</td><td>drum-roll</td><td>drûm-rōll</td><td>n. the sound of a drum being played with rapid alternating beats</td></tr>
 <tr><td>drums</td><td>drûmṡ</td><td>drum-s</td><td>drûm-ṡ</td><td></td></tr>
+<tr><td>drumstick</td><td>drûmstick</td><td>drum-stick</td><td>drûm-stick</td><td>n. the lower joint of the leg of a fowl<br>n. a stick used for playing a drum</td></tr>
 <tr><td>eardrum</td><td>ēardrûm</td><td>ear-drum</td><td>ēar-drûm</td><td>n. the membrane in the ear that vibrates to sound</td></tr>
-<tr><td>kettledrum</td><td>kettl𝕖drûm</td><td>kettle-drum</td><td>kettl𝕖-drûm</td><td>n. a large hemispherical brass percussion instrument with an adjustable drumhead</td></tr>
-<tr><td>druthers</td><td>drûṫhe̊rṡ</td><td>druther-s</td><td>drûṫhe̊r-ṡ</td><td>n. the right or chance to choose</td></tr>
+<tr><td>kettledrum</td><td>kettl𝕖drûm</td><td>kett-le-drum</td><td>kett-l𝕖-drûm</td><td>n. a large hemispherical brass percussion instrument with an adjustable drumhead</td></tr>
 <tr><td>dry</td><td>drȳ</td><td>dry</td><td>drȳ</td><td>a. free from moisture or liquid; not wet or damp<br>v. become or make dry</td></tr>
 <tr><td>dry-clean</td><td></td><td>dry-clean</td><td></td><td>vt. to clean clothes with solvents instead of water</td></tr>
+<tr><td>dries</td><td>drī𝕖ṡ</td><td>dri-es</td><td>drī-𝕖ṡ</td><td></td></tr>
 <tr><td>driest</td><td>drīėst</td><td>dri-est</td><td>drī-ėst</td><td></td></tr>
 <tr><td>dryer</td><td>drȳe̊r</td><td>dry-er</td><td>drȳ-e̊r</td><td>n. an appliance that removes moisture</td></tr>
 <tr><td>dryest</td><td>drȳėst</td><td>dry-est</td><td>drȳ-ėst</td><td></td></tr>
-<tr><td>dries</td><td>drī𝕖ṡ</td><td>dr-ies</td><td>dr-ī𝕖ṡ</td><td></td></tr>
 <tr><td>drying</td><td>drȳing</td><td>dry-ing</td><td>drȳ-ing</td><td>n. the process of removing moisture</td></tr>
 <tr><td>dryly</td><td>drȳlẏ</td><td>dry-ly</td><td>drȳ-lẏ</td><td>adv. in a dry laconic manner</td></tr>
 <tr><td>dryness</td><td>drȳnėss</td><td>dry-ness</td><td>drȳ-nėss</td><td>n. the condition of not containing or being covered by a liquid</td></tr>
 <tr><td>dryasdust</td><td>drȳåsdûst</td><td>dry-as-dust</td><td>drȳ-ås-dûst</td><td>n. a boring scholar who deals with dull subjects</td></tr>
+<tr><td>dry-cleaner</td><td>drȳ-clēane̊r</td><td>dry-clean-er</td><td>drȳ-clēan-e̊r</td><td>n. a shop where clothes are dry-cleaned</td></tr>
 <tr><td>dried</td><td>drī𝕖d</td><td>dr-i-ed</td><td>dr-ī-𝕖d</td><td>a. preserved by removing moisture</td></tr>
 <tr><td>drier</td><td>drīe̊r</td><td>dr-i-er</td><td>dr-ī-e̊r</td><td>n. a substance or appliance that removes moisture</td></tr>
+<tr><td>dry-cleaning</td><td>drȳ-clēaning</td><td>dry-clean-ing</td><td>drȳ-clēan-ing</td><td></td></tr>
+<tr><td>drily</td><td>drīlẏ</td><td>dr-i-ly</td><td>dr-ī-lẏ</td><td>adv. in a dry laconic manner</td></tr>
 <tr><td>dryers</td><td>drȳe̊rṡ</td><td>dry-er-s</td><td>drȳ-e̊r-ṡ</td><td></td></tr>
 <tr><td>dry-cleaners</td><td>drȳ-clēane̊rṡ</td><td>dry-clean-er-s</td><td>drȳ-clēan-e̊r-ṡ</td><td></td></tr>
 <tr><td>hairdryer</td><td>hāirdrȳe̊r</td><td>hair-dry-er</td><td>hāir-drȳ-e̊r</td><td>n. a device for drying hair</td></tr>
-<tr><td>endue</td><td>endūe</td><td>en-du-e</td><td>en-dū-e</td><td>vt. to provide with a quality or ability</td></tr>
-<tr><td>dual</td><td>dūål</td><td>dual</td><td>dūål</td><td>a. consisting of two parts or elements</td></tr>
-<tr><td>dualism</td><td>dūåliṡm</td><td>dual-ism</td><td>dūål-iṡm</td><td>n. the doctrine that reality consists of two basic opposing elements</td></tr>
-<tr><td>dualist</td><td>dūålist</td><td>dual-ist</td><td>dūål-ist</td><td>n. an adherent of dualism</td></tr>
-<tr><td>duality</td><td>dūalitẏ</td><td>dual-ity</td><td>dūal-itẏ</td><td>n. the quality or state of having two parts or aspects</td></tr>
-<tr><td>dualistic</td><td>dūålistic</td><td>dual-ist-ic</td><td>dūål-ist-ic</td><td>a. of or relating to the philosophical doctrine of dualism</td></tr>
+<tr><td>dual</td><td>dūål</td><td>du-al</td><td>dū-ål</td><td>a. consisting of two parts or elements</td></tr>
+<tr><td>duet</td><td>dūet</td><td>du-et</td><td>dū-et</td><td>n. a musical composition for two performers</td></tr>
+<tr><td>duo</td><td>dūō</td><td>du-o</td><td>dū-ō</td><td>n. a pair of people working or performing together</td></tr>
+<tr><td>dualism</td><td>dūåliṡm</td><td>du-al-ism</td><td>dū-ål-iṡm</td><td>n. the doctrine that reality consists of two basic opposing elements</td></tr>
+<tr><td>dualist</td><td>dūålist</td><td>du-al-ist</td><td>dū-ål-ist</td><td>n. an adherent of dualism</td></tr>
+<tr><td>duality</td><td>dūalitẏ</td><td>du-al-ity</td><td>dū-al-itẏ</td><td>n. the quality or state of having two parts or aspects</td></tr>
+<tr><td>dualistic</td><td>dūålistic</td><td>du-al-ist-ic</td><td>dū-ål-ist-ic</td><td>a. of or relating to the philosophical doctrine of dualism</td></tr>
+<tr><td>endue</td><td>endūe</td><td>en-due</td><td>en-dūe</td><td>vt. to provide with a quality or ability</td></tr>
 <tr><td>dub</td><td>dûb</td><td>dub</td><td>dûb</td><td>v. to give a nickname to<br>v. to provide a film with a soundtrack in a different language</td></tr>
 <tr><td>dubbing</td><td>dûbbing</td><td>dubb-ing</td><td>dûbb-ing</td><td>n. a new soundtrack that is added to a film</td></tr>
 <tr><td>dubious</td><td>dūbio̊us</td><td>dub-ious</td><td>dūb-io̊us</td><td>a. hesitating or doubting; not convinced</td></tr>
@@ -1654,17 +1620,18 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>overdub</td><td>ōve̊rdûb</td><td>over-dub</td><td>ōve̊r-dûb</td><td>v. record additional material onto an existing recording</td></tr>
 <tr><td>indubitable</td><td>indūbitåble</td><td>in-dubit-able</td><td>in-dūbit-åble</td><td>a. too obvious to be doubted</td></tr>
 <tr><td>indubitably</td><td>indūbitåblẏ</td><td>in-dubit-ab-ly</td><td>in-dūbit-åb-lẏ</td><td>adv. in a manner or to a degree that could not be doubted</td></tr>
-<tr><td>ducal</td><td>dūcål</td><td>duc-al</td><td>dūc-ål</td><td>a. of or belonging to or suitable for a duke</td></tr>
-<tr><td>duchess</td><td>dûchess</td><td>duch-ess</td><td>dûch-ess</td><td>n. the wife of a duke or a woman holding ducal title in her own right</td></tr>
+<tr><td>adduce</td><td>åddūce</td><td>ad-duce</td><td>åd-dūce</td><td>v. advance evidence for</td></tr>
+<tr><td>conduce</td><td>co̊ndūce</td><td>con-duce</td><td>co̊n-dūce</td><td>v. be conducive to</td></tr>
 <tr><td>conducive</td><td>co̊ndūcive</td><td>con-duc-ive</td><td>co̊n-dūc-ive</td><td>a. tending to promote or assist</td></tr>
 <tr><td>deduce</td><td>dėdūce</td><td>de-duce</td><td>dė-dūce</td><td>v. reason by deduction; establish by deduction</td></tr>
+<tr><td>educe</td><td>ėdūce</td><td>e-duce</td><td>ė-dūce</td><td>vt. to draw out or bring forth</td></tr>
 <tr><td>educable</td><td>edūcåble</td><td>e-duc-able</td><td>e-dūc-åble</td><td>a. capable of being educated</td></tr>
 <tr><td>educate</td><td>edūcāte</td><td>e-duc-ate</td><td>e-dūc-āte</td><td>v. give an education to<br>v. teach or refine to be discriminative in taste or judgment</td></tr>
-<tr><td>educe</td><td>ėdūce</td><td>e-duc-e</td><td>ė-dūc-e</td><td>vt. to draw out or bring forth</td></tr>
 <tr><td>educated</td><td>edūcātėd</td><td>e-duc-at-ed</td><td>e-dūc-āt-ėd</td><td>a. having had a good education</td></tr>
 <tr><td>educating</td><td>edūcāting</td><td>e-duc-at-ing</td><td>e-dūc-āt-ing</td><td>v. give an education to</td></tr>
 <tr><td>education</td><td>edūcātio̊n</td><td>e-duc-at-ion</td><td>e-dūc-āt-io̊n</td><td>n. the process of receiving or giving systematic instruction<br>n. the theory and practice of teaching</td></tr>
 <tr><td>educative</td><td>edūcåtive</td><td>e-duc-at-ive</td><td>e-dūc-åt-ive</td><td>a. having an educative effect</td></tr>
+<tr><td>edutainment</td><td>edūtāinme̊nt</td><td>e-du-tain-ment</td><td>e-dū-tāin-me̊nt</td><td>n. entertainment that is intended to be educational</td></tr>
 <tr><td>educator</td><td>edūcāto̊r</td><td>e-duc-at-or</td><td>e-dūc-āt-o̊r</td><td>n. someone who educates young people</td></tr>
 <tr><td>educates</td><td>edūcāt𝕖s</td><td>e-duc-ate-s</td><td>e-dūc-āt𝕖-s</td><td></td></tr>
 <tr><td>educational</td><td>edūcātio̊nål</td><td>e-duc-at-ion-al</td><td>e-dūc-āt-io̊n-ål</td><td>a. relating to education<br>a. providing knowledge or instruction</td></tr>
@@ -1705,23 +1672,21 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>irreducibly</td><td>irrėdūciblẏ</td><td>ir-re-duc-ib-ly</td><td>ir-rė-dūc-ib-lẏ</td><td>adv. in a way that cannot be reduced to simpler terms</td></tr>
 <tr><td>miseducation</td><td>misedūcātio̊n</td><td>mis-e-duc-at-ion</td><td>mis-e-dūc-āt-io̊n</td><td>n. wrong or inappropriate education</td></tr>
 <tr><td>overproduce</td><td>ōve̊rpro̊dūce</td><td>over-pro-duce</td><td>ōve̊r-pro̊-dūce</td><td>v. produce in excess; produce more than needed or wanted<br>v. produce in excess</td></tr>
-<tr><td>psychoeducational</td><td>𝕡sȳc𝕙ōedūcātio̊nål</td><td>psycho-e-duc-at-ion-al</td><td>𝕡sȳc𝕙ō-e-dūc-āt-io̊n-ål</td><td>a. relating to psychological and educational assessment or treatment</td></tr>
+<tr><td>paraeducator</td><td>paråedūcāto̊r</td><td>para-e-duc-at-or</td><td>parå-e-dūc-āt-o̊r</td><td>n. a teacher&#x27;s aide or educational assistant</td></tr>
 <tr><td>reintroduce</td><td>rēintro̊dūce</td><td>re-intro-duce</td><td>rē-intro̊-dūce</td><td>v. introduce anew</td></tr>
 <tr><td>reintroduced</td><td>rēintro̊dūc𝕖ḋ</td><td>re-intro-duc-ed</td><td>rē-intro̊-dūc-𝕖ḋ</td><td>v. introduce anew</td></tr>
 <tr><td>reproduce</td><td>rēpro̊dūce</td><td>re-pro-duce</td><td>rē-pro̊-dūce</td><td>v. to produce a copy of something<br>v. to produce offspring</td></tr>
 <tr><td>reproduced</td><td>rėpro̊dūc𝕖ḋ</td><td>re-pro-duc-ed</td><td>rė-pro̊-dūc-𝕖ḋ</td><td>v. make a copy or equivalent of<br>v. have offspring or produce more individuals (reproduce的过去式和过去分词)</td></tr>
 <tr><td>reproducer</td><td>rėpro̊dūce̊r</td><td>re-pro-duc-er</td><td>rė-pro̊-dūc-e̊r</td><td>n. an audio system that reproduces sound</td></tr>
 <tr><td>reproducible</td><td>rēpro̊dūcible</td><td>re-pro-duc-ible</td><td>rē-pro̊-dūc-ible</td><td>a. capable of being reproduced</td></tr>
-<tr><td>reproducibility</td><td>rēpro̊dūci̊bilitẏ</td><td>re-pro-duc-ib-il-ity</td><td>rē-pro̊-dūc-i̊b-il-itẏ</td><td>n. the quality of being reproducible</td></tr>
+<tr><td>reproducibility</td><td>rēpro̊dūci̊bilitẏ</td><td>re-pro-duc-ib-ility</td><td>rē-pro̊-dūc-i̊b-ilitẏ</td><td>n. the quality of being reproducible</td></tr>
 <tr><td>undereducated</td><td>ûnde̊redūcātėd</td><td>under-e-duc-at-ed</td><td>ûnde̊r-e-dūc-āt-ėd</td><td>a. poorly or insufficiently educated</td></tr>
 <tr><td>uneducated</td><td>ûnedūcātėd</td><td>un-e-duc-at-ed</td><td>ûn-e-dūc-āt-ėd</td><td>a. not having a good education</td></tr>
 <tr><td>unproduced</td><td>ûnpro̊dūc𝕖ḋ</td><td>un-pro-duc-ed</td><td>ûn-pro̊-dūc-𝕖ḋ</td><td>a. not produced or manufactured</td></tr>
-<tr><td>ducat</td><td>dûcåt</td><td>ducat</td><td>dûcåt</td><td>n. formerly a gold coin of various European countries</td></tr>
-<tr><td>adduce</td><td>åddūce</td><td>ad-duce</td><td>åd-dūce</td><td>v. advance evidence for</td></tr>
-<tr><td>conduce</td><td>co̊ndūce</td><td>con-duce</td><td>co̊n-dūce</td><td>v. be conducive to</td></tr>
-<tr><td>duchy</td><td>dûchẏ</td><td>duch-y</td><td>dûch-ẏ</td><td>n. the domain controlled by a duke or duchess</td></tr>
+<tr><td>psychoeducational</td><td>𝕡sȳc𝕙ōedūcātio̊nål</td><td>psych-o-e-duc-at-ion-al</td><td>𝕡sȳc𝕙-ō-e-dūc-āt-io̊n-ål</td><td>a. relating to psychological and educational assessment or treatment</td></tr>
+<tr><td>co-ed</td><td></td><td>co-ed</td><td></td><td>n. a female student at a coeducational institution<br>a. coeducational</td></tr>
+<tr><td>coed</td><td>cōed</td><td>co-ed</td><td>cō-ed</td><td>n. a female student at a coeducational institution<br>a. coeducational</td></tr>
 <tr><td>duchenne</td><td>dūċhenne</td><td>duchenne</td><td>dūċhenne</td><td>n. a type of muscular dystrophy</td></tr>
-<tr><td>duchesse</td><td>dùċhesse</td><td>duchesse</td><td>dùċhesse</td><td>n. a type of chaise longue</td></tr>
 <tr><td>duck</td><td>dûck</td><td>duck</td><td>dûck</td><td>n. a common waterbird with short legs and a flat beak<br>v. to lower the head or body quickly to avoid something</td></tr>
 <tr><td>duckbill</td><td>dûckbill</td><td>duck-bill</td><td>dûck-bill</td><td>a. having a beak resembling that of a duck</td></tr>
 <tr><td>ducked</td><td>dûck𝕖ḋ</td><td>duck-ed</td><td>dûck-𝕖ḋ</td><td></td></tr>
@@ -1734,6 +1699,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>ductal</td><td>dûctål</td><td>duct-al</td><td>dûct-ål</td><td>a. relating to or involving a duct (especially the milk ducts)</td></tr>
 <tr><td>ductile</td><td>dûctīle</td><td>duct-ile</td><td>dûct-īle</td><td>a. easily influenced<br>a. capable of being shaped or bent or drawn out</td></tr>
 <tr><td>ductless</td><td>dûctlėss</td><td>duct-less</td><td>dûct-lėss</td><td>a. having no duct</td></tr>
+<tr><td>ductwork</td><td>dûctwo̊rk</td><td>duct-work</td><td>dûct-wo̊rk</td><td>n. a system of ducts for air or fluids</td></tr>
 <tr><td>ductility</td><td>dûctilitẏ</td><td>duct-il-ity</td><td>dûct-il-itẏ</td><td>n. the malleability of something that can be drawn into threads or hammered into sheets</td></tr>
 <tr><td>abduct</td><td>åbdûct</td><td>ab-duct</td><td>åb-dûct</td><td>v. to take someone away by force or deception</td></tr>
 <tr><td>abducted</td><td>åbdûctėd</td><td>ab-duct-ed</td><td>åb-dûct-ėd</td><td>v. take away to an undisclosed location against their will</td></tr>
@@ -1755,7 +1721,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>deductible</td><td>dėdûctible</td><td>de-duct-ible</td><td>dė-dûct-ible</td><td>a. that can be deducted from taxable income<br>n. an amount that must be paid before insurance covers the rest</td></tr>
 <tr><td>deduction</td><td>dėdûctio̊n</td><td>de-duct-ion</td><td>dė-dûct-io̊n</td><td>n. the act of subtracting something<br>n. a conclusion reached by reasoning</td></tr>
 <tr><td>deductive</td><td>dėdûctive</td><td>de-duct-ive</td><td>dė-dûct-ive</td><td>a. relating to logical deduction; involving inferences from general principles</td></tr>
-<tr><td>deductibility</td><td>dėdûcti̊bilitẏ</td><td>de-duct-ib-il-ity</td><td>dė-dûct-i̊b-il-itẏ</td><td>n. the fact of being deductible, especially for tax purposes</td></tr>
+<tr><td>deductibility</td><td>dėdûcti̊bilitẏ</td><td>de-duct-ib-ility</td><td>dė-dûct-i̊b-ilitẏ</td><td>n. the fact of being deductible, especially for tax purposes</td></tr>
 <tr><td>induct</td><td>indûct</td><td>in-duct</td><td>in-dûct</td><td>vt. to formally admit someone to a position or organization</td></tr>
 <tr><td>inductance</td><td>indûctånce</td><td>in-duct-ance</td><td>in-dûct-ånce</td><td>n. an electrical phenomenon where a change in current generates an electromotive force</td></tr>
 <tr><td>inductee</td><td>indûctēe</td><td>in-duct-ee</td><td>in-dûct-ēe</td><td>n. a person inducted into an organization or social group</td></tr>
@@ -1771,6 +1737,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>productively</td><td>pro̊dûctiv𝕖lẏ</td><td>pro-duct-ive-ly</td><td>pro̊-dûct-iv𝕖-lẏ</td><td>adv. in a productive way</td></tr>
 <tr><td>productions</td><td>pro̊dûctio̊nṡ</td><td>pro-duct-ion-s</td><td>pro̊-dûct-io̊n-ṡ</td><td></td></tr>
 <tr><td>reductase</td><td>rėdûctāse</td><td>re-duct-ase</td><td>rė-dûct-āse</td><td>n. an enzyme that catalyses the biochemical reduction of some specified substance</td></tr>
+<tr><td>reductio</td><td></td><td>re-duct-io</td><td></td><td>n. a method of disproving by absurdity</td></tr>
 <tr><td>reduction</td><td>rėdûctio̊n</td><td>re-duct-ion</td><td>rė-dûct-io̊n</td><td>n. the action of making something smaller or less</td></tr>
 <tr><td>reductive</td><td>rėdûctive</td><td>re-duct-ive</td><td>rė-dûct-ive</td><td>a. tending to simplify or reduce to basic elements<br>n. a reducing agent</td></tr>
 <tr><td>reductionism</td><td>rėdûctio̊niṡm</td><td>re-duct-ion-ism</td><td>rė-dûct-io̊n-iṡm</td><td>n. the theory that complex systems can be understood through their components</td></tr>
@@ -1778,7 +1745,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>seduction</td><td>sėdûctio̊n</td><td>se-duct-ion</td><td>sė-dûct-io̊n</td><td>n. enticing someone away from right behavior; winning love or sexual favor</td></tr>
 <tr><td>seductive</td><td>sėdûctive</td><td>se-duct-ive</td><td>sė-dûct-ive</td><td>a. tending to entice into a desired action or state</td></tr>
 <tr><td>subduction</td><td>sûbdûctio̊n</td><td>sub-duct-ion</td><td>sûb-dûct-io̊n</td><td>n. a geological process of plate movement</td></tr>
-<tr><td>seductress</td><td>sėdûctre̊ss</td><td>se-duct-ress</td><td>sė-dûct-re̊ss</td><td>n. a woman who seduces</td></tr>
+<tr><td>seductress</td><td>sėdûctre̊ss</td><td>se-duct-r-ess</td><td>sė-dûct-r-e̊ss</td><td>n. a woman who seduces</td></tr>
 <tr><td>seductively</td><td>sėdûctiv𝕖lẏ</td><td>se-duct-ive-ly</td><td>sė-dûct-iv𝕖-lẏ</td><td>adv. in a tempting or seductive manner</td></tr>
 <tr><td>seductiveness</td><td>sėdûctiv𝕖nėss</td><td>se-duct-ive-ness</td><td>sė-dûct-iv𝕖-nėss</td><td>n. the quality of being seductive</td></tr>
 <tr><td>transduction</td><td>transdûctio̊n</td><td>trans-duct-ion</td><td>trans-dûct-io̊n</td><td>n. the process of transferring genetic material from one cell to another</td></tr>
@@ -1786,6 +1753,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>by-product</td><td>bȳ-prodûct</td><td>by-pro-duct</td><td>bȳ-pro-dûct</td><td>n. a secondary product made during the manufacture of something else</td></tr>
 <tr><td>byproduct</td><td>bȳpro̊dûct</td><td>by-pro-duct</td><td>bȳ-pro̊-dûct</td><td>n. a secondary product made during the manufacture of something else</td></tr>
 <tr><td>counter-productive</td><td>còunte̊r-pro̊dûctive</td><td>counter-pro-duct-ive</td><td>còunte̊r-pro̊-dûct-ive</td><td>a. having the opposite effect to the one intended</td></tr>
+<tr><td>counterproductive</td><td>còunte̊rpro̊dûctive</td><td>counter-pro-duct-ive</td><td>còunte̊r-pro̊-dûct-ive</td><td>a. tending to hinder the achievement of a goal</td></tr>
 <tr><td>misconduct</td><td>miscondûct</td><td>mis-con-duct</td><td>mis-con-dûct</td><td>n. improper or wrongful behavior</td></tr>
 <tr><td>nonproductive</td><td>nonpro̊dûctive</td><td>non-pro-duct-ive</td><td>non-pro̊-dûct-ive</td><td>a. not productive; not involved in making goods</td></tr>
 <tr><td>overproduction</td><td>ōve̊rpro̊dûctio̊n</td><td>over-pro-duct-ion</td><td>ōve̊r-pro̊-dûct-io̊n</td><td>n. too much production or more than expected</td></tr>
@@ -1807,49 +1775,50 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dudes</td><td>dūd𝕖ṡ</td><td>dude-s</td><td>dūd𝕖-ṡ</td><td></td></tr>
 <tr><td>dudgeon</td><td>dûdg𝕖o̊n</td><td>dudgeon</td><td>dûdg𝕖o̊n</td><td>n. a feeling of intense indignation (now used only in the phrase `in high dudgeon&#x27;)</td></tr>
 <tr><td>due</td><td>dūe</td><td>due</td><td>dūe</td><td>a. expected at or planned for at a certain time<br>a. owed as a debt or obligation<br>n. a person&#x27;s right or what is owed to someone</td></tr>
+<tr><td>duly</td><td>dūlẏ</td><td>du-ly</td><td>dū-lẏ</td><td>adv. at the proper time; as expected</td></tr>
 <tr><td>dues</td><td>dū𝕖ṡ</td><td>due-s</td><td>dū𝕖-ṡ</td><td>n. a payment required for membership in an organization<br>n. that which is owed or deserved</td></tr>
 <tr><td>overdue</td><td>ōve̊rdūe</td><td>over-due</td><td>ōve̊r-dūe</td><td>a. not paid or done by the required time</td></tr>
 <tr><td>subdue</td><td>sůbdūe</td><td>sub-due</td><td>sůb-dūe</td><td>v. put down by force; hold within limits; make subordinate</td></tr>
 <tr><td>subdued</td><td>sûbdū𝕖d</td><td>sub-du-ed</td><td>sûb-dū-𝕖d</td><td>a. brought under control; quiet and restrained</td></tr>
 <tr><td>undue</td><td>ûndūe</td><td>un-due</td><td>ûn-dūe</td><td>a. not appropriate or proper; excessive</td></tr>
+<tr><td>unduly</td><td>ûndūlẏ</td><td>un-du-ly</td><td>ûn-dū-lẏ</td><td>adv. to an excessive or unwarranted degree</td></tr>
 <tr><td>duel</td><td>dūe̊l</td><td>duel</td><td>dūe̊l</td><td>n. a prearranged fight with deadly weapons between two people<br>v. fight a duel</td></tr>
 <tr><td>dueling</td><td>dūe̊ling</td><td>duel-ing</td><td>dūe̊l-ing</td><td>n. the act of fighting a duel</td></tr>
 <tr><td>duelist</td><td>dūe̊list</td><td>duel-ist</td><td>dūe̊l-ist</td><td>n. a person who fights duels</td></tr>
 <tr><td>duellist</td><td>dūe̊llist</td><td>duell-ist</td><td>dūe̊ll-ist</td><td>n. a person who fights duels</td></tr>
-<tr><td>duet</td><td>dūet</td><td>duet</td><td>dūet</td><td>n. a musical composition for two performers</td></tr>
 <tr><td>duff</td><td>dûff</td><td>duff</td><td>dûff</td><td>n. a stiff flour pudding steamed or boiled usually containing currants and raisins</td></tr>
 <tr><td>duffer</td><td>dûffe̊r</td><td>duff-er</td><td>dûff-e̊r</td><td>n. an incompetent or clumsy person</td></tr>
-<tr><td>duffle</td><td>dûffle</td><td>duff-le</td><td>dûff-le</td><td>n. a coarse heavy woolen fabric<br>n. a large cylindrical bag of heavy cloth</td></tr>
 <tr><td>duffel</td><td>dûffe̊l</td><td>duffel</td><td>dûffe̊l</td><td>n. a coarse heavy woolen fabric<br>n. a bag made of this fabric</td></tr>
+<tr><td>duffle</td><td>dûffle</td><td>duff-le</td><td>dûff-le</td><td>n. a coarse heavy woolen fabric<br>n. a large cylindrical bag of heavy cloth</td></tr>
 <tr><td>dug</td><td>dûg</td><td>dug</td><td>dûg</td><td>n. an udder or breast or teat</td></tr>
 <tr><td>duh</td><td>dû𝕙</td><td>duh</td><td>dû𝕙</td><td></td></tr>
-<tr><td>duiker</td><td>dūike̊r</td><td>duiker</td><td>dūike̊r</td><td>n. a small African antelope</td></tr>
+<tr><td>duiker</td><td>dūike̊r</td><td>duik-er</td><td>dūik-e̊r</td><td>n. a small African antelope</td></tr>
 <tr><td>conduit</td><td>condūit</td><td>con-duit</td><td>con-dūit</td><td>n. a passage through which water or electric wires can pass</td></tr>
 <tr><td>duke</td><td>dūke</td><td>duke</td><td>dūke</td><td>n. a nobleman of the highest rank</td></tr>
+<tr><td>ducal</td><td>dūcål</td><td>duc-al</td><td>dūc-ål</td><td>a. of or belonging to or suitable for a duke</td></tr>
+<tr><td>ducat</td><td>dûcåt</td><td>duc-at</td><td>dûc-åt</td><td>n. formerly a gold coin of various European countries</td></tr>
 <tr><td>dukedom</td><td>dūk𝕖do̊m</td><td>duke-dom</td><td>dūk𝕖-do̊m</td><td>n. the dignity or rank or position of a duke</td></tr>
+<tr><td>duchess</td><td>dûchess</td><td>duch-ess</td><td>dûch-ess</td><td>n. the wife of a duke or a woman holding ducal title in her own right</td></tr>
+<tr><td>duchesse</td><td>dùċhesse</td><td>duch-esse</td><td>dùċh-esse</td><td>n. a type of chaise longue</td></tr>
+<tr><td>duchy</td><td>dûchẏ</td><td>duch-y</td><td>dûch-ẏ</td><td>n. the domain controlled by a duke or duchess</td></tr>
 <tr><td>archduke</td><td>àrchdūke</td><td>arch-duke</td><td>àrch-dūke</td><td>n. a sovereign prince of the former ruling house of Austria</td></tr>
-<tr><td>duly</td><td>dūlẏ</td><td>du-ly</td><td>dū-lẏ</td><td>adv. at the proper time; as expected</td></tr>
-<tr><td>undulate</td><td>ûndūlāte</td><td>un-dul-ate</td><td>ûn-dūl-āte</td><td>v. increase and decrease in volume or pitch, as if in waves<br>a. having a wavy margin and rippled surface</td></tr>
-<tr><td>unduly</td><td>ûndūlẏ</td><td>un-dul-y</td><td>ûn-dūl-ẏ</td><td>adv. to an excessive or unwarranted degree</td></tr>
-<tr><td>undulating</td><td>ûndūlāting</td><td>un-dul-at-ing</td><td>ûn-dūl-āt-ing</td><td>a. having a wavy form or outline</td></tr>
-<tr><td>undulation</td><td>ûndūlātio̊n</td><td>un-dul-at-ion</td><td>ûn-dūl-āt-io̊n</td><td>n. wavelike motion; a gentle rising and falling in the manner of waves</td></tr>
-<tr><td>dulcet</td><td>dûlcėt</td><td>dulcet</td><td>dûlcėt</td><td>a. sweet and pleasant to hear</td></tr>
-<tr><td>dulcify</td><td>dûlcifȳ</td><td>dulc-if-y</td><td>dûlc-if-ȳ</td><td>vt. to make sweet or gentle</td></tr>
-<tr><td>dulcimer</td><td>dûlcime̊r</td><td>dulcim-er</td><td>dûlcim-e̊r</td><td>n. a stringed instrument played with light hammers</td></tr>
+<tr><td>dulcet</td><td>dûlcėt</td><td>dulc-et</td><td>dûlc-ėt</td><td>a. sweet and pleasant to hear</td></tr>
+<tr><td>dulcify</td><td>dûlcifȳ</td><td>dulc-ify</td><td>dûlc-ifȳ</td><td>vt. to make sweet or gentle</td></tr>
+<tr><td>dulcimer</td><td>dûlcime̊r</td><td>dulc-i-mer</td><td>dûlc-i-me̊r</td><td>n. a stringed instrument played with light hammers</td></tr>
 <tr><td>indulge</td><td>indûlge</td><td>in-dulge</td><td>in-dûlge</td><td>v. to allow oneself to enjoy something<br>v. to give in to a desire</td></tr>
 <tr><td>indulgence</td><td>indûlge̊nce</td><td>in-dulg-ence</td><td>in-dûlg-e̊nce</td><td>n. inability to resist gratification of desires; the act of indulging</td></tr>
 <tr><td>indulgent</td><td>indûlge̊nt</td><td>in-dulg-ent</td><td>in-dûlg-e̊nt</td><td>a. characterized by or given to yielding to the wishes of someone<br>a. tolerant or lenient</td></tr>
 <tr><td>indulgently</td><td>indûlge̊ntlẏ</td><td>in-dulg-ent-ly</td><td>in-dûlg-e̊nt-lẏ</td><td>adv. in an indulgent manner</td></tr>
 <tr><td>overindulge</td><td>ōve̊rindûlge</td><td>over-in-dulge</td><td>ōve̊r-in-dûlge</td><td>v. indulge to excess</td></tr>
-<tr><td>overindulgence</td><td>ōve̊rindûlge̊nce</td><td>over-in-dulge-nce</td><td>ōve̊r-in-dûlge̊-nce</td><td>n. excessive indulgence</td></tr>
+<tr><td>overindulgence</td><td>ōve̊rindûlge̊nce</td><td>over-in-dulg-ence</td><td>ōve̊r-in-dûlg-e̊nce</td><td>n. excessive indulgence</td></tr>
 <tr><td>dull</td><td>dûll</td><td>dull</td><td>dûll</td><td>a. not interesting or exciting<br>a. not sharp or pointed<br>v. to make or become less sharp</td></tr>
 <tr><td>dullard</td><td>dûllàrd</td><td>dull-ard</td><td>dûll-àrd</td><td>n. a person who is not very bright</td></tr>
 <tr><td>dulled</td><td>dûll𝕖d</td><td>dull-ed</td><td>dûll-𝕖d</td><td>a. having lost interest because of overexposure<br>a. deprived of color</td></tr>
 <tr><td>duller</td><td>dûlle̊r</td><td>dull-er</td><td>dûll-e̊r</td><td></td></tr>
 <tr><td>dullest</td><td>dûllėst</td><td>dull-est</td><td>dûll-ėst</td><td></td></tr>
+<tr><td>dully</td><td>dûllẏ</td><td>dul-ly</td><td>dûl-lẏ</td><td>adv. without liveliness</td></tr>
 <tr><td>dullness</td><td>dûllnėss</td><td>dull-ness</td><td>dûll-nėss</td><td>n. the quality of being slow to understand<br>n. the quality of lacking interestingness</td></tr>
 <tr><td>dullsville</td><td>dûllṡville</td><td>dull-sville</td><td>dûll-ṡville</td><td>n. extreme dullness or boredom</td></tr>
-<tr><td>dully</td><td>dûllẏ</td><td>dull-y</td><td>dûll-ẏ</td><td>adv. without liveliness</td></tr>
 <tr><td>dumb</td><td>dûm𝕓</td><td>dumb</td><td>dûm𝕓</td><td>a. unable to speak<br>a. (informal) stupid or foolish</td></tr>
 <tr><td>dumbass</td><td>dûm𝕓ass</td><td>dumb-ass</td><td>dûm𝕓-ass</td><td>n. a stupid person</td></tr>
 <tr><td>dumbbell</td><td>dûmbbell</td><td>dumb-bell</td><td>dûmb-bell</td><td>n. an exercising weight with two spheres connected by a short bar; a foolish person</td></tr>
@@ -1875,32 +1844,28 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>antidumping</td><td>antidûmping</td><td>anti-dump-ing</td><td>anti-dûmp-ing</td><td>a. relating to the prevention of goods being sold below cost</td></tr>
 <tr><td>dun</td><td>dûn</td><td>dun</td><td>dûn</td><td>n. horse of a dull brownish grey color<br>n. a color or pigment varying around a light grey-brown color<br>v. persistently ask for overdue payment</td></tr>
 <tr><td>dunce</td><td>dûnce</td><td>dunce</td><td>dûnce</td><td>n. a stupid person</td></tr>
-<tr><td>redundant</td><td>rėdûndånt</td><td>re-dund-ant</td><td>rė-dûnd-ånt</td><td>a. more than is needed or required</td></tr>
-<tr><td>redundantly</td><td>rėdûndåntlẏ</td><td>re-dund-ant-ly</td><td>rė-dûnd-ånt-lẏ</td><td>adv. in a redundant manner</td></tr>
-<tr><td>redundancy</td><td>rėdûndåncẏ</td><td>re-dund-anc-y</td><td>rė-dûnd-ånc-ẏ</td><td>n. the attribute of being superfluous and unneeded<br>n. repetition of an act needlessly</td></tr>
 <tr><td>dune</td><td>dūne</td><td>dune</td><td>dūne</td><td>n. a ridge of sand created by the wind</td></tr>
 <tr><td>dung</td><td>dûng</td><td>dung</td><td>dûng</td><td>n. animal excrement used as fertilizer<br>vt. to fertilize with dung</td></tr>
 <tr><td>dungeon</td><td>dûng𝕖o̊n</td><td>dung-eon</td><td>dûng-𝕖o̊n</td><td>n. a dark cell (usually underground) where prisoners can be confined</td></tr>
 <tr><td>dungeons</td><td>dûng𝕖o̊nṡ</td><td>dung-eon-s</td><td>dûng-𝕖o̊n-ṡ</td><td></td></tr>
 <tr><td>dungaree</td><td>dûngårēe</td><td>dungaree</td><td>dûngårēe</td><td>n. a coarse durable twill-weave cotton fabric</td></tr>
-<tr><td>dungarees</td><td>dûngårēeṡ</td><td>dungarees</td><td>dûngårēeṡ</td><td>n. heavy cotton work clothes; overalls</td></tr>
+<tr><td>dungarees</td><td>dûngårēeṡ</td><td>dungaree-s</td><td>dûngårēe-ṡ</td><td>n. heavy cotton work clothes; overalls</td></tr>
 <tr><td>dunk</td><td>dûnk</td><td>dunk</td><td>dûnk</td><td>v. to dip something briefly into a liquid<br>v. to throw the ball down through the basket in basketball</td></tr>
 <tr><td>dunked</td><td>dûnk𝕖ḋ</td><td>dunk-ed</td><td>dûnk-𝕖ḋ</td><td></td></tr>
 <tr><td>dunker</td><td>dûnke̊r</td><td>dunk-er</td><td>dûnk-e̊r</td><td>n. an eater who dips food into a liquid before eating it</td></tr>
 <tr><td>dunking</td><td>dûnking</td><td>dunk-ing</td><td>dûnk-ing</td><td>v. immerse briefly into a liquid<br>v. make a dunk shot in basketball</td></tr>
 <tr><td>dunks</td><td>dûnks</td><td>dunk-s</td><td>dûnk-s</td><td></td></tr>
-<tr><td>duo</td><td>dūō</td><td>duo</td><td>dūō</td><td>n. a pair of people working or performing together</td></tr>
-<tr><td>duodenum</td><td>dūo̊dēnům</td><td>duodenum</td><td>dūo̊dēnům</td><td>n. the part of the small intestine between the stomach and the jejunum</td></tr>
-<tr><td>duodenal</td><td>dūo̊dēnål</td><td>duoden-al</td><td>dūo̊dēn-ål</td><td>a. in or relating to the duodenum</td></tr>
-<tr><td>duomo</td><td>dūōmō</td><td>duomo</td><td>dūōmō</td><td>n. the principal Christian church building of a bishop&#x27;s diocese</td></tr>
+<tr><td>duodenal</td><td>dūo̊dēnål</td><td>du-o-den-al</td><td>dū-o̊-dēn-ål</td><td>a. in or relating to the duodenum</td></tr>
+<tr><td>duodenum</td><td>dūo̊dēnům</td><td>du-o-den-um</td><td>dū-o̊-dēn-ům</td><td>n. the part of the small intestine between the stomach and the jejunum</td></tr>
+<tr><td>duomo</td><td>dūōmō</td><td>duom-o</td><td>dūōm-ō</td><td>n. the principal Christian church building of a bishop&#x27;s diocese</td></tr>
 <tr><td>dupe</td><td>dūpe</td><td>dupe</td><td>dūpe</td><td>n a person who is tricked or swindled<br>v fool or hoax</td></tr>
 <tr><td>duped</td><td>dūp𝕖ḋ</td><td>dup-ed</td><td>dūp-𝕖ḋ</td><td>v. fool or hoax</td></tr>
-<tr><td>duplex</td><td>dūplex</td><td>duplex</td><td>dūplex</td><td>a. having two parts; allowing two-way communication</td></tr>
-<tr><td>duplexer</td><td>dūplexe̊r</td><td>duplex-er</td><td>dūplex-e̊r</td><td>n. a device that allows communication in opposite directions simultaneously</td></tr>
+<tr><td>dura</td><td>dūrå</td><td>dur-a</td><td>dūr-å</td><td>n. the outermost (and toughest) of the 3 meninges</td></tr>
 <tr><td>durable</td><td>dūråble</td><td>dur-able</td><td>dūr-åble</td><td>a. capable of withstanding wear and decay</td></tr>
 <tr><td>dural</td><td>dūrål</td><td>dur-al</td><td>dūr-ål</td><td>a. of or relating to the dura mater</td></tr>
 <tr><td>duress</td><td>dūress</td><td>dur-ess</td><td>dūr-ess</td><td>n. compulsory force or threat</td></tr>
 <tr><td>during</td><td>dūring</td><td>dur-ing</td><td>dūr-ing</td><td>prep. throughout the course or duration of</td></tr>
+<tr><td>duro</td><td>dūrō</td><td>dur-o</td><td>dūr-ō</td><td>n. the basic monetary unit of Bosnia and Herzegovina</td></tr>
 <tr><td>durum</td><td>dūrům</td><td>dur-um</td><td>dūr-ům</td><td>n. wheat with hard dark-colored kernels high in gluten and used for bread and pasta</td></tr>
 <tr><td>durability</td><td>dūråbilitẏ</td><td>dur-abil-ity</td><td>dūr-åbil-itẏ</td><td>n. the ability to withstand wear or damage</td></tr>
 <tr><td>duration</td><td>dūrātio̊n</td><td>dur-at-ion</td><td>dūr-āt-io̊n</td><td>n. the time during which something continues</td></tr>
@@ -1911,22 +1876,20 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>endurance</td><td>ėndūrånce</td><td>en-dur-ance</td><td>ėn-dūr-ånce</td><td>n. the power to withstand hardship or stress</td></tr>
 <tr><td>epidural</td><td>epidūrål</td><td>epi-dur-al</td><td>epi-dūr-ål</td><td>a. on or outside the dura mater</td></tr>
 <tr><td>enduring</td><td>endūring</td><td>en-dur-ing</td><td>en-dūr-ing</td><td>a. lasting over a period of time; durable</td></tr>
+<tr><td>enduro</td><td>endūrō</td><td>en-dur-o</td><td>en-dūr-ō</td><td>n. a long-distance endurance race, especially for motor vehicles</td></tr>
 <tr><td>enduringly</td><td>endūringlẏ</td><td>en-dur-ing-ly</td><td>en-dūr-ing-lẏ</td><td>adv. in an enduring manner</td></tr>
 <tr><td>indurate</td><td>indūrāte</td><td>in-dur-ate</td><td>in-dūr-āte</td><td>vt. to make hard; to accustom to hardship</td></tr>
 <tr><td>induration</td><td>indūrātio̊n</td><td>in-dur-at-ion</td><td>in-dūr-āt-io̊n</td><td>n. any pathological hardening or thickening of tissue</td></tr>
 <tr><td>obduracy</td><td>obdūråcẏ</td><td>ob-dur-acy</td><td>ob-dūr-åcẏ</td><td>n. resoluteness by virtue of being unyielding and inflexible</td></tr>
 <tr><td>obdurate</td><td>obdūråte</td><td>ob-dur-ate</td><td>ob-dūr-åte</td><td>a. stubbornly persistent in wrongdoing; showing unfeeling resistance</td></tr>
 <tr><td>subdural</td><td>sûbdūrål</td><td>sub-dur-al</td><td>sûb-dūr-ål</td><td>a. below the dura mater but above the arachnoid membrane of the meninges</td></tr>
-<tr><td>dura</td><td>dūrå</td><td>dura</td><td>dūrå</td><td>n. the outermost (and toughest) of the 3 meninges</td></tr>
-<tr><td>durbar</td><td>důrbàr</td><td>durbar</td><td>důrbàr</td><td>n. the room in an Indian palace where audiences and receptions occur</td></tr>
-<tr><td>durian</td><td>dūriån</td><td>durian</td><td>dūriån</td><td>n. a tropical fruit with a strong odor and custard-like flesh</td></tr>
-<tr><td>duro</td><td>dūrō</td><td>duro</td><td>dūrō</td><td>n. the basic monetary unit of Bosnia and Herzegovina</td></tr>
-<tr><td>Indus</td><td>Indûs</td><td>In-dus</td><td>In-dûs</td><td>n. a major river in South Asia</td></tr>
+<tr><td>unendurable</td><td>ûnėndūråble</td><td>un-en-dur-able</td><td>ûn-ėn-dūr-åble</td><td>a. incapable of being put up with</td></tr>
+<tr><td>durbar</td><td>důrbàr</td><td>dur-bar</td><td>důr-bàr</td><td>n. the room in an Indian palace where audiences and receptions occur</td></tr>
+<tr><td>durian</td><td>dūriån</td><td>duri-an</td><td>dūri-ån</td><td>n. a tropical fruit with a strong odor and custard-like flesh</td></tr>
 <tr><td>dusk</td><td>dûsk</td><td>dusk</td><td>dûsk</td><td>n. the darker part of twilight</td></tr>
 <tr><td>dusky</td><td>dûskẏ</td><td>dusk-y</td><td>dûsk-ẏ</td><td>a. lighted by or as if by twilight</td></tr>
 <tr><td>dust</td><td>dûst</td><td>dust</td><td>dûst</td><td>n. fine dry powder consisting of tiny particles<br>v. remove dust from</td></tr>
 <tr><td>dustbin</td><td>dûstbin</td><td>dust-bin</td><td>dûst-bin</td><td>n. a bin that holds rubbish until it is collected</td></tr>
-<tr><td>dustbuster</td><td>dûstbûste̊r</td><td>dust-buster</td><td>dûst-bûste̊r</td><td>n. (trademark) a small handheld vacuum cleaner</td></tr>
 <tr><td>dustcart</td><td>dûstcàrt</td><td>dust-cart</td><td>dûst-càrt</td><td>n. a vehicle used for collecting household waste</td></tr>
 <tr><td>duster</td><td>dûste̊r</td><td>dust-er</td><td>dûst-e̊r</td><td>n. a loose coverall reaching down to the ankles<br>n. a cloth for removing dust</td></tr>
 <tr><td>dusting</td><td>dûsting</td><td>dust-ing</td><td>dûst-ing</td><td>n. the act of removing dust</td></tr>
@@ -1934,6 +1897,7 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dustpan</td><td>dûstpan</td><td>dust-pan</td><td>dûst-pan</td><td>n. a short-handled receptacle into which dust can be swept</td></tr>
 <tr><td>dusts</td><td>dûsts</td><td>dust-s</td><td>dûst-s</td><td></td></tr>
 <tr><td>dusty</td><td>dûstẏ</td><td>dust-y</td><td>dûst-ẏ</td><td>a. covered with a layer of dust</td></tr>
+<tr><td>dustbuster</td><td>dûstbûste̊r</td><td>dust-bust-er</td><td>dûst-bûst-e̊r</td><td>n. (trademark) a small handheld vacuum cleaner</td></tr>
 <tr><td>industrial</td><td>indûstriål</td><td>in-dustr-ial</td><td>in-dûstr-iål</td><td>a. relating to or resulting from industry<br>a. having highly developed industries</td></tr>
 <tr><td>industries</td><td>indûstri𝕖ṡ</td><td>in-dustr-ies</td><td>in-dûstr-i𝕖ṡ</td><td></td></tr>
 <tr><td>industrious</td><td>indûstrio̊us</td><td>in-dustr-ious</td><td>in-dûstr-io̊us</td><td>a. characterized by hard work and perseverance</td></tr>
@@ -1942,22 +1906,23 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>industrialism</td><td>indûstriåliṡm</td><td>in-dustr-ial-ism</td><td>in-dûstr-iål-iṡm</td><td>n. an economic system built on large industries</td></tr>
 <tr><td>industrialist</td><td>indûstriålist</td><td>in-dustr-ial-ist</td><td>in-dûstr-iål-ist</td><td>n. a person who owns or manages an industrial enterprise</td></tr>
 <tr><td>industrialize</td><td>indûstriålīze</td><td>in-dustr-ial-ize</td><td>in-dûstr-iål-īze</td><td>v. to organize the production of something into an industry; to develop industry</td></tr>
-<tr><td>industrializing</td><td>indûstriålīzing</td><td>in-dustr-ial-izing</td><td>in-dûstr-iål-īzing</td><td>v. organize the production of something into an industry<br>v. develop industry; become industrial</td></tr>
 <tr><td>industrially</td><td>indûstriållẏ</td><td>in-dustr-ial-ly</td><td>in-dûstr-iål-lẏ</td><td>adv. by industrial means</td></tr>
 <tr><td>industriously</td><td>indûstrio̊uslẏ</td><td>in-dustr-ious-ly</td><td>in-dûstr-io̊us-lẏ</td><td>adv. in an industrious manner</td></tr>
 <tr><td>industriousness</td><td>indûstrio̊usnėss</td><td>in-dustr-ious-ness</td><td>in-dûstr-io̊us-nėss</td><td>n persevering determination to perform a task</td></tr>
 <tr><td>industrialized</td><td>indûstriålīz𝕖d</td><td>in-dustr-ial-iz-ed</td><td>in-dûstr-iål-īz-𝕖d</td><td>a. made industrial; converted to industrialism</td></tr>
+<tr><td>industrializing</td><td>indûstriålīzing</td><td>in-dustr-ial-iz-ing</td><td>in-dûstr-iål-īz-ing</td><td>v. organize the production of something into an industry<br>v. develop industry; become industrial</td></tr>
 <tr><td>industrialisation</td><td>indûstriålīṡātio̊n</td><td>in-dustr-ial-is-at-ion</td><td>in-dûstr-iål-īṡ-āt-io̊n</td><td>n. the development of industry on a large scale</td></tr>
 <tr><td>industrialization</td><td>indûstriålīzātio̊n</td><td>in-dustr-ial-iz-at-ion</td><td>in-dûstr-iål-īz-āt-io̊n</td><td>n. the development of industry on an extensive scale</td></tr>
 <tr><td>deindustrialization</td><td>dēindûstriålīzātio̊n</td><td>de-in-dustr-ial-iz-at-ion</td><td>dē-in-dûstr-iål-īz-āt-io̊n</td><td>n. social and economic change caused by the removal or reduction of industrial capacity</td></tr>
-<tr><td>preindustrial</td><td>prēindûstriål</td><td>pre-in-dustr-i-al</td><td>prē-in-dûstr-i-ål</td><td>a. before the Industrial Revolution</td></tr>
+<tr><td>preindustrial</td><td>prēindûstriål</td><td>pre-in-dustr-ial</td><td>prē-in-dûstr-iål</td><td>a. before the Industrial Revolution</td></tr>
 <tr><td>dutch</td><td>dûtch</td><td>dutch</td><td>dûtch</td><td>a. of or relating to the Netherlands or its people<br>n. the people or language of the Netherlands</td></tr>
+<tr><td>dutchman</td><td>dûtchmån</td><td>dutch-man</td><td>dûtch-mån</td><td>n. a native or inhabitant of the Netherlands</td></tr>
 <tr><td>duties</td><td>dūti𝕖ṡ</td><td>dut-ies</td><td>dūt-i𝕖ṡ</td><td></td></tr>
 <tr><td>duty</td><td>dūtẏ</td><td>dut-y</td><td>dūt-ẏ</td><td>n. a moral or legal obligation; a responsibility<br>n. a tax on imports or exports</td></tr>
 <tr><td>dutiful</td><td>dūtifůl</td><td>dut-i-ful</td><td>dūt-i-fůl</td><td>a. willingly obedient out of a sense of duty and respect</td></tr>
 <tr><td>duty-free</td><td></td><td>dut-y-free</td><td></td><td>a. exempt from tax</td></tr>
 <tr><td>dutifully</td><td>dūtifůllẏ</td><td>dut-i-ful-ly</td><td>dūt-i-fůl-lẏ</td><td>adv. out of a sense of duty; in a dutiful manner</td></tr>
-<tr><td>duvet</td><td>dūvè𝕥</td><td>duvet</td><td>dūvè𝕥</td><td>n. a soft quilt usually filled with the down of the eider</td></tr>
+<tr><td>duvet</td><td>dūvè𝕥</td><td>duv-et</td><td>dūv-è𝕥</td><td>n. a soft quilt usually filled with the down of the eider</td></tr>
 <tr><td>DVD</td><td>DVD</td><td>DVD</td><td>DVD</td><td>n. digital video disc; a type of optical disc</td></tr>
 <tr><td>DVDs</td><td>DVDṡ</td><td>DVD-s</td><td>DVD-ṡ</td><td></td></tr>
 <tr><td>dwarf</td><td>dwãrf</td><td>dwarf</td><td>dwãrf</td><td>n. a person who is markedly small<br>v. to make something seem small by comparison</td></tr>
@@ -1971,10 +1936,10 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>indwell</td><td>indwell</td><td>in-dwell</td><td>in-dwell</td><td>v. to exist as an inner activating spirit, force, or principle</td></tr>
 <tr><td>indwelling</td><td>indwelling</td><td>in-dwell-ing</td><td>in-dwell-ing</td><td>a. existing or residing as an inner activating spirit or force</td></tr>
 <tr><td>dwindle</td><td>dwindle</td><td>dwind-le</td><td>dwind-le</td><td>v. to become gradually smaller or less</td></tr>
-<tr><td>dwindling</td><td>dwindling</td><td>dwind-ling</td><td>dwind-ling</td><td>a. gradually decreasing</td></tr>
+<tr><td>dwindling</td><td>dwindling</td><td>dwind-l-ing</td><td>dwind-l-ing</td><td>a. gradually decreasing</td></tr>
 <tr><td>dy</td><td>dȳ</td><td>dy</td><td>dȳ</td><td>n. dysprosium, a chemical element</td></tr>
+<tr><td>dyad</td><td>dȳad</td><td>dy-ad</td><td>dȳ-ad</td><td>n. two items of the same kind</td></tr>
 <tr><td>dyadic</td><td>dȳadic</td><td>dy-ad-ic</td><td>dȳ-ad-ic</td><td>a. of or relating to a dyad or based on two</td></tr>
-<tr><td>dyad</td><td>dȳad</td><td>dyad</td><td>dȳad</td><td>n. two items of the same kind</td></tr>
 <tr><td>dybbuk</td><td>dẏbbûk</td><td>dybbuk</td><td>dẏbbûk</td><td>n. (Jewish folklore) a demon that enters and controls a living person&#x27;s body</td></tr>
 <tr><td>dye</td><td>dȳe</td><td>dye</td><td>dȳe</td><td>n. a substance used to color materials<br>vt. to color with dye</td></tr>
 <tr><td>dyed</td><td>dȳ𝕖d</td><td>dy-ed</td><td>dȳ-𝕖d</td><td>a. artificially colored; not natural</td></tr>
@@ -1983,30 +1948,33 @@ hreflang_langs: [en, zh, es, fr, de, vi, ru, ja, ko, ar]
 <tr><td>dyestuff</td><td>dȳ𝕖stûff</td><td>dye-stuff</td><td>dȳ𝕖-stûff</td><td>n. a substance used to color materials</td></tr>
 <tr><td>undyed</td><td>ûndȳ𝕖d</td><td>un-dy-ed</td><td>ûn-dȳ-𝕖d</td><td>a. not artificially colored or bleached</td></tr>
 <tr><td>dyke</td><td>dȳke</td><td>dyke</td><td>dȳke</td><td>n. a wall or embankment built to prevent flooding<br>v. to enclose or protect with a dike</td></tr>
-<tr><td>neodymium</td><td>nēōdẏmiům</td><td>neo-dymium</td><td>nēō-dẏmiům</td><td>n. a metallic element of the rare earth group</td></tr>
+<tr><td>neodymium</td><td>nēōdẏmiům</td><td>neo-dym-ium</td><td>nēō-dẏm-iům</td><td>n. a metallic element of the rare earth group</td></tr>
 <tr><td>dynast</td><td>dẏnast</td><td>dyn-ast</td><td>dẏn-ast</td><td>n. a hereditary ruler</td></tr>
-<tr><td>dynamism</td><td>dȳnåmiṡm</td><td>dynam-ism</td><td>dȳnåm-iṡm</td><td>n. the activeness of an energetic personality</td></tr>
-<tr><td>dynamite</td><td>dȳnåmīte</td><td>dynam-ite</td><td>dȳnåm-īte</td><td>n. a powerful explosive<br>v. blow up with dynamite</td></tr>
-<tr><td>dynastic</td><td>dẏnastic</td><td>dynast-ic</td><td>dẏnast-ic</td><td>a. of or relating to a dynasty</td></tr>
-<tr><td>dynasty</td><td>dẏnåstẏ</td><td>dynast-y</td><td>dẏnåst-ẏ</td><td>n. a line of rulers from the same family</td></tr>
+<tr><td>dyno</td><td>dȳnō</td><td>dyn-o</td><td>dȳn-ō</td><td>n. short for dynamometer; a device for measuring force or power</td></tr>
 <tr><td>dynamic</td><td>dȳnamic</td><td>dyn-am-ic</td><td>dȳn-am-ic</td><td>a. characterized by constant change or activity<br>a. relating to forces that produce movement</td></tr>
+<tr><td>dynamism</td><td>dȳnåmiṡm</td><td>dyn-am-ism</td><td>dȳn-åm-iṡm</td><td>n. the activeness of an energetic personality</td></tr>
+<tr><td>dynamite</td><td>dȳnåmīte</td><td>dyn-am-ite</td><td>dȳn-åm-īte</td><td>n. a powerful explosive<br>v. blow up with dynamite</td></tr>
+<tr><td>dynastic</td><td>dẏnastic</td><td>dyn-ast-ic</td><td>dẏn-ast-ic</td><td>a. of or relating to a dynasty</td></tr>
 <tr><td>dynamo</td><td>dȳnåmō</td><td>dyn-am-o</td><td>dȳn-åm-ō</td><td>n. a generator producing current by rotating a coil between electromagnet poles</td></tr>
-<tr><td>dynamites</td><td>dȳnåmīt𝕖s</td><td>dynam-ite-s</td><td>dȳnåm-īt𝕖-s</td><td></td></tr>
+<tr><td>dynasty</td><td>dẏnåstẏ</td><td>dyn-ast-y</td><td>dẏn-åst-ẏ</td><td>n. a line of rulers from the same family</td></tr>
 <tr><td>dynamical</td><td>dȳnamicål</td><td>dyn-am-ic-al</td><td>dȳn-am-ic-ål</td><td>a. characterized by action or forcefulness</td></tr>
 <tr><td>dynamics</td><td>dȳnamics</td><td>dyn-am-ic-s</td><td>dȳn-am-ic-s</td><td>n. the branch of mechanics concerned with forces that cause motion<br>n. the forces that stimulate change or growth</td></tr>
+<tr><td>dynamites</td><td>dȳnåmīt𝕖s</td><td>dyn-am-ite-s</td><td>dȳn-åm-īt𝕖-s</td><td></td></tr>
 <tr><td>dynamometer</td><td>dȳnåmomėte̊r</td><td>dyn-am-o-met-er</td><td>dȳn-åm-o-mėt-e̊r</td><td>n. measuring instrument designed to measure power</td></tr>
 <tr><td>dynamically</td><td>dȳnamicållẏ</td><td>dyn-am-ic-al-ly</td><td>dȳn-am-ic-ål-lẏ</td><td>adv. in a forceful dynamic manner</td></tr>
 <tr><td>adynamic</td><td>ådȳnamic</td><td>a-dyn-am-ic</td><td>å-dȳn-am-ic</td><td>a. lacking physical or moral strength; weak</td></tr>
 <tr><td>biodynamic</td><td>bīōdȳnamic</td><td>bio-dyn-am-ic</td><td>bīō-dȳn-am-ic</td><td>a. relating to biodynamics, especially a system of organic farming</td></tr>
 <tr><td>biodynamics</td><td>bīōdȳnamics</td><td>bio-dyn-am-ic-s</td><td>bīō-dȳn-am-ic-s</td><td>n. the study of the effects of dynamic processes on living organisms</td></tr>
-<tr><td>electrodynamic</td><td>ėlectrōdȳnamic</td><td>electro-dyn-am-ic</td><td>ėlectrō-dȳn-am-ic</td><td>a. of or relating to electrodynamics</td></tr>
-<tr><td>electrodynamics</td><td>ėlectrōdȳnamics</td><td>electro-dyn-am-ic-s</td><td>ėlectrō-dȳn-am-ic-s</td><td>n. the physics of electric currents and their associated magnetic fields</td></tr>
-<tr><td>psychodynamic</td><td>𝕡sȳc𝕙ōdȳnamic</td><td>psycho-dyn-am-ic</td><td>𝕡sȳc𝕙ō-dȳn-am-ic</td><td>a. relating to the interaction of various psychological forces</td></tr>
-<tr><td>psychodynamics</td><td>𝕡sȳc𝕙ōdȳnamics</td><td>psycho-dyn-am-ics</td><td>𝕡sȳc𝕙ō-dȳn-am-ics</td><td>n. the interrelation of conscious and unconscious processes determining personality</td></tr>
+<tr><td>aerodynamic</td><td>āerōdȳnamic</td><td>aer-o-dyn-am-ic</td><td>āer-ō-dȳn-am-ic</td><td>a. of or relating to aerodynamics</td></tr>
+<tr><td>aerodynamics</td><td>āerōdȳnamics</td><td>aer-o-dyn-am-ic-s</td><td>āer-ō-dȳn-am-ic-s</td><td>n. the branch of mechanics dealing with the motion of air and its effects on bodies</td></tr>
 <tr><td>aerodynamically</td><td>āerōdȳnamicållẏ</td><td>aer-o-dyn-am-ic-al-ly</td><td>āer-ō-dȳn-am-ic-ål-lẏ</td><td>adv. in a manner related to aerodynamics</td></tr>
-<tr><td>chromodynamics</td><td>c𝕙rōmo̊dȳnamics</td><td>chrom-o-dyn-am-ics</td><td>c𝕙rōm-o̊-dȳn-am-ics</td><td>n. the branch of quantum physics that studies the interactions of quarks</td></tr>
-<tr><td>dyno</td><td>dȳnō</td><td>dyno</td><td>dȳnō</td><td>n. short for dynamometer; a device for measuring force or power</td></tr>
-<tr><td>dysentery</td><td>dẏse̊nte̊rẏ</td><td>dysent-ery</td><td>dẏse̊nt-e̊rẏ</td><td>n. an infection of the intestines marked by severe diarrhea</td></tr>
+<tr><td>chromodynamics</td><td>c𝕙rōmo̊dȳnamics</td><td>chrom-o-dyn-am-ic-s</td><td>c𝕙rōm-o̊-dȳn-am-ic-s</td><td>n. the branch of quantum physics that studies the interactions of quarks</td></tr>
+<tr><td>hydrodynamic</td><td>hȳdro̊dȳnamic</td><td>hydr-o-dyn-am-ic</td><td>hȳdr-o̊-dȳn-am-ic</td><td>a. of or relating to hydrodynamics</td></tr>
+<tr><td>hydrodynamics</td><td>hȳdro̊dȳnamics</td><td>hydr-o-dyn-am-ic-s</td><td>hȳdr-o̊-dȳn-am-ic-s</td><td>n. study of fluids in motion</td></tr>
+<tr><td>psychodynamic</td><td>𝕡sȳc𝕙ōdȳnamic</td><td>psych-o-dyn-am-ic</td><td>𝕡sȳc𝕙-ō-dȳn-am-ic</td><td>a. relating to the interaction of various psychological forces</td></tr>
+<tr><td>psychodynamics</td><td>𝕡sȳc𝕙ōdȳnamics</td><td>psych-o-dyn-am-ic-s</td><td>𝕡sȳc𝕙-ō-dȳn-am-ic-s</td><td>n. the interrelation of conscious and unconscious processes determining personality</td></tr>
+<tr><td>electrodynamic</td><td>ėlectrōdȳnamic</td><td>e-lectr-o-dyn-am-ic</td><td>ė-lectr-ō-dȳn-am-ic</td><td>a. of or relating to electrodynamics</td></tr>
+<tr><td>electrodynamics</td><td>ėlectrōdȳnamics</td><td>e-lectr-o-dyn-am-ic-s</td><td>ė-lectr-ō-dȳn-am-ic-s</td><td>n. the physics of electric currents and their associated magnetic fields</td></tr>
 </tbody>
 </table>
 </div>

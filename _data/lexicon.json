@@ -1,9 +1,9 @@
 {
   "count": 50335,
   "source": "Installed Python lingose / runtime.sqlite",
-  "package_version": "0.4.0",
-  "runtime_sha256": "b9ed7274c5ba7470edeec805043b18c7b4bce9a76312ddaf9ffa355217db6dcd",
-  "data_version": "8ad0d03944f2b8531e1e2143c971fd7f7bc384de6fc18db941d6068289e01462",
+  "package_version": "1.0.0",
+  "runtime_sha256": "6dd0148958ea149cea1a71849a619d78b6c560fbd9fd58c34c79ad87b08d455e",
+  "data_version": "6b8230f818a7f34d0f98552466d45ede2b21696708b5d38904534e29b7e6702e",
   "sort": [
     "root_lemma (casefold; missing: word)",
     "rank (source code; missing last)",
@@ -14,7 +14,7 @@
     "ips": 246,
     "ism": 85,
     "ipsm": 332,
-    "root_lemma": 87,
+    "root_lemma": 85,
     "rank": 85,
     "meaning_en": 4616,
     "meaning_zh": 4596
