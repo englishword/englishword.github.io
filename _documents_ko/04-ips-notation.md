@@ -133,7 +133,7 @@ IPS 표기는 26개의 영문자와 중국어 병음을 알고 있는 초등학�
 >
 > IE: thiēf bėliēve piēce fiēld niēce
 >
-> EU: Eūro̊p queūe
+> EU: Eūro̊pe queūe
 >
 > OA: rōad tōast tōad cōal gōat bōat cōat sōap
 >
@@ -215,6 +215,7 @@ IPS 표기는 26개의 영문자와 중국어 병음을 알고 있는 초등학�
 | au ⟹ aw | [ ãu ] | [ ãw ] | lãw |
 | ei ⟹ ey | [ ēi ] | [ ēy ] | kēy |
 | ei ⟹ ey | [ èi ] | [ èy ] | thèy |
+| ei ⟹ ey | [ ėi ] | [ ėy ] | monkėy |
 | eu ⟹ ew | [ eū ] | [ ew̄ ] | new̄ |
 | ou ⟹ ow | [ ōu ] | [ ōw ] | slōw |
 | ou ⟹ ow | [ òu ] | [ òw ] | còw |
@@ -226,15 +227,17 @@ IPS 표기는 26개의 영문자와 중국어 병음을 알고 있는 초등학�
 >
 > AY: bāy rāy wāy sāy hāy pāy Māy lāy
 >
-> AW: pãw drãw sãw strãw strãwberry̍ lãwn
+> AW: pãw drãw sãw strãw strãwberrẏ lãwn
 >
-> EY: donkēy monkēy jockēy turkēy hockēy kēy trollēy
+> EY: kēy kēyboard kēynote
+>
+> EY: donkėy monkėy jockėy turkėy hockėy trollėy
 >
 > OW: rainbōw pillōw yellōw windōw bōwl rōw hollōw lōw
 >
 > OW: còw tòwel clòwn òwl cròwn bròwn flòwe̊r tòwe̊r
 >
-> OY: oy̍ste̊r boy̍ còwboy̍ soy̍ toy̍
+> OY: oẏste̊r boẏ còwboẏ soẏ toẏ
 
 ## 모음자 + R
 
@@ -379,15 +382,15 @@ IPS 표기는 26개의 영문자와 중국어 병음을 알고 있는 초등학�
 >
 > **음독 연습**
 >
-> CH: bēach lunch chēese bench chůrch chickėn chāir cherry̍
+> CH: bēach lunch chēese bench chůrch chickėn chāir cherrẏ
 >
 > SH: shēep shi̊rt ship fish dish
 >
-> PH: phōtō elėphånt telėphōne trōphy̍ phàrmåcy̍ alphåbėt
+> PH: phōtō elėphånt telėphōne trōphẏ phàrmåcẏ alphåbėt
 >
 > TH: brôṫhe̊r fèaṫhe̊r lèaṫhe̊r fàṫhe̊r môṫhe̊r
 >
-> TH: thumb thrēe bath thi̊rsty̍ thiēf mòuth tēeth
+> TH: thumb thrēe bath thi̊rstẏ thiēf mòuth tēeth
 
 ### 자음 조합
 
@@ -422,7 +425,7 @@ IPS 표기는 26개의 영문자와 중국어 병음을 알고 있는 초등학�
 >
 > PR: prīce prãwn press prince princess prāy
 >
-> FR: frog frost Frīda̍y French frȳ frūit frônt frāme
+> FR: frog frost Frīdāy French frȳ frūit frônt frāme
 >
 > TR: tracto̊r truck trāin trāy trēe trīangle trunk trollėy
 >
