@@ -1,7 +1,8 @@
 ---
 title: IPA&amp;IPS
 layout: ipa-ips
-description: IPA와 IPS 비교
+description: "국제음성기호(IPA)와 Lingose IPS 표기를 비교하여 영어 모음·자음의 발음 규칙을 철자 속에서 바로 익혀보세요."
+meta_title: "IPA 국제음성기호 vs IPS 표기 대조표 — 영어 발음 규칙 한눈에 보기"
 ---
 
 국제 음성 기호(IPA)와 본 방법에서 사용하는 IPS 표기의 비교입니다. IPS 표기는 `[ ]` 로 묶고, IPA는 `/ /` 로 묶습니다. 영단어를 암기하는 열쇠는 이 표를 암기하고 각 단어를 정확하게 발음하는 것입니다.

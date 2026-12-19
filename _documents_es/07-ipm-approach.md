@@ -1,6 +1,7 @@
 ---
 title: "IPM — Pronunciación y Significado Integrados"
 weight: 7
+description: "IPM (Pronunciación y Significado Integrados): explora la conexión interna entre el ritmo fonético y el significado del vocabulario inglés."
 ---
 
 Es innegable que existe una fuerte conexión entre el sonido y el significado. Si uno simplemente escucha, la relación entre sonido y significado es fácil de captar; sin embargo, expresar esa relación por escrito es sumamente difícil.

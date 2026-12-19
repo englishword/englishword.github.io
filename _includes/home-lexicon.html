@@ -1,0 +1,61 @@
+{% assign lex_prefix = '' %}
+{% if lang == 'zh' %}{% assign lex_prefix = '/zh' %}{% endif %}
+<section class="home-lexicon-hub" aria-labelledby="home-lexicon-title">
+  <div class="container">
+    <div class="home-lexicon-header">
+      {% if lang == 'zh' %}
+      <h2 id="home-lexicon-title">探索 50,000+ 英语单词：考试词表与词根家族</h2>
+      <p>每个单词均提供 IPA 音标、IPS 音形标注、ISM 词素拆解、IPSM 综合符号与同根词家族，按考试词表或词根快速进入。</p>
+      {% else %}
+      <h2 id="home-lexicon-title">Explore 50,000+ English Words by Exam List &amp; Root Family</h2>
+      <p>Every entry pairs IPA phonetics, inline IPS pronunciation marks, ISM morpheme breakdown, and full root-lemma word families.</p>
+      {% endif %}
+    </div>
+
+    <div class="home-lexicon-grid">
+      <div class="home-lexicon-card">
+        <h3>{% if lang == 'zh' %}热门考试与分级词表{% else %}Exam &amp; Core Word Lists{% endif %}</h3>
+        <div class="hub-chip-list">
+          <a href="{{ lex_prefix }}/lists/oxford-3000/">Oxford 3000</a>
+          <a href="{{ lex_prefix }}/lists/oxford-5000/">Oxford 5000</a>
+          <a href="{{ lex_prefix }}/lists/ielts/">{% if lang == 'zh' %}雅思 IELTS{% else %}IELTS{% endif %}</a>
+          <a href="{{ lex_prefix }}/lists/toefl/">{% if lang == 'zh' %}托福 TOEFL{% else %}TOEFL{% endif %}</a>
+          <a href="{{ lex_prefix }}/lists/cet4/">{% if lang == 'zh' %}四级 CET-4{% else %}CET-4{% endif %}</a>
+          <a href="{{ lex_prefix }}/lists/cet6/">{% if lang == 'zh' %}六级 CET-6{% else %}CET-6{% endif %}</a>
+          <a href="{{ lex_prefix }}/lists/gre/">GRE</a>
+          <a href="{{ lex_prefix }}/lists/sat/">SAT</a>
+          <a href="{{ lex_prefix }}/lists/gmat/">GMAT</a>
+          <a href="{{ lex_prefix }}/lists/coca-20000/">COCA 20000</a>
+        </div>
+        <p class="hub-more"><a href="{{ lex_prefix }}/lists/">{% if lang == 'zh' %}查看全部 17 个考试与分级词表 →{% else %}Browse all 17 exam &amp; level lists →{% endif %}</a></p>
+      </div>
+
+      <div class="home-lexicon-card">
+        <h3>{% if lang == 'zh' %}高频核心词根家族（5,524 组）{% else %}Popular Root Word Families (5,524){% endif %}</h3>
+        <div class="hub-chip-list">
+          <a href="{{ lex_prefix }}/root/gen/">gen</a>
+          <a href="{{ lex_prefix }}/root/tend/">tend</a>
+          <a href="{{ lex_prefix }}/root/form/">form</a>
+          <a href="{{ lex_prefix }}/root/act/">act</a>
+          <a href="{{ lex_prefix }}/root/log/">log</a>
+          <a href="{{ lex_prefix }}/root/graph/">graph</a>
+          <a href="{{ lex_prefix }}/root/fer/">fer</a>
+          <a href="{{ lex_prefix }}/root/port/">port</a>
+          <a href="{{ lex_prefix }}/root/press/">press</a>
+          <a href="{{ lex_prefix }}/root/ced/">ced</a>
+          <a href="{{ lex_prefix }}/root/stat/">stat</a>
+          <a href="{{ lex_prefix }}/root/vis/">vis</a>
+          <a href="{{ lex_prefix }}/root/duc/">duc</a>
+          <a href="{{ lex_prefix }}/root/vers/">vers</a>
+          <a href="{{ lex_prefix }}/root/man/">man</a>
+          <a href="{{ lex_prefix }}/root/serv/">serv</a>
+        </div>
+        <p class="hub-more">
+          <a href="{{ lex_prefix }}/roots/">{% if lang == 'zh' %}按字母浏览全部词根 →{% else %}Browse all root families A–Z →{% endif %}</a>
+          &nbsp;·&nbsp;
+          <a href="{{ prefix }}/words/">{% if lang == 'zh' %}A–Z 全词库{% else %}A–Z Word Index{% endif %}</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

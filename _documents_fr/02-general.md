@@ -1,6 +1,7 @@
 ---
 title: "Vue d'ensemble"
 weight: 2
+description: "Vue d’ensemble de la Méthode IPSM (Prononciation, Orthographe et Sens Intégrés) pour mémoriser durablement le vocabulaire anglais."
 ---
 
 La **Méthode IPSM** (Méthode de Prononciation, Orthographe et Sens Intégrés) est une méthode pour mémoriser le vocabulaire anglais, qui comprend trois aspects : Prononciation et Orthographe Intégrées (IPS), Orthographe et Sens Intégrés (ISM) et Prononciation et Sens Intégrés (IPM).

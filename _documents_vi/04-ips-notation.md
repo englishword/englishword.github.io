@@ -1,6 +1,7 @@
 ---
 title: "Hướng dẫn tối giản về IPS"
 weight: 4
+description: "Hướng dẫn tối giản cách đọc và áp dụng ký hiệu IPS để nắm vững quy tắc phát âm nguyên âm, phụ âm tiếng Anh."
 ---
 
 **Ký hiệu Âm-Hình (IPS notation)** là một loại ký hiệu ngữ âm điền thẳng (inline): không làm thay đổi chính tả của từ, mà thông qua việc đánh dấu các ký hiệu phía trên chữ cái nguyên âm và một số ít chữ cái phụ âm để phân biệt các cách đọc khác nhau của từ; về tính ngắn gọn, nó vượt trội hơn các ký hiệu IPA (IPA symbols) và các ký hiệu đánh vần lại (Respelling symbols).

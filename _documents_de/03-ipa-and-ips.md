@@ -1,6 +1,7 @@
 ---
 title: "IPA und IPS"
 weight: 3
+description: "Vergleich zwischen dem Internationalen Phonetischen Alphabet (IPA) und der Lingose IPS-Notation für englische Aussprache."
 ---
 
 Ende des 19. Jahrhunderts entwickelte die westliche Linguistik, um die Unordnung der damals geltenden phonetischen Transkriptionssysteme zu überwinden, ein phonetisches System: das Internationale Phonetische Alphabet (IPA). Das „Internationale" im IPA bezeichnet die Tatsache, dass es zur Erklärung vieler Sprachen dienen kann; es bedeutet nicht, dass es spezifisch in Bezug auf das Englische „international" sei. Für das alleinige Ziel, Wörter einzuprägen, sind die Mängel der IPA-Methode offensichtlich:

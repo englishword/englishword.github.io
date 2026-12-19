@@ -1,6 +1,7 @@
 ---
 title: "Visión general"
 weight: 2
+description: "Visión general del Método IPSM (Pronunciación, Ortografía y Significado Integrados) para memorizar vocabulario en inglés."
 ---
 
 El **Método IPSM** (Método de Pronunciación, Ortografía y Significado Integrados) es un método para memorizar el vocabulario inglés, que comprende tres aspectos: Pronunciación y Ortografía Integradas (IPS), Ortografía y Significado Integrados (ISM) y Pronunciación y Significado Integrados (IPM).

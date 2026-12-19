@@ -1,6 +1,7 @@
 ---
 title: "Prononciation facile"
 weight: 9
+description: "Guide pratique de prononciation facile des 26 lettres anglaises et combinaisons courantes grâce à la notation IPS."
 ---
 
 Cette section passe en revue la prononciation des mots dans l'ordre des 26 lettres, montrant comment les mots « s'épellent à voix haute » à partir des lettres.

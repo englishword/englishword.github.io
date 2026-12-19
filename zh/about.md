@@ -1,7 +1,8 @@
 ---
 title: 关于
 layout: document
-description: 关于音形意统一记忆法（IPSM Approach）——方法、覆盖范围与背后的数据。
+description: "了解 Lingose 音形意统一记忆法（IPSM Approach）的设计理念、50,335 英语单词与 9,564 词根家族覆盖范围，以及 CC BY 4.0 开放数据许可。"
+meta_title: "关于 Lingose 与音形意统一记忆法（IPSM）— 开源 50,335 词库与 CC BY 4.0 许可"
 ---
 
 ## 关于音形意统一记忆法
@@ -16,7 +17,7 @@ description: 关于音形意统一记忆法（IPSM Approach）——方法、覆
 
 ### 覆盖范围
 
-词库收录 6,099 个英语单词，按词根（root lemma）归为 2,806 个词族。完整方法以 9 章呈现，从 IPS 符号与记法到三种统一方法。
+词库收录 {{ site.data.lexicon.count }} 个英语单词，按词根（root lemma）归为 9,564 个词族。完整方法以 9 章呈现，从 IPS 符号与记法到三种统一方法。
 
 ### 来源与许可
 

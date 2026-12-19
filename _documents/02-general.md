@@ -1,6 +1,7 @@
 ---
 title: "Overview"
 weight: 2
+description: "Overview of the IPSM Approach (Integrated Pronunciation, Spelling and Meaning) explaining how English phonographic encoding differs from logographic scripts."
 ---
 
 **IPSM Approach** (Integrated Pronunciation, Spelling and Meaning Approach) is a method for memorizing English vocabulary, comprising three aspects: Integrated Pronunciation & Spelling (IPS), Integrated Spelling & Meaning (ISM), and Integrated Pronunciation & Meaning (IPM).

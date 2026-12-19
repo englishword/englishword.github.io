@@ -1,7 +1,8 @@
 ---
 title: IPA&amp;IPS
 layout: ipa-ips
-description: IPAとIPSの比較
+description: "国際音声記号（IPA）と Lingose IPS 発音記号を一覧比較。英単語の綴りから直接発音ルールを読み解けます。"
+meta_title: "IPA 国際音声記号と IPS 表記の対照表 — 英語発音ルール一覧"
 ---
 
 国際音声字母(IPA)と本メソッドで用いるIPS表記との比較です。IPS表記は `[ ]` で囲み、IPA は `/ /` で囲みます。英単語を暗記する鍵は、この表を暗記し、各単語を正確に発音することです。

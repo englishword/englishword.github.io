@@ -1,7 +1,8 @@
 ---
 title: IPA&IPS
 layout: ipa-ips
-description: IPA 与 IPS 对照
+description: "完整对比国际音标（IPA）与 Lingose IPS 音形标注符号，直观掌握全部英语元音与辅音的拼读对应关系。"
+meta_title: "IPA 国际音标与 IPS 音形标注对照表 — 英语发音规则速查"
 ---
 
 国际音标(IPA)与本方法所用 IPS 标注法的对照。本书将音素音标置于 `[ ]` 内,国际音标置于 `/ /` 内。记英语单词的关键在于将下表烂熟于心,并读准每一个单词。

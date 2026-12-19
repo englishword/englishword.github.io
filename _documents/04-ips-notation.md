@@ -1,6 +1,7 @@
 ---
 title: "A Minimal IPS Tutorial"
 weight: 4
+description: "A concise, step-by-step tutorial on reading and applying IPS inline phonetic marks to master English vowel and consonant pronunciation patterns."
 ---
 
 **Sound-form annotation (IPS notation)** is a kind of direct inline phonetic notation: without changing the spelling of a word, it distinguishes different readings of a word by marking symbols above the word's vowel letters and a few consonant letters. It is more concise than IPA symbols and other respelling symbols.

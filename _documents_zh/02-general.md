@@ -1,6 +1,7 @@
 ---
 title: 概述
 weight: 2
+description: "音形意统一记忆法（IPSM Approach）总览：对比中英文编码本质差异，阐明 IPS、ISM、IPM 三位一体的英语单词记忆框架。"
 ---
 
 **音形意统一记忆法** **IPSM Approach**（Integrated Pronunciation, Spelling and Meaning Approach）是一种英语单词记忆法，包括三个方面内容：音形统一（IPS），形意统一（ISM），音意统一（IPM）。

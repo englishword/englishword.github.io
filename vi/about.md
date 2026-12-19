@@ -1,7 +1,8 @@
 ---
 title: "Giới thiệu"
 layout: document
-description: "Giới thiệu về IPSM Approach — một phương pháp học từ vựng, phạm vi và dữ liệu nền tảng."
+description: "Tìm hiểu về Lingose và Phương pháp IPSM: hệ thống học từ vựng tiếng Anh mở gồm 50.335 từ và 9.564 họ gốc từ theo giấy phép CC BY 4.0."
+meta_title: "Giới Thiệu Lingose & Phương Pháp IPSM — Kho Từ Vựng Mở 50.335 Từ"
 ---
 
 ## Giới thiệu về IPSM Approach
@@ -16,7 +17,7 @@ Phương pháp dựa trên quan sát: việc ghi nhớ một từ tiếng Anh v�
 
 ### Phạm vi bao phủ
 
-Từ vựng bao gồm 6.099 từ tiếng Anh, được nhóm thành 2.806 họ gốc từ (root lemma). Toàn bộ phương pháp được trình bày trong 9 chương, từ ký hiệu và cách ghi IPS đến ba phương pháp thống nhất.
+Từ vựng bao gồm {{ site.data.lexicon.count }} từ tiếng Anh, được nhóm thành 9.564 họ gốc từ (root lemma). Toàn bộ phương pháp được trình bày trong 9 chương, từ ký hiệu và cách ghi IPS đến ba phương pháp thống nhất.
 
 ### Nguồn và giấy phép
 

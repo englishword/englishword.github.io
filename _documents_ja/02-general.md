@@ -1,6 +1,7 @@
 ---
 title: "概要"
 weight: 2
+description: "IPSMメソッド（音・形・意味の統合記憶法）の概要。表音文字である英語の仕組みと効率的な英単語学習フレームワークを解説。"
 ---
 
 **IPSMメソッド**(Integrated Pronunciation, Spelling and Meaning Approach — 統合的発音・綴り・意味の方法)は、英語の語彙を暗記する方法であり、統合的発音・綴り(IPS)、統合的綴り・意味(ISM)、統合的発音・意味(IPM)の3つの側面を含みます。

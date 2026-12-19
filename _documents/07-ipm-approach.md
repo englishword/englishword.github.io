@@ -1,6 +1,7 @@
 ---
 title: "IPM — Integrated Pronunciation & Meaning"
 weight: 7
+description: "How IPM (Integrated Pronunciation and Meaning) reveals the phonetic rhythm and sound-meaning connections behind English vocabulary."
 ---
 
 Undeniably there is a strong connection between sound and meaning. If one simply listens, the relationship between sound and meaning is easy to grasp; yet to express that relationship in writing is exceedingly difficult.

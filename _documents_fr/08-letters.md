@@ -1,6 +1,7 @@
 ---
 title: "Lettres intégrées"
 weight: 8
+description: "Comprendre les relations entre voyelles et consonnes anglaises ainsi que leurs variations au sein des familles de mots."
 ---
 
 Un mot anglais est une unité de son, de forme et de sens ; les lettres qui composent un mot sont également une unité de son, de forme et de sens.

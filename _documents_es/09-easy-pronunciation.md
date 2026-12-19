@@ -1,6 +1,7 @@
 ---
 title: "Pronunciación fácil"
 weight: 9
+description: "Guía práctica de pronunciación fácil para las 26 letras del inglés y sus combinaciones comunes con ejemplos IPS."
 ---
 
 Esta sección repasa la pronunciación de las palabras en el orden de las 26 letras, mostrando cómo las palabras se "deletrean en voz alta" a partir de las letras.

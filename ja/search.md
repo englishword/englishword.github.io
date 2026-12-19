@@ -1,8 +1,9 @@
 ---
 title: 検索
 layout: search
-description: 単語の検索
+description: "Lingose の 50,335 英単語データベースを文字の組み合わせや語根から高速検索し、IPS 発音・IPSM 表記・意味を確認できます。"
 search_placeholder: "検索する文字を入力..."
+meta_title: "50,000語以上の英単語検索 — IPS発音表記・形態素分解・意味を検索"
 ---
 
 文字の組み合わせによる単語リストの検索。任意の文字列を入力すると、それを含むすべての単語が見つかります。

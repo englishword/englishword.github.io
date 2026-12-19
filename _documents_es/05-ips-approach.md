@@ -1,6 +1,7 @@
 ---
 title: "IPS — Pronunciación y Ortografía Integradas"
 weight: 5
+description: "IPS (Pronunciación y Ortografía Integradas): cómo integrar las reglas fonéticas del inglés directamente en la escritura de las palabras."
 ---
 
 Cada palabra inglesa contiene los siguientes atributos: pronunciación, ortografía y significado. Este método fusiona los tres atributos de una palabra, y exige al estudiante memorizar la palabra sobre la base de una pronunciación precisa. Al memorizar palabras con este método, se asimilan de forma sutil las reglas fonéticas y las reglas de formación de palabras.

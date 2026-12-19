@@ -1,6 +1,7 @@
 ---
 title: "ISM — Integrierte Schreibweise und Bedeutung"
 weight: 6
+description: "ISM (Integrierte Schreibweise und Bedeutung): systematische Morphemzerlegung in Präfixe, Wortstämme und Suffixe."
 ---
 
 Morpheme lassen sich in Präfixe, Wurzeln, Suffixe und Verbindungsvokale unterteilen.

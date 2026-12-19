@@ -1,7 +1,8 @@
 ---
 title: IPA&IPS
 layout: ipa-ips
-description: IPA and IPS comparison
+description: "Compare the International Phonetic Alphabet (IPA) with Lingose IPS inline notation: see how every English vowel and consonant sound maps directly onto standard spelling."
+meta_title: "IPA vs IPS Pronunciation Table — Inline English Phonetic Spelling Guide"
 ---
 
 The International Phonetic Alphabet (IPA) vs. the IPS notation used in this method. IPS notation is shown in `[ ]`, IPA in `/ /`. The key to memorizing English words is to know this table by heart and pronounce every word accurately.

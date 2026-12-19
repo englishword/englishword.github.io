@@ -2,6 +2,10 @@
 layout: default
 bodyClass: "page-documents"
 ---
+{% assign lang = page.lang | default: site.default_lang %}
+{% assign prefix = '' %}
+{% if lang != 'en' %}{% assign prefix = '/' | append: lang %}{% endif %}
+{% assign home_url = prefix | append: '/' %}
 
 <div class="intro">
   <div class="container">
@@ -11,7 +15,7 @@ bodyClass: "page-documents"
       </div>
       {% if page.intro_image %}
       <div class="col-12 col-md-5 col-lg-6 order-1 order-md-2 position-relative">
-        <img alt={{ page.title }} class="intro-image{% if page.intro_image_absolute %} intro-image-absolute{% endif %}{% if page.intro_image_hide_on_mobile %} intro-image-hide-mobile{% endif %}" src="{{ page.intro_image | relative_url }}" />
+        <img alt="{{ page.title | escape }}" class="intro-image{% if page.intro_image_absolute %} intro-image-absolute{% endif %}{% if page.intro_image_hide_on_mobile %} intro-image-hide-mobile{% endif %}" src="{{ page.intro_image | relative_url }}" />
       </div>
       {% endif %}
     </div>
@@ -20,7 +24,6 @@ bodyClass: "page-documents"
 
 <div class="container pt-6 pb-6">
   <div class="row">
-    {% assign lang = page.lang | default: site.default_lang %}
     {% assign coll_label = 'documents' %}
     {% if lang != 'en' %}{% assign coll_label = coll_label | append: '_' | append: lang %}{% endif %}
     {% assign docs = site.collections | where: "label", coll_label | first %}
@@ -39,3 +42,26 @@ bodyClass: "page-documents"
     {% endfor %}
   </div>
 </div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "name": {{ page.meta_title | default: page.title | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      {% if page.description %}"description": {{ page.description | jsonify }},{% endif %}
+      "inLanguage": {{ lang | jsonify }},
+      "isPartOf": { "@type": "WebSite", "@id": "https://lingose.com/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Lingose", "item": {{ home_url | absolute_url | jsonify }} },
+        { "@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }}, "item": {{ page.url | absolute_url | jsonify }} }
+      ]
+    }
+  ]
+}
+</script>

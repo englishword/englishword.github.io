@@ -1,6 +1,7 @@
 ---
 title: "IPA và IPS"
 weight: 3
+description: "So sánh chi tiết giữa Bảng phiên âm quốc tế (IPA) và ký hiệu IPS tích hợp trực tiếp trên mặt chữ tiếng Anh."
 ---
 
 Vào cuối thế kỷ 19, giới ngôn ngữ học phương Tây, nhằm khắc phục sự hỗn loạn của các phương án chú âm đương thời, đã thảo luận và xây dựng một hệ thống ngữ âm: Bảng chữ cái ngữ âm quốc tế (IPA). Chữ "quốc tế" trong IPA chỉ việc nó có thể dùng để giải thích nhiều ngôn ngữ, chứ không phải là "quốc tế" riêng đối với việc giải thích tiếng Anh. Đối với mục đích thuần túy là ghi nhớ từ, những thiếu sót của phương pháp IPA là rõ ràng:

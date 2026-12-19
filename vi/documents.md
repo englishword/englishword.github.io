@@ -1,10 +1,11 @@
 ---
 title: Tài liệu
 layout: documents
-description: Tài liệu
+description: "Đọc trọn bộ 9 chương Phương pháp IPSM của Lingose: ký hiệu IPS, so sánh IPA và IPS, phân tích hình vị ISM và quy tắc phát âm tiếng Anh."
 intro_image: "images/illustrations/reading.svg"
 intro_image_absolute: true
 intro_image_hide_on_mobile: true
+meta_title: "Tài liệu Phương pháp IPSM — 9 Chương về Phát âm & Hình vị Tiếng Anh"
 ---
 
 # Tài liệu

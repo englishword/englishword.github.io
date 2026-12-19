@@ -2,11 +2,26 @@
 layout: default
 bodyClass: "page-document"
 ---
+{% assign lang = page.lang | default: site.default_lang %}
+{% assign prefix = '' %}
+{% if lang != 'en' %}{% assign prefix = '/' | append: lang %}{% endif %}
+{% assign home_url = prefix | append: '/' %}
+{% assign is_doc_chapter = false %}
+{% if page.url contains '/documents/' and page.url != '/documents/' %}{% assign is_doc_chapter = true %}{% endif %}
 
 <div class="container pb-6 pt-6 pt-md-10 pb-md-10">
   <div class="row justify-content-start">
     <div class="col-12 col-md-8">
       <div class="service service-single">
+        <nav class="seo-breadcrumb" aria-label="Breadcrumb">
+          <a href="{{ home_url | relative_url }}">Lingose</a>
+          {% if is_doc_chapter %}
+          <span aria-hidden="true">/</span>
+          <a href="{{ prefix | append: '/documents/' | relative_url }}">{% if lang == 'zh' %}学习文档{% else %}Documents{% endif %}</a>
+          {% endif %}
+          <span aria-hidden="true">/</span>
+          <span>{{ page.title }}</span>
+        </nav>
         <h1 class="title">{{page.title}}</h1>
         <div class="content">{{content}}</div>
       </div>
@@ -17,13 +32,28 @@ bodyClass: "page-document"
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": {{ page.title | jsonify }},
-  "url": {{ page.url | absolute_url | jsonify }},
-  {% if page.description %}"description": {{ page.description | jsonify }},{% endif %}
-  "inLanguage": {{ page.lang | default: 'en' | jsonify }},
-  "author": { "@type": "Organization", "name": {{ site.title | jsonify }} },
-  "publisher": { "@type": "Organization", "name": {{ site.title | jsonify }}, "logo": { "@type": "ImageObject", "url": {{ '/images/logo/logo.svg' | absolute_url | jsonify }} } },
-  "mainEntityOfPage": { "@type": "WebPage", "@id": {{ page.url | absolute_url | jsonify }} }
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": {{ page.title | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      {% if page.description %}"description": {{ page.description | jsonify }},{% endif %}
+      "inLanguage": {{ lang | jsonify }},
+      "dateModified": {{ site.time | date_to_xmlschema | jsonify }},
+      "image": {{ '/images/og-lingose.png' | absolute_url | jsonify }},
+      "author": { "@type": "Organization", "@id": "https://lingose.com/#organization", "name": "Lingose" },
+      "publisher": { "@type": "Organization", "@id": "https://lingose.com/#organization", "name": "Lingose", "logo": { "@type": "ImageObject", "url": {{ '/images/logo/logo.svg' | absolute_url | jsonify }} } },
+      "mainEntityOfPage": { "@type": "WebPage", "@id": {{ page.url | absolute_url | jsonify }} }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Lingose", "item": {{ home_url | absolute_url | jsonify }} }{% if is_doc_chapter %},
+        { "@type": "ListItem", "position": 2, "name": {% if lang == 'zh' %}"学习文档"{% else %}"Documents"{% endif %}, "item": {{ prefix | append: '/documents/' | absolute_url | jsonify }} },
+        { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": {{ page.url | absolute_url | jsonify }} }{% else %},
+        { "@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }}, "item": {{ page.url | absolute_url | jsonify }} }{% endif %}
+      ]
+    }
+  ]
 }
 </script>

@@ -1,6 +1,7 @@
 ---
 title: "ISM — Thống nhất Hình-Ý"
 weight: 6
+description: "ISM (Thống nhất Hình-Ý): phân tách hình vị tiền tố, gốc từ và hậu tố nhằm làm rõ quy tắc cấu tạo từ tiếng Anh."
 ---
 
 Hình vị có thể chia thành tiền tố, gốc từ, hậu tố và nguyên âm nối.

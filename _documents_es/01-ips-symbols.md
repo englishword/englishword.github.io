@@ -1,6 +1,7 @@
 ---
 title: "Símbolos usados en este libro"
 weight: 1
+description: "Guía de referencia de todos los símbolos IPS para vocales, consonantes y letras mudas en el Método IPSM de Lingose."
 ---
 
 ## Símbolos sobre las vocales simples y las combinaciones de vocales

@@ -1,6 +1,7 @@
 ---
 title: "Symbols Used in This Book"
 weight: 1
+description: "Reference guide to every IPS inline diacritic mark for English vowels, consonants, and double-struck silent letters in the Lingose IPSM Approach."
 ---
 
 ## Symbols Above Single Vowel Letters and Vowel-Letter Combinations

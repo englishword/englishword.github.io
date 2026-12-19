@@ -11,7 +11,7 @@ bodyClass: "page-home"
       </div>
       {% if page.intro_image %}
       <div class="col-12 col-md-5 col-lg-6 order-1 order-md-2 position-relative">
-        <img alt="{{ page.title }}" class="intro-image{% if page.intro_image_absolute %} intro-image-absolute{% endif %}{% if page.intro_image_hide_on_mobile %} intro-image-hide-mobile{% endif %}" src="{{ page.intro_image | relative_url }}" />
+        <img alt="{{ page.title | escape }}" class="intro-image{% if page.intro_image_absolute %} intro-image-absolute{% endif %}{% if page.intro_image_hide_on_mobile %} intro-image-hide-mobile{% endif %}" src="{{ page.intro_image | relative_url }}" />
       </div>
       {% endif %}
     </div>
@@ -50,6 +50,8 @@ bodyClass: "page-home"
   </div>
 </div>
 
+{% include home-lexicon.html %}
+
 {% if site.data.features %}
 <div class="strip strip-grey">
   <div class="container pt-6 pb-6 pt-md-10 pb-md-10">
@@ -59,7 +61,7 @@ bodyClass: "page-home"
       <div class="col-12 col-md-6 col-lg-4 mb-2">
         <div class="feature">
           {% if feature.image %}
-          <div class="feature-image"><img alt="{{ feature.title }} logo" src="{{ feature.image.url | relative_url }}" width="{{ feature.image.width }}" height="{{ feature.image.height }}" /></div>
+          <div class="feature-image"><img alt="{{ feature.title | escape }} logo" src="{{ feature.image.url | relative_url }}" width="{{ feature.image.width }}" height="{{ feature.image.height }}" /></div>
           {% endif %}
           <h2 class="feature-title">{{ feature.title }}</h2>
           <div class="feature-content">{{ feature.description }}</div>
@@ -74,22 +76,49 @@ bodyClass: "page-home"
 
 {% include home-tools.html %}
 
+{% assign search_target = site.url | append: '/search/?q={search_term_string}' %}
+{% if lang == 'zh' %}{% assign search_target = site.url | append: '/zh/search/?q={search_term_string}' %}{% endif %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebSite",
-      "name": {{ site.title | jsonify }},
+      "@id": "https://lingose.com/#website",
+      "name": "Lingose — IPSM Approach",
+      "alternateName": ["Lingose", "IPSM Approach", "音形意统一记忆法"],
       "url": {{ page.url | absolute_url | jsonify }},
       "description": {{ page.description | default: site.title | jsonify }},
-      "inLanguage": {{ page.lang | default: 'en' | jsonify }}
+      "inLanguage": {{ page.lang | default: 'en' | jsonify }},
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": {{ search_target | jsonify }}
+        },
+        "query-input": "required name=search_term_string"
+      }
     },
     {
       "@type": "Organization",
-      "name": {{ site.title | jsonify }},
-      "url": {{ page.url | absolute_url | jsonify }},
-      "logo": {{ '/images/logo/logo.svg' | absolute_url | jsonify }}
+      "@id": "https://lingose.com/#organization",
+      "name": "Lingose",
+      "alternateName": "IPSM Approach",
+      "url": "https://lingose.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": {{ '/images/logo/logo.svg' | absolute_url | jsonify }}
+      },
+      "sameAs": [
+        "https://github.com/englishword",
+        "https://chromewebstore.google.com/detail/lingose-ipsm-notation/dfijmkpkhkhpocoigaijaddddeebfehk",
+        "https://microsoftedge.microsoft.com/addons/detail/lingose-ipsm-notation/ipgkdakonihcfincanbljaaedalmdmfc",
+        "https://addons.mozilla.org/en-US/firefox/addon/lingose-ipsm-notation/",
+        "https://huggingface.co/datasets/Lingose/IPSM-English-Lexicon",
+        "https://pypi.org/project/lingose/",
+        "https://www.npmjs.com/package/lingose",
+        "https://crates.io/crates/lingose"
+      ]
     }
   ]
 }

@@ -19,3 +19,9 @@ footer:
   - name: "首页"
     url: "/"
     weight: 1
+  - name: "词根家族"
+    url: "/roots/"
+    weight: 2
+  - name: "考试词表"
+    url: "/lists/"
+    weight: 3

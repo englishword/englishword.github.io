@@ -1,6 +1,7 @@
 ---
 title: "Letras integradas"
 weight: 8
+description: "Relaciones sistemáticas entre las letras vocales y consonantes del inglés y sus cambios fonéticos en familias de palabras."
 ---
 
 Una palabra inglesa es una unidad de sonido, forma y significado; las letras que componen una palabra son asimismo una unidad de sonido, forma y significado.

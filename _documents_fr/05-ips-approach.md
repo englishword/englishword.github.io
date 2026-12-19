@@ -1,6 +1,7 @@
 ---
 title: "IPS — Prononciation et Orthographe Intégrées"
 weight: 5
+description: "IPS (Prononciation et Orthographe Intégrées) : intégrer les règles de prononciation anglaise directement dans l’orthographe des mots."
 ---
 
 Chaque mot anglais contient les attributs suivants : prononciation, orthographe et sens. Cette méthode fusionne les trois attributs d'un mot, et exige de l'élève qu'il mémorise le mot sur la base d'une prononciation précise. En mémorisant les mots avec cette méthode, on maîtrise subtilement les règles phonétiques et les règles de formation des mots.

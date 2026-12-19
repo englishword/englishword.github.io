@@ -1,6 +1,7 @@
 ---
 title: "Các ký hiệu sử dụng trong sách này"
 weight: 1
+description: "Bảng tra cứu đầy đủ các ký hiệu IPS cho nguyên âm, phụ âm và chữ cái câm trong Phương pháp IPSM của Lingose."
 ---
 
 ## Ký hiệu trên các nguyên âm đơn và tổ hợp nguyên âm

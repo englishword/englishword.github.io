@@ -1,6 +1,7 @@
 ---
 title: "Chữ cái thống nhất"
 weight: 8
+description: "Tìm hiểu mối liên hệ hệ thống giữa các nguyên âm và phụ âm tiếng Anh trong các họ từ cùng gốc."
 ---
 
 Một từ tiếng Anh là một chỉnh thể của âm, hình và ý; các chữ cái cấu thành nên từ cũng là một chỉnh thể của âm, hình và ý.

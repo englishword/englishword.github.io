@@ -2,10 +2,19 @@
 layout: default
 bodyClass: "page-search"
 ---
+{% assign lang = page.lang | default: site.default_lang %}
+{% assign prefix = '' %}
+{% if lang != 'en' %}{% assign prefix = '/' | append: lang %}{% endif %}
+{% assign home_url = prefix | append: '/' %}
 
 <div class="container pb-6 pt-6 pt-md-10 pb-md-10">
   <div class="row justify-content-center">
     <div class="col-12 col-md-10 col-lg-8">
+      <nav class="seo-breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ home_url | relative_url }}">Lingose</a>
+        <span aria-hidden="true">/</span>
+        <span>{{ page.title }}</span>
+      </nav>
       <h1 class="title">{{ page.title }}</h1>
       <div class="content">{{ content }}</div>
       <div class="word-search">
@@ -17,6 +26,29 @@ bodyClass: "page-search"
   </div>
 </div>
 {% assign words_json = '/assets/data/words.json' %}
-{% if page.lang == 'zh' %}{% assign words_json = '/assets/data/words_zh.json' %}{% endif %}
-<script>window.WORDS_URL = "{{ words_json | relative_url }}?v={{ site.data.lexicon.data_version }}";</script>
+{% if lang == 'zh' %}{% assign words_json = '/assets/data/words_zh.json' %}{% endif %}
+<script>window.PAGE_LANG = {{ lang | jsonify }}; window.WORDS_URL = "{{ words_json | relative_url }}?v={{ site.data.lexicon.data_version }}";</script>
 <script src="{{ '/assets/js/search.js' | relative_url }}?v={{ site.data.lexicon.data_version }}"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": {{ page.meta_title | default: page.title | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      {% if page.description %}"description": {{ page.description | jsonify }},{% endif %}
+      "inLanguage": {{ lang | jsonify }},
+      "isPartOf": { "@type": "WebSite", "@id": "https://lingose.com/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Lingose", "item": {{ home_url | absolute_url | jsonify }} },
+        { "@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }}, "item": {{ page.url | absolute_url | jsonify }} }
+      ]
+    }
+  ]
+}
+</script>

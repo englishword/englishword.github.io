@@ -1,6 +1,7 @@
 ---
 title: "IPA e IPS"
 weight: 3
+description: "Comparación entre el Alfabeto Fonético Internacional (IPA) y la notación integrada IPS para leer la pronunciación inglesa en cada palabra."
 ---
 
 A finales del siglo XIX, con el fin de superar el desorden de los esquemas de transcripción fonética entonces vigentes, la lingüística occidental discutió y desarrolló un esquema fonético: el Alfabeto Fonético Internacional (IPA). Lo "internacional" del IPA se refiere a que puede usarse para explicar muchas lenguas; no significa que sea "internacional" específicamente con respecto al inglés. Para el único propósito de memorizar palabras, las deficiencias del método del IPA son evidentes:

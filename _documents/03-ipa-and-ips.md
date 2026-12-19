@@ -1,6 +1,7 @@
 ---
 title: "IPA and IPS"
 weight: 3
+description: "Detailed comparison between the International Phonetic Alphabet (IPA) and Lingose IPS inline notation showing how pronunciation maps directly onto spelling."
 ---
 
 In the late 19th century, in order to overcome the disorder of the then-prevailing phonetic transcription schemes, Western linguistics discussed and developed a phonetic scheme — the International Phonetic Alphabet (IPA). The "international" of IPA refers to its being usable for explaining many languages; it does not mean it is "international" specifically with regard to English. For the sole purpose of memorizing words, the shortcomings of the IPA method are evident:

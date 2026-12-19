@@ -1,10 +1,11 @@
 ---
 title: Documentos
 layout: documents
-description: Documentos
+description: "Lee los 9 capítulos del Método IPSM de Lingose: símbolos IPS, comparación IPA e IPS, segmentación morfológica ISM y reglas de pronunciación inglesa."
 intro_image: "images/illustrations/reading.svg"
 intro_image_absolute: true
 intro_image_hide_on_mobile: true
+meta_title: "Documentación del Método IPSM — 9 Capítulos de Pronunciación y Morfemas"
 ---
 
 # Documentos

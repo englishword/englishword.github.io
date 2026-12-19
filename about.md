@@ -1,7 +1,8 @@
 ---
 title: About
 layout: document
-description: About the IPSM Approach — a vocabulary method, its scope, and the data behind it.
+description: "About Lingose and the IPSM Approach: an open-license English vocabulary learning system covering 50,335 words and 9,564 root-lemma families across 10 languages."
+meta_title: "About Lingose & the IPSM Approach — Open 50,000+ Word Lexicon (CC BY 4.0)"
 ---
 
 ## About IPSM Approach
@@ -16,7 +17,7 @@ The method is built on the observation that memorizing an English word is, at it
 
 ### Coverage
 
-The lexicon covers 6,099 English words grouped into 2,806 root-lemma families. The full method is presented across 9 chapters, from IPS symbols and notation through the three unifying approaches.
+The lexicon covers {{ site.data.lexicon.count }} English words grouped into 9,564 root-lemma families. The full method is presented across 9 chapters, from IPS symbols and notation through the three unifying approaches.
 
 ### Source and license
 

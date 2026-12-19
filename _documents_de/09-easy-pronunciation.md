@@ -1,6 +1,7 @@
 ---
 title: "Einfache Aussprache"
 weight: 9
+description: "Praxisguide zur einfachen Aussprache aller 26 englischen Buchstaben und häufiger Buchstabenkombinationen mit IPS."
 ---
 
 Dieser Abschnitt geht die Aussprache der Wörter in der Reihenfolge der 26 Buchstaben durch und zeigt, wie sich Wörter aus den Buchstaben „laut buchstabieren".

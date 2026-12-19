@@ -1,10 +1,11 @@
 ---
 title: الوثائق
 layout: documents
-description: الوثائق
+description: "اقرأ الفصول التسعة الكاملة لطريقة IPSM من Lingose: رموز IPS، مقارنة IPA وIPS، التحليل الصرفي ISM، وقواعد نطق الحروف الإنجليزية."
 intro_image: "images/illustrations/reading.svg"
 intro_image_absolute: true
 intro_image_hide_on_mobile: true
+meta_title: "وثائق طريقة IPSM — 9 فصول في النطق الإنجليزي وتحليل الصرف"
 ---
 
 # الوثائق

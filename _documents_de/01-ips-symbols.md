@@ -1,6 +1,7 @@
 ---
 title: "In diesem Buch verwendete Symbole"
 weight: 1
+description: "Übersicht aller IPS-Zeichen für englische Vokale, Konsonanten und stumme Buchstaben in der Lingose IPSM-Methode."
 ---
 
 ## Symbole über einfachen Vokalen und Vokalkombinationen

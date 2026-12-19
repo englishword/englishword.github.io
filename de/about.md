@@ -1,7 +1,8 @@
 ---
 title: "Über"
 layout: document
-description: "Über den IPSM Approach — eine Wortschatz-Methode, ihr Umfang und die zugrunde liegenden Daten."
+description: "Erfahren Sie mehr über Lingose und die IPSM-Methode: ein offenes Vokabelsystem mit 50.335 englischen Wörtern und 9.564 Wortstamm-Familien (CC BY 4.0)."
+meta_title: "Über Lingose und die IPSM-Methode — Offenes 50.335-Wörter-Lexikon"
 ---
 
 ## Über den IPSM Approach
@@ -16,7 +17,7 @@ Die Methode beruht auf der Beobachtung, dass das Auswendiglernen eines englische
 
 ### Abdeckung
 
-Das Lexikon umfasst 6.099 englische Wörter, die in 2.806 Stamm-Lemma-Familien gruppiert sind. Die vollständige Methode wird in 9 Kapiteln präsentiert, von IPS-Symbolen und -Notation bis hin zu den drei vereinheitlichenden Ansätzen.
+Das Lexikon umfasst {{ site.data.lexicon.count }} englische Wörter, die in 9.564 Stamm-Lemma-Familien gruppiert sind. Die vollständige Methode wird in 9 Kapiteln präsentiert, von IPS-Symbolen und -Notation bis hin zu den drei vereinheitlichenden Ansätzen.
 
 ### Quelle und Lizenz
 

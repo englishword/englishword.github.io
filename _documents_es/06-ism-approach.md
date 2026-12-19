@@ -1,6 +1,7 @@
 ---
 title: "ISM — Ortografía y Significado Integrados"
 weight: 6
+description: "ISM (Ortografía y Significado Integrados): segmentación sistemática en prefijos, raíces y sufijos para dominar la formación de palabras en inglés."
 ---
 
 Los morfemas se dividen en prefijos, raíces, sufijos y vocales de enlace.

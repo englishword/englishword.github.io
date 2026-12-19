@@ -1,6 +1,7 @@
 ---
 title: "개요"
 weight: 2
+description: "IPSM 방법(발음·철자·의미 통합 암기법) 개요: 영어 표음 문자의 원리와 효율적인 영단어 학습 체계를 소개합니다."
 ---
 
 **IPSM 메서드**(Integrated Pronunciation, Spelling and Meaning Approach — 통합적 발음·철자·의미 방법)는 영어 어휘를 암기하는 방법으로, 통합적 발음·철자(IPS), 통합적 철자·의미(ISM), 통합적 발음·의미(IPM)의 세 가지 측면을 포함합니다.

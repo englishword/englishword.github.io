@@ -1,6 +1,7 @@
 ---
 title: "IPS — Integrated Pronunciation & Spelling"
 weight: 5
+description: "How IPS (Integrated Pronunciation and Spelling) embeds English phonetic rules directly inside standard spelling so you can read sound from form."
 ---
 
 Every English word contains the following attributes: pronunciation, spelling, and meaning. This method fuses the three attributes of a word together, requiring the learner to memorize the word on the basis of accurate pronunciation. When memorizing words with this method, one will subtly master the phonetic rules and word-formation rules.

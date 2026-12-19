@@ -1,6 +1,7 @@
 ---
 title: "Un tutoriel minimal de IPS"
 weight: 4
+description: "Tutoriel minimal de la notation IPS : maîtrisez en quelques minutes les marques phonétiques sur les voyelles et consonnes anglaises."
 ---
 
 **La notation son-forme (notation IPS)** est un type de notation phonétique directe en ligne : sans modifier l'orthographe d'un mot, elle distingue les différentes lectures d'un mot en marquant des symboles au-dessus des lettres vocaliques et de quelques lettres consonantiques. Elle est plus concise que les symboles de l'IPA et autres symboles de réécriture.

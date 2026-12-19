@@ -1,6 +1,7 @@
 ---
 title: "IPM — Prononciation et Sens Intégrés"
 weight: 7
+description: "IPM (Prononciation et Sens Intégrés) : comprendre le lien entre le rythme des phonèmes et le sens des mots anglais."
 ---
 
 Il est indéniable qu'il existe une forte connexion entre le son et le sens. Si l'on se contente d'écouter, la relation entre son et sens est facile à saisir ; mais l'exprimer par écrit est extrêmement difficile.

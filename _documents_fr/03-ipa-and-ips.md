@@ -1,6 +1,7 @@
 ---
 title: "IPA et IPS"
 weight: 3
+description: "Comparaison détaillée entre l’Alphabet Phonétique International (IPA) et la notation intégrée IPS pour la prononciation anglaise."
 ---
 
 À la fin du XIXe siècle, afin de surmonter le désordre des schémas de transcription phonétique alors en vigueur, la linguistique occidentale a discuté et développé un schéma phonétique : l'Alphabet Phonétique International (IPA). Ce qui est « international » dans l'IPA désigne le fait qu'il peut servir à expliquer de nombreuses langues ; cela ne signifie pas qu'il soit « international » spécifiquement par rapport à l'anglais. Pour le seul objectif de mémoriser les mots, les lacunes de la méthode de l'IPA sont évidentes :

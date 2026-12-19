@@ -1,6 +1,7 @@
 ---
 title: Easy Pronunciation
 weight: 9
+description: "Practical pronunciation guide covering all 26 English letters and common letter combinations using clear IPS rules and examples."
 ---
 
 This section revisits the pronunciation of words in the order of the 26 letters, showing how words are "sounded out" from letters.

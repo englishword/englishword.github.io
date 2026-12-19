@@ -1,6 +1,7 @@
 ---
 title: "Symboles utilisés dans ce livre"
 weight: 1
+description: "Guide de référence complet des symboles IPS pour les voyelles, consonnes et lettres muettes dans la Méthode IPSM de Lingose."
 ---
 
 ## Symboles au-dessus des voyelles simples et des combinaisons de voyelles

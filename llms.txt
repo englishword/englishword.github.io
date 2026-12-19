@@ -1,36 +1,41 @@
-# IPSM Approach
+# Lingose — IPSM Approach
 
-> IPSM Approach (Integrated Pronunciation, Spelling and Meaning) is a unified method for memorizing English vocabulary by bringing sound, form, and meaning together. Hosted at https://lingose.com in 10 languages (English at the site root, plus zh / es / fr / de / vi / ru / ja / ko / ar).
+> Lingose (https://lingose.com) hosts the **IPSM Approach** (Integrated Pronunciation, Spelling and Meaning) — an open, structured English vocabulary system and 50,335-word lexicon available in 10 languages (English at the root, plus zh / es / fr / de / vi / ru / ja / ko / ar).
 
 IPSM unifies three perspectives that are usually taught separately:
 
-- **IPS (Integrated Pronunciation & Spelling)**: phoneme-annotation marks embedded in the word so the spelling itself encodes how it sounds.
-- **ISM (Integrated Spelling & Meaning)**: morpheme segmentation that makes word-formation rules and the meaning-carrying structure visible in the spelling.
-- **IPM (Integrated Pronunciation & Meaning)**: the inner link between a word's phoneme rhythm and its meaning.
+- **IPS (Integrated Pronunciation & Spelling)**: inline phonetic diacritics embedded directly in standard spelling so pronunciation rules become immediately visible.
+- **ISM (Integrated Spelling & Meaning)**: systematic morpheme segmentation (prefixes, roots, suffixes) exposing word-formation rules across 9,564 root-lemma families.
+- **IPM (Integrated Pronunciation & Meaning)**: the inner relationship between phoneme rhythm and word meaning.
 
 ## Core pages
-- [Home (English)](https://lingose.com/)
-- [Home (Chinese)](https://lingose.com/zh/)
+- [Home — Lingose (English)](https://lingose.com/)
+- [Home — Lingose (Chinese)](https://lingose.com/zh/)
 - [About](https://lingose.com/about/)
 - [Documents — 9 chapters (English)](https://lingose.com/documents/)
 - [Documents — 9 chapters (Chinese)](https://lingose.com/zh/documents/)
-- [Word list A–Z (English)](https://lingose.com/words/)
-- [Word list A–Z (Chinese)](https://lingose.com/zh/words/)
-- [Word list A–Z (Spanish)](https://lingose.com/es/words/)
-- [Word list A–Z (French)](https://lingose.com/fr/words/)
-- [Word list A–Z (German)](https://lingose.com/de/words/)
-- [Word list A–Z (Vietnamese)](https://lingose.com/vi/words/)
-- [Word list A–Z (Russian)](https://lingose.com/ru/words/)
-- [Word list A–Z (Japanese)](https://lingose.com/ja/words/)
-- [Word list A–Z (Korean)](https://lingose.com/ko/words/)
-- [Word list A–Z (Arabic)](https://lingose.com/ar/words/)
-- [IPA & IPS comparison](https://lingose.com/ipa-ips/)
-- [Word search](https://lingose.com/search/)
+- [IPA & IPS comparison table](https://lingose.com/ipa-ips/)
+- [Interactive Word Search](https://lingose.com/search/)
+- [Word List A–Z (English)](https://lingose.com/words/)
+- [Word List A–Z (Chinese)](https://lingose.com/zh/words/)
 
-## Data
+## Structured Lexicon URLs (English & Chinese)
+- **Individual Word Pages** (45,600+ defined English words with IPA, IPS, ISM, IPSM, meanings, pronunciation mark explainer, exam tags, frequency rank & word family):
+  - English: `https://lingose.com/word/<slug>/` (e.g. https://lingose.com/word/education/, https://lingose.com/word/abandon/)
+  - Chinese: `https://lingose.com/zh/word/<slug>/` (e.g. https://lingose.com/zh/word/education/, https://lingose.com/zh/word/abandon/)
+- **Root-Lemma Word Family Pillars** (5,524 multi-word families covering 46,227 words):
+  - English Index: https://lingose.com/roots/ · Family URL: `https://lingose.com/root/<root>/` (e.g. https://lingose.com/root/duc/, https://lingose.com/root/port/)
+  - Chinese Index: https://lingose.com/zh/roots/ · Family URL: `https://lingose.com/zh/root/<root>/`
+- **Exam & Core Vocabulary Lists** (17 lists: Oxford 3000/5000, IELTS, TOEFL, CET-4, CET-6, GRE, SAT, GMAT, BEC, TEM-4, TEM-8, COCA 20000, Primary–College):
+  - English Index: https://lingose.com/lists/ (e.g. https://lingose.com/lists/ielts/, https://lingose.com/lists/oxford-3000/)
+  - Chinese Index: https://lingose.com/zh/lists/ (e.g. https://lingose.com/zh/lists/ielts/, https://lingose.com/zh/lists/cet4/)
+
+## Sitemaps & Open Data
+- Sitemap Index: https://lingose.com/sitemap.xml
 - English lexicon JSON: https://lingose.com/assets/data/words.json
 - Chinese lexicon JSON: https://lingose.com/assets/data/words_zh.json
-- Words and Search cover 50,335 English entries from Lingose 1.0.0, ordered by root lemma and then source rank.
+- Hugging Face Dataset: https://huggingface.co/datasets/Lingose/IPSM-English-Lexicon
+- Packages & CLI: PyPI (`pip install lingose`), npm (`npm i lingose`), crates.io (`cargo install lingose-cli`)
 
 ## License
 - License: CC BY 4.0 (Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/) — original content, source data, and first-party code (including Lingose packages and CLI); third-party works and dependencies retain their own licenses.

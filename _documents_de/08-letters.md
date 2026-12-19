@@ -1,6 +1,7 @@
 ---
 title: "Integrierte Buchstaben"
 weight: 8
+description: "Systematische Beziehungen zwischen englischen Vokalen und Konsonanten sowie Lautverschiebungen in Wortfamilien."
 ---
 
 Ein englisches Wort ist eine Einheit von Klang, Form und Bedeutung; die Buchstaben, die ein Wort bilden, sind ebenfalls eine Einheit von Klang, Form und Bedeutung.

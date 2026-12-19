@@ -1,6 +1,7 @@
 ---
 title: "Ein minimales IPS-Tutorial"
 weight: 4
+description: "Kurzes Einstiegs-Tutorial zur IPS-Notation: englische Vokal-, Konsonanten- und Stummbuchstaben-Markierungen schnell verstehen."
 ---
 
 **Die Klang-Form-Notation (IPS-Notation)** ist eine Art direkte Inline-phonetische Notation: Ohne die Schreibweise eines Wortes zu verändern, unterscheidet sie die verschiedenen Lesarten eines Wortes, indem sie Symbole über den Vokalbuchstaben und einigen Konsonantenbuchstaben markiert. Sie ist knapper als die Symbole des IPA und andere Umschreibungssymbole.

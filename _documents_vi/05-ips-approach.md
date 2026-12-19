@@ -1,6 +1,7 @@
 ---
 title: "IPS — Thống nhất Âm-Hình"
 weight: 5
+description: "IPS (Thống nhất Âm-Hình): lồng ghép quy tắc phát âm tiếng Anh trực tiếp vào chính tả để nhìn chữ đọc chuẩn."
 ---
 
 Mỗi từ tiếng Anh đều chứa các thuộc tính sau: âm (Pronunciation), hình (Spelling) và ý (Meaning). Phương pháp này hòa hợp hiệu quả ba thuộc tính của từ, yêu cầu người học ghi nhớ từ trên cơ sở phát âm chính xác. Khi dùng phương pháp này để ghi nhớ từ, người học sẽ nắm vững không tự chủ được các quy tắc ngữ âm và quy tắc cấu tạo từ.

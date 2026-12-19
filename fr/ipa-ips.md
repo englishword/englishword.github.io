@@ -1,7 +1,8 @@
 ---
 title: IPA&amp;IPS
 layout: ipa-ips
-description: Comparaison de l'IPA et de l'IPS
+description: "Comparez l’Alphabet Phonétique International (IPA) avec la notation IPS de Lingose pour lire la prononciation anglaise directement dans l’orthographe."
+meta_title: "Tableau Comparatif IPA et IPS — Guide de Prononciation Anglaise Intégrée"
 ---
 
 L'Alphabet Phonétique International (IPA) face à la notation IPS utilisée dans cette méthode. La notation IPS est indiquée entre `[ ]`, l'IPA entre `/ /`. La clé pour mémoriser les mots anglais est de connaître ce tableau par cœur et de prononcer chaque mot avec précision.

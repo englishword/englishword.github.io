@@ -19,6 +19,12 @@ footer:
   - name: "Home"
     url: "/"
     weight: 1
+  - name: "Root Families"
+    url: "/roots/"
+    weight: 2
+  - name: "Exam Lists"
+    url: "/lists/"
+    weight: 3
   - name: "Extension Privacy Policy"
     url: "/chrome-extension-doc/"
-    weight: 3
+    weight: 4

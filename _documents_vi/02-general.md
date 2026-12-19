@@ -1,6 +1,7 @@
 ---
 title: "Tổng quan"
 weight: 2
+description: "Tổng quan Phương pháp IPSM (Thống nhất Âm-Hình-Ý) giúp ghi nhớ từ vựng tiếng Anh hiệu quả bằng quy tắc phát âm và cấu tạo từ."
 ---
 
 **Phương pháp ghi nhớ thống nhất Âm-Hình-Ý** **IPSM Approach** (Integrated Pronunciation, Spelling and Meaning Approach) là một phương pháp ghi nhớ từ vựng tiếng Anh, bao gồm ba khía cạnh: Thống nhất Âm-Hình (IPS), Thống nhất Hình-Ý (ISM) và Thống nhất Âm-Ý (IPM).

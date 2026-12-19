@@ -6,9 +6,43 @@
 
   var words = null;
   var loading = null;
-  var PAGE_SIZE = 200;   // 每页渲染条数(避免一次画几千行卡顿)
-  var page = 1;          // 当前页
-  var currentList = [];  // 当前(过滤后)列表,翻页时复用,不必重新过滤
+  var PAGE_SIZE = 200;
+  var page = 1;
+  var currentList = [];
+  var isZh = (window.PAGE_LANG === 'zh');
+  var wordPrefix = isZh ? '/zh/word/' : '/word/';
+  var rootPrefix = isZh ? '/zh/root/' : '/root/';
+  var urlSyncTimer = null;
+
+  var WIN_RESERVED = { con: 1, prn: 1, aux: 1, nul: 1, com1: 1, com2: 1, com3: 1, com4: 1, com5: 1, com6: 1, com7: 1, com8: 1, com9: 1, lpt1: 1, lpt2: 1, lpt3: 1, lpt4: 1, lpt5: 1, lpt6: 1, lpt7: 1, lpt8: 1, lpt9: 1 };
+
+  function slugify(w, suffix) {
+    var s = String(w || '').toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '');
+    return WIN_RESERVED[s] ? (s + suffix) : s;
+  }
+
+  function readQueryParam() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      return params.get('q') || '';
+    } catch (e) {
+      return '';
+    }
+  }
+
+  function syncQueryParam(q) {
+    if (!window.history || !window.history.replaceState) return;
+    clearTimeout(urlSyncTimer);
+    urlSyncTimer = setTimeout(function () {
+      var url = new URL(window.location.href);
+      if (q) url.searchParams.set('q', q);
+      else url.searchParams.delete('q');
+      window.history.replaceState(null, '', url.pathname + url.search);
+    }, 250);
+  }
+
+  var initialQuery = readQueryParam();
+  if (initialQuery) input.value = initialQuery;
 
   function load() {
     if (words) return Promise.resolve();
@@ -50,6 +84,19 @@
     return Math.max(1, Math.ceil(currentList.length / PAGE_SIZE));
   }
 
+  function wordCell(w) {
+    var label = escape(w.word);
+    var slug = slugify(w.word, '-word');
+    if (slug && w.meaning) {
+      return '<a href="' + wordPrefix + slug + '/">' + label + '</a>';
+    }
+    if (w.root_lemma) {
+      var rslug = slugify(w.root_lemma, '-root');
+      if (rslug) return '<a href="' + rootPrefix + rslug + '/">' + label + '</a>';
+    }
+    return label;
+  }
+
   function render() {
     var total = currentList.length;
     var pages = totalPages();
@@ -67,7 +114,7 @@
     }
 
     var rowsHtml = currentList.slice(start, end).map(function (w) {
-      return '<tr><td>' + escape(w.word) + '</td><td>' + escape(w.ips) + '</td><td>' + escape(w.ipsm) + '</td><td>' + escape(w.meaning).replace(/\r\n?|\n/g, '<br>') + '</td></tr>';
+      return '<tr><td>' + wordCell(w) + '</td><td>' + escape(w.ips) + '</td><td>' + escape(w.ipsm) + '</td><td>' + escape(w.meaning).replace(/\r\n?|\n/g, '<br>') + '</td></tr>';
     }).join('');
 
     var prevDis = page <= 1 ? ' disabled' : '';
@@ -92,7 +139,6 @@
     render();
   }
 
-  // 分页按钮(事件委托)
   results.addEventListener('click', function (e) {
     var btn = e.target.closest('[data-go]');
     if (!btn || btn.disabled) return;
@@ -105,14 +151,15 @@
 
   function refresh() {
     if (!words) return;
-    currentList = filter(input.value.trim());
+    var q = input.value.trim();
+    currentList = filter(q);
     page = 1;
     render();
   }
 
   input.addEventListener('input', function () {
+    syncQueryParam(input.value.trim());
     if (words) refresh();
-    // The single initial request will apply the latest input when it completes.
     else if (!loading) load().then(refresh);
   });
 

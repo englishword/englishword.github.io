@@ -1,7 +1,8 @@
 ---
 title: IPA&amp;IPS
 layout: ipa-ips
-description: Vergleich von IPA und IPS
+description: "Vergleichen Sie das Internationale Phonetische Alphabet (IPA) mit der Lingose IPS-Notation für alle englischen Vokale und Konsonanten."
+meta_title: "IPA vs. IPS Vergleichstabelle — Englische Lautschrift direkt im Wortbild"
 ---
 
 Das Internationale Phonetische Alphabet (IPA) im Vergleich zur IPS-Notation, die in dieser Methode verwendet wird. Die IPS-Notation wird in `[ ]` gesetzt, das IPA in `/ /`. Der Schlüssel zum Einprägen englischer Wörter ist, diese Tabelle auswendig zu kennen und jedes Wort präzise auszusprechen.

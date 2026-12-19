@@ -1,7 +1,8 @@
 ---
 title: "À propos"
 layout: document
-description: "À propos de l'IPSM Approach — une méthode de vocabulaire, sa portée et les données qui la soutiennent."
+description: "Découvrez Lingose et la Méthode IPSM : une méthode ouverte couvrant 50 335 mots anglais et 9 564 familles de racines sous licence CC BY 4.0."
+meta_title: "À propos de Lingose et de la Méthode IPSM — Lexique Ouvert de 50 335 Mots"
 ---
 
 ## À propos de l'IPSM Approach
@@ -16,7 +17,7 @@ La méthode repose sur l'observation selon laquelle mémoriser un mot anglais es
 
 ### Couverture
 
-Le lexique couvre 6 099 mots anglais regroupés en 2 806 familles de lemmes racines. La méthode complète est présentée en 9 chapitres, des symboles et de la notation IPS aux trois approches unificatrices.
+Le lexique couvre {{ site.data.lexicon.count }} mots anglais regroupés en 9 564 familles de lemmes racines. La méthode complète est présentée en 9 chapitres, des symboles et de la notation IPS aux trois approches unificatrices.
 
 ### Source et licence
 

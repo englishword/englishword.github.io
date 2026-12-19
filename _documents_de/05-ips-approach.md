@@ -1,6 +1,7 @@
 ---
 title: "IPS — Integrierte Aussprache und Schreibweise"
 weight: 5
+description: "IPS (Integrierte Aussprache und Schreibweise): englische Ausspracheregeln direkt in der Wortschreibung sichtbar machen."
 ---
 
 Jedes englische Wort enthält die folgenden Attribute: Aussprache, Schreibweise und Bedeutung. Diese Methode vereint die drei Attribute eines Wortes und verlangt vom Schüler, das Wort auf der Grundlage einer präzisen Aussprache einzuprägen. Indem man die Wörter mit dieser Methode einprägt, beherrscht man unbewusst die phonetischen Regeln und die Wortbildungsregeln.

@@ -1,6 +1,7 @@
 ---
 title: "Phát âm đơn giản"
 weight: 9
+description: "Hướng dẫn phát âm đơn giản cho 26 chữ cái tiếng Anh và các tổ hợp chữ cái phổ biến bằng ký hiệu IPS."
 ---
 
 Phần này đi qua cách phát âm của từ theo thứ tự 26 chữ cái, cho thấy từ được "đánh vần thành âm" từ các chữ cái như thế nào.

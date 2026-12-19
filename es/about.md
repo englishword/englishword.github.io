@@ -1,7 +1,8 @@
 ---
 title: "Acerca de"
 layout: document
-description: "Acerca del IPSM Approach — un método de vocabulario, su alcance y los datos que lo respaldan."
+description: "Conoce Lingose y el Método IPSM: un sistema abierto de vocabulario inglés con 50,335 palabras y 9,564 familias de raíces bajo licencia CC BY 4.0."
+meta_title: "Acerca de Lingose y el Método IPSM — Léxico Abierto de 50,335 Palabras"
 ---
 
 ## Acerca del IPSM Approach
@@ -16,7 +17,7 @@ El método se basa en la observación de que memorizar una palabra en inglés es
 
 ### Cobertura
 
-El léxico abarca 6,099 palabras en inglés agrupadas en 2,806 familias de lemas raíz. El método completo se presenta en 9 capítulos, desde los símbolos y la notación IPS hasta los tres enfoques unificadores.
+El léxico abarca {{ site.data.lexicon.count }} palabras en inglés agrupadas en 9,564 familias de lemas raíz. El método completo se presenta en 9 capítulos, desde los símbolos y la notación IPS hasta los tres enfoques unificadores.
 
 ### Fuente y licencia
 

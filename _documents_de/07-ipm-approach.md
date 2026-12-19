@@ -1,6 +1,7 @@
 ---
 title: "IPM — Integrierte Aussprache und Bedeutung"
 weight: 7
+description: "IPM (Integrierte Aussprache und Bedeutung): den Zusammenhang zwischen Lautrhythmus und Wortbedeutung im Englischen nutzen."
 ---
 
 Es lässt sich nicht leugnen, dass ein enger Zusammenhang zwischen Klang und Bedeutung besteht. Wenn man nur aufmerksam zuhört, lässt sich das Verhältnis zwischen Klang und Bedeutung leicht erfassen; doch dieses Verhältnis schriftlich auszudrücken, ist äußerst schwierig.

@@ -1,6 +1,7 @@
 ---
 title: "ISM — Integrated Spelling & Meaning"
 weight: 6
+description: "How ISM (Integrated Spelling and Meaning) uses morpheme segmentation into prefixes, roots, and suffixes to expose English word-formation rules."
 ---
 
 Morphemes are divided into prefixes, roots, suffixes, and combining vowels.

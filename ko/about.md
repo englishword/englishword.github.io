@@ -1,7 +1,8 @@
 ---
 title: "소개"
 layout: document
-description: "IPSM Approach 소개 — 어휘 학습 방법, 그 범위와 기반이 되는 데이터."
+description: "Lingose와 IPSM 방법 소개: 50,335개 영어 단어와 9,564개 어근 패밀리를 10개 언어와 CC BY 4.0 라이선스로 공개합니다."
+meta_title: "Lingose 및 IPSM 방법 소개 — 오픈 50,335 영단어 사전 (CC BY 4.0)"
 ---
 
 ## IPSM Approach 소개
@@ -16,7 +17,7 @@ IPSM Approach(Integrated Pronunciation, Spelling and Meaning)는 영어 어휘 �
 
 ### 범위
 
-어휘는 6,099개의 영어 단어를 2,806개의 어근(root lemma) 그룹으로 묶습니다. 전체 방법은 9개 장으로 제시되며, IPS 기호와 표기부터 세 가지 통합 접근까지 다룹니다.
+어휘는 {{ site.data.lexicon.count }}개의 영어 단어를 9,564개의 어근(root lemma) 그룹으로 묶습니다. 전체 방법은 9개 장으로 제시되며, IPS 기호와 표기부터 세 가지 통합 접근까지 다룹니다.
 
 ### 출처 및 라이선스
 

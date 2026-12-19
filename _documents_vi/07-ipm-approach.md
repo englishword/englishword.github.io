@@ -1,6 +1,7 @@
 ---
 title: "IPM — Thống nhất Âm-Ý"
 weight: 7
+description: "IPM (Thống nhất Âm-Ý): khám phá mối liên hệ nội tại giữa âm điệu âm vị và nghĩa của từ vựng tiếng Anh."
 ---
 
 Không thể phủ nhận là có một mối liên hệ mạnh mẽ giữa âm thanh và ý nghĩa. Nếu chỉ lắng nghe, mối quan hệ giữa âm thanh và ý nghĩa rất dễ nắm bắt; nhưng để diễn đạt mối quan hệ ấy bằng văn tự lại cực kỳ khó khăn.

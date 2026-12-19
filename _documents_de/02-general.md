@@ -1,6 +1,7 @@
 ---
 title: "Überblick"
 weight: 2
+description: "Überblick über die IPSM-Methode (Integrierte Aussprache, Schreibweise und Bedeutung) zum systematischen Lernen englischer Vokabeln."
 ---
 
 Die **IPSM-Methode** (Methode der Integrierten Aussprache, Schreibweise und Bedeutung) ist eine Methode zum Einprägen des englischen Wortschatzes, die drei Aspekte umfasst: Integrierte Aussprache und Schreibweise (IPS), Integrierte Schreibweise und Bedeutung (ISM) und Integrierte Aussprache und Bedeutung (IPM).

@@ -1,7 +1,8 @@
 ---
 title: "について"
 layout: document
-description: "IPSM Approach について — 単語学習メソッド、その対象範囲、および背後にあるデータ。"
+description: "Lingose と IPSMメソッドの概要：50,335語の英単語と9,564の語根ファミリーを10言語・CC BY 4.0ライセンスで公開しています。"
+meta_title: "Lingose と IPSMメソッドについて — オープン英単語辞書（50,335語）"
 ---
 
 ## IPSM Approach について
@@ -16,7 +17,7 @@ IPSM Approach（Integrated Pronunciation, Spelling and Meaning）は、英語の
 
 ### 対象範囲
 
-語彙は 6,099 語の英単語を収録し、2,806 の語根（root lemma）ファミリーにまとめています。メソッド全体は 9 章で構成され、IPS の記号と表記から 3 つの統合アプローチまでを扱います。
+語彙は {{ site.data.lexicon.count }} 語の英単語を収録し、9,564 の語根（root lemma）ファミリーにまとめています。メソッド全体は 9 章で構成され、IPS の記号と表記から 3 つの統合アプローチまでを扱います。
 
 ### 出典とライセンス
 

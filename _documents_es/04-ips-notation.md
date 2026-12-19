@@ -1,6 +1,7 @@
 ---
 title: "Un tutorial mínimo de IPS"
 weight: 4
+description: "Tutorial mínimo de IPS: aprende rápidamente a leer las marcas fonéticas sobre vocales, consonantes y letras mudas en inglés."
 ---
 
 **La notación sonido-forma (notación IPS)** es un tipo de notación fonética directa en línea: sin cambiar la ortografía de una palabra, distingue las diferentes lecturas de una palabra marcando símbolos sobre las letras vocálicas y unas pocas letras consonánticas. Es más concisa que los símbolos del IPA y otros símbolos de rescritura.

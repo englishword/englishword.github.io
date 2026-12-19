@@ -1,6 +1,7 @@
 ---
 title: "Integrated Letters"
 weight: 8
+description: "Understand the systematic relationships among English vowel letters, consonant letters, and phonetic shifts across related word families."
 ---
 
 An English word is a unity of sound, form, and meaning; the letters that make up a word are likewise a unity of sound, form, and meaning.

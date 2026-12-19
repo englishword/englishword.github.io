@@ -1,6 +1,7 @@
 ---
 title: "ISM — Orthographe et Sens Intégrés"
 weight: 6
+description: "ISM (Orthographe et Sens Intégrés) : découper les mots anglais en préfixes, racines et suffixes pour révéler leur formation."
 ---
 
 Les morphèmes se divisent en préfixes, racines, suffixes et voyelles de liaison.

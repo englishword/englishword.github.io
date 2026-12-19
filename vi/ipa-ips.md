@@ -1,7 +1,8 @@
 ---
 title: IPA&amp;IPS
 layout: ipa-ips
-description: So sánh IPA và IPS
+description: "So sánh Bảng mẫu tự phiên âm quốc tế (IPA) với ký hiệu IPS của Lingose để nắm vững quy tắc phát âm tiếng Anh ngay trên mặt chữ."
+meta_title: "Bảng So Sánh IPA và IPS — Quy Tắc Phiên Âm Tiếng Anh Trực Tiếp"
 ---
 
 Bảng chữ cái ngữ âm quốc tế (IPA) so với ký hiệu IPS được sử dụng trong phương pháp này. Ký hiệu IPS được đặt trong `[ ]`, IPA trong `/ /`. Chìa khóa để ghi nhớ từ tiếng Anh là thuộc lòng bảng này và phát âm chính xác từng từ.
